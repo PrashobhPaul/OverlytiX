@@ -1,9 +1,88 @@
 {
- "generatedAt": "2026-12-12T08:27:14Z",
+ "generatedAt": "2026-12-12T23:50:34Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "5kfhjnIyLRg",
+   "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
+   "channel": "R Ashwin",
+   "published": "2026-12-12T15:44:18+00:00",
+   "url": "https://www.youtube.com/watch?v=5kfhjnIyLRg",
+   "teams": [],
+   "players": [
+    "Ashwin Hebbar"
+   ],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "2PbhLvSSiJo",
+   "title": "𝐏𝐮𝐫𝐬𝐞: ₹9.05 cr 💰 Where should #GujaratTitans prioritise at the 2027 #IPLAuction❓#GT #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-12T15:00:08+00:00",
+   "url": "https://www.youtube.com/watch?v=2PbhLvSSiJo",
+   "teams": [
+    "GT"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "3Z_s75ouOCk",
+   "title": "IPL 2027: Who can Gujarat Titans buy at the auction?",
+   "channel": "Cricbuzz",
+   "published": "2026-12-12T14:30:38+00:00",
+   "url": "https://www.youtube.com/watch?v=3Z_s75ouOCk",
+   "teams": [
+    "GT"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "TsCRcwa8NLs",
+   "title": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-12T14:20:54+00:00",
+   "url": "https://www.youtube.com/watch?v=TsCRcwa8NLs",
+   "teams": [
+    "CSK",
+    "LSG"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "OSpxq7cpj0Q",
+   "title": "Who should #RR target at the 2027 #IPLAuction❓#IPL2027 #RR",
+   "channel": "Cricbuzz",
+   "published": "2026-12-12T12:00:06+00:00",
+   "url": "https://www.youtube.com/watch?v=OSpxq7cpj0Q",
+   "teams": [
+    "RR"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "1bhWkytMa_w",
+   "title": "IPL 2027: Who can Rajasthan Royals buy at the auction?",
+   "channel": "Cricbuzz",
+   "published": "2026-12-12T11:30:24+00:00",
+   "url": "https://www.youtube.com/watch?v=1bhWkytMa_w",
+   "teams": [
+    "RR"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
   {
    "id": "49XldwFy7B0",
    "title": "Who should #PBKS target at the 2027 #IPLAuction❓ #PBKS #IPL2027",
