@@ -1,9 +1,23 @@
 {
- "generatedAt": "2026-12-13T10:21:13Z",
+ "generatedAt": "2026-12-13T13:52:05Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "LlU-FyMVrXM",
+   "title": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-13T12:30:19+00:00",
+   "url": "https://www.youtube.com/watch?v=LlU-FyMVrXM",
+   "teams": [
+    "KKR",
+    "GT"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
   {
    "id": "xAFjsJ51cLE",
    "title": "How CSK beat Mumbai Indians to get MS Dhoni? 🤔 #CSK #MSDhoni",
@@ -460,19 +474,6 @@
    "short": false
   },
   {
-   "id": "N1zWTlyGqrg",
-   "title": "Who should #CSK target at the 2027 #IPLAuction❓#CSK #IPL2027 #IPL2027Auction",
-   "channel": "Cricbuzz",
-   "published": "2026-12-06T13:00:01+00:00",
-   "url": "https://www.youtube.com/watch?v=N1zWTlyGqrg",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "609TG8asI_I",
    "title": "IPL 2027: Who can CSK buy at the auction?",
    "channel": "Cricbuzz",
@@ -570,7 +571,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 32
+   "uploads": 34
   },
   {
    "channel": "R Ashwin",
