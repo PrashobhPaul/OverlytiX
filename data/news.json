@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:18:27Z",
+ "generatedAt": "2026-12-13T10:21:05Z",
  "windowDays": 5,
  "counts": {
   "reported": 17,
@@ -47,20 +47,27 @@
  "stories": [
   {
    "id": "4152ab944b",
-   "title": "Mitchell Marsh to skip IPL 2027",
-   "by": "Cricbuzz",
+   "title": "Mitchell Marsh retires from IPL to play PSL",
+   "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
    "firstSeen": "2026-12-13T04:16:36Z",
-   "lastUpdate": "2026-12-13T04:16:36Z",
-   "publishers": 1,
+   "lastUpdate": "2026-12-13T08:56:41Z",
+   "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
-     "title": "Mitchell Marsh to skip IPL 2027",
-     "time": "2026-12-13T04:16:36Z"
+     "title": "Mitchell Marsh retires from IPL; confirms taking up PSL opportunity",
+     "time": "2026-12-13T05:33:17Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc=5",
+     "title": "Mitchell Marsh retires from IPL to play PSL",
+     "time": "2026-12-13T08:56:41Z"
     }
    ]
   },
@@ -518,6 +525,25 @@
    ]
   },
   {
+   "id": "7dc9bec48b",
+   "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-08T18:35:19Z",
+   "lastUpdate": "2026-12-08T18:35:19Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1566018.html?ex_cid=OTC-RSS",
+     "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
+     "time": "2026-12-08T18:35:19Z"
+    }
+   ]
+  },
+  {
    "id": "d588ae7471",
    "title": "Mhatre targets IPL 2027 comeback after lengthy injury layoff",
    "by": "ESPNcricinfo",
@@ -571,25 +597,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qc05kWUpwcVI3emxpYkFhY2tacG5GRy02S2FjNHNxbTNnZm5ldlNpcTZYWGI2LUpPTnQ3cDVnaVdfai1SZnNrZzVOOHlJUlJvMW1XdDJuOHczZjVfeC1ERmJB?oc=5",
      "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
      "time": "2026-12-08T11:29:06Z"
-    }
-   ]
-  },
-  {
-   "id": "7dc9bec48b",
-   "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T05:00:00Z",
-   "lastUpdate": "2026-12-08T05:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espn.in",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXA1cDYteDlydGdsSXBpd2lVakJraU9EWkttcEhYVDdMUkFoVzJMZldURUoyS2hCVHFwWjMyZVZ4UGZmc1BDV2hsaXpaSTVUSXI5VU1hVXA3c05FYVpTZ0I1dHBiem1KZ2xCdGFyZjBSR0czLUd6M010Q19WQWRmekJRODFhNXNtelJPOTRKU0ZENTFCemRjWkRGYlotQTRXbEdwZjBxVkwyQWRFQ0xNWXEyR0RQQ0JFd3lUMXN3QldEMTB3N0Q2bHNwQQ?oc=5",
-     "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
-     "time": "2026-12-08T05:00:00Z"
     }
    ]
   }
