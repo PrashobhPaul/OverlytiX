@@ -1,9 +1,23 @@
 {
- "generatedAt": "2026-12-12T23:50:34Z",
+ "generatedAt": "2026-12-13T10:21:13Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "xAFjsJ51cLE",
+   "title": "How CSK beat Mumbai Indians to get MS Dhoni? 🤔 #CSK #MSDhoni",
+   "channel": "Cricbuzz",
+   "published": "2026-12-13T03:30:09+00:00",
+   "url": "https://www.youtube.com/watch?v=xAFjsJ51cLE",
+   "teams": [
+    "CSK",
+    "MI"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "5kfhjnIyLRg",
    "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
@@ -556,7 +570,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 30
+   "uploads": 32
   },
   {
    "channel": "R Ashwin",
