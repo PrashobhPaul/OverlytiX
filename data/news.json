@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-13T10:21:05Z",
+ "generatedAt": "2026-12-13T19:27:13Z",
  "windowDays": 5,
  "counts": {
-  "reported": 17,
-  "analysis": 4,
+  "reported": 18,
   "unconfirmed": 2,
+  "analysis": 5,
   "official": 2
  },
  "feeds": [
@@ -46,12 +46,88 @@
  ],
  "stories": [
   {
+   "id": "bab485ad23",
+   "title": "PSL-IPL tussle over players heats up",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T18:01:34Z",
+   "lastUpdate": "2026-12-13T18:01:34Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2w3eXUwbjctTkxqNGo3bzRZTmJneUdkWHpqLW9aYUk5U0dlbV82bENDX2g0N2lJLVRRVVRmTXpuR2ljS0taYmxVbnRkZlFIV0lTOFk0NUtXemRCdFVzUEM3SjlUZzloRjlkNzRQSng1TzZBY3hiUk1HNUtHNjZXQg?oc=5",
+     "title": "PSL-IPL tussle over players heats up",
+     "time": "2026-12-13T18:01:34Z"
+    }
+   ]
+  },
+  {
+   "id": "b3026f2b0f",
+   "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T13:53:51Z",
+   "lastUpdate": "2026-12-13T16:23:57Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalJxeFBhU3NsaWE1RUF1Z2tzbzhlcGdUTFBYdFZxUGUtaFBkU2JjZHNVcS1jSEVlNnBqT0cxYmpYVElEZkRZaHJxMGJiTUpHQ0hWc3dyRkRScThRc3picUhKZFozSERFSHRlNU9wOEF5UWtQdUVsLTMtdTIyQmdpa3RlV3AzQ3pYc2VVTWFpU21uczZteVRCMmdBQ2NQdG4zQkVucFJNbzEyVUMwaTRGbTg5OXRTWlQ0QjlNRjZWekZPVUFHd3o4YjZBSFHSAd4BQVVfeXFMT2Zucy14TlVKdzF3dktKWkZpR1pkb3oyclVXY084WmdPeEQ0YmdBd21yZ2k2LTU5dlpkZE43OC1RNnJSNFpoRWFEZ1A3N196M3VLR1RLVnloTHc1VnByRDRIckNJcGY5LXp6dEk4V0N5bHRVYkdHaHhpTFE0UURzb19tRE9EZGIzQm9FX2VTSmFlT092ZnpYRXBScmZjaG5kcDE3YkF6Y2J0VElDMENmZG5FWmloR1Y4azU5Z1BLa0VQaXRSclA2aWNld0YxdjJ2dUY3Ui1BU2txWmlURVNn?oc=5",
+     "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
+     "time": "2026-12-13T16:23:57Z"
+    }
+   ]
+  },
+  {
+   "id": "e0029dcab0",
+   "title": "Prioritise Indian players, they run the IPL: Rahane on Marsh row",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T14:13:17Z",
+   "lastUpdate": "2026-12-13T14:13:17Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUZEUzNWSzkxMFhjTUF6cXFYQTRjNWprS3R2bTliNGdnQnMwWVBiZjRnRFBJaDVmQldxaU9qaHE5clZTaWJKaGNaMWJSU21VakV3VkFwYURnQVA0NmpKV0FVcFU2NVp2S2NVZVpaNzJLdEIyeXRlQW40X19GRXQ3ZHIwRlVVa1BJTXJydlNFRmJRTEthaVlvNGdfSkxjYldoVG5GSUtXTENMSndLemc?oc=5",
+     "title": "Prioritise Indian players, they run the IPL: Rahane on Marsh row",
+     "time": "2026-12-13T14:13:17Z"
+    }
+   ]
+  },
+  {
+   "id": "f32249153c",
+   "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T10:29:00Z",
+   "lastUpdate": "2026-12-13T10:29:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0k3WFJsdmM5VDRBZ0ZGZ05lY1FiOW85RGFjRWdtUEFpUzh6TEtfV3VWbllRaE9hc2J1QTdmQ3dMYVV6QkcySkpGWkpQQm9taHdjaVlFUVFlWTJxMUJoQnBkanNMb2p4Z2lDUV9TNm1RSkM3VXYxdlBjNGRZQmtrOUlXcU51QW9hd0VZRDU0ekdaZGkwbzEyTTdweGxfN21FSE4wMGd6emlyZjjSAbwBQVVfeXFMTkdad1FuSjN4MWxKNGMzSlRMMDA0LUtiS1NGQlRxSjI0U2oxLVpuQ0RfQkhjSGVHUEdrUTJkOV90SXc5V2RyWm5HeURPODJvLUFQeHVwaklaU25Wa3FiS1ZMNWRaMl9CQVRPWVpzSkNia1dnLVVadEF5ZzY4YzBFOElJUS05THZFUFM0YlhWVjZjWng5WEVRcW5zT1dQaWFuOFp1TXdDcWYzZzFac25RdnpZanF6bElBZVlQdWE?oc=5",
+     "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
+     "time": "2026-12-13T10:29:00Z"
+    }
+   ]
+  },
+  {
    "id": "4152ab944b",
    "title": "Mitchell Marsh retires from IPL to play PSL",
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-13T04:16:36Z",
+   "firstSeen": "2026-12-13T04:23:19Z",
    "lastUpdate": "2026-12-13T08:56:41Z",
    "publishers": 2,
    "sources": [
@@ -68,6 +144,25 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc=5",
      "title": "Mitchell Marsh retires from IPL to play PSL",
      "time": "2026-12-13T08:56:41Z"
+    }
+   ]
+  },
+  {
+   "id": "225b5e5dce",
+   "title": "Will Pat Cummins be available to play IPL 2027?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-13T08:00:00Z",
+   "lastUpdate": "2026-12-13T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkpDZThTTFdaT2dKOHZqMVFucFhXNWJjdnJXRDh4VW91d0s4VnItWGhua2NjMnE2dV9oS3JhS3lTWE5YZlZhVnVzeXBsY3RNOUZqUk81REl5bGg0RTl6WG1qajJyZktLWnRwZFljSmd5b0QzS252aURScC1rLVVGQ1pHQnRSYkxWckRDSVhqY3NHa1Jla1J5SFZR?oc=5",
+     "title": "Will Pat Cummins be available to play IPL 2027?",
+     "time": "2026-12-13T08:00:00Z"
     }
    ]
   },
@@ -117,12 +212,31 @@
    ]
   },
   {
+   "id": "6648487b43",
+   "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-12T18:08:20Z",
+   "lastUpdate": "2026-12-12T18:08:20Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVmlWZ3hWdmpQbTBwM0ZTSjRjazJTeDNGN21ydGVvcmZXWThhR3VzOEItNk9pMDU5aG5UX0g3TllDS2J3MmlyanNvT294WlNwTTFPNzhLM1pFS2FlSnFydWNpT3lHdUJndEY0?oc=5",
+     "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
+     "time": "2026-12-12T18:08:20Z"
+    }
+   ]
+  },
+  {
    "id": "7f50e671bb",
    "title": "Who will get the highest bid at the 2027 IPL auction?",
    "by": "ESPNcricinfo",
-   "status": "unconfirmed",
+   "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-12T08:00:00Z",
+   "firstSeen": "2026-12-12T14:22:05Z",
    "lastUpdate": "2026-12-12T14:22:05Z",
    "publishers": 1,
    "sources": [
@@ -141,13 +255,12 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [
-    "LSG",
     "RR",
     "DC",
     "GT",
     "PBKS"
    ],
-   "firstSeen": "2026-12-10T15:25:00Z",
+   "firstSeen": "2026-12-11T03:55:44Z",
    "lastUpdate": "2026-12-12T05:09:31Z",
    "publishers": 1,
    "sources": [
@@ -521,82 +634,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0xmV1A4aGNSeTJTT1FEOE1teERxa0tMVUpXbWNta2Q3ekhGSENWX2t1QjNGd1VSQllpbjU4eW1jOFdwVktIeENIUVdlU3pqR1RxUEQwdFhPRGlkdHBuYnVxQnFjd2pwN3FWR0h1cUltZmxnUG5DM2g5T3dsVVBZemstWHM3dmJSdTd2NGY4TEFHTm16MkHSAacBQVVfeXFMTXBLTUxYSGt0Q1R6VlFmcGMydE1PbVZLSkxyQW1RTUdvbjlkckFsRTd4RVpqZFNHX0s3S0RoMU9XRFA2b2JwdURYcXBrMHpYOTdiRkdYTUZsbThWaFRDRWxvM2x0elZiam00UDFoWEhIeW11RmNIUEpEUDN4bjZ0VnVBUnR3NkpPOUZoMjhPY1F3eERmaHZQQjdJVG5wbTFERFFTbmFxZVE?oc=5",
      "title": "'We needed them then, we don't need them today' - Lalit Modi on IPL's overseas stars",
      "time": "2026-12-09T03:10:00Z"
-    }
-   ]
-  },
-  {
-   "id": "7dc9bec48b",
-   "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T18:35:19Z",
-   "lastUpdate": "2026-12-08T18:35:19Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1566018.html?ex_cid=OTC-RSS",
-     "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
-     "time": "2026-12-08T18:35:19Z"
-    }
-   ]
-  },
-  {
-   "id": "d588ae7471",
-   "title": "Mhatre targets IPL 2027 comeback after lengthy injury layoff",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T15:11:48Z",
-   "lastUpdate": "2026-12-08T15:11:48Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTYwTHIyNmtBQXhabHdnUjZtS3JfQlpSMzZxOVU2dkphcFp0eWdoZEoxcWRrMlVwQzlXOWYtYXZPX1VHYl9SSjBoSDlyT2V6X0FoSWNFQmNtRFdDYVdoNU1sek1YalZTR3V0SW0wTTZDRG1jcEQ2cXVzajNjSDRYQjVXX2RnYjZnZ1BReHFOQk9uNlZpVWl2MmNzS0F3Y0EtSmR2VWhFNFXSAboBQVVfeXFMTWhzd3VUY3hZZDJqUW5vendpVnJzSU9XZWV6ZXNaZXdaVnBTYnN2cU00M21oRnkyMHpGVVdzNE54c2J5dl9OcmJtNXMzNzdBY1JfRXJ4dUVqcWJ6ZmFmZ2Q2WDZkVHFsOHU5enVLR3U1REgwVTYzSGhjRmxaenhtSThMdWVMSjVVYUltbFBzdVloTXd4ckpxM2VpYTZVVUFNdnR4R2hNZWNQRHZRZy1aUzlVQWpDYW9YRXVR?oc=5",
-     "title": "Mhatre targets IPL 2027 comeback after lengthy injury layoff",
-     "time": "2026-12-08T15:11:48Z"
-    }
-   ]
-  },
-  {
-   "id": "961e2e3281",
-   "title": "'I'm also waiting': Jaiswal keeps cards close on IPL future",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T12:17:15Z",
-   "lastUpdate": "2026-12-08T12:17:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjVoSklyNXliYzFZVk1fVmZMdHh5RDNkb0NvcXdHMm9ldkNPckg4bkZ2WmdBcEpLQndYTXNQa29LaElsalpqalRkQnFRR3g1eE1XRVVSY1NwWklWMG9xU28yLTI1OE02THBUa1NIOUxPRlJkQmhlaEN4YkZlNDEwQlR1aDF6WmhsdFc2MTZucy0zbjg0MXFuVG5BUHk0dFR3UWJiMU55WDZQcVQxSkxXMHY4Ri0tV0x4ei1JS3Z3?oc=5",
-     "title": "'I'm also waiting': Jaiswal keeps cards close on IPL future",
-     "time": "2026-12-08T12:17:15Z"
-    }
-   ]
-  },
-  {
-   "id": "6648487b43",
-   "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T11:29:06Z",
-   "lastUpdate": "2026-12-08T11:29:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qc05kWUpwcVI3emxpYkFhY2tacG5GRy02S2FjNHNxbTNnZm5ldlNpcTZYWGI2LUpPTnQ3cDVnaVdfai1SZnNrZzVOOHlJUlJvMW1XdDJuOHczZjVfeC1ERmJB?oc=5",
-     "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-     "time": "2026-12-08T11:29:06Z"
     }
    ]
   }
