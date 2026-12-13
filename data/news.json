@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12T23:50:26Z",
+ "generatedAt": "2026-12-13T04:18:27Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 2,
-  "analysis": 3,
   "reported": 17,
+  "analysis": 4,
+  "unconfirmed": 2,
   "official": 2
  },
  "feeds": [
@@ -46,21 +46,85 @@
  ],
  "stories": [
   {
+   "id": "4152ab944b",
+   "title": "Mitchell Marsh to skip IPL 2027",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T04:16:36Z",
+   "lastUpdate": "2026-12-13T04:16:36Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
+     "title": "Mitchell Marsh to skip IPL 2027",
+     "time": "2026-12-13T04:16:36Z"
+    }
+   ]
+  },
+  {
+   "id": "f3ee88a281",
+   "title": "IPL 2027 Auction: Overseas names who could generate a buzz",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-13T03:23:19Z",
+   "lastUpdate": "2026-12-13T03:23:19Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQandiSk9xZHBRdXJQZ0JiLXE2NnhsZ2ZTSDNKSFJJTGU5Q293RTFZV0V1T1dMSXN5QU5tVVNPcFdDYi1MNHdydUtGNlVVMFVhd3JMRnBsRXhFUHBSQjhLTmtMYl9iWWp0NmVrS1NicWxtR2g1TVlJeXpiRy1fT09KQ0h3WnVfWWVtZTFQNVJOTmxNZF83X1k1MHZiRUJPRF90d2tqVw?oc=5",
+     "title": "IPL 2027 Auction: Overseas names who could generate a buzz",
+     "time": "2026-12-13T03:23:19Z"
+    }
+   ]
+  },
+  {
+   "id": "8d5afbe4a9",
+   "title": "Uncapped players to watch out for at the IPL 2027 auction",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-10T14:08:00Z",
+   "lastUpdate": "2026-12-13T03:13:21Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espn.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVlnSVJiZEpYSDVLM29lS2NGOFNadGhjWUF5NFBfbDluYWo5ZWl6YXBIalVHS0NzSUpmRjRzWmwwWlQ4UDZFdWpGSWZhTGloemladnQwRy1pLXM1c1MyNm05Vm5VdW9WQXBoMFprazRQNGpvMVUyZlY5ZGU2TmVDTW84R0tvT296VmI3aTF5Mkh5cElzVlhV?oc=5",
+     "title": "Uncapped players to watch out for at the IPL 2027 auction",
+     "time": "2026-12-10T14:08:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVUJNQnFobDhmeFlsdFNoajZIQlNFT2lfTFRJVlJtV0tUTk13Q1FNTHAxTnF5dmt3Tzhoa1FkRWxBZHJuUDJTMkM2U3lQejQyNS1jUi1rVUdRbDVBbXVvWWhfWjE3aXpRWGtoelhjdnJaYlBybm1feWFoZUtqWUdlV0hmS1pOa0lpUWFOVE9abldyRUZ5eXhjWmxSeW1lVHE3?oc=5",
+     "title": "IPL 2027 Auction: Ten uncapped players to watch out for",
+     "time": "2026-12-13T03:13:21Z"
+    }
+   ]
+  },
+  {
    "id": "7f50e671bb",
-   "title": "Chatter: Who will get the highest bid at the 2027 IPL auction?",
+   "title": "Who will get the highest bid at the 2027 IPL auction?",
    "by": "ESPNcricinfo",
    "status": "unconfirmed",
    "teams": [],
    "firstSeen": "2026-12-12T08:00:00Z",
-   "lastUpdate": "2026-12-12T08:00:00Z",
+   "lastUpdate": "2026-12-12T14:22:05Z",
    "publishers": 1,
    "sources": [
     {
      "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZSTjYweHJ5MG02UWhjV1VTQ1hzeE1vVnNmak9aWl8wX2k3ak9HZ19sVjZuSDA2b0cxOXlITm1fOGtVVGNfeHZySlV3cDdSbjVkNDdhY0N6blFlM0tuVEI0RWt6TkdhSDc2bDZ5cy14b3F2WXlkeDNsNHVnSzdNSE1QaTR5N0FtRE1DYlVkenN6SnNHY0I5V0RXclF3YUQtWUE?oc=5",
-     "title": "Chatter: Who will get the highest bid at the 2027 IPL auction?",
-     "time": "2026-12-12T08:00:00Z"
+     "site": "m.cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TQkY3Z0tUaWhxV2NQV01tTjhXdF9NSzhrS0JDQkZ6TzZDS051UWxzSUxKSWQxNXNfTjRBRTVqZnVkWVhCMXZpb0RvM0d1eXNQeFRmU3BHYVVGMFMwV1d4a0h1Q3Q0UGlN?oc=5",
+     "title": "Who will get the highest bid at the 2027 IPL auction?",
+     "time": "2026-12-12T14:22:05Z"
     }
    ]
   },
@@ -76,7 +140,7 @@
     "GT",
     "PBKS"
    ],
-   "firstSeen": "2026-12-10T00:36:42Z",
+   "firstSeen": "2026-12-10T15:25:00Z",
    "lastUpdate": "2026-12-12T05:09:31Z",
    "publishers": 1,
    "sources": [
@@ -257,25 +321,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbU9TOEhmR1hWVlJleEZQaHdJdzk3NHR1WUdMZ2c2YzY5UjljbzRSNVdKWER6VGVtU2VrMWpaQzVtcndmRU1BNEY2OXh5TmlvZ3NRX2pJdG5iVWdTRkx3Qk4xdjI5TUx4TkMxN25YaUhIdHN4V1p3Q1pBVE5NN0FKYlpGZWF4ZC1YcWxueVkzRUROMFZTNjE2MW0tRXRodmloRVJUQ2pJMkNnaldLaEVrSUcxbUNqSGxmZFgwOE8xb0xTRjFZbDRISkF3bV9FLUk0YWo3ekVEVWJjdzhVdlJvNV9jWDNTV3ZDM3dmMjQyY1ZwdlZIOUZiNnFR?oc=5",
      "title": "Jaiswal trade stalls, Rahul emerges as DC captaincy frontrunner",
      "time": "2026-12-11T05:40:18Z"
-    }
-   ]
-  },
-  {
-   "id": "8d5afbe4a9",
-   "title": "Uncapped players to watch out for at the IPL 2027 auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-10T14:08:00Z",
-   "lastUpdate": "2026-12-10T14:08:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espn.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVlnSVJiZEpYSDVLM29lS2NGOFNadGhjWUF5NFBfbDluYWo5ZWl6YXBIalVHS0NzSUpmRjRzWmwwWlQ4UDZFdWpGSWZhTGloemladnQwRy1pLXM1c1MyNm05Vm5VdW9WQXBoMFprazRQNGpvMVUyZlY5ZGU2TmVDTW84R0tvT296VmI3aTF5Mkh5cElzVlhV?oc=5",
-     "title": "Uncapped players to watch out for at the IPL 2027 auction",
-     "time": "2026-12-10T14:08:00Z"
     }
    ]
   },
@@ -545,25 +590,6 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXA1cDYteDlydGdsSXBpd2lVakJraU9EWkttcEhYVDdMUkFoVzJMZldURUoyS2hCVHFwWjMyZVZ4UGZmc1BDV2hsaXpaSTVUSXI5VU1hVXA3c05FYVpTZ0I1dHBiem1KZ2xCdGFyZjBSR0czLUd6M010Q19WQWRmekJRODFhNXNtelJPOTRKU0ZENTFCemRjWkRGYlotQTRXbEdwZjBxVkwyQWRFQ0xNWXEyR0RQQ0JFd3lUMXN3QldEMTB3N0Q2bHNwQQ?oc=5",
      "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
      "time": "2026-12-08T05:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b1ba7067f2",
-   "title": "Jansen's IPL retirement puts spotlight on current league model",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-08T03:35:00Z",
-   "lastUpdate": "2026-12-08T03:35:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmdRdm4zSWVLSFJPSmRSN0J6Wkh0X2NFdTJBc2F3NlpLMXRXd2ZWcUFoU2lsUFVYN3gyS3V6SXhGUnZVZEozVG1TLVB6NEwyazRRamFoeHdkeTdURUt6TTVOZXIxaDVITHVHV3dpcTI1UVBWZ1RXQVIydHNPeTBfVEM0cjJFU1p0c1NndGkwZUhsM0FVZUlFLTcxM0xqeHR2bHltMkRlSlZIeWduUDJRdmxn0gHDAUFVX3lxTFBKRzFkRzlyT2lMem1jTGdsclBtVHFfajBFNEk5MzZ5dWtDX2xKTnNpTGhIME9OZDZVeVllSFlGeHdRaTNaZlVwMld2LUVRSFJscFlRY2VtVVpSNXRHOS1WNlBGUV9VdW0xZVc0RWFnaVp5U0FmR3Bfb1R6cUkwS1EwdDdSWTRwb2xaY256RFVSS3h3ck5XWVBIZVlfd1VLclh1TzhuUnlveDVQSXAyN3FUb2tzNG9aaXdaQ0NreW9rZ21xWQ?oc=5",
-     "title": "Jansen's IPL retirement puts spotlight on current league model",
-     "time": "2026-12-08T03:35:00Z"
     }
    ]
   }
