@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T08:44:17Z",
+ "generatedAt": "2026-12-14T17:13:26Z",
  "windowDays": 5,
  "counts": {
-  "reported": 18,
   "unconfirmed": 3,
-  "analysis": 4,
+  "reported": 20,
+  "analysis": 6,
   "official": 2
  },
  "feeds": [
@@ -46,14 +46,144 @@
  ],
  "stories": [
   {
-   "id": "670f25cc32",
-   "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+   "id": "e7d22cdbbe",
+   "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
    "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-14T17:05:59Z",
+   "lastUpdate": "2026-12-14T17:05:59Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHhmTVgtTFFyNmR4RWd1TkN2R0FMcHRNT2NzM1FyLVZrTkNuR1BUQ002TTFHSjBMTkMwZGVhSU1nYzZyb0F5OVlJQW1FV25QNXJqaTRpVDdMN0h6NHJ2ZXBPUlB0YlhOWWdjWkRuUkFGNWxPZGxaVUF3N05pNzRlQzJrekhhS3lnYmVLcDloU0JES0E1blZqMzJEME5iTDJkRVBqMXdnN2JUMEhzOXhEZVlRQlI?oc=5",
+     "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
+     "time": "2026-12-14T17:05:59Z"
+    }
+   ]
+  },
+  {
+   "id": "8efb904bfe",
+   "title": "IPL 2027 auction FAQs - the what, when, where and how",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T14:30:00Z",
+   "lastUpdate": "2026-12-14T14:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzdfcXB2SEl6TFBlbUhJZFQ5Ui1xNzVrbklFUDlOSVpUS1RZRkFuVzBCT2tGQnd2N2VSMDU4d1hNeGZQcmJuOFpmNU9NVVRubE1qdEhhOTdBWHNZUGx5Rm5XVFBjQWtNMnVMOFJjS09nZ3dpcFlVUlNMSi0zaUZCSzhxTWRMc2dfYWVVTllNYVBPZw?oc=5",
+     "title": "IPL 2027 auction FAQs - the what, when, where and how",
+     "time": "2026-12-14T14:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "8553faabcf",
+   "title": "Explainer: How PSL has found a way to poach players from IPL",
+   "by": "ESPNcricinfo",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-14T14:20:00Z",
+   "lastUpdate": "2026-12-14T14:20:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYk5kU2pHdDVnMjNvS0xLblN0b0V4M0M5cG9Ia1FyWk55dWFhRDJXS25aNkdqb1AtWm56eFpuTksxejNES1ZCZ3JBMVl0VzRxOUI4UU1saEh5THVOd0NjYlVtZ3FDMHRxNHBSblRkYmhpN0FKa3oySjVPR3FBVnVKQk9MaDJMTURScThRZU1sQjV1UdIBowFBVV95cUxQdW4wOEJjRG1BOUwyRVF1QWI4TFZpalpybjdFNExWQ3JES0ZQY2s0N1ZLZWtxSjlKd0NOLVlRMUhkWHgxU0JRUnI4ZVVWVmtWc3JPVTVvaFpRV0tJMVptWFgxeWc1UHdEYWRxb0k4bTl2ZS1qMGZCU2E5NE9GUUNPcTBOajk5R0g5STRjWHpkTnRQSlU0d2NNd2VmcDNSaENxa1Bj?oc=5",
+     "title": "Explainer: How PSL has found a way to poach players from IPL",
+     "time": "2026-12-14T14:20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "2d4adbd8dd",
+   "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T13:58:04Z",
+   "lastUpdate": "2026-12-14T13:58:04Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOTdQM0NPRG9fbnhYOXZLX29QV0ZScVJQRnlLaHNFWFBLbGJTZEZVc04yajNHUDlRRjhxS2NXeWx4WHRYWi0xblpGOWtfRGF3cVZ3dUl6aW1YSHBtc3V0OHBqaVpFc0VVSk9tVVBzOTh0X2J2ZTc1cGtvMExEXzdQYVgxSFNtZjh0OVB5U2g0VUdXM2Vxa2NSUGpPY2ZfWG1KQ09MNFZfN0tXN0Rvd1B3VGR0bWVCUjhxbk5VV3lB0gHPAUFVX3lxTE5CdVNOVlExLXZqXzQ3QUVwcjVvc1pfenBTX0wxdm5kWThrUHFDbDdldXhTV1NsVFJobWhrU2dUd1lOZnN6Z2Y5eTFOLUxvMDEzQmhabjdTSXY1Yk1CelUwUVdSNHZjZDVxcE9mdEVCMEphcXRqUkkzTC1QRUpscWNwVmFPSjlsWGZRVGcxSkRDX19kdDZSUVNzR0JkamdHdlZiYWJCd3o5N1k5cV84M0JiNWl2ZGt2OGJlNW8zcVhGYkJhX2ZZRGdlVGQ3UUJmaw?oc=5",
+     "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
+     "time": "2026-12-14T13:58:04Z"
+    }
+   ]
+  },
+  {
+   "id": "dd1f7c6761",
+   "title": "Delhi Capitals appoint KL Rahul as Captain ahead of IPL 2027",
+   "by": "Delhi Capitals",
+   "status": "official",
+   "teams": [
+    "DC"
+   ],
+   "firstSeen": "2026-12-14T09:55:41Z",
+   "lastUpdate": "2026-12-14T13:56:55Z",
+   "publishers": 3,
+   "sources": [
+    {
+     "name": "Delhi Capitals",
+     "site": "delhicapitals.in",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmU1cmkzOXJKekxOdEJlUVpFajlDYnBoMlF1UUdNemFKVTliR0FudWpyRzY2NGFnclg5NnN2N0Y2ZGVncUZPTy11N0g3YmRNcktpNXRTTG8wbGlFcEs2NkV5ajlGOXptcEdKWEZYekdYaDlON3ptS2lJZERURHN3ZlRpd1kxYnk4Y1l0XzdPMWduNzQ5Yk94V3VR?oc=5",
+     "title": "Delhi Capitals appoint KL Rahul as Captain ahead of IPL 2027",
+     "time": "2026-12-14T09:55:41Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObWc1MUg1aTIycEdUNXlDbmFDQ2M0Q0pETzNnZjFIQVljMlpJR2ZfX191U1M5THNqZy0zLVJKY3lnLVNPZkdqemMzbEdFN3VaWUFtSFhQcDFzRmVfQm1CTUZIZWpLN0o4RXBCMGpVb0hoVzZLeW5URGtWaFNmbjl5TVQ1UV9GNVNzT1F1RF9DRVhENlhwSmfSAacBQVVfeXFMT0hCU2NKZWFlMENObzlLRTdDQmtZc1BNZVBHMHZOU1dHME9KaW1aX0x6N0VfM0ZlTkhMc24yVVU2ekVzS1I4ZWpZV3lROVgzYl9SX2tjazRPYnd0MUdwVGJBOVRRLVg2cW9qZzgzM1R4UGxMd2VYVEd4cU95c0otekMwc1EzZnFuX25Dbm5hYzVaWUk0Z0Y5WVVDUTJFeDNXb3dya2Q1SUk?oc=5",
+     "title": "DC appoint KL Rahul as captain for IPL 2027",
+     "time": "2026-12-14T13:00:57Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHpKdVVyanBHOTctZGcyNjlMdmVORTFnQTJ3VlZRWXZlRmYzZkY2bklwbDZSODFKVWRLbFd5akVjaWtwS0owRjZaVVo4TkdSRHJHa1RzQlF6cHFSLWNZUmgtb250UWxud0pnM2E4M3BHVldraklMNVNIZzBMZWY2dnFFUUwzc1NqZjRQbUpVbjJiNWUzV2thcEd3ZVQyb3ZMWkVZSmdpT3RNVGN4ZGpCYWNwYnA5TWxC?oc=5",
+     "title": "Delhi Capitals appoint KL Rahul as captain ahead of IPL 2027",
+     "time": "2026-12-14T13:56:55Z"
+    }
+   ]
+  },
+  {
+   "id": "02acc33922",
+   "title": "IPL open to reviewing players' salaries to deter overseas talent exodus",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T12:25:00Z",
+   "lastUpdate": "2026-12-14T12:25:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSktPem56VHp6T1BTZEdEcVczYjNPdzk0WTZHenNDcVhQd1paN0RiclV6amVxS19SS2FGU2RXaWhBMWpiajhJdWdzQXo4TnVIZERSbkcxZGxyOEEyRVpDRklmSkZONnFRcURwWWFYcDZhV1dWSFNlMmI3WVZqQm04VzFxdmV6RGhnRTBGYmVRM0lYakE3QXhBZzRyRk93bHJHQXRrTktpQUJBY0Y5ZWd6bXFkaXN6UHhQQWdxcnBmSmVJNDd6ZjZtWllGUmxZZ9IB3wFBVV95cUxOaTNUU2p2S2g1QkE5NDYwSTUwWldkMG12US0xenRONy0yUXBqaGdjZ18xdFYwQ0t4RWNIXy15R1R4Z3JEcG1IQTNrSTlaWl83anJveGRtNHhmaE5CZUp0VHgzdGo5YjI0LXN6WE84S0hmaUl5SjVpLXJxQWl1ZDRBNGNodm1PeGtQVW1OV2NRS084dlVGR2pVU3h6VkRmODRpaktRLUI0VVBoNlA3aVB0QnBYX3V3dUVXZF9GNWlMdHBQWktmOHJzQy1vTnB6LVNvWWI2bWdNemh1UUpwZlFn?oc=5",
+     "title": "IPL open to reviewing players' salaries to deter overseas talent exodus",
+     "time": "2026-12-14T12:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": "670f25cc32",
+   "title": "Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans",
+   "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
    "firstSeen": "2026-12-14T07:39:50Z",
-   "lastUpdate": "2026-12-14T07:39:50Z",
-   "publishers": 1,
+   "lastUpdate": "2026-12-14T10:09:08Z",
+   "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
@@ -61,6 +191,13 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
      "title": "Jake Fraser-McGurk pulls out of IPL Auction",
      "time": "2026-12-14T07:39:50Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUtuWEVPN210d0lZQ1Ewd3NqZ0Zpd0VLQlRPSGd2Y05mOGdwTEtNdFI3Vm1kTnBXU0x3R3BNN3FsVU5hSTQyXzhCUE1xZGZrQ3VHX0dPX2o5b1BTV2lBaVFrVUUyZ2F1T3hfWEZZOVJkNzBzNUdzck10ZnB6Q01qc2I3SXBYSzJncHNqQm9wSjdpa3dRa2wySmJKbER2bkhjbklMSU5Fck9tUG5EamplclF3TUxUV1hVelp6c1kza9IB0AFBVV95cUxNXzlmYnh1cmI1WHV4VHg1MER0bU9tSEs3a3NQdGltUDR1TjVxUmtJdkJuT0xJTktaTWxpdE0yT084MkMzN0labFdmaXFKZDY3REF6b0xJM0VjUnkzOVBsTG43Y2VPcG01RGNZakhveng3R1NLd1A5blN2cHNyVEhvdndIR1NrX1dpbVZNOER1YWlvcE9kVC1aNjRKX3FudTNRQmYyQjl3eVVYRU1Rc05HVUo5ckI4SG85UVlQOTVQbGVQYkV0ZFlFY2FRS0E1b2pl?oc=5",
+     "title": "Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans",
+     "time": "2026-12-14T10:09:08Z"
     }
    ]
   },
@@ -82,6 +219,28 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFVORzFXQlNIN0V2NXFEUnFKdnMyOGJJc0JORi0yUVYtU1p4NlMyRzhoM1Bac2NLQWZTVGNJTEZRN3Y5cmhBTFlERXZhbjNVRUpjTFNORkVONGRIVTJHZ1FtOFRYQWFLelo1YzZfRXhraGQ2eHhCbjQ2MnpDMElhVVN1Q1JzQUVlaWwtR3A0ZERqTXc?oc=5",
      "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
      "time": "2026-12-14T01:14:08Z"
+    }
+   ]
+  },
+  {
+   "id": "3313fa441b",
+   "title": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [
+    "GT",
+    "PBKS"
+   ],
+   "firstSeen": "2026-12-12T00:37:50Z",
+   "lastUpdate": "2026-12-14T00:14:55Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWV0Rk00NUZ3a3c3THJPX0VmTk4wazlwa0JJcTFtZk0tLTVqZXFyeS1GemI1VVhQX0tKSV9BdzlZenZEZkVqSld6cThpQTNyYU5oQjJuT3FQc0lHS19uQ2pNY2hXeHRfNmJJVldiWWlRZXp3TnpXZUxWcExNT2pVT2prNS1QTUFGTlhLMkNQaVZuZTlGa3A1TndFWHFSTFc3Z0hMXzh3TGQzRXNDLWpYVg?oc=5",
+     "title": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?",
+     "time": "2026-12-14T00:14:55Z"
     }
    ]
   },
@@ -274,9 +433,9 @@
    "id": "7f50e671bb",
    "title": "Who will get the highest bid at the 2027 IPL auction?",
    "by": "ESPNcricinfo",
-   "status": "unconfirmed",
+   "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-12T08:00:00Z",
+   "firstSeen": "2026-12-12T14:22:05Z",
    "lastUpdate": "2026-12-12T14:22:05Z",
    "publishers": 1,
    "sources": [
@@ -290,46 +449,15 @@
    ]
   },
   {
-   "id": "3313fa441b",
-   "title": "IPL 2027: Who can PBKS buy at the auction?",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [
-    "DC",
-    "RR",
-    "GT",
-    "PBKS"
-   ],
-   "firstSeen": "2026-12-11T09:41:28Z",
-   "lastUpdate": "2026-12-12T05:09:31Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTk9zdlZhc0N0SDJOMXQtb0pZd1ptWmVhOGpvajJzSGY3NG1zdXhkVGxqekhWV3BQdTRpNkF2V3JIOGpDNGpyMnhwbU5aS2lUcjlvRTRqSU5NdGRwZ25zWDVRMUprb3V1dTZyMGxwcmxUN0x0V0NVUjBVQy1iM2d3NG1MMUZhbmk5N0UzRFpvdw?oc=5",
-     "title": "IPL 2027: Who can PBKS buy at the auction?",
-     "time": "2026-12-12T05:09:31Z"
-    }
-   ]
-  },
-  {
    "id": "e90c09d555",
    "title": "IPL Auction 2027: What the teams need",
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-09T09:23:00Z",
+   "firstSeen": "2026-12-12T03:33:45Z",
    "lastUpdate": "2026-12-12T03:33:45Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVFHeHYxYjlmbnc4YV9UOGNHQllKSlN0SmE2WWR5WWJUV05zMml3NFoyVm5MQkpkMVhRWVJhTWlqQkQtNURvbXpyRTB0TTI1QUVzXzlSV3BPaWp5bFB3S1hnMW5tZU9PTXdmM0tJems4Q19LSUs4bmpzeXY3dm5mR1RqdkE4NWlXdi1sMHRZUFFoR245d1VoQ3BEbXM0d9IBrwFBVV95cUxQa3J2ZkR6aHpma3Q5ZTFEWmhJdnJUNjNwTGxIdmJ1LUk2aUNOczhBYXVFOWdZc2tvSUpJOS14YTR4WkJZdm9OWnRLVXl1RVZfSk9jYlRnQkV6QUxfeFRob3FBOVlKYThvTTRUTjBJalN3ZDdZNGs2bWpvaFZSQU4xcXNINWZzYWppRl9Cd1JseThneDQxQk9hYXZNTDJnNWhTN2JydXJGOHZ0Y2JMMEEw?oc=5",
-     "title": "IPL 2027 auction: how the ten teams look, and what they need",
-     "time": "2026-12-09T09:23:00Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -565,54 +693,6 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3ZJR2tHdTZjU0U4ZElsbC1GYzZmZHBUNkM1VmZhNk5xTXFieUlrRU5QNWg0UWh0X3dTUlZwamllbjJoV0pyYjNjeHBWWm5mXzdLazNXVlp1NlIyWGc5OHZCaXFhb1BlSVFoQVFVdzR2Z1BCa2toUmh4M1dGV1M0QnBfdU84Y2IwSHpZbUozbVAyWDZiOF9Nek1ENC00Y1FDOFNWRWVn0gG3AUFVX3lxTE4zVVQzdkRyamc0YzJSWTE1aUdLXzJ0ZzBJUmNyQS12WFN1UEVwNHJoU25DdnZnVzdOUnJmQW1acHBsaC1HZ3ZpUXdjRTRsV2JWYno5V0VnQkxPWEZQMHVRMmNHSWlGa2dBQlhnbFdVUlBoMEVyZ29tSHJ1QlM5Q0ltVUJHRko3NUowOE1uelRnNm8yWjk1U3dtQU91cHFiUEt1cl82QU5lbWJsZllpSWo0N3NiRC1yNA?oc=5",
      "title": "RR-DC Jaiswal trade in limbo as deadline passes",
      "time": "2026-12-10T01:02:45Z"
-    }
-   ]
-  },
-  {
-   "id": "801f9a1c9d",
-   "title": "Stokes: Entering IPL auction was last-minute call",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-09T12:49:40Z",
-   "lastUpdate": "2026-12-09T12:49:40Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjJrejlmaml2bnhIX1paWW5qLXRTakZ6cEkxR0hjOGRwNm9Kb2p6MmJzUjlBZnV6Qk9fekNuYk8zcGNpNnQwUkwxUTVrLW1VdWEtT2JwMURVN3loZFdjRVEzal9XZ1VSZTlYYlZhTmd0T3Y3TXBrYUctNVhQNHFDYzBUSW1mTVJLM2IxSFFOb2d2WGtuWmMzRXNUODnSAa4BQVVfeXFMUEJRQjRhYThmTjdPcDZzQXRkcnIxbElFT2pTSE42WFo4Q3lPdGlVbF9CcF9QOUgxdG43U3JWRnlOTlFJX2RpcWdPZlRsWEYzcFRXUnpCM2l0bHlSNmgyNmNBMzZTT2loazVSbzBrd1VMMlJEV2Z5VWNIdUJwRWc4bDk1ZUJUcXpNb1FjTlhQb3piejBncl9oeFZzdXZLRVc1VUdwcjBxQ3pCTUEwMGxn?oc=5",
-     "title": "Stokes: Entering IPL auction was last-minute call",
-     "time": "2026-12-09T12:49:40Z"
-    }
-   ]
-  },
-  {
-   "id": "f37a833b0f",
-   "title": "TATA IPL 2027 Trade: Suryansh Shedge Joins Gujarat Titans as Gurnoor Brar Heads to Punjab Kings",
-   "by": "Home of Gujarat Titans",
-   "status": "official",
-   "teams": [
-    "PBKS",
-    "GT"
-   ],
-   "firstSeen": "2026-12-09T09:24:29Z",
-   "lastUpdate": "2026-12-09T10:49:46Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1566197.html?ex_cid=OTC-RSS",
-     "title": "PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
-     "time": "2026-12-09T09:24:29Z"
-    },
-    {
-     "name": "Home of Gujarat Titans",
-     "site": "gujarattitansipl.com",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeW9GdXlvY0NZOGY1QzJsVlU3WlJQWVI4ZkFxb09jb3M2b1B0R2xxa3YtcS1hVERwMGJyMEpYT05rZlNPMDFSTW1QWjJRaTJnWk5paGNieFczRXZJMWZEMUx6RmFIUWpzbzZid0F5TVJfbTVJTmpsbWNYSnJnZExWYlp2cw?oc=5",
-     "title": "TATA IPL 2027 Trade: Suryansh Shedge Joins Gujarat Titans as Gurnoor Brar Heads to Punjab Kings",
-     "time": "2026-12-09T10:49:46Z"
     }
    ]
   }
