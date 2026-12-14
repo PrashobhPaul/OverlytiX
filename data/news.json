@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T02:02:24Z",
+ "generatedAt": "2026-12-14T08:44:17Z",
  "windowDays": 5,
  "counts": {
-  "reported": 19,
-  "unconfirmed": 2,
-  "analysis": 5,
+  "reported": 18,
+  "unconfirmed": 3,
+  "analysis": 4,
   "official": 2
  },
  "feeds": [
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -46,6 +46,25 @@
  ],
  "stories": [
   {
+   "id": "670f25cc32",
+   "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T07:39:50Z",
+   "lastUpdate": "2026-12-14T07:39:50Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
+     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+     "time": "2026-12-14T07:39:50Z"
+    }
+   ]
+  },
+  {
    "id": "a802c6cce0",
    "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
    "by": "Cricbuzz",
@@ -63,6 +82,25 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFVORzFXQlNIN0V2NXFEUnFKdnMyOGJJc0JORi0yUVYtU1p4NlMyRzhoM1Bac2NLQWZTVGNJTEZRN3Y5cmhBTFlERXZhbjNVRUpjTFNORkVONGRIVTJHZ1FtOFRYQWFLelo1YzZfRXhraGQ2eHhCbjQ2MnpDMElhVVN1Q1JzQUVlaWwtR3A0ZERqTXc?oc=5",
      "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
      "time": "2026-12-14T01:14:08Z"
+    }
+   ]
+  },
+  {
+   "id": "225b5e5dce",
+   "title": "Will Pat Cummins be available to play IPL 2027?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-13T08:00:00Z",
+   "lastUpdate": "2026-12-13T22:26:14Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "m.cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2NWRtNFdCd2ZRVTVqUkJBZjR6c2FXakhMZE9wamxUYmNJaHRhYktqRzJCRU9fbDluQUVhNTZBdE0wa3Y5Z0RTS0lyd2QtRDc0dllXNzV6UGpXd2FjZVExSndydTRURk84?oc=5",
+     "title": "Will Pat Cummins be available to play IPL 2027?",
+     "time": "2026-12-13T22:26:14Z"
     }
    ]
   },
@@ -169,25 +207,6 @@
    ]
   },
   {
-   "id": "225b5e5dce",
-   "title": "Will Cummins be available to play IPL 2027?",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-13T08:00:00Z",
-   "lastUpdate": "2026-12-13T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkpDZThTTFdaT2dKOHZqMVFucFhXNWJjdnJXRDh4VW91d0s4VnItWGhua2NjMnE2dV9oS3JhS3lTWE5YZlZhVnVzeXBsY3RNOUZqUk81REl5bGg0RTl6WG1qajJyZktLWnRwZFljSmd5b0QzS252aURScC1rLVVGQ1pHQnRSYkxWckRDSVhqY3NHa1Jla1J5SFZR?oc=5",
-     "title": "Will Cummins be available to play IPL 2027?",
-     "time": "2026-12-13T08:00:00Z"
-    }
-   ]
-  },
-  {
    "id": "f3ee88a281",
    "title": "IPL 2027 Auction: Overseas names who could generate a buzz",
    "by": "Cricbuzz",
@@ -255,9 +274,9 @@
    "id": "7f50e671bb",
    "title": "Who will get the highest bid at the 2027 IPL auction?",
    "by": "ESPNcricinfo",
-   "status": "analysis",
+   "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-12T14:22:05Z",
+   "firstSeen": "2026-12-12T08:00:00Z",
    "lastUpdate": "2026-12-12T14:22:05Z",
    "publishers": 1,
    "sources": [
@@ -570,44 +589,23 @@
   },
   {
    "id": "f37a833b0f",
-   "title": "PBKS-GT complete player trade involving Suryansh Shedge and Gurnoor Brar",
-   "by": "IPL",
+   "title": "TATA IPL 2027 Trade: Suryansh Shedge Joins Gujarat Titans as Gurnoor Brar Heads to Punjab Kings",
+   "by": "Home of Gujarat Titans",
    "status": "official",
    "teams": [
     "PBKS",
     "GT"
    ],
-   "firstSeen": "2026-12-09T06:55:00Z",
+   "firstSeen": "2026-12-09T09:24:29Z",
    "lastUpdate": "2026-12-09T10:49:46Z",
-   "publishers": 5,
+   "publishers": 2,
    "sources": [
     {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjNXbzRaMTJ2alJDOXNpUy1EQnhiYXhEYlZiVWZtNXV3ZElaQWx0bXpEb0pFb2hYYVhqMFJCX256eFdyZHdJSW1BTEdjdUdNYmt3amJNWU5ZMFBEdXRJQXdPUnBwVi1iN3NhcmZ6QUpDeVJicHNxY2NwLXV5RndlZk53RHhqUGtkb3hPeENKRjY1eDJwV3Y2ekQxVXNtaXZJb3lFYi11UkdkNEcz?oc=5",
-     "title": "PBKS-GT complete player trade involving Suryansh Shedge and Gurnoor Brar",
-     "time": "2026-12-09T06:55:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTE9ZVTJIWndxZzhIRGlpNlMxQ2ZLY19CYnNvYnktSDQ3N0lhQXd0aTVIUFhBS0NtdktKdzV2UlVhcnBzYThOOFNfc2hWNnpOQ1NNcC0wX3FUbEJ0WlNrSFRKS3RLamVXb1IzbE41TWdqQk9xOWEwQ1U4Y1lUZ3R0bXczbUN4by1rSDdIU1ViWFZHdWRjOU1zM2xubVQwVkxGTkxiMENuLWItZ3NxaEc3czYwU0RaVGJ4anhtdXlycw?oc=5",
-     "title": "PBKS, GT complete trade involving Shedge and Brar",
-     "time": "2026-12-09T07:16:04Z"
-    },
-    {
      "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWFNZE5FRzlyWUxlTDU3bmNxSXgtb0pYRkRSZ2RwZExpbzFiREtaSldyQ0ZRWmt1SV91MlZteGFka3NnZUx2blAzc2ZOX2I0VFJaY1UyMWRPTTFsajFaQmdyYmtubjhWWTJMNmtGbmhvUXRKTGtMSHFoQmZleDlxZHNTMFBqSERrSXNWbXI2cldhZFRzSVJLVEkxUnRsTHRXX3VQNDg2WWhfY282c19lNjJlV2tnUdIBxwFBVV95cUxPb2V3a090U2U1YzZMXy1xeTI3Ui1Ua1NHbWMxbXpiaTFWWXpjT1Fwb1lwUVlCellaU2VsLU1CQzc2R1lBR1VDMmdsWEI1Ul85Nl9IMXIxY3VBNXhwMlIwSkx0TXBac1NyOWRKUE1nUUF6THVqbnRFVVJYOFplb2RKVzZ6VkJrWVd4aEFlVHAzUEQxNVJTcnR4TUxEQkZGc19ONDVwZmNidVdzN2doYnJfLTlaWkd0bTM1T3I2Um9CZVB3b2s1eXhv?oc=5",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1566197.html?ex_cid=OTC-RSS",
      "title": "PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
-     "time": "2026-12-09T07:25:00Z"
-    },
-    {
-     "name": "Punjab Kings | Official Website",
-     "site": "punjabkingsipl.in",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbTFGbGRDTUpMb2JuZzFDUkFaeDRGVFN2aE44SDI1a0F0QjNQSnRYd2J4bFZwSWN3SEdMV2ZXRnJIUlNCVWpNenQ2Ukw3eTBkWnhvcFpUaTB4MFpiQmtMbnFPa0NrckJPd0pPX3NKclBEejZGanoxcmlRSGhiN0tzMmNfUDQzdHZmVjRvcmx4M1JtRWxudVE?oc=5",
-     "title": "Gurnoor Brar Returns to Punjab Kings in Trade Deal",
-     "time": "2026-12-09T08:03:33Z"
+     "time": "2026-12-09T09:24:29Z"
     },
     {
      "name": "Home of Gujarat Titans",
@@ -615,46 +613,6 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeW9GdXlvY0NZOGY1QzJsVlU3WlJQWVI4ZkFxb09jb3M2b1B0R2xxa3YtcS1hVERwMGJyMEpYT05rZlNPMDFSTW1QWjJRaTJnWk5paGNieFczRXZJMWZEMUx6RmFIUWpzbzZid0F5TVJfbTVJTmpsbWNYSnJnZExWYlp2cw?oc=5",
      "title": "TATA IPL 2027 Trade: Suryansh Shedge Joins Gujarat Titans as Gurnoor Brar Heads to Punjab Kings",
      "time": "2026-12-09T10:49:46Z"
-    }
-   ]
-  },
-  {
-   "id": "e7a2344f25",
-   "title": "IPL 2027 - GT's Suryansh Shedge finds the 'aura and atmosphere' in Ahmedabad 'really nice'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-09T08:00:00Z",
-   "lastUpdate": "2026-12-09T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT2ZLR3lWeG13cXlOdi1pamN1cnM4QkVBQUwyNGF6MzNMOGsyUkk1T2hleGM5Yk1xTG9oR2JKNnhMLVpBbkJWcWwzamVEamJHT19vZGdNcDJRM21MdnZCOGdsbFZ2S1RPM0VtempKWGdDSUUwX3luc3dSUWQ2Qk50U2s4Q2x3VF9qNU5Yd2xNLWlXRXY2c25kQUhLMGNmMWZVYktpUlRkS1VEamdrV2NXeVpXYWNxb3ZQcERmdEsxLW5CaWtMVlRrdVFDVUE?oc=5",
-     "title": "IPL 2027 - GT's Suryansh Shedge finds the 'aura and atmosphere' in Ahmedabad 'really nice'",
-     "time": "2026-12-09T08:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a9cfa48fec",
-   "title": "'We needed them then, we don't need them today' - Lalit Modi on IPL's overseas stars",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-09T03:10:00Z",
-   "lastUpdate": "2026-12-09T03:10:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0xmV1A4aGNSeTJTT1FEOE1teERxa0tMVUpXbWNta2Q3ekhGSENWX2t1QjNGd1VSQllpbjU4eW1jOFdwVktIeENIUVdlU3pqR1RxUEQwdFhPRGlkdHBuYnVxQnFjd2pwN3FWR0h1cUltZmxnUG5DM2g5T3dsVVBZemstWHM3dmJSdTd2NGY4TEFHTm16MkHSAacBQVVfeXFMTXBLTUxYSGt0Q1R6VlFmcGMydE1PbVZLSkxyQW1RTUdvbjlkckFsRTd4RVpqZFNHX0s3S0RoMU9XRFA2b2JwdURYcXBrMHpYOTdiRkdYTUZsbThWaFRDRWxvM2x0elZiam00UDFoWEhIeW11RmNIUEpEUDN4bjZ0VnVBUnR3NkpPOUZoMjhPY1F3eERmaHZQQjdJVG5wbTFERFFTbmFxZVE?oc=5",
-     "title": "'We needed them then, we don't need them today' - Lalit Modi on IPL's overseas stars",
-     "time": "2026-12-09T03:10:00Z"
     }
    ]
   }
