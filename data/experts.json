@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T02:02:24Z",
+ "generatedAt": "2026-12-14T05:00:02Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -422,19 +422,6 @@
    "short": false
   },
   {
-   "id": "xJ9As1NuPrA",
-   "title": "Who should #SRH target at the 2027 #IPLAuction❓",
-   "channel": "Cricbuzz",
-   "published": "2026-12-08T04:00:07+00:00",
-   "url": "https://www.youtube.com/watch?v=xJ9As1NuPrA",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "FCApCXh39Ng",
    "title": "IPL 2027: Who can SRH buy at the auction?",
    "channel": "Cricbuzz",
@@ -446,19 +433,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "zgwvwCuYLCI",
-   "title": "Who should #RCB target at the 2027 #IPLAuction❓",
-   "channel": "Cricbuzz",
-   "published": "2026-12-07T13:00:21+00:00",
-   "url": "https://www.youtube.com/watch?v=zgwvwCuYLCI",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
   },
   {
    "id": "YCHNV5pIEuU",
