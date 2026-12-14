@@ -127,7 +127,7 @@
   },
   {
    "name": "phone tabs: chat button sits above the bar",
-   "ok": false
+   "ok": true
   },
   {
    "name": "phone refresh: the button is on the page",
