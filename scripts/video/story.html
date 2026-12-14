@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Overlytix auction story</title>
+<style>
+/* One 1920 x 1080 frame of an Overlytix long auction video: a headline on the left for the line being spoken, the
+   evidence for it on the right. The video is a list of beats (one spoken line each); a scene holds several beats and
+   reveals one more part with each. render(t) places everything for time t; after ANIM[i] seconds of beat i nothing
+   moves until the next beat, so the renderer films the build-up and holds its last frame.
+   Players appear only as initials badges; teams only as our own emblems. */
+@font-face{font-family:'Teko';src:url(../../fonts/teko-var-latin.woff2) format('woff2');font-weight:500 700}
+@font-face{font-family:'DM Sans';src:url(../../fonts/dm-sans-var-latin.woff2) format('woff2');font-weight:400 700}
+@font-face{font-family:'Barlow Condensed';src:url(../../fonts/barlow-condensed-600-latin.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url(../../fonts/barlow-condensed-700-latin.woff2) format('woff2');font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#010c2c}
+:root{--amber:#ffb21f;--good:#2fd98a;--bad:#ff5d68;--soft:#9fb0d6;--ink:#eef2fc;--line:rgba(255,255,255,.14);--card:rgba(255,255,255,.065)}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;color:var(--ink);font-family:'DM Sans',sans-serif;
+  background:radial-gradient(70% 90% at 100% 0%,color-mix(in srgb,var(--tc) 46%,transparent),transparent 62%),
+             radial-gradient(50% 60% at 0% 100%,color-mix(in srgb,var(--tc) 22%,transparent),transparent 70%),
+             linear-gradient(160deg,color-mix(in srgb,var(--tc) 16%,#06173f) 0%,#03123a 46%,#00061a 100%)}
+#stage::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.018) 0 2px,transparent 2px 46px);pointer-events:none}
+#mark{position:absolute;right:-220px;bottom:-260px;width:900px;height:900px;opacity:.06;filter:saturate(.6)}
+#mark img{width:100%;height:100%;object-fit:contain}
+.abs{position:absolute}
+.em{display:inline-block;border-radius:50%;background:#0b1c45;border:3px solid #dfe7fb;overflow:hidden;flex:none}
+.em img{width:100%;height:100%;display:block;object-fit:contain}
+.badge{display:grid;place-items:center;container-type:size;border-radius:50%;flex:none;
+  background:radial-gradient(circle at 34% 28%,color-mix(in srgb,var(--c) 70%,#fff) 0%,var(--c) 52%,color-mix(in srgb,var(--c) 62%,#000) 100%);box-shadow:0 10px 24px -10px rgba(0,0,0,.7)}
+.badge b{font:600 44cqw/1 'Teko',sans-serif;color:var(--bi);padding-top:7cqw;letter-spacing:-.01em}
+.badge.tg{background:radial-gradient(circle at 34% 28%,#ffffff 0%,#dfe7fb 46%,#9fb2dc 100%);border:4px solid var(--amber)}
+.badge.tg b{color:#06173f}
+.badge.gr{background:radial-gradient(circle at 34% 28%,#8e9bbd 0%,#5d6c94 52%,#36426a 100%)}
+.badge.gr b{color:#fff}
+/* frame */
+.hdr{left:80px;top:38px;display:flex;align-items:center;gap:14px}
+.hdr img{width:60px;height:60px;border-radius:15px}
+.hdr b{font:700 46px/1 'Teko',sans-serif;letter-spacing:3px;padding-top:6px}
+.hdr b i{font-style:normal;color:var(--amber)}
+.hdr span{font:700 28px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:var(--amber);text-transform:uppercase;padding-top:3px;margin-left:4px}
+.who{right:80px;top:30px;height:78px;padding:0 26px 0 10px;border-radius:39px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);display:flex;align-items:center;gap:14px}
+.who .em{width:58px;height:58px;border-color:var(--ts)}
+.who b{display:block;font:700 36px/1 'Teko',sans-serif;color:var(--ts);padding-top:4px}
+.who small{display:block;font:600 19px/1 'Barlow Condensed',sans-serif;letter-spacing:2.5px;color:var(--soft);text-transform:uppercase}
+.rail{left:80px;right:80px;top:1014px;height:8px;display:flex;gap:8px}
+.rail i{position:relative;display:block;height:8px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden}
+.rail i u{position:absolute;left:0;top:0;bottom:0;background:var(--amber);border-radius:4px}
+.chap{left:80px;top:974px;font:700 24px/1 'Barlow Condensed',sans-serif;letter-spacing:3.5px;color:var(--soft);text-transform:uppercase;white-space:nowrap}
+.chap b{color:#fff}
+.src{left:80px;right:80px;top:1036px;font:400 17px/1 'DM Sans',sans-serif;color:#7f93c2;white-space:nowrap}
+/* the headline column */
+.cap{left:80px;top:176px;width:610px}
+.cap .k{font:700 32px/1.1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:var(--amber);text-transform:uppercase;min-height:36px}
+.cap .h{margin-top:18px;font:700 100px/.94 'Teko',sans-serif;letter-spacing:.5px}
+.cap .h em{font-style:normal;color:var(--amber)}
+.cap .s{margin-top:22px;font:400 31px/1.3 'DM Sans',sans-serif;color:#c9d3ea}
+/* the evidence pane */
+.pane{left:770px;top:170px;width:1070px;height:790px}
+.lbl{font:700 24px/1 'Barlow Condensed',sans-serif;letter-spacing:4px;color:var(--soft);text-transform:uppercase;white-space:nowrap}
+.card{background:var(--card);border:2px solid var(--line);border-radius:26px}
+.tile{position:absolute;border-radius:22px;background:var(--card);border:2px solid var(--line)}
+.tile b{position:absolute;left:0;right:0;top:20px;text-align:center;font:700 78px/1 'Teko',sans-serif;white-space:nowrap}
+.tile small{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:700 24px/1 'Barlow Condensed',sans-serif;letter-spacing:4px;color:var(--soft);text-transform:uppercase}
+.stamp{position:absolute;padding:10px 34px 0;border:7px solid var(--sc);border-radius:18px;color:var(--sc);font:700 84px/1 'Teko',sans-serif;letter-spacing:5px;text-transform:uppercase;white-space:nowrap;background:rgba(0,6,26,.72)}
+.pill{display:inline-block;height:40px;padding:0 16px;border-radius:10px;font:700 22px/40px 'Barlow Condensed',sans-serif;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap}
+.hole{position:absolute;left:0;right:0;height:120px;border-radius:24px;background:linear-gradient(90deg,#e2434f,#a81f33);box-shadow:0 26px 60px -24px rgba(226,67,79,.8);display:flex;align-items:center;gap:26px;padding:0 34px}
+.hole b{font:700 34px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;text-transform:uppercase;white-space:nowrap;color:#ffd9dc}
+.hole span{font:700 66px/1 'Teko',sans-serif;padding-top:8px;white-space:nowrap}
+/* rows of bars */
+.hb{position:absolute;left:0;right:0}
+.hb .nm{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;gap:12px;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;white-space:nowrap}
+.hb .tk{position:absolute;top:8px;bottom:8px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden}
+.hb .fl{position:absolute;left:0;top:0;bottom:0;border-radius:12px;background:linear-gradient(90deg,color-mix(in srgb,var(--bc) 55%,#000),var(--bc))}
+.hb .vl{position:absolute;top:0;bottom:0;display:flex;align-items:center;font:700 40px/1 'Teko',sans-serif;padding-top:5px;white-space:nowrap}
+.hb.me .nm{color:var(--ts)}
+.hb.me::before{content:'';position:absolute;left:-14px;right:-14px;top:-3px;bottom:-3px;border-radius:16px;border:2px solid var(--ts);background:color-mix(in srgb,var(--tc) 14%,transparent)}
+/* players */
+.pc{position:absolute;border-radius:26px;background:var(--card);border:2px solid var(--line)}
+.pc .nm{font:700 52px/.95 'Teko',sans-serif;white-space:nowrap}
+.pc .bigv{font:700 150px/.8 'Teko',sans-serif}
+.pc .u{font:700 24px/1 'Barlow Condensed',sans-serif;letter-spacing:4px;color:var(--soft);text-transform:uppercase}
+.pc p{font:500 28px/1.25 'DM Sans',sans-serif;color:#dfe6f6;white-space:nowrap}
+.kv{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:13px 0 9px}
+.kv span{font:500 30px/1 'DM Sans',sans-serif;color:#c9d3ea}
+.kv b{font:700 46px/1 'Teko',sans-serif;padding-top:6px}
+.chk{display:flex;align-items:center;gap:16px;font:500 32px/1.15 'DM Sans',sans-serif;white-space:nowrap}
+.chk i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--amber);display:grid;place-items:center}
+.chk i svg{width:20px;height:20px;fill:none;stroke:#1a1200;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.chk.no i{background:var(--bad)} .chk.no i svg{stroke:#fff}
+.chk.ok i{background:#18b26b} .chk.ok i svg{stroke:#fff}
+</style>
+</head>
+<body>
+<div id="stage"><div id="mark"></div><div id="layers"></div></div>
+<script>
+(function(){
+  var S = window.SPEC, TEAM = S.team, B = S.beats, X = S.screens;
+  var stage = document.getElementById('stage');
+  stage.style.setProperty('--tc', TEAM.color); stage.style.setProperty('--ts', TEAM.shown);
+  document.getElementById('mark').innerHTML = '<img src="../../logos/' + TEAM.emblem + '.webp" alt="">';
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  var em = function(s){ return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'); };
+  var clamp = function(x){ return Math.max(0, Math.min(1, x)); };
+  var ease = function(x){ x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+  var springIn = function(x){ x = Math.max(0, x); return x === 0 ? 0 : 1 - Math.exp(-6 * x) * Math.cos(11 * x); };
+  var lerp = function(a, b, k){ return a + (b - a) * k; };
+  var lum = function(hex){ var n = parseInt(hex.slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255; return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  var INK = lum(TEAM.shown) > 0.5 ? '#1a1200' : '#ffffff';
+  var badge = function(ini, size, cls){ return '<span class="badge ' + (cls || '') + '" style="--c:' + TEAM.shown + ';--bi:' + INK + ';width:' + size + 'px;height:' + size + 'px"><b>' + esc(ini) + '</b></span>'; };
+  var emblem = function(code, size){ return '<span class="em" style="width:' + size + 'px;height:' + size + 'px"><img src="../../logos/' + code.toLowerCase() + '.webp" alt=""></span>'; };
+  var CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', CROSS = '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  var GLOBE = '<svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="20" r="15"/><path d="M5 20h30M20 5c5 4 7 9.5 7 15s-2 11-7 15c-5-4-7-9.5-7-15s2-11 7-15z"/></svg>';
+  var col = function(rank){ return rank <= 3 ? '#2fd98a' : rank <= 6 ? '#ffb21f' : '#ff5d68'; };
+  var ord = function(n){ return n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'); };
+  var cr = function(v){ return '₹' + (Math.round(v * 100) / 100).toString() + ' cr'; };
+  var layers = document.getElementById('layers');
+  var add = function(html){ var d = document.createElement('div'); d.innerHTML = html; var el = d.firstElementChild; layers.appendChild(el); return el; };
+  var q = function(root, sel){ return Array.prototype.slice.call(root.querySelectorAll(sel)); };
+
+  // ---- time: beats, and how long each one moves
+  var T0 = [], t = 0;
+  B.forEach(function(b){ T0.push(t); t += b.dur; });
+  window.DURATION = t;
+  var ANIM = B.map(function(){ return 0.75; });
+  var grow = function(scene, step, upto){ B.forEach(function(b, i){ if (b.scene === scene && b.step === step) ANIM[i] = Math.max(ANIM[i], upto + 0.12); }); };
+
+  // ---- the frame: brand, team, chapter rail, source line
+  add('<div class="abs hdr"><img src="../../logo.png" alt=""><b>OVERLY<i>TIX</i></b><span>· Auction table</span></div>');
+  add('<div class="abs who">' + emblem(TEAM.code, 58) + '<div><b>' + esc(TEAM.name) + '</b><small>' + esc(S.sub) + '</small></div></div>');
+  var chLen = S.chapters.map(function(_, c){ return B.filter(function(b){ return b.chapter === c; }).reduce(function(a, b){ return a + b.dur; }, 0); });
+  var rail = add('<div class="abs rail">' + chLen.map(function(d){ return '<i style="flex:' + d + '"><u></u></i>'; }).join('') + '</div>');
+  var railU = q(rail, 'u'), chap = add('<div class="abs chap"></div>');
+  add('<div class="abs src">' + esc(S.note) + '</div>');
+
+  // ---- scenes: each part is shown from its step on; an fx runs through its step and stays at 1 afterwards
+  var scenes = {};
+  function Scene(name, build){
+    var el = add('<div class="abs pane"></div>'), items = [];
+    el.style.opacity = 0;
+    var api = {
+      el: el,
+      html: function(h){ var d = document.createElement('div'); d.innerHTML = h; var n = d.firstElementChild; el.appendChild(n); return n; },
+      show: function(node, step, at, kind, out){ items.push({n: node, s: step, at: at || 0, k: kind || 'rise', out: out}); grow(name, step, (at || 0) + (kind === 'pop' ? 0.6 : 0.45)); if (out !== undefined) grow(name, out, 0.35); return node; },
+      fx: function(step, at, dur, fn){ items.push({s: step, at: at || 0, d: dur || 0.6, fn: fn}); grow(name, step, (at || 0) + (dur || 0.6)); }
+    };
+    build(api, el);
+    scenes[name] = {el: el, items: items};
+  }
+  function drawScene(sc, step, u){
+    sc.items.forEach(function(it){
+      if (it.fn) { if (step >= it.s) it.fn(step > it.s ? 1 : ease((u - it.at) / it.d), step > it.s ? 99 : u - it.at); return; }
+      var a = step > it.s ? 1 : step < it.s ? 0 : (it.k === 'pop' ? springIn(u - it.at) : ease((u - it.at) / 0.45));
+      var o = clamp(it.k === 'pop' ? a * 2 : a);
+      if (it.out !== undefined && step >= it.out) o *= step > it.out ? 0 : 1 - ease(u / 0.3);
+      it.n.style.opacity = o;
+      it.n.style.transform = (it.tf || '') + (it.k === 'pop' ? ' scale(' + Math.max(0, a) + ')' : it.k === 'fade' ? '' : it.k === 'left' ? ' translateX(' + (1 - a) * -40 + 'px)' : ' translateY(' + (1 - a) * 26 + 'px)');
+    });
+  }
+  var hbars = function(api, rows, o){            // ranked horizontal bars: {code|name, v}; o: top, pitch, max, fmt, me, step, colour(row)
+    return rows.map(function(r, i){
+      var me = r.code === TEAM.code || r.me;
+      var n = api.html('<div class="hb' + (me ? ' me' : '') + '" style="top:' + (o.top + i * o.pitch) + 'px;height:' + (o.pitch - 10) + 'px;width:' + o.w + 'px;--bc:' + (o.colour ? o.colour(r, i) : me ? TEAM.shown : '#5f7fd0') + '">' +
+        '<span class="nm" style="width:' + o.label + 'px">' + (r.code ? emblem(r.code, o.pitch - 26) + esc(r.code) : esc(r.name)) + '</span>' +
+        '<span class="tk" style="left:' + o.label + 'px;right:' + o.val + 'px"><span class="fl"></span></span><span class="vl" style="right:0;width:' + (o.val - 16) + 'px">' + esc(o.fmt(r)) + '</span></div>');
+      api.show(n, o.step, 0.1 + i * 0.05, 'left');
+      api.fx(o.step, 0.25 + i * 0.05, 0.7, function(a){ n.querySelector('.fl').style.width = (a * 100 * r.v / o.max) + '%'; });
+      return n;
+    });
+  };
+
+  // ---- 1. the question
+  Scene('open', function(A){
+    var e = A.html('<div class="abs" style="left:385px;top:0;width:300px;height:300px">' + emblem(TEAM.code, 300).replace('class="em"', 'class="em" style_="1"') + '</div>');
+    e.querySelector('.em').style.borderColor = TEAM.shown; e.querySelector('.em').style.borderWidth = '8px';
+    A.show(e, 0, 0.05, 'pop', 3);
+    var st = [[X.open.purse, 'purse'], [X.open.slots, 'places'], ['16 Dec', 'Goa']].map(function(s, i){
+      var n = A.html('<div class="tile" style="left:' + (i * 365) + 'px;top:350px;width:340px;height:180px"><b>' + esc(s[0]) + '</b><small>' + esc(s[1]) + '</small></div>'); A.show(n, 0, 0.35 + i * 0.12, 'rise', 3); return n; });
+    var seats = [];
+    for (var i = 0; i < X.open.slots; i++) { var n = A.html('<div class="tile" style="left:' + (i * 180) + 'px;top:580px;width:165px;height:165px"><b style="top:28px;font-size:90px">' + (i + 1) + '</b><small style="bottom:16px;font-size:19px">' + (i < X.open.need ? 'must buy' : 'optional') + '</small></div>'); seats.push(n); A.show(n, 1, 0.05 + i * 0.07, 'pop', 2); }
+    A.show(A.html('<div class="tile" style="left:0;top:580px;width:1070px;height:165px;border-color:rgba(255,93,104,.6);background:rgba(255,93,104,.08)"><b style="left:40px;right:auto;top:26px;font-size:120px;color:var(--bad)">?</b><div style="position:absolute;left:150px;top:36px;font:700 58px/1 Teko,sans-serif;white-space:nowrap">The biggest problem</div><div class="lbl" style="position:absolute;left:152px;top:104px">not a player they can buy</div></div>'), 2, 0.1, 'rise', 3);
+    A.fx(1, 0.7, 0.5, function(a){ seats.forEach(function(n, i){ if (i < X.open.need) { n.style.borderColor = 'rgba(255,178,31,' + a + ')'; n.style.background = 'rgba(255,178,31,' + 0.16 * a + ')'; } else n.style.filter = 'brightness(' + (1 - 0.45 * a) + ')'; }); });
+    var stp = A.html('<div class="stamp" style="--sc:#ff5d68;left:612px;top:614px;font-size:60px;border-width:6px;padding:8px 26px 0">Not for sale</div>'); stp.style.transformOrigin = 'center';
+    A.fx(2, 0.5, 0.6, function(a, u){ var s = springIn(u * 1.3); stp.style.opacity = clamp(s * 3); stp.style.transform = 'rotate(-6deg) scale(' + (s === 0 ? 2.2 : 2.2 - 1.2 * Math.min(1.08, s)) + ')'; });
+    A.fx(3, 0, 0.3, function(a){ stp.style.opacity = 1 - a; });
+    stp.style.opacity = 0;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:20px">In this video</div>'), 3, 0.1);
+    X.open.parts.forEach(function(p, i){ A.show(A.html('<div class="abs card" style="left:' + (i % 2 * 545) + 'px;top:' + (70 + Math.floor(i / 2) * 150) + 'px;width:525px;height:128px;display:flex;align-items:center;gap:22px;padding:0 26px"><span style="font:700 74px/1 Teko,sans-serif;color:var(--amber);padding-top:8px">' + (i + 1) + '</span><span style="font:700 54px/1 Teko,sans-serif;padding-top:6px;white-space:nowrap">' + esc(p) + '</span></div>'), 3, 0.2 + i * 0.09, 'left'); });
+  });
+
+  // ---- 2. the season
+  Scene('season', function(A){
+    var G = X.season.games, tiles = G.map(function(g, i){
+      var n = A.html('<div class="tile" style="left:' + (i % 7 * 154) + 'px;top:' + (Math.floor(i / 7) * 300) + 'px;width:142px;height:284px;border-color:' + (g.won ? 'rgba(47,217,138,.55)' : 'rgba(255,93,104,.5)') + ';background:' + (g.won ? 'rgba(47,217,138,.12)' : 'rgba(255,93,104,.1)') + '">' +
+        '<div style="position:absolute;left:0;right:0;top:16px;display:flex;justify-content:center">' + emblem(g.opp, 64) + '</div><div class="lbl" style="position:absolute;left:0;right:0;top:88px;text-align:center;font-size:21px;letter-spacing:2px">' + (g.home ? 'v ' : 'at ') + esc(g.opp) + '</div>' +
+        '<b style="top:112px;font-size:118px;color:' + (g.won ? 'var(--good)' : 'var(--bad)') + '">' + (g.won ? 'W' : 'L') + '</b><small style="bottom:14px;font-size:21px;letter-spacing:1px;color:#dfe6f6">' + esc(g.mine.split('/')[0]) + ' <span style="color:var(--soft)">·</span> ' + esc(g.theirs.split('/')[0]) + '</small></div>');
+      A.show(n, 0, 0.1 + i * 0.045, 'pop', 4); return n; });
+    var sum = A.html('<div class="abs" style="left:0;top:622px;font:700 92px/1 Teko,sans-serif;white-space:nowrap"><span style="color:var(--good)">6 won</span> · <span style="color:var(--bad)">8 lost</span> · 8th of 10</div>');
+    A.show(sum, 0, 0.9, 'rise', 3);
+    A.fx(0, 0, 0.05, function(){ tiles.forEach(function(n){ n.style.filter = ''; n.dataset.o = 1; }); });
+    var dim = function(step, from, to){ A.fx(step, 0, 0.45, function(a){ tiles.forEach(function(n, i){ var on = i >= from && i <= to, was = parseFloat(n.dataset.o || 1), now = on ? 1 : 0.28; n.style.filter = 'saturate(' + lerp(was, now, a) + ') brightness(' + lerp(0.55 + 0.45 * was, 0.55 + 0.45 * now, a) + ')'; if (a === 1) n.dataset.o = now; }); }); };
+    dim(1, 0, 2); dim(2, 3, 10); dim(3, 11, 13);
+    A.show(A.html('<div class="abs" style="left:0;top:616px;width:1070px;display:flex;align-items:baseline;gap:22px;white-space:nowrap"><span style="font:700 92px/1 Teko,sans-serif;color:var(--bad)">' + G[11].mine.split('/')[0] + ' and ' + G[12].mine.split('/')[0] + '</span><span style="font:500 36px/1 DM Sans,sans-serif;color:#ffd9dc">not defended, back to back</span></div>'), 3, 0.4, 'rise', 4);
+    var L = X.season.ladder, maxp = L[0].pts;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:10px">Points after 14 games · the top four, and Chennai</div>'), 4, 0.2, 'rise', 5);
+    L.forEach(function(r, i){
+      var me = r.code === TEAM.code, y = 70 + i * 118 + (me ? 60 : 0);
+      var n = A.html('<div class="hb' + (me ? ' me' : '') + '" style="top:' + y + 'px;height:96px;width:1070px;--bc:' + (me ? TEAM.shown : i === 3 ? '#ffb21f' : '#5f7fd0') + '"><span class="nm" style="width:270px;font-size:44px"><span style="width:76px;color:var(--soft)">' + ord(r.pos) + '</span>' + emblem(r.code, 66) + esc(r.code) + '</span>' +
+        '<span class="tk" style="left:270px;right:300px"><span class="fl"></span></span><span class="vl" style="right:0;width:284px;font-size:64px">' + r.pts + ' <span style="font:700 26px/1 Barlow Condensed,sans-serif;letter-spacing:2px;color:var(--soft);margin-left:10px">PTS</span>' + (i === 3 ? '<span class="pill" style="margin-left:16px;background:var(--amber);color:#1a1200">Last in</span>' : '') + '</span></div>');
+      A.show(n, 4, 0.3 + i * 0.1, 'left', 5);
+      A.fx(4, 0.45 + i * 0.1, 0.6, function(a){ n.querySelector('.fl').style.width = (a * 100 * r.pts / maxp) + '%'; });
+    });
+    A.show(A.html('<div class="lbl abs" style="left:0;top:10px">Four seasons</div>'), 5, 0.2);
+    X.season.years.forEach(function(y, i){
+      var n = A.html('<div class="tile" style="left:' + (i * 272) + 'px;top:70px;width:254px;height:560px;border-color:' + (y.ok ? 'rgba(47,217,138,.6)' : 'rgba(255,93,104,.5)') + ';background:' + (y.ok ? 'rgba(47,217,138,.14)' : 'rgba(255,93,104,.09)') + '"><b style="top:70px;font-size:130px">' + y.y + '</b>' +
+        '<div class="chk ' + (y.ok ? 'ok' : 'no') + '" style="position:absolute;left:0;right:0;top:250px;justify-content:center"><i style="width:120px;height:120px">' + (y.ok ? CHECK : CROSS).replace('<svg', '<svg style="width:70px;height:70px"') + '</i></div><small style="bottom:70px;font-size:30px;color:#fff">' + esc(y.label) + '</small></div>');
+      A.show(n, 5, 0.3 + i * 0.16, 'pop');
+    });
+  });
+
+  // ---- 3. what worked
+  Scene('worked', function(A){
+    var cs = X.worked.cards.map(function(c, i){
+      var n = A.html('<div class="pc" style="left:' + (i * 362) + 'px;top:30px;width:346px;height:640px;padding:30px 28px"><div style="display:flex;align-items:center;gap:16px;height:96px">' + badge(c.badge, 96, c.badge.length > 2 ? 'gr' : '') + '<div class="nm" style="font-size:44px;white-space:normal;line-height:.95">' + esc(c.name) + '</div></div>' +
+        '<div class="bigv" style="margin-top:70px;color:var(--good)">' + esc(c.big) + '</div><div class="u" style="margin-top:14px">' + esc(c.unit) + '</div><p style="margin-top:64px;white-space:normal">' + esc(c.l1) + '</p><p style="margin-top:14px;color:var(--amber);white-space:normal">' + esc(c.l2) + '</p></div>');
+      if (c.badge.length > 2) n.querySelector('.badge b').style.fontSize = '30cqw';
+      A.show(n, i, 0.1, 'rise'); return n; });
+    [1, 2].forEach(function(s){ A.fx(s, 0, 0.4, function(a){ cs.forEach(function(n, i){ if (i < s) n.style.filter = 'brightness(' + lerp(i === s - 1 ? 1 : 0.6, 0.6, a) + ')'; }); }); });
+  });
+
+  // ---- 4. the big name
+  Scene('dhoni', function(A){
+    var D = X.dhoni;
+    var head = A.html('<div class="abs" style="left:0;top:10px;width:1070px;height:230px"><div style="position:absolute;left:0;top:0;filter:saturate(.35) brightness(.85)">' + badge(D.initials, 210) + '</div>' +
+      '<span class="pill" style="position:absolute;left:150px;top:-6px;height:50px;line-height:50px;font-size:28px;border-radius:25px;background:#e2434f;letter-spacing:4px">Out</span>' +
+      '<div style="position:absolute;left:250px;top:8px;font:700 112px/.9 Teko,sans-serif;white-space:nowrap">' + esc(D.name) + '</div><div class="lbl" style="position:absolute;left:252px;top:116px;font-size:30px">' + esc(D.sub) + '</div>' +
+      '<span class="pill" style="position:absolute;left:252px;top:164px;border:2px solid rgba(255,255,255,.3);color:#c9d3ea;background:none;height:48px;line-height:44px;font-size:24px;border-radius:24px">' + esc(D.where) + '</span></div>');
+    A.show(head, 0, 0.1);
+    var qm = A.html('<div class="abs" style="left:0;top:300px;font:700 150px/1 Teko,sans-serif;color:var(--amber)">Is it a hole?</div>'); A.show(qm, 0, 0.6, 'rise', 1);
+    D.rows.forEach(function(r, i){ A.show(A.html('<div class="abs" style="left:0;top:' + (290 + i * 128) + 'px;width:1070px"><div class="chk ' + (r.ok ? 'ok' : 'no') + '" style="font-size:46px"><i style="width:64px;height:64px">' + (r.ok ? CHECK : CROSS).replace('<svg', '<svg style="width:36px;height:36px"') + '</i>' + esc(r.text) + '</div><div style="margin:6px 0 0 80px;font:400 30px/1 DM Sans,sans-serif;color:var(--soft)">' + esc(r.sub) + '</div></div>'), 1, 0.15 + i * 0.5, 'left'); });
+    var stp = A.html('<div class="stamp" style="--sc:#2fd98a;left:640px;top:672px;font-size:90px">' + esc(D.verdict) + '</div>'); stp.style.opacity = 0;
+    A.fx(2, 0.1, 0.6, function(a, u){ var s = springIn(u * 1.3); stp.style.opacity = clamp(s * 3); stp.style.transform = 'rotate(-5deg) scale(' + (s === 0 ? 2.2 : 2.2 - 1.2 * Math.min(1.08, s)) + ')'; });
+  });
+
+  // ---- phases (batting and bowling)
+  var phases = function(name, P){
+    Scene(name, function(A){
+      A.show(A.html('<div class="lbl abs" style="left:0;top:16px">' + esc(P.unit) + '</div>'), 0, 0.05);
+      P.rows.forEach(function(r, i){
+        var hot = i === P.hot, c = col(r.rank);
+        var n = A.html('<div class="abs card" style="left:0;top:' + (70 + i * 232) + 'px;width:1070px;height:206px;' + (hot ? 'border-color:#ff5d68;background:rgba(255,93,104,.1)' : '') + '"><div style="position:absolute;left:34px;top:26px;font:700 58px/1 Teko,sans-serif">' + esc(r.phase) + '</div>' +
+          '<div style="position:absolute;left:34px;right:300px;top:112px;height:56px;border-radius:14px;background:rgba(255,255,255,.07);overflow:hidden"><div class="fl" style="height:100%;border-radius:14px;background:linear-gradient(90deg,color-mix(in srgb,' + c + ' 55%,#000),' + c + ')"></div></div>' +
+          '<div style="position:absolute;left:52px;top:121px;font:700 38px/1 Barlow Condensed,sans-serif;letter-spacing:1px;text-shadow:0 2px 6px rgba(0,0,0,.6)">' + esc(r.value) + '</div>' +
+          '<div class="rk" style="position:absolute;right:34px;top:36px;font:700 150px/.9 Teko,sans-serif;color:' + c + ';text-align:right">' + ord(r.rank) + '</div>' + (hot ? '<span class="pill" style="position:absolute;left:330px;top:34px;background:#e2434f">Hole</span>' : '') + '</div>');
+        A.show(n, 0, 0.15 + i * 0.3, 'left');
+        A.fx(0, 0.35 + i * 0.3, 0.7, function(a){ n.querySelector('.fl').style.width = (a * (11 - r.rank) * 10) + '%'; });
+      });
+    });
+  };
+  phases('batphase', X.batphase); phases('bowlphase', X.bowlphase);
+
+  // ---- the league in the middle overs
+  Scene('league', function(A){
+    A.show(A.html('<div class="lbl abs" style="left:0;top:6px">' + esc(X.league.unit) + '</div>'), 0, 0.05);
+    hbars(A, X.league.rows, {top: 48, pitch: 73, w: 1070, label: 190, val: 150, max: 10.6, step: 0, fmt: function(r){ return r.v.toFixed(2); }, colour: function(r, i){ return r.code === TEAM.code ? '#ff5d68' : i === 0 ? '#2fd98a' : '#5f7fd0'; }});
+  });
+
+  // ---- runs lost and found by batting position
+  Scene('water', function(A){
+    var R = X.water.rows, zero = 250, sc = 2.55, w = 124;
+    A.show(A.html('<div class="abs" style="left:0;right:0;top:' + zero + 'px;height:3px;background:rgba(255,255,255,.35)"></div>'), 0, 0.1, 'fade');
+    A.show(A.html('<div class="lbl abs" style="left:0;top:0">Ahead of the other nine teams ↑</div>'), 0, 0.2, 'fade');
+    A.show(A.html('<div class="lbl abs" style="right:0;top:752px">Behind ↓ · runs from the same number of balls</div>'), 0, 0.2, 'fade');
+    R.forEach(function(r, i){
+      var x = 8 + i * 134, up = r.diff >= 0, h = Math.max(6, Math.abs(r.diff) * sc), step = r.pos === 2 ? 3 : (r.pos >= 4 && r.pos <= 6) ? 2 : 1;
+      A.show(A.html('<div class="abs" style="left:' + x + 'px;top:' + (zero - 31) + 'px;width:' + w + 'px;text-align:center"><span style="display:inline-block;width:62px;height:62px;border-radius:50%;background:#0b1c45;border:3px solid rgba(255,255,255,.5);font:700 40px/62px Teko,sans-serif;padding-top:3px">' + r.pos + '</span></div>'), 0, 0.25 + i * 0.05, 'pop').style.zIndex = 3;
+      var nm = A.html('<div class="abs" style="left:' + (x - 10) + 'px;top:' + (up ? zero + 44 : zero - 96) + 'px;width:' + (w + 20) + 'px;text-align:center;font:600 21px/1.15 Barlow Condensed,sans-serif;letter-spacing:1px;color:#c9d3ea;text-transform:uppercase">' + esc(r.who).replace(' · ', '<br>') + '</div>');
+      A.show(nm, 0, 0.4 + i * 0.05, 'fade');
+      var c = up ? '#2fd98a' : '#ff5d68', quiet = r.pos >= 7 || r.pos === 1;
+      var bar = A.html('<div class="abs" style="left:' + (x + 22) + 'px;width:' + (w - 44) + 'px;' + (up ? 'bottom:' + (790 - zero + 1) + 'px' : 'top:' + (zero + 2) + 'px') + ';height:0;border-radius:' + (up ? '12px 12px 0 0' : '0 0 12px 12px') + ';background:linear-gradient(' + (up ? '0deg' : '180deg') + ',color-mix(in srgb,' + c + ' 45%,#000),' + c + ');opacity:' + (quiet ? 0.55 : 1) + '"></div>');
+      var val = A.html('<div class="abs" style="left:' + (x - 20) + 'px;width:' + (w + 40) + 'px;text-align:center;top:' + (up ? zero - h - 62 : zero + h + 10) + 'px;font:700 ' + (r.pos === 2 ? 96 : 54) + 'px/1 Teko,sans-serif;color:' + c + '">' + (r.diff > 0 ? '+' : r.diff < 0 ? '−' : '') + Math.abs(r.diff) + '</div>');
+      val.style.opacity = 0;
+      A.fx(step, 0.1 + (step === 3 ? 0.2 : i * 0.08), step === 3 ? 0.9 : 0.6, function(a){ bar.style.height = (a * h) + 'px'; val.style.opacity = clamp(a * 2 - 1); });
+    });
+    A.fx(3, 0, 0.5, function(a){ q(A.el, '.abs').forEach(function(n){ /* keep everything; the big bar speaks for itself */ }); });
+  });
+
+  // ---- the captain
+  Scene('captain', function(A){
+    var C = X.captain;
+    A.show(A.html('<div class="abs" style="left:0;top:0;width:1070px;height:200px"><div style="position:absolute;left:0;top:6px">' + badge(C.initials, 180) + '</div><div style="position:absolute;left:214px;top:0;font:700 96px/.9 Teko,sans-serif;white-space:nowrap">' + esc(C.name) + '</div>' +
+      '<div style="position:absolute;left:216px;top:98px;display:flex;gap:44px;align-items:baseline">' + [[C.runs, 'runs'], [C.balls, 'balls'], [C.sr, 'strike rate']].map(function(v, i){ return '<div><span style="font:700 92px/1 Teko,sans-serif;color:' + (i === 2 ? 'var(--bad)' : '#fff') + '">' + v[0] + '</span> <span class="lbl">' + v[1] + '</span></div>'; }).join('') + '</div></div>'), 0, 0.1);
+    A.show(A.html('<div class="abs" style="left:0;top:262px;width:1070px;display:flex;align-items:flex-end;gap:36px"><span style="font:700 420px/.72 Teko,sans-serif;color:var(--bad)">' + C.sr + '</span><span style="font:700 78px/.95 Teko,sans-serif;padding-bottom:22px">runs for every<br>100 balls</span></div>'), 0, 0.6, 'rise', 1);
+    // every batter with 200 balls, on one line
+    var D = C.dots, lo = Math.floor(D[0].sr / 10) * 10 - 5, hi = Math.ceil(D[D.length - 1].sr / 10) * 10 + 3, X0 = 22, X1 = 1048, px = function(v){ return X0 + (v - lo) / (hi - lo) * (X1 - X0); }, ticks = [];
+    for (var tk = Math.ceil(lo / 30) * 30; tk <= hi; tk += 30) ticks.push(tk);
+    A.show(A.html('<div class="abs" style="left:0;top:232px;width:1070px;height:200px"><div class="lbl" style="position:absolute;left:0;top:0">Strike rate · the ' + D.length + ' batters who faced 200 balls</div><div style="position:absolute;left:' + X0 + 'px;width:' + (X1 - X0) + 'px;top:118px;height:3px;background:rgba(255,255,255,.3)"></div>' +
+      ticks.map(function(v){ return '<div style="position:absolute;left:' + (px(v) - 30) + 'px;width:60px;top:152px;text-align:center;font:600 24px/1 Barlow Condensed,sans-serif;color:var(--soft)">' + v + '</div>'; }).join('') + '</div>'), 1, 0.05, 'fade');
+    D.forEach(function(d, i){
+      var me = i === 0, r = me ? 21 : 14;
+      A.show(A.html('<div class="abs" style="left:' + (px(d.sr) - r) + 'px;top:' + (232 + 119 - r) + 'px;width:' + (2 * r) + 'px;height:' + (2 * r) + 'px;border-radius:50%;background:' + (me ? '#ff5d68' : d.team === TEAM.code ? TEAM.shown : 'rgba(159,176,214,.8)') + ';border:2px solid ' + (me ? '#fff' : 'rgba(0,6,26,.65)') + ';z-index:' + (me ? 3 : 1) + '"></div>'), 1, me ? 1.15 : 0.15 + (D.length - i) * 0.03, 'pop');
+    });
+    A.show(A.html('<div class="abs" style="left:' + (px(D[0].sr) - 8) + 'px;top:272px;font:700 38px/1 Barlow Condensed,sans-serif;letter-spacing:2px;color:#ff8a92;white-space:nowrap;text-transform:uppercase">' + esc(D[0].name.split(' ').pop()) + ' ' + Math.round(D[0].sr) + '</div>'), 1, 1.3, 'rise');
+    var top = D[D.length - 1];
+    A.show(A.html('<div class="abs" style="right:' + (1070 - px(top.sr) - 14) + 'px;top:280px;font:600 26px/1 Barlow Condensed,sans-serif;letter-spacing:2px;color:var(--soft);white-space:nowrap;text-transform:uppercase">' + esc(top.name.split(' ').pop()) + ' ' + Math.round(top.sr) + '</div>'), 1, 0.3, 'fade');
+    // his seasons
+    var Tn = C.trend, bw = 84, pitch = 104, base = 62;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:452px">His strike rate, season by season</div>'), 2, 0.05, 'fade');
+    Tn.forEach(function(s, i){
+      var last = i === Tn.length - 1, h = Math.max(8, (s.sr - 100) * 3.2), x = i * pitch, c = last ? '#ff5d68' : '#5f7fd0';
+      var b = A.html('<div class="abs" style="left:' + x + 'px;bottom:' + base + 'px;width:' + bw + 'px;height:0;border-radius:12px 12px 0 0;background:linear-gradient(0deg,color-mix(in srgb,' + c + ' 45%,#000),' + c + ')"></div>');
+      var v = A.html('<div class="abs" style="left:' + x + 'px;width:' + bw + 'px;bottom:' + (base + 2 + h) + 'px;text-align:center;font:700 52px/1 Teko,sans-serif;color:' + (last ? '#ff8a92' : '#fff') + '">' + s.sr + '</div>'); v.style.opacity = 0;
+      A.show(A.html('<div class="abs" style="left:' + (x - 10) + 'px;width:' + (bw + 20) + 'px;bottom:6px;text-align:center"><div style="font:700 27px/1 Barlow Condensed,sans-serif;letter-spacing:2px;color:#dfe6f6">' + s.y + '</div><div style="font:500 17px/1 DM Sans,sans-serif;color:var(--soft);margin-top:5px;white-space:nowrap">' + s.balls + ' balls</div></div>'), 2, 0.1 + i * 0.06, 'fade');
+      A.fx(2, 0.15 + i * 0.1, 0.6, function(a){ b.style.height = (a * h) + 'px'; v.style.opacity = clamp(a * 2 - 1); });
+    });
+    A.show(A.html('<div class="abs card" style="left:760px;top:470px;width:310px;height:258px;padding:22px 26px;border-color:#ff5d68;background:rgba(40,8,20,.92)"><div class="lbl" style="color:#ffb9be">Overs 7 to 15</div><div style="font:700 150px/.9 Teko,sans-serif;margin-top:12px;color:#ff8a92">' + C.mid[2] + '</div><div class="lbl" style="font-size:20px;margin-top:2px">strike rate</div><div style="font:500 26px/1 DM Sans,sans-serif;color:#dfe6f6;margin-top:12px;white-space:nowrap">' + C.mid[0] + ' runs · ' + C.mid[1] + ' balls</div></div>'), 3, 0.15, 'pop');
+  });
+
+  // ---- three batters, 342 balls
+  Scene('three', function(A){
+    var Tt = X.three;
+    Tt.cards.forEach(function(c, i){
+      A.show(A.html('<div class="pc" style="left:' + (i * 362) + 'px;top:0;width:346px;height:316px;padding:20px 24px"><div style="display:flex;align-items:center;gap:14px;height:82px">' + badge(c.initials, 80) + '<div class="nm" style="font-size:40px;white-space:normal;line-height:.92">' + esc(c.name) + '</div></div>' +
+        '<div class="lbl" style="font-size:20px;margin-top:12px;color:var(--amber)">' + esc(c.note) + '</div><div style="display:flex;align-items:baseline;gap:14px;margin-top:10px"><span class="bigv" style="font-size:130px;color:var(--bad)">' + c.sr + '</span><span class="u">strike<br>rate</span></div><p style="margin-top:10px;color:var(--soft)">' + c.runs + ' runs · ' + c.balls + ' balls</p></div>'), 0, 0.1 + i * 0.9, 'rise');
+    });
+    var tot = Tt.slowBalls + Tt.restBalls, wS = 1070 * Tt.slowBalls / tot;
+    var split = A.html('<div class="abs" style="left:0;top:352px;width:1070px;height:176px"><div class="lbl" style="position:absolute;left:0;top:0">' + esc(TEAM.place) + '\'s ' + tot + ' balls in the middle overs</div>' +
+      '<div class="sa" style="position:absolute;left:0;top:38px;height:138px;width:0;border-radius:18px 0 0 18px;background:linear-gradient(90deg,#7d1626,#e2434f);overflow:hidden"><div style="position:absolute;left:24px;top:14px;white-space:nowrap"><span style="font:700 84px/1 Teko,sans-serif">' + Tt.slowSr + '</span> <span class="lbl" style="color:#ffd9dc">strike rate</span><div style="font:500 26px/1 DM Sans,sans-serif;margin-top:2px">These three · ' + Tt.slowBalls + ' balls</div></div></div>' +
+      '<div class="sb" style="position:absolute;right:0;top:38px;height:138px;width:0;border-radius:0 18px 18px 0;background:linear-gradient(90deg,#128a52,#2fd98a);overflow:hidden"><div style="position:absolute;right:24px;top:14px;white-space:nowrap;text-align:right;color:#03240f"><span style="font:700 84px/1 Teko,sans-serif">' + Tt.restSr + '</span> <span class="lbl" style="color:#03240f">strike rate</span><div style="font:500 26px/1 DM Sans,sans-serif;margin-top:2px">Everyone else · ' + Tt.restBalls + ' balls</div></div></div></div>');
+    A.show(split, 1, 0.05, 'fade');
+    A.fx(1, 0.2, 0.8, function(a){ split.querySelector('.sa').style.width = (a * (wS - 3)) + 'px'; split.querySelector('.sb').style.width = (a * (1070 - wS - 3)) + 'px'; });
+    A.show(A.html('<div class="lbl abs" style="left:0;top:566px">Batters\' strike rate, overs 7 to 15 · with ' + esc(TEAM.place) + ' at ' + Tt.restSr + '</div>'), 2, 0.05, 'fade');
+    Tt.ladder.forEach(function(r, i){
+      A.show(A.html('<div class="abs card" style="left:' + (i * 180) + 'px;top:606px;width:166px;height:170px;' + (r.me ? 'border-color:' + TEAM.shown + ';background:color-mix(in srgb,' + TEAM.color + ' 22%,transparent)' : '') + '"><div style="position:absolute;left:0;right:0;top:14px;display:flex;justify-content:center;align-items:center;gap:8px;font:700 24px/1 Barlow Condensed,sans-serif;letter-spacing:2px">' + emblem(r.code, 38) + esc(r.code) + '</div>' +
+        '<div style="position:absolute;left:0;right:0;top:62px;text-align:center;font:700 82px/1 Teko,sans-serif;color:' + (r.me ? 'var(--good)' : '#fff') + '">' + r.sr + '</div><div class="lbl" style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:20px;color:' + (r.me ? 'var(--amber)' : 'var(--soft)') + '">' + ord(i + 1) + (r.me ? ' · was ' + ord(Tt.wasRank) : '') + '</div></div>'), 2, 0.15 + i * 0.09, 'pop');
+    });
+  });
+
+  // ---- two different problems
+  Scene('two', function(A){
+    var W2 = X.two;
+    var panel = function(top, n, title, pill, css){ return A.html('<div class="pc" style="left:0;top:' + top + 'px;width:1070px;height:376px;padding:26px 30px"><div style="display:flex;align-items:center;gap:18px"><span style="font:700 92px/.8 Teko,sans-serif;color:var(--amber);padding-top:10px">' + n + '</span><span style="font:700 64px/1 Teko,sans-serif;padding-top:8px;white-space:nowrap">' + title + '</span></div>' +
+      '<span class="pill tag" style="position:absolute;right:30px;top:36px;height:54px;line-height:54px;font-size:29px;padding:0 22px;opacity:0;' + css + '">' + pill + '</span><div class="in" style="opacity:0"></div></div>'); };
+    var p1 = panel(0, 1, 'Tempo at the top', 'Not for sale', 'background:#e2434f;color:#fff'), p2 = panel(400, 2, 'The engine room: 4 to 6', 'Can be bought', 'background:var(--amber);color:#1a1200');
+    A.show(p1, 0, 0.1, 'left'); A.show(p2, 0, 0.3, 'left');
+    var chip = function(p, good){ return '<div style="display:flex;align-items:center;gap:14px">' + badge(p.initials, 88) + '<div><div style="font:700 34px/1 Teko,sans-serif;white-space:nowrap">' + esc(p.name) + '</div><div style="font:700 84px/.9 Teko,sans-serif;color:' + (good ? 'var(--good)' : 'var(--bad)') + '">' + p.sr + '</div></div></div>'; };
+    var in1 = p1.querySelector('.in'), in2 = p2.querySelector('.in');
+    in1.innerHTML = '<div style="display:flex;align-items:flex-end;gap:34px;margin-top:34px"><div><div class="lbl" style="margin-bottom:16px">Number two · strike rate</div>' + chip(W2.slow, false) + '</div><div style="width:2px;align-self:stretch;background:var(--line)"></div>' +
+      '<div><div class="lbl" style="margin-bottom:16px">Already in the squad</div><div style="display:flex;gap:34px">' + W2.fast.map(function(f){ return chip(f, true); }).join('') + '</div></div></div>';
+    in2.innerHTML = '<div style="display:flex;gap:22px;margin-top:20px">' + W2.engine.map(function(e){ return '<div class="card" style="flex:1;height:216px;padding:16px 24px"><div class="lbl">Number ' + e.pos + '</div><div style="font:700 92px/1 Teko,sans-serif;margin-top:6px;color:' + col(e.rank) + '">' + e.sr + '</div>' +
+      '<div class="lbl" style="font-size:22px;color:#fff">' + ord(e.rank) + ' of 10</div><div style="font:500 24px/1 DM Sans,sans-serif;color:#ffb9be;margin-top:8px;white-space:nowrap">' + Math.abs(e.diff) + ' runs behind</div></div>'; }).join('') + '</div>';
+    A.fx(1, 0.1, 0.5, function(a){ in1.style.opacity = a; p1.querySelector('.tag').style.opacity = a; p1.style.borderColor = 'rgba(255,93,104,' + (0.14 + 0.7 * a) + ')'; });
+    A.fx(2, 0.1, 0.5, function(a){ in2.style.opacity = a; p2.querySelector('.tag').style.opacity = a; p2.style.borderColor = 'rgba(255,178,31,' + a + ')'; p1.style.filter = 'brightness(' + (1 - 0.4 * a) + ')'; });
+  });
+
+  // ---- the trade that was meant to fix it
+  var holeBar = function(A, step, top, n, text){ var h = A.html('<div class="hole" style="top:' + top + 'px"><b>Hole ' + n + '</b><span style="font-size:' + (text.length > 30 ? 54 : 66) + 'px">' + esc(text) + '</span></div>'); A.show(h, step, 0.5, 'pop'); return h; };
+  var stamp = function(A, step, at, css, text){
+    var stp = A.html('<div class="stamp" style="' + css + '">' + esc(text) + '</div>'), rot = /rotate\(([-\d.]+)deg\)/.exec(css), deg = rot ? rot[1] : -5; stp.style.opacity = 0;
+    A.fx(step, at, 0.6, function(a, u){ var s = springIn(u * 1.3); stp.style.opacity = clamp(s * 3); stp.style.transform = 'rotate(' + deg + 'deg) scale(' + (s === 0 ? 2.2 : 2.2 - 1.2 * Math.min(1.08, s)) + ')'; });
+    return stp; };
+  Scene('living', function(A){
+    var Lv = X.living;
+    var c = A.html('<div class="pc" style="left:0;top:0;width:1070px;height:590px;padding:30px 34px"><div style="display:flex;align-items:center;gap:22px">' + badge(Lv.initials, 130) + '<div><div class="nm" style="font-size:88px">' + esc(Lv.name) + '</div><span class="pill" style="margin-top:8px;border:2px solid rgba(255,255,255,.3);color:#c9d3ea">' + esc(Lv.from) + '</span></div></div>' +
+      '<div style="margin-top:30px">' + Lv.rows.map(function(r){ return '<div class="kv"><span>' + esc(r[0]) + '</span><b>' + esc(r[1]) + '</b></div>'; }).join('') + '</div></div>');
+    A.show(c, 0, 0.1);
+    q(c, '.kv').forEach(function(k, i){ A.show(k, 0, 0.5 + i * 0.3, 'left'); });
+    stamp(A, 1, 0.05, '--sc:#ffb21f;left:286px;top:486px;font-size:62px;border-width:6px', 'Not a plan yet');
+    holeBar(A, 1, 640, 1, Lv.hole);
+  });
+
+  // ---- powerplay wickets
+  Scene('ppw', function(A){
+    A.show(A.html('<div class="lbl abs" style="left:0;top:6px">' + esc(X.ppw.unit) + '</div>'), 0, 0.05);
+    hbars(A, X.ppw.rows, {top: 48, pitch: 73, w: 620, label: 170, val: 90, max: X.ppw.rows[0].v * 1.03, step: 0, fmt: function(r){ return String(r.v); }, colour: function(r, i){ return r.code === TEAM.code ? '#ff5d68' : i < 2 ? '#2fd98a' : '#5f7fd0'; }});
+    var P = X.ppw.per;
+    A.show(A.html('<div class="pc" style="left:680px;top:48px;width:390px;height:340px;padding:24px 28px;border-color:#ff5d68"><div style="display:flex;align-items:center;gap:12px">' + emblem(TEAM.code, 52) + '<span class="lbl" style="color:#fff">' + TEAM.code + '</span></div><div class="bigv" style="margin-top:28px;color:var(--bad);font-size:170px">' + P.me + '</div><div class="u" style="margin-top:8px">balls for each wicket</div></div>'), 1, 0.1, 'rise');
+    A.show(A.html('<div class="pc" style="left:680px;top:410px;width:390px;height:340px;padding:24px 28px;border-color:#2fd98a"><div style="display:flex;align-items:center;gap:12px">' + emblem(P.bestCode, 52) + '<span class="lbl" style="color:#fff">' + P.bestCode + ' · champions</span></div><div class="bigv" style="margin-top:28px;color:var(--good);font-size:170px">' + P.best + '</div><div class="u" style="margin-top:8px">balls for each wicket</div></div>'), 1, 0.55, 'rise');
+  });
+
+  // ---- who bowled the powerplay, and who has left
+  Scene('ppo', function(A){
+    var R = X.ppo.rows, mx = R[0].balls, RW = 760;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:6px">Powerplay overs in 2026</div>'), 0, 0.05);
+    A.show(A.html('<div class="lbl abs" style="left:' + (RW - 130) + 'px;top:6px;width:130px;text-align:right">Economy</div>'), 0, 0.05);
+    var nodes = R.map(function(r, i){
+      var n = A.html('<div class="hb" style="top:' + (44 + i * 52) + 'px;height:44px;width:' + RW + 'px;--bc:#5f7fd0"><span class="nm" style="width:250px;font-size:29px">' + esc(r.name) + '</span><span class="tk" style="left:250px;right:250px;top:7px;bottom:7px"><span class="fl"></span></span>' +
+        '<span class="vl" style="right:140px;width:96px;font-size:38px">' + r.overs + '</span><span class="vl ec" style="right:0;width:120px;justify-content:flex-end;font-size:34px;color:#c9d3ea">' + r.econ + '</span></div>');
+      A.show(n, 0, 0.1 + i * 0.05, 'left');
+      A.fx(0, 0.25 + i * 0.05, 0.6, function(a){ n.querySelector('.fl').style.width = (a * 100 * r.balls / mx) + '%'; });
+      return n; });
+    var o1 = function(r){ return r.left ? 1 : 0.45; }, o2 = function(r){ return r.regular ? 1 : 0.3; };
+    A.fx(1, 0.1, 0.6, function(a){ nodes.forEach(function(n, i){ var r = R[i]; if (r.left) { n.style.setProperty('--bc', '#e2434f'); n.querySelector('.nm').style.color = 'rgb(255,' + Math.round(lerp(255, 150, a)) + ',' + Math.round(lerp(255, 158, a)) + ')'; } n.style.opacity = lerp(1, o1(r), a); }); });
+    A.show(A.html('<div class="abs" style="left:812px;top:56px;width:258px"><div style="display:flex;align-items:center;gap:12px"><i style="display:block;width:24px;height:24px;border-radius:7px;background:#e2434f"></i><span class="lbl" style="color:#ffb9be">Left the squad</span></div>' +
+      '<div style="margin-top:44px;font:700 250px/.76 Teko,sans-serif;color:var(--bad)">' + X.ppo.left + '</div><div style="font:700 58px/1 Teko,sans-serif;margin-top:16px;white-space:nowrap">of ' + X.ppo.all + ' overs</div><div class="lbl" style="margin-top:8px;font-size:21px;letter-spacing:3px">have left with them</div></div>'), 1, 0.5, 'rise');
+    A.fx(2, 0, 0.5, function(a){ nodes.forEach(function(n, i){ var r = R[i]; n.style.opacity = lerp(o1(r), o2(r), a); if (r.name === X.ppo.tight) { var e = n.querySelector('.ec'); e.style.color = 'rgb(' + Math.round(lerp(201, 255, a)) + ',' + Math.round(lerp(211, 178, a)) + ',' + Math.round(lerp(234, 31, a)) + ')'; e.style.fontSize = lerp(34, 50, a) + 'px'; } }); });
+    var Cm = X.ppo.came;
+    A.show(A.html('<div class="pc" style="left:0;top:632px;width:1070px;height:146px;padding:0 28px;display:flex;align-items:center;gap:22px;background:rgba(6,23,63,.96)">' + badge(Cm.initials, 100) + '<div><div class="nm" style="font-size:64px">' + esc(Cm.name) + '</div><div class="lbl" style="font-size:20px">' + esc(Cm.from) + '</div></div>' +
+      '<div style="margin-left:auto;font:700 62px/1 Teko,sans-serif;color:var(--amber);white-space:nowrap;padding-top:6px">' + esc(Cm.line) + '</div></div>'), 3, 0.1, 'rise', 4);
+    holeBar(A, 4, 646, 2, X.ppo.hole);
+  });
+
+  // ---- the money
+  Scene('money', function(A){
+    var Mn = X.money;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:6px">Purse left, ₹ crore</div>'), 0, 0.05);
+    hbars(A, Mn.rows, {top: 44, pitch: 68, w: 560, label: 160, val: 130, max: Mn.rows[0].v, step: 0, fmt: function(r){ return r.v.toFixed(2); }});
+    if (Mn.note) A.show(A.html('<div class="abs" style="left:0;top:734px;width:580px;font:400 20px/1.3 DM Sans,sans-serif;color:#9fb0d6">' + esc(Mn.note) + '</div>'), 0, 0.9, 'fade');
+    A.show(A.html('<div class="pc" style="left:620px;top:44px;width:450px;height:204px;padding:20px 26px;border-color:var(--amber)"><div class="lbl" style="color:var(--amber)">One bidding war</div><div style="font:700 130px/.95 Teko,sans-serif;margin-top:8px;white-space:nowrap">₹' + Mn.war + ' <span style="font-size:62px">cr</span></div></div>'), 1, 0.1, 'pop');
+    var eq = A.html('<div class="pc" style="left:620px;top:264px;width:450px;height:204px;padding:20px 26px"><div class="lbl">' + esc(TEAM.place) + '\'s ₹' + Mn.purse + ' crore</div><div style="position:relative;height:70px;margin-top:16px;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.07)"><div class="w1" style="position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#a56a00,#ffb21f)"></div><div class="w2" style="position:absolute;top:0;bottom:0;width:0;background:linear-gradient(90deg,#2e55b8,#5f7fd0)"></div></div>' +
+      '<div style="display:flex;justify-content:space-between;margin-top:12px;font:700 40px/1 Teko,sans-serif;white-space:nowrap"><span style="color:var(--amber)">1 war</span><span>₹' + Mn.rest + ' cr · ' + (Mn.slots - 1) + ' places</span></div></div>');
+    A.show(eq, 2, 0.1, 'rise');
+    A.fx(2, 0.3, 0.8, function(a){ var w = 398 * Mn.war / Mn.purse; eq.querySelector('.w1').style.width = (clamp(a * 1.6) * w) + 'px'; eq.querySelector('.w2').style.left = (w + 4) + 'px'; eq.querySelector('.w2').style.width = (clamp(a * 1.6 - 0.6) * (398 - w - 4)) + 'px'; });
+    var cells = ''; for (var i = 0; i < Mn.max; i++) cells += '<i style="flex:1;height:44px;border-radius:6px;background:' + (i < Mn.kept ? TEAM.shown : 'rgba(255,255,255,.1)') + ';' + (i === Mn.min - 1 ? 'box-shadow:0 0 0 3px #fff' : '') + '"></i>';
+    A.show(A.html('<div class="pc" style="left:620px;top:484px;width:450px;height:244px;padding:20px 26px"><div class="lbl">The squad · ' + Mn.max + ' places</div><div style="display:flex;gap:4px;margin-top:18px">' + cells + '</div><div style="margin-top:22px;font:700 54px/1 Teko,sans-serif;color:var(--good);white-space:nowrap">' + Mn.kept + ' kept. ' + Mn.min + ' needed.</div>' +
+      '<div style="font:500 23px/1.2 DM Sans,sans-serif;color:var(--soft);margin-top:2px">The white box marks the minimum</div></div>'), 3, 0.1, 'rise');
+  });
+
+  // ---- the overseas squeeze
+  Scene('squeeze', function(A){
+    var Q = X.squeeze;
+    A.show(A.html('<div class="lbl abs" style="left:0;top:0">Overseas players already in the squad</div>'), 0, 0.05);
+    Q.players.forEach(function(p, i){ A.show(A.html('<div class="abs" style="left:' + (i * 180) + 'px;top:44px;width:166px;text-align:center"><div style="display:flex;justify-content:center">' + badge(p.initials, 126) + '</div><div style="margin-top:8px;font:700 36px/1 Teko,sans-serif;white-space:nowrap">' + esc(p.name) + '</div></div>'), 0, 0.15 + i * 0.1, 'pop'); });
+    A.show(A.html('<div class="lbl abs" style="left:0;top:262px">Overseas seats in the eleven</div>'), 0, 0.8);
+    for (var i = 0; i < Q.seats; i++) A.show(A.html('<div class="abs" style="left:' + (i * 180) + 'px;top:300px;width:166px;height:120px;border-radius:22px;border:3px dashed rgba(255,255,255,.45);display:grid;place-items:center;color:var(--soft)">' + GLOBE.replace('width="26" height="26"', 'width="54" height="54"') + '</div>'), 0, 0.9 + i * 0.08, 'pop');
+    A.show(A.html('<div class="abs" style="left:740px;top:300px;width:330px;height:120px;display:flex;align-items:center;font:700 58px/.95 Teko,sans-serif;color:var(--bad)">' + (Q.players.length - Q.seats === 2 ? 'Two do' : (Q.players.length - Q.seats) + ' do') + ' not fit</div>'), 0, 1.3, 'rise');
+    var tot = Q.spin.reduce(function(a, s){ return a + s.balls; }, 0), x = 0;
+    var bar = A.html('<div class="abs" style="left:0;top:470px;width:1070px;height:190px"><div class="lbl">Who bowled ' + esc(TEAM.place) + '\'s ' + Q.share[1] + ' overs of spin in 2026</div><div class="trk" style="position:relative;margin-top:14px;height:110px;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.07)"></div></div>');
+    var trk = bar.querySelector('.trk');
+    Q.spin.forEach(function(s, i){ var w = 1070 * s.balls / tot, d = document.createElement('div'); d.style.cssText = 'position:absolute;top:0;bottom:0;left:' + x + 'px;width:0;overflow:hidden;background:' + (i < 2 ? 'linear-gradient(90deg,#a56a00,#ffb21f)' : 'rgba(159,176,214,.5)') + ';border-right:3px solid #03123a';
+      d.innerHTML = i < 2 ? '<div style="position:absolute;left:18px;top:12px;white-space:nowrap;color:#1a1200"><span style="font:700 60px/1 Teko,sans-serif">' + Math.round(s.balls / 6) + '</span><div style="font:700 24px/1 Barlow Condensed,sans-serif;letter-spacing:2px;text-transform:uppercase">' + esc(s.name) + ' · overseas</div></div>' : '';
+      trk.appendChild(d); x += w; A.fx(1, 0.2 + i * 0.15, 0.6, function(a){ d.style.width = (a * w) + 'px'; }); });
+    A.show(bar, 1, 0.05, 'fade');
+    stamp(A, 2, 0.1, '--sc:#2fd98a;left:190px;top:676px;font-size:84px;transform:rotate(-3deg)', 'Two Indian buys');
+  });
+
+  // ---- Plan A, the catch, and who is next
+  var plan = function(name, P, mid){
+    Scene(name, function(A){
+      var a = P.a;
+      var c = A.html('<div class="pc" style="left:0;top:14px;width:1070px;height:270px;border:3px solid var(--amber);background:linear-gradient(180deg,rgba(255,178,31,.14),rgba(255,255,255,.04))"><span class="pill" style="position:absolute;left:30px;top:-22px;background:var(--amber);color:#1a1200;height:44px;line-height:44px;font-size:26px">Plan A</span>' +
+        '<div style="position:absolute;left:30px;top:36px"><span class="badge tg" style="width:136px;height:136px"><b>' + esc(a.initials) + '</b></span></div><div class="nm" style="position:absolute;left:194px;top:28px;font-size:100px">' + esc(a.name) + '</div>' +
+        '<div style="position:absolute;left:196px;top:126px;display:flex;gap:10px"><span class="pill" style="background:rgba(255,255,255,.12)">' + (a.overseas ? 'Overseas' : 'Indian') + '</span><span class="pill" style="background:rgba(255,255,255,.12)">' + esc(P.style) + '</span></div>' +
+        '<div class="fa" style="position:absolute;left:30px;right:20px;top:202px;display:flex;gap:28px"></div></div>');
+      A.show(c, 0, 0.1, 'rise');
+      var fa = c.querySelector('.fa');
+      a.facts.forEach(function(f, i){ var d = document.createElement('div'); d.className = 'chk'; d.style.fontSize = '26px'; d.innerHTML = '<i>' + CHECK + '</i>' + esc(f); fa.appendChild(d); A.show(d, 1, 0.1 + i * 0.3, 'left'); });
+      mid(A, P);
+      A.show(A.html('<div class="pc" style="left:0;top:474px;width:1070px;height:116px;padding:0 24px;border-color:#ff5d68;background:rgba(255,93,104,.1);display:flex;align-items:center;gap:20px"><span class="pill" style="background:#e2434f;height:46px;line-height:46px;font-size:25px">The catch</span>' +
+        '<div style="font:500 27px/1.25 DM Sans,sans-serif;white-space:nowrap">' + esc(P.catch[0]) + '<br><span style="color:#ffb9be">' + esc(P.catch[1]) + '</span></div><div style="margin-left:auto;display:flex;align-items:center;gap:12px"><span class="lbl" style="font-size:18px;letter-spacing:2.5px;text-align:right;line-height:1.3">Also after him<br>' + esc(P.rivalWhy) + '</span>' + P.rivals.map(function(r){ return emblem(r, 66); }).join('') + '</div></div>'), 3, 0.1, 'left');
+      P.bc.forEach(function(b, i){
+        A.show(A.html('<div class="pc" style="left:' + (i * 545) + 'px;top:626px;width:525px;height:140px;padding:24px 20px 0"><span class="pill" style="position:absolute;left:20px;top:-20px;background:#dfe7fb;color:#06173f">' + esc(b.tag) + '</span><span class="pill" style="position:absolute;left:130px;top:-20px;background:#0b1c45;border:2px solid rgba(255,255,255,.25);line-height:36px;color:#c9d3ea">' + (b.overseas ? 'Overseas' : 'Indian') + '</span>' +
+          '<div style="display:flex;align-items:center;gap:16px"><span class="badge tg" style="width:88px;height:88px;border-color:#dfe7fb"><b>' + esc(b.initials) + '</b></span><div><div class="nm" style="font-size:54px">' + esc(b.name) + '</div><div style="font:500 23px/1.2 DM Sans,sans-serif;color:#c9d3ea;white-space:nowrap">' + esc(b.facts[0]) + '</div></div></div></div>'), 4, 0.1 + i * 0.35, 'rise');
+      });
+    });
+  };
+  plan('plan1', X.plan1, function(A, P){
+    var a = P.a;
+    A.show(A.html('<div class="abs" style="left:0;top:304px;width:1070px;height:150px;display:flex;gap:20px">' + [['Base price', a.base], ['Last season, at ' + a.lastTeam, a.last]].map(function(v){ return '<div class="pc" style="position:relative;flex:1;padding:16px 26px"><div class="lbl">' + esc(v[0]) + '</div><div style="font:700 88px/1 Teko,sans-serif;margin-top:8px;white-space:nowrap">' + esc(v[1]) + '</div></div>'; }).join('') + '</div>'), 2, 0.1, 'rise');
+  });
+  plan('plan2', X.plan2, function(A, P){
+    var row = function(c, hi){ return '<div class="pc" style="position:relative;flex:1;padding:14px 22px;' + (hi ? 'border-color:var(--amber)' : '') + '"><div style="display:flex;align-items:center;gap:12px">' + (hi ? '<span class="badge tg" style="width:54px;height:54px"><b>' + esc(c.initials) + '</b></span>' : badge(c.initials, 54, 'gr')) + '<span class="nm" style="font-size:44px">' + esc(c.name) + '</span><span class="lbl" style="font-size:17px;letter-spacing:2px;margin-left:auto">' + esc(c.tag) + '</span></div>' +
+      '<div style="display:flex;justify-content:space-between;margin-top:10px">' + [[c.overs, 'pp overs'], [c.wkts, 'wickets'], [c.econ, 'economy']].map(function(v){ return '<div style="white-space:nowrap"><span style="font:700 58px/1 Teko,sans-serif">' + v[0] + '</span> <span class="lbl" style="font-size:17px;letter-spacing:2px">' + v[1] + '</span></div>'; }).join('') + '</div></div>'; };
+    A.show(A.html('<div class="abs" style="left:0;top:304px;width:1070px;height:150px;display:flex;gap:20px">' + row(P.cmp[0], false) + row(P.cmp[1], true) + '</div>'), 2, 0.1, 'rise');
+  });
+
+  // ---- the bill
+  Scene('bill', function(A){
+    var Bl = X.bill, W = 1070, px = function(v){ return W * v / Bl.purse; };
+    A.show(A.html('<div class="lbl abs" style="left:0;top:20px">' + esc(TEAM.place) + '\'s ₹' + Bl.purse + ' crore</div>'), 0, 0.05);
+    var trk = A.html('<div class="abs" style="left:0;top:64px;width:' + W + 'px;height:170px;border-radius:22px;background:rgba(255,255,255,.07);overflow:hidden"></div>');
+    A.show(trk, 0, 0.1, 'fade');
+    var x = 0;
+    Bl.items.forEach(function(it, i){ var w = px(it.fee), small = w < 210, d = document.createElement('div'); d.style.cssText = 'position:absolute;left:' + x + 'px;top:0;bottom:0;width:0;overflow:hidden;background:linear-gradient(90deg,#a56a00,#ffb21f);border-right:4px solid #03123a';
+      d.innerHTML = '<div style="position:absolute;left:16px;top:' + (small ? 30 : 22) + 'px;white-space:nowrap;color:#1a1200"><div style="font:700 ' + (small ? 28 : 34) + 'px/1 Barlow Condensed,sans-serif;letter-spacing:2px;text-transform:uppercase">' + esc(it.name) + '</div><div style="font:700 ' + (small ? 56 : 76) + 'px/1 Teko,sans-serif;margin-top:6px">₹' + it.fee + '</div></div>'; trk.appendChild(d); x += w;
+      A.fx(0, 0.3 + i * 0.4, 0.6, function(a){ d.style.width = (a * w) + 'px'; }); });
+    A.show(A.html('<div class="abs" style="left:' + (px(Bl.war) - 2) + 'px;top:44px;width:4px;height:230px;background:#fff"></div>'), 0, 1.2, 'fade');
+    A.show(A.html('<div class="abs lbl" style="left:' + (px(Bl.war) + 14) + 'px;top:246px;color:#fff">One bidding war · ₹' + Bl.war + ' cr</div>'), 0, 1.25, 'fade');
+    A.show(A.html('<div class="abs" style="left:0;top:300px;font:700 150px/1 Teko,sans-serif;white-space:nowrap">₹' + Bl.sum + ' <span style="font-size:70px">crore for both</span></div>'), 0, 1.0, 'rise');
+    var rest = document.createElement('div'); rest.style.cssText = 'position:absolute;left:' + (x + 2) + 'px;top:0;bottom:0;width:0;overflow:hidden;background:linear-gradient(90deg,#128a52,#2fd98a)';
+    rest.innerHTML = '<div style="position:absolute;right:20px;top:22px;white-space:nowrap;color:#03240f;text-align:right"><div style="font:700 34px/1 Barlow Condensed,sans-serif;letter-spacing:2px;text-transform:uppercase">Still in the purse</div><div style="font:700 76px/1 Teko,sans-serif;margin-top:6px">₹' + Bl.left + '</div></div>'; trk.appendChild(rest);
+    A.fx(1, 0.1, 0.8, function(a){ rest.style.width = (a * (W - x - 2)) + 'px'; });
+    A.show(A.html('<div class="abs" style="left:0;top:500px;font:700 110px/1 Teko,sans-serif;color:var(--good);white-space:nowrap">₹' + Bl.left + ' crore <span style="color:#fff;font-size:70px">for the last ' + Bl.places + ' places</span></div>'), 1, 0.6, 'rise');
+  });
+
+  // ---- in the talk
+  Scene('talk', function(A){
+    X.talk.cards.forEach(function(c, i){
+      A.show(A.html('<div class="pc" style="left:0;top:' + (10 + i * 388) + 'px;width:1070px;height:360px;padding:30px 34px"><div style="display:flex;align-items:center;gap:24px"><span class="badge tg" style="width:150px;height:150px;border-color:#dfe7fb"><b>' + esc(c.initials) + '</b></span><div><div class="nm" style="font-size:96px">' + esc(c.name) + '</div><div style="font:500 36px/1.1 DM Sans,sans-serif;color:#dfe6f6">' + esc(c.fact) + '</div></div></div>' +
+        '<div style="display:flex;align-items:center;gap:18px;margin-top:38px;font:500 ' + (c.read.length > 40 ? 33 : 40) + 'px/1.1 DM Sans,sans-serif;color:#ffcf6b;white-space:nowrap"><i style="flex:none;width:52px;height:52px;border-radius:50%;background:var(--amber);display:grid;place-items:center"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1a1200" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>' + esc(c.read) + '</div></div>'), i, 0.1, 'rise');
+    });
+  });
+
+  // ---- the eleven
+  Scene('xi', function(A){
+    var R = X.xi.rows, stepOf = function(n){ return n <= 2 ? 1 : n <= 6 ? 2 : n <= 9 ? 3 : 4; };
+    R.forEach(function(r, i){
+      var colx = i < 6 ? 0 : 545, y = 6 + (i < 6 ? i : i - 6) * 112, flag = r.n === 2;
+      var slot = A.html('<div class="pc" style="left:' + colx + 'px;top:' + y + 'px;width:525px;height:100px"><span style="position:absolute;left:18px;top:24px;width:44px;text-align:center;font:700 60px/1 Teko,sans-serif;color:var(--soft)">' + r.n + '</span><div class="in" style="position:absolute;left:76px;right:14px;top:0;bottom:0;display:flex;align-items:center;gap:14px">' +
+        (r.new ? '<span class="badge tg" style="width:72px;height:72px"><b>' + esc(r.initials) + '</b></span>' : badge(r.initials, 72)) + '<div style="min-width:0"><div class="nm" style="font-size:42px">' + esc(r.name) + '</div><div class="lbl" style="font-size:18px;margin-top:2px">' + esc(r.role) + '</div></div>' +
+        '<div style="margin-left:auto;display:flex;align-items:center;gap:10px;color:#c9d3ea">' + (r.overseas ? GLOBE : '') + (r.new ? '<span class="pill" style="background:var(--amber);color:#1a1200;height:34px;line-height:34px;font-size:19px;padding:0 12px">New</span>' : '') +
+        (flag ? '<span class="pill" style="background:#e2434f;color:#fff;height:38px;line-height:40px;font-size:25px;padding:0 10px;font-family:Teko,sans-serif;letter-spacing:.5px">' + esc(X.xi.q) + '</span>' : '') + '</div></div></div>');
+      A.show(slot, 0, 0.1 + i * 0.04, 'fade');
+      var inn = slot.querySelector('.in'); inn.style.opacity = 0;
+      A.fx(stepOf(r.n), 0.1 + ((r.n - 1) % 4) * 0.18, 0.45, function(a){ inn.style.opacity = a; inn.style.transform = 'translateX(' + (1 - a) * -24 + 'px)'; if (r.new) { slot.style.borderColor = 'rgba(255,178,31,' + a + ')'; slot.style.background = 'rgba(255,178,31,' + 0.12 * a + ')'; } if (flag) slot.style.borderColor = 'rgba(255,93,104,' + (0.14 + 0.8 * a) + ')'; });
+    });
+    A.show(A.html('<div class="pc" style="left:545px;top:' + (6 + 5 * 112) + 'px;width:525px;height:100px;border-style:dashed;padding:14px 20px"><div class="lbl" style="font-size:18px;color:var(--amber)">Impact Player</div><div class="nm" style="font-size:38px;margin-top:8px">' + X.xi.impact.map(function(p){ return esc(p.name); }).join(' <span style="color:var(--soft);font-size:26px">or</span> ') + '</div></div>'), 5, 0.1, 'rise');
+    A.show(A.html('<div class="abs" style="left:0;top:690px;width:1070px;display:flex;gap:16px">' + [['4', 'overseas'], ['2', 'buys'], [X.xi.left, '']].map(function(v){ return '<div class="pc" style="position:relative;flex:1;height:96px;display:flex;align-items:center;justify-content:center;gap:14px"><span style="font:700 70px/1 Teko,sans-serif;color:var(--amber);padding-top:8px;white-space:nowrap">' + esc(v[0]) + '</span><span class="lbl" style="font-size:26px;color:#fff">' + esc(v[1]) + '</span></div>'; }).join('') + '</div>'), 6, 0.1, 'rise');
+  });
+
+  // ---- your call
+  Scene('close', function(A){
+    var a1 = X.plan1.a, a2 = X.plan2.a, Cl = X.close;
+    [[a1, 'Buy 1'], [a2, 'Buy 2']].forEach(function(v, i){ A.show(A.html('<div class="pc" style="left:' + (i * 362) + 'px;top:20px;width:346px;height:330px;padding:24px;text-align:center;border-color:var(--amber)"><span class="pill" style="background:var(--amber);color:#1a1200">' + v[1] + '</span><div style="display:flex;justify-content:center;margin-top:20px"><span class="badge tg" style="width:136px;height:136px"><b>' + esc(v[0].initials) + '</b></span></div><div class="nm" style="font-size:48px;margin-top:16px">' + esc(v[0].name) + '</div></div>'), 0, 0.1 + i * 0.25, 'rise', 2); });
+    A.show(A.html('<div class="pc" style="left:724px;top:20px;width:346px;height:330px;padding:24px;text-align:center;border-color:#ff5d68"><span class="pill" style="background:#e2434f">One conversation</span><div style="font:700 170px/.9 Teko,sans-serif;margin-top:18px;color:var(--bad)">2</div><div class="nm" style="font-size:40px;white-space:normal;line-height:.95">Tempo at number two</div></div>'), 0, 0.6, 'rise', 2);
+    Cl.options.forEach(function(o, i){ A.show(A.html('<div class="pc" style="left:0;top:' + (392 + i * 128) + 'px;width:1070px;height:112px;padding:0 26px;display:flex;align-items:center;gap:26px"><span style="flex:none;width:72px;height:72px;border-radius:50%;background:var(--amber);color:#1a1200;display:grid;place-items:center;font:700 50px/1 Teko,sans-serif;padding-top:6px">' + 'ABC'.charAt(i) + '</span><span style="font:700 60px/1 Teko,sans-serif;padding-top:6px;white-space:nowrap">' + esc(o) + '</span></div>'), 1, 0.15 + i * 0.3, 'left', 2); });
+    A.show(A.html('<div class="abs" style="left:0;top:20px;width:1070px;height:330px;display:flex;align-items:center;gap:40px"><img src="../../logo.png" style="width:250px;height:250px;border-radius:56px" alt=""><div><div style="font:700 150px/.9 Teko,sans-serif;letter-spacing:5px">OVERLY<span style="color:var(--amber)">TIX</span></div><div style="font:500 40px/1.2 DM Sans,sans-serif;margin-top:8px">' + esc(Cl.app) + '</div></div></div>'), 2, 0.15, 'rise');
+    A.show(A.html('<div class="abs" style="left:0;top:400px;width:1070px;font:700 104px/1 Teko,sans-serif;color:var(--amber)">' + esc(Cl.live) + '</div>'), 2, 0.5, 'rise', 3);
+    A.show(A.html('<div class="abs" style="left:0;top:400px;width:1070px"><div style="font:500 48px/1.2 DM Sans,sans-serif">' + esc(Cl.cta) + '</div><span class="pill" style="margin-top:30px;height:92px;line-height:92px;border-radius:46px;padding:0 44px;font-size:44px;background:var(--amber);color:#1a1200">' + esc(Cl.cta2) + '</span></div>'), 3, 0.15, 'rise');
+  });
+
+  // ---- the headline for each beat
+  var capEl = add('<div class="abs cap"><div class="k"></div><div class="h"></div><div class="s"></div></div>');
+  var capK = capEl.querySelector('.k'), capH = capEl.querySelector('.h'), capS = capEl.querySelector('.s'), shown = -1;
+  function fitCap(){ var f = 100; capH.style.fontSize = f + 'px'; while (capH.offsetHeight > 470 && f > 60) { f -= 4; capH.style.fontSize = f + 'px'; } }
+
+  var cur = -1;
+  window.render = function(t){
+    t = Math.max(0, Math.min(window.DURATION - 1e-6, t));
+    var i = 0; while (i < B.length - 1 && t >= T0[i + 1]) i++;
+    var b = B[i], u = t - T0[i];
+    Object.keys(scenes).forEach(function(k){ scenes[k].el.style.opacity = k === b.scene ? (b.step === 0 ? ease(u / 0.3) : 1) : 0; });
+    drawScene(scenes[b.scene], b.step, u);
+    if (shown !== i) { capK.textContent = b.cap.k; capH.innerHTML = em(b.cap.h); capS.textContent = b.cap.s; fitCap(); shown = i; }
+    var prev = i ? B[i - 1].cap : null, sameK = prev && prev.k === b.cap.k;
+    capK.style.opacity = sameK ? 1 : ease(u / 0.35);
+    var a = ease((u - 0.05) / 0.45); capH.style.opacity = a; capH.style.transform = 'translateY(' + (1 - a) * 22 + 'px)';
+    capS.style.opacity = ease((u - 0.3) / 0.4);
+    // the rail: chapters done, and the beats done in this one
+    var done = B.filter(function(x, j){ return x.chapter === b.chapter && j < i; }).reduce(function(s, x){ return s + x.dur; }, 0), k = ease(u / 0.4);
+    railU.forEach(function(el, c){ el.style.width = (c < b.chapter ? 100 : c > b.chapter ? 0 : 100 * (done + b.dur * k) / chLen[c]) + '%'; });
+    chap.innerHTML = '<b>' + (b.chapter + 1) + ' / ' + S.chapters.length + '</b> · ' + esc(S.chapters[b.chapter]);
+  };
+  window.BEATS = B.map(function(b, i){ return {start: T0[i], dur: b.dur, anim: Math.min(b.dur, Math.max(ANIM[i], 0.75))}; });
+  window.POSTER_AT = T0[21] + B[21].dur - 0.05;
+  window.READY = document.fonts.ready.then(function(){
+    return Promise.all(q(document, 'img').map(function(im){ return im.complete ? null : new Promise(function(r){ im.onload = im.onerror = r; }); }));
+  }).then(function(){ window.render(0); return true; });
+})();
+</script>
+</body>
+</html>
