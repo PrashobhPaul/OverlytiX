@@ -13,7 +13,8 @@ From Cricsheet's IPL ball-by-ball records (ODbL), for the 2025 and 2026 seasons:
   last     for players with no 2025-26 IPL match: their last two IPL seasons (from 2015), summed, so a
            player like Ben Stokes (last IPL 2023) is not invisible to the plans
 
-Keys are Cricsheet names (the history files use the same). Runs in GitHub Actions with the
+Keys are Cricsheet names (the history files use the same). A player Cricsheet lists under two names in the
+same season ("S Arora" and "Salil Arora" share one person id) is merged under the name it uses most. Runs in GitHub Actions with the
 history data; CRICSHEET_ZIP may point to a local copy of ipl_json.zip.
 """
 import io, json, os, sys, time, urllib.request, zipfile
@@ -53,6 +54,7 @@ def main():
     zero = lambda: {"bat": {p: [0, 0, 0] for p in PHASES}, "bowl": {p: [0, 0, 0] for p in PHASES}, "m": 0, "team": None}
     by = defaultdict(lambda: defaultdict(zero))                 # season -> player -> lines
     team = defaultdict(lambda: {"bat": {p: [0, 0, 0] for p in PHASES}, "bowl": {p: [0, 0, 0] for p in PHASES}})
+    called = defaultdict(lambda: defaultdict(int))             # Cricsheet person id -> each name used for him, and how often
     for n in z.namelist():
         if not n.endswith(".json"):
             continue
@@ -60,9 +62,13 @@ def main():
         info = d["info"]
         s = season_of(info)
         keep = s in SEASONS
+        reg = info.get("registry", {}).get("people", {})
+        pid = lambda name: reg.get(name, name)                  # one player can appear under two names ("S Arora", "Salil Arora")
+        for name, i in reg.items():
+            called[i][name] += int(s)                           # later seasons weigh more: the current spelling wins
         for t, xi in info.get("players", {}).items():
             for p in xi:
-                e = by[s][p]
+                e = by[s][pid(p)]
                 e["m"] += 1
                 e["team"] = code.get(t, t)
         if not keep and int(s) < 2015:                          # older seasons only feed "last"; 2015 on is plenty
@@ -79,14 +85,14 @@ def main():
                     wide, nb = "wides" in ex, "noballs" in ex
                     r_bat = b["runs"]["batter"]
                     r_bowl = r_bat + ex.get("wides", 0) + ex.get("noballs", 0)
-                    bb = by[s][b["batter"]]["bat"][ph]
+                    bb = by[s][pid(b["batter"])]["bat"][ph]
                     bb[0] += r_bat
                     bb[1] += 0 if wide else 1
-                    bw = by[s][b["bowler"]]["bowl"][ph]
+                    bw = by[s][pid(b["bowler"])]["bowl"][ph]
                     bw[0] += 0 if (wide or nb) else 1
                     bw[1] += r_bowl
                     for w in b.get("wickets", []):
-                        by[s][w["player_out"]]["bat"][ph][2] += 1
+                        by[s][pid(w["player_out"])]["bat"][ph][2] += 1
                         if w["kind"] not in NOT_BOWLER:
                             bw[2] += 1
                     if s == "2026":
@@ -95,6 +101,9 @@ def main():
                         tw[0] += 0 if (wide or nb) else 1; tw[1] += b["runs"]["total"]
                         if b.get("wickets"):
                             tb[2] += len(b["wickets"]); tw[2] += len(b["wickets"])
+    shown = lambda i: max(called[i], key=called[i].get) if i in called else i
+    for s in list(by):                                          # ids back to names: the spelling Cricsheet uses most, latest first
+        by[s] = {shown(i): e for i, e in by[s].items()}
     players = {}
     for s in SEASONS:
         for p, e in by[s].items():

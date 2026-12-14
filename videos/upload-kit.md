@@ -139,7 +139,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 
 **Tags:** IPL auction, IPL 2027, Sunrisers Hyderabad, auction targets, cricket analytics
 
-## greatest-team-2008-2026.mp4 (85 seconds)
+## greatest-team-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest team? CSK vs MI vs KKR in 7 rounds #Shorts
 
@@ -171,7 +171,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 - `1:18.0` So who's your greatest? Tell us in the comments.
 - `1:22.0` Every record since 2008 is in the Overlytix app.
 
-## greatest-captain-2008-2026.mp4 (85 seconds)
+## greatest-captain-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest captain? Dhoni vs Rohit vs Gambhir in 7 rounds #Shorts
 
@@ -284,7 +284,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 - `0:41.0` Which Gambhir win do you remember most? Tell us in the comments.
 - `0:45.0` Every record since 2008 is in the Overlytix app.
 
-## greatest-overseas-batter-2008-2026.mp4 (85 seconds)
+## greatest-overseas-batter-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest overseas batter? Warner vs Gayle vs de Villiers #Shorts
 
@@ -316,7 +316,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 - `1:18.0` So who's your greatest overseas batter? Settle it in the comments.
 - `1:22.0` Every record since 2008 is in the Overlytix app.
 
-## greatest-overseas-bowler-2008-2026.mp4 (85 seconds)
+## greatest-overseas-bowler-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest overseas bowler? Malinga vs Rabada vs Rashid #Shorts
 
@@ -348,7 +348,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 - `1:18.0` So who's your greatest overseas bowler? Settle it in the comments.
 - `1:22.0` Every record since 2008 is in the Overlytix app.
 
-## greatest-indian-batter-2008-2026.mp4 (85 seconds)
+## greatest-indian-batter-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest Indian batter? Kohli vs Rahul vs Raina #Shorts
 
@@ -380,7 +380,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 - `1:18.0` So who's your greatest Indian batter? Settle it in the comments.
 - `1:22.0` Every record since 2008 is in the Overlytix app.
 
-## greatest-indian-bowler-2008-2026.mp4 (85 seconds)
+## greatest-indian-bowler-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest Indian bowler? Chahal vs Bumrah vs Bhuvneshwar #Shorts
 
@@ -446,7 +446,7 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 
 **Tags:** IPL, Impact Player, IPL Impact Player bowlers, IPL impact player rule, cricket analytics, Matheesha Pathirana, Vaibhav Arora, Rasikh Dar
 
-## greatest-keeper-batter-2008-2026.mp4 (85 seconds)
+## greatest-keeper-batter-2008-2026.mp4 (34 seconds)
 
 **Title:** Who is the IPL's greatest keeper-batter? Dhoni vs Pant vs Rahul #Shorts
 
@@ -495,14 +495,34 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 
 **Tags:** IPL, IPL wicketkeepers, IPL keeper-batters, best IPL wicketkeeper, cricket analytics, MS Dhoni, Rishabh Pant, KL Rahul, Dinesh Karthik, Sanju Samson
 
-## auction-plan-csk-2027.mp4 (47 seconds)
+## auction-plan-csk-2027.mp4 (60 seconds)
 
-**Title:** CSK's IPL 2027 auction plan: life after MS Dhoni? 6 spots, ₹28.05 cr #Shorts
+**Title:** Dhoni has retired. Who do CSK buy now? 💛 IPL auction 2027: Plan A, B, C
 
 **Description:**
 
 ```
-Chennai Super Kings kept 19 players and go into the IPL 2027 auction with Rs 28.05 crore (the 6th biggest purse) for 6 places, 2 of them overseas. The big gap: MS Dhoni (247 games for CSK over 18 IPL seasons; did not play in 2026), not in this auction. Our fair-price model's first three buys: Abishek Porel (₹5.20 cr), Allah Mohammad Ghazanfar (₹20.06 cr), Abhinav Manohar (₹90 lakh). Shopping list: 2 bowlers, 1 batter, 2 overseas players. Fair price is our estimate from past performance, not a prediction of any bid.
+Dhoni has retired. Chennai Super Kings walk into the IPL 2027 auction (Goa, 16 Dec) with ₹28.05 cr and 6 places, 2 of them overseas.
+
+Is MS Dhoni a hole? Covered. He played no game in 2026 (CSK have already played a season without him). Sanju Samson is the keeper-batter (477 runs in 14 games in 2026). Captain: Ruturaj Gaikwad (cover: Sanju Samson, 67 IPL games as captain).
+
+The holes, from every ball of IPL 2026: middle-overs runs (9th of 10 in the middle overs in 2026); new-ball pace (36% of their powerplay overs have left).
+
+Plan A → B → C
+• Middle-overs runs: Nitish Rana → Shimron Hetmyer → Daryl Mitchell (also after Rana: LSG, KKR)
+• New-ball pace: Deepak Chahar → Trent Boult → Jaydev Unadkat (also after Chahar: SRH, PBKS)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win one bidding war, then ₹11.1 cr is left for the other 5 places.
+
+In the talk, not in our plans: Ben Stokes (only 3 IPL games since 2021; captaincy is covered: Gaikwad, then Samson); Matheesha Pathirana (economy 10.6 in the death overs, 10 wickets; CSK's death bowling was 6th of 10: not a hole).
+
+Rana or Chahar first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list. “In the talk” marks players discussed for CSK in videos by Cricbuzz, R Ashwin.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #CSK #IPL2027
 
 Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
 Full analysis: https://prashobhpaul.github.io/OverlytiX/
@@ -510,27 +530,50 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 #Shorts #IPL #Cricket #CricketAnalytics
 ```
 
-**Tags:** CSK, Chennai Super Kings, CSK auction, IPL 2027 auction, IPL auction, CSK auction plan, CSK squad 2027, CSK retained players, IPL auction 2027, auction strategy, cricket analytics, Overlytix, MS Dhoni, Abishek Porel, Allah Mohammad Ghazanfar, Abhinav Manohar
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, CSK IPL 2027, CSK auction 2027, CSK target players 2027, CSK retained players 2027, CSK released players 2027, CSK playing 11 2027, CSK squad 2027, IPL 2027 mini auction, CSK, Chennai Super Kings, MS Dhoni, Nitish Rana, Shimron Hetmyer, Deepak Chahar, Trent Boult, Ben Stokes, Matheesha Pathirana, Whistle Podu, Yellove, IPL auction analysis, cricket analytics, Overlytix
 
-**Voiceover (optional, in your own voice):** in the YouTube app, open the Short in the editor, tap Voiceover and read each line from its time. Your own commentary is what YouTube looks for in an original channel. If you record it, mute the music under it.
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
 
-- `0:00.3` Chennai Super Kings' plan for the IPL 2027 auction, worked out from the data.
-- `0:04.5` They kept 19 players. That leaves 6 places to fill.
-- `0:13.0` ₹28.05 cr to spend, the 6th biggest purse, with 2 overseas places.
-- `0:18.5` The big gap: MS Dhoni. 247 games for CSK over 18 IPL seasons. Did not play in 2026.
-- `0:25.0` Our model's first three buys: Abishek Porel, Allah Mohammad Ghazanfar, Abhinav Manohar.
-- `0:34.0` So the shopping list: 2 bowlers, 1 batter, 2 overseas players.
-- `0:40.0` Who should CSK buy first? Tell us in the comments.
-- `0:43.6` Every team's plan is in the Overlytix app.
+- `0:00.3` Dhoni has retired. What do CSK buy now?
+- `0:03.8` 19 players kept. 6 places open, 2 of them overseas.
+- `0:08.0` Is Dhoni a hole? On the field, no. He did not play a game in 2026 and Samson made 477 runs as the keeper.
+- `0:17.4` The real holes. One: middle-overs batting, ninth of ten. Two: powerplay bowling, 36 per cent of it has left.
+- `0:24.9` A bidding war costs about 17 crore. CSK have 28: one big buy, then 11 crore for 5 places.
+- `0:32.4` Middle-overs runs. Plan A: Nitish Rana, strike rate 162. Lucknow and Kolkata want him too. If he goes: Hetmyer, then Mitchell.
+- `0:40.7` New-ball pace. Plan A: Deepak Chahar, 14 wickets in the powerplay. If he goes: Boult, then Unadkat.
+- `0:47.5` Stokes? Only 3 IPL games since 2021. Pathirana? Death bowling is not the hole.
+- `0:53.2` Rana or Chahar first? Tell me your Plan A.
+- `0:57.0` All ten teams are in the free Overlytix app.
 
-## auction-plan-mi-2027.mp4 (47 seconds)
+## auction-plan-mi-2027.mp4 (64 seconds)
 
-**Title:** MI's IPL 2027 auction plan: life after Hardik Pandya? 9 spots, ₹30.25 cr #Shorts
+**Title:** Hardik is gone. Who do MI buy now? 💙 IPL auction 2027: Plan A, B, C
 
 **Description:**
 
 ```
-Mumbai Indians kept 16 players and go into the IPL 2027 auction with Rs 30.25 crore (the 5th biggest purse) for 9 places, 2 of them overseas. The big gap: Hardik Pandya (MI's captain in 2026, 131 games for MI; 206 runs and 4 wickets in 2026), traded to Punjab Kings. Our fair-price model's first three buys: Nehal Wadhera (₹8.58 cr), Deepak Chahar (₹14.20 cr), Himmat Singh (₹3.72 cr). Shopping list: 4 bowlers, 2 batters, 2 overseas players. Fair price is our estimate from past performance, not a prediction of any bid.
+Hardik is gone. Mumbai Indians walk into the IPL 2027 auction (Goa, 16 Dec) with ₹30.25 cr and 9 places, 2 of them overseas.
+
+Is Hardik Pandya a hole? Partly covered. Captain: Rohit Sharma, named for 2027 (158 games as captain, 5 titles). His overs: Arshdeep Singh came in the trade (14 wickets in 2026). His runs: 206 in 2026 (13% of MI's death overs runs).
+
+The holes, from every ball of IPL 2026: new-ball pace (9th of 10 in 2026, 55% of those overs left; Arshdeep came in); a finisher (9th of 10 in 2026, and 20% of those runs have left); middle-overs spin (39% of their middle overs have left).
+
+Plan A → B → C
+• New-ball pace: Jaydev Unadkat → Umesh Yadav (also after Unadkat: PBKS). Best on the list for this job: Deepak Chahar, the player MI released: buying him back is the other route
+• A finisher: Shimron Hetmyer → Aman Khan (also after Hetmyer: LSG, KKR, CSK, GT)
+• Middle-overs spin: Maheesh Theekshana → Wanindu Hasaranga (also after Theekshana: DC, RR)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win one bidding war, then ₹13.3 cr is left for the other 8 places.
+
+In the talk, not in our plans: M Nidheesh (no IPL game on record; too little to rank against the list); Tejasvi Dahiya (2 IPL games in 2025–26; too few balls in any one phase to rank).
+
+Unadkat or Hetmyer first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list. “In the talk” marks players discussed for MI in videos by Cricbuzz.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #MI #IPL2027
 
 Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
 Full analysis: https://prashobhpaul.github.io/OverlytiX/
@@ -538,27 +581,46 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 #Shorts #IPL #Cricket #CricketAnalytics
 ```
 
-**Tags:** MI, Mumbai Indians, MI auction, IPL 2027 auction, IPL auction, MI auction plan, MI squad 2027, MI retained players, IPL auction 2027, auction strategy, cricket analytics, Overlytix, Hardik Pandya, Nehal Wadhera, Deepak Chahar, Himmat Singh
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, MI IPL 2027, MI auction 2027, MI target players 2027, MI retained players 2027, MI released players 2027, MI playing 11 2027, MI squad 2027, IPL 2027 mini auction, MI, Mumbai Indians, Hardik Pandya, Jaydev Unadkat, Umesh Yadav, Shimron Hetmyer, Aman Khan, Maheesh Theekshana, Wanindu Hasaranga, M Nidheesh, Tejasvi Dahiya, Mumbai Indians auction, IPL auction analysis, cricket analytics, Overlytix
 
-**Voiceover (optional, in your own voice):** in the YouTube app, open the Short in the editor, tap Voiceover and read each line from its time. Your own commentary is what YouTube looks for in an original channel. If you record it, mute the music under it.
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
 
-- `0:00.3` Mumbai Indians' plan for the IPL 2027 auction, worked out from the data.
-- `0:04.5` They kept 16 players. That leaves 9 places to fill.
-- `0:13.0` ₹30.25 cr to spend, the 5th biggest purse, with 2 overseas places.
-- `0:18.5` The big gap: Hardik Pandya. MI's captain in 2026, 131 games for MI. 206 runs and 4 wickets in 2026. Traded to Punjab Kings.
-- `0:25.0` Our model's first three buys: Nehal Wadhera, Deepak Chahar, Himmat Singh.
-- `0:34.0` So the shopping list: 4 bowlers, 2 batters, 2 overseas players.
-- `0:40.0` Who should MI buy first? Tell us in the comments.
-- `0:43.6` Every team's plan is in the Overlytix app.
+- `0:00.3` Hardik is gone. What do MI buy now?
+- `0:03.8` 16 players kept. 9 places open, 2 of them overseas.
+- `0:08.0` Is Hardik a hole? Partly. Rohit is the captain again and Arshdeep came in the trade. But Hardik's 206 runs are not replaced.
+- `0:17.0` The real holes. One: powerplay bowling, ninth of ten. Two: death-overs batting, ninth of ten.
+- `0:23.2` A bidding war costs about 17 crore. MI have 30: one big buy, then 13 crore for 8 places.
+- `0:30.7` New-ball pace. Plan A: Jaydev Unadkat, economy 9.4 in the powerplay. If he goes: Umesh Yadav. Or buy Chahar back.
+- `0:38.6` A finisher. Plan A: Shimron Hetmyer, strike rate 139. If he goes: Aman Khan.
+- `0:45.2` Middle-overs spin. Plan A: Maheesh Theekshana, economy 8.7 in the middle overs. If he goes: Hasaranga.
+- `0:51.8` Nidheesh? No IPL game yet. Dahiya? Too few balls to rank.
+- `0:56.4` Unadkat or Hetmyer first? Tell me your Plan A.
+- `1:00.2` All ten teams are in the free Overlytix app.
 
-## auction-plan-rcb-2027.mp4 (40 seconds)
+## auction-plan-rcb-2027.mp4 (55 seconds)
 
-**Title:** RCB's IPL 2027 auction plan: 5 spots, ₹14.15 cr to spend #Shorts
+**Title:** RCB kept their core. So who do they buy? ❤️ IPL auction 2027: Plan A, B, C
 
 **Description:**
 
 ```
-Royal Challengers Bengaluru kept 20 players and go into the IPL 2027 auction with Rs 14.15 crore (the 9th biggest purse) for 5 places, 1 of them overseas. They kept everyone who mattered in 2026. Our fair-price model's first two buys: Nehal Wadhera (₹8.58 cr), Himmat Singh (₹3.72 cr). Shopping list: 2 all-rounders, 1 batter, 1 overseas player. Fair price is our estimate from past performance, not a prediction of any bid.
+RCB kept their core. Royal Challengers Bengaluru walk into the IPL 2027 auction (Goa, 16 Dec) with ₹14.15 cr and 5 places, 1 of them overseas.
+
+Plan A → B → C
+• Powerplay runs: Pathum Nissanka → Abishek Porel → Rachin Ravindra (also after Nissanka: LSG, KKR, SRH)
+• Death bowling: Avesh Khan → Matheesha Pathirana → Tushar Deshpande (also after Avesh: DC, PBKS, GT)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). No room for a bidding war, ₹14.15 cr for 5 places: value buys only.
+
+In the talk, not in our plans: Kartik Chadha (no IPL game on record; too little to rank against the list).
+
+Nissanka or Avesh first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list. “In the talk” marks players discussed for RCB in videos by Cricbuzz.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #RCB #IPL2027
 
 Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
 Full analysis: https://prashobhpaul.github.io/OverlytiX/
@@ -566,26 +628,49 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 #Shorts #IPL #Cricket #CricketAnalytics
 ```
 
-**Tags:** RCB, Royal Challengers Bengaluru, RCB auction, IPL 2027 auction, IPL auction, RCB auction plan, RCB squad 2027, RCB retained players, IPL auction 2027, auction strategy, cricket analytics, Overlytix, Nehal Wadhera, Himmat Singh
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, RCB IPL 2027, RCB auction 2027, RCB target players 2027, RCB retained players 2027, RCB released players 2027, RCB playing 11 2027, RCB squad 2027, IPL 2027 mini auction, RCB, Royal Challengers Bengaluru, Pathum Nissanka, Abishek Porel, Avesh Khan, Matheesha Pathirana, Kartik Chadha, Ee Sala Cup Namde, IPL auction analysis, cricket analytics, Overlytix
 
-**Voiceover (optional, in your own voice):** in the YouTube app, open the Short in the editor, tap Voiceover and read each line from its time. Your own commentary is what YouTube looks for in an original channel. If you record it, mute the music under it.
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
 
-- `0:00.3` Royal Challengers Bengaluru's plan for the IPL 2027 auction, worked out from the data.
-- `0:04.5` They kept 20 players. That leaves 5 places to fill.
-- `0:13.0` ₹14.15 cr to spend, the 9th biggest purse, with 1 overseas places.
-- `0:18.5` Our model's first two buys: Nehal Wadhera, Himmat Singh.
-- `0:27.5` So the shopping list: 2 all-rounders, 1 batter, 1 overseas player.
-- `0:33.5` Who should RCB buy first? Tell us in the comments.
-- `0:37.1` Every team's plan is in the Overlytix app.
+- `0:00.3` RCB kept their core. So what do they buy?
+- `0:04.1` 20 players kept. 5 places open, 1 of them overseas.
+- `0:08.3` Nobody big left. 97 per cent of their 2026 runs and all of their overs stay.
+- `0:14.7` No real hole in any phase. So RCB are shopping for upgrades.
+- `0:20.9` A bidding war costs about 17 crore. RCB have 14: no big buy, value picks only.
+- `0:27.3` Powerplay runs. Plan A: Pathum Nissanka, strike rate 169. Lucknow and Kolkata want him too. If he goes: Porel, then Ravindra.
+- `0:35.6` Death bowling. Plan A: Avesh Khan, 11 wickets in the death overs. If he goes: Pathirana, then Deshpande.
+- `0:42.8` Chadha? No IPL game yet.
+- `0:47.4` Nissanka or Avesh first? Tell me your Plan A.
+- `0:51.2` All ten teams are in the free Overlytix app.
 
-## auction-plan-srh-2027.mp4 (47 seconds)
+## auction-plan-srh-2027.mp4 (58 seconds)
 
-**Title:** SRH's IPL 2027 auction plan: who replaces Head? #Shorts
+**Title:** Head is skipping 2027. Who do SRH buy now? 🧡 IPL auction 2027: Plan A, B, C
 
 **Description:**
 
 ```
-Sunrisers Hyderabad kept 18 players and go into the IPL 2027 auction with Rs 40.15 crore (the 3rd biggest purse) for 7 places, 3 of them overseas. The big gap: Travis Head (410 runs in 2026, SRH's 4th most), not in this auction. Our fair-price model's first three buys: Pathum Nissanka (₹13.72 cr), Shahrukh Khan (₹10.03 cr), Deepak Chahar (₹14.20 cr). Shopping list: 4 batters, 1 bowler, 3 overseas players. Fair price is our estimate from past performance, not a prediction of any bid.
+Head is skipping 2027. Sunrisers Hyderabad walk into the IPL 2027 auction (Goa, 16 Dec) with ₹40.15 cr and 7 places, 3 of them overseas.
+
+Is Travis Head a hole? A real hole. His runs: 410 in 2026 (36% of SRH's powerplay runs).
+
+The holes, from every ball of IPL 2026: new-ball pace (10th of 10 in 2026, 13% of those overs left; Khaleel came in); powerplay runs (37% of their powerplay runs have left).
+
+Plan A → B → C
+• New-ball pace: Deepak Chahar → Trent Boult → Umesh Yadav (also after Chahar: CSK, PBKS)
+• Powerplay runs: Pathum Nissanka → Abishek Porel → Shai Hope (also after Nissanka: LSG, KKR, RCB)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win two bidding wars, then ₹6.3 cr is left for the other 5 places.
+
+In the talk, not in our plans: Wanindu Hasaranga (economy 8.9 in the middle overs, 8 wickets; middle-overs spin: SRH's next need, after these).
+
+Chahar or Nissanka first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list. “In the talk” marks players discussed for SRH in videos by Cricbuzz.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #SRH #IPL2027
 
 Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
 Full analysis: https://prashobhpaul.github.io/OverlytiX/
@@ -593,16 +678,304 @@ Full analysis: https://prashobhpaul.github.io/OverlytiX/
 #Shorts #IPL #Cricket #CricketAnalytics
 ```
 
-**Tags:** SRH, Sunrisers Hyderabad, SRH auction, IPL 2027 auction, IPL auction, SRH auction plan, SRH squad 2027, SRH retained players, IPL auction 2027, auction strategy, cricket analytics, Overlytix, Travis Head, Pathum Nissanka, Shahrukh Khan, Deepak Chahar
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, SRH IPL 2027, SRH auction 2027, SRH target players 2027, SRH retained players 2027, SRH released players 2027, SRH playing 11 2027, SRH squad 2027, IPL 2027 mini auction, SRH, Sunrisers Hyderabad, Travis Head, Deepak Chahar, Trent Boult, Pathum Nissanka, Abishek Porel, Wanindu Hasaranga, Orange Army, IPL auction analysis, cricket analytics, Overlytix
 
-**Voiceover (optional, in your own voice):** in the YouTube app, open the Short in the editor, tap Voiceover and read each line from its time. Your own commentary is what YouTube looks for in an original channel. If you record it, mute the music under it.
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
 
-- `0:00.3` Sunrisers Hyderabad's plan for the IPL 2027 auction, worked out from the data.
-- `0:04.5` They kept 18 players. That leaves 7 places to fill.
-- `0:13.0` ₹40.15 cr to spend, the 3rd biggest purse, with 3 overseas places.
-- `0:18.5` The big gap: Travis Head. 410 runs in 2026, SRH's 4th most.
-- `0:25.0` Our model's first three buys: Pathum Nissanka, Shahrukh Khan, Deepak Chahar.
-- `0:34.0` So the shopping list: 4 batters, 1 bowler, 3 overseas players.
-- `0:40.0` Who should SRH buy first? Tell us in the comments.
-- `0:43.6` Every team's plan is in the Overlytix app.
+- `0:00.3` Head is skipping 2027. What do SRH buy now?
+- `0:04.1` 18 players kept. 7 places open, 3 of them overseas.
+- `0:08.3` Is Head a hole? Yes. His 410 runs are not replaced: 36 per cent of their powerplay runs.
+- `0:15.5` The real holes. One: powerplay bowling, last of ten. Two: powerplay batting, 37 per cent of it has left.
+- `0:23.0` A bidding war costs about 17 crore. SRH have 40: two big buys, then 6 crore for 5 places.
+- `0:30.5` New-ball pace. Plan A: Deepak Chahar, 14 wickets in the powerplay. Chennai and Punjab want him too. If he goes: Boult, then Umesh Yadav.
+- `0:39.9` Powerplay runs. Plan A: Pathum Nissanka, strike rate 169. If he goes: Porel, then Hope.
+- `0:46.5` Hasaranga? Middle-overs spin is next in line.
+- `0:51.1` Chahar or Nissanka first? Tell me your Plan A.
+- `0:54.9` All ten teams are in the free Overlytix app.
+
+## auction-plan-kkr-2027.mp4 (58 seconds)
+
+**Title:** Rahane has retired. Who leads KKR now? 💜 IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+Rahane has retired. Kolkata Knight Riders walk into the IPL 2027 auction (Goa, 16 Dec) with ₹41.65 cr and 8 places, 3 of them overseas.
+
+Is Ajinkya Rahane a hole? A real hole. No captain named for 2027 (Rinku Singh was vice-captain in 2026). His runs: 335 in 2026 (29% of KKR's powerplay runs).
+
+The holes, from every ball of IPL 2026: a captain (no captain named for 2027); powerplay runs (9th of 10 in 2026, and 29% of those runs have left); middle-overs runs (8th of 10 in 2026, and 13% of those runs have left).
+
+Plan A → B → C
+• A captain: Rinku Singh → Nitish Rana
+• Powerplay runs: Pathum Nissanka → Abishek Porel (also after Nissanka: LSG, SRH, RCB)
+• Middle-overs runs: Shimron Hetmyer → Nehal Wadhera → Daryl Mitchell (also after Hetmyer: LSG, MI, CSK, GT)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win two bidding wars, then ₹7.8 cr is left for the other 6 places.
+
+Nissanka or Hetmyer first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #KKR #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, KKR IPL 2027, KKR auction 2027, KKR target players 2027, KKR retained players 2027, KKR released players 2027, KKR playing 11 2027, KKR squad 2027, IPL 2027 mini auction, KKR, Kolkata Knight Riders, Ajinkya Rahane, Rinku Singh, Nitish Rana, Pathum Nissanka, Abishek Porel, Shimron Hetmyer, Nehal Wadhera, Korbo Lorbo Jeetbo, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` Rahane has retired. Who leads KKR now?
+- `0:03.5` 17 players kept. 8 places open, 3 of them overseas.
+- `0:07.7` Is Rahane a hole? Yes. There is no captain yet, and his 335 runs are not replaced.
+- `0:14.5` The real holes. One: no captain. Two: powerplay batting, ninth of ten.
+- `0:20.7` A bidding war costs about 17 crore. KKR have 42: two big buys, then 8 crore for 6 places.
+- `0:28.2` A captain. From inside: Rinku Singh, the vice-captain in 2026. On the auction list, only Nitish Rana has captained a full IPL season.
+- `0:37.2` Powerplay runs. Plan A: Pathum Nissanka, strike rate 169. If he goes: Porel.
+- `0:43.8` Middle-overs runs. Plan A: Shimron Hetmyer, strike rate 140. If he goes: Wadhera, then Mitchell.
+- `0:50.4` Nissanka or Hetmyer first? Tell me your Plan A.
+- `0:54.2` All ten teams are in the free Overlytix app.
+
+## auction-plan-lsg-2027.mp4 (69 seconds)
+
+**Title:** Pant traded. Marsh retired. Who leads LSG now? 🩵 IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+Pant traded. Marsh retired. Lucknow Super Giants walk into the IPL 2027 auction (Goa, 16 Dec) with ₹50.85 cr and 8 places, 4 of them overseas.
+
+Is Rishabh Pant a hole? Partly covered. No captain named for 2027. Nicholas Pooran is the keeper-batter (234 runs in 14 games in 2026). His runs: 312 in 2026 (18% of LSG's middle overs runs). Kuldeep Yadav came the other way (10 wickets in 37 overs in 2026).
+
+The holes, from every ball of IPL 2026: a captain (no captain named for 2027); middle-overs runs (10th of 10 in 2026, and 43% of those runs have left); death bowling (9th of 10 in 2026, and 38% of those overs have left); powerplay runs (45% of their powerplay runs have left).
+
+Plan A → B → C
+• A captain: Aiden Markram / Nicholas Pooran (already in the squad) → Nitish Rana
+• Middle-overs runs: Shimron Hetmyer → Nehal Wadhera → Daryl Mitchell (also after Hetmyer: KKR, MI, CSK, GT)
+• Death bowling: Trent Boult → Matheesha Pathirana → Tushar Deshpande (also after Boult: DC, PBKS, GT, SRH)
+• Powerplay runs: Pathum Nissanka → Abishek Porel → Rachin Ravindra (also after Nissanka: KKR, SRH, RCB)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win two bidding wars, then ₹17 cr is left for the other 6 places.
+
+Markram or Pooran? Tell me who should lead LSG in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #LSG #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, LSG IPL 2027, LSG auction 2027, LSG target players 2027, LSG retained players 2027, LSG released players 2027, LSG playing 11 2027, LSG squad 2027, IPL 2027 mini auction, LSG, Lucknow Super Giants, Rishabh Pant, Aiden Markram, Nicholas Pooran, Nitish Rana, Shimron Hetmyer, Nehal Wadhera, Trent Boult, Matheesha Pathirana, Pathum Nissanka, Abishek Porel, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` Pant traded. Marsh retired. Who leads LSG now?
+- `0:03.8` 17 players kept. 8 places open, 4 of them overseas.
+- `0:08.0` Is Pant a hole? Partly. Pooran made 234 runs as the keeper and Kuldeep came the other way. But there is no captain yet.
+- `0:17.4` The real holes. One: no captain. Two: middle-overs batting, last of ten. And Marsh's 563 runs have gone too.
+- `0:24.9` A bidding war costs about 17 crore. LSG have 51: two big buys, then 17 crore for 6 places.
+- `0:32.4` A captain. Two options are already inside: Markram and Pooran. On the auction list, only Nitish Rana has captained a full IPL season.
+- `0:41.4` Middle-overs runs. Plan A: Shimron Hetmyer, strike rate 140. If he goes: Wadhera, then Mitchell.
+- `0:48.0` Death bowling. Plan A: Trent Boult, 12 wickets in the death overs. If he goes: Pathirana, then Deshpande.
+- `0:55.2` Powerplay runs. Plan A: Pathum Nissanka, strike rate 169. If he goes: Porel, then Ravindra.
+- `1:01.8` Markram or Pooran? Tell me who should lead LSG.
+- `1:05.6` All ten teams are in the free Overlytix app.
+
+## auction-plan-dc-2027.mp4 (57 seconds)
+
+**Title:** Kuldeep is gone. Who do DC buy now? 💙 IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+Kuldeep is gone. Delhi Capitals walk into the IPL 2027 auction (Goa, 16 Dec) with ₹39.5 cr and 9 places, 4 of them overseas.
+
+Is Kuldeep Yadav a hole? A real hole. His 37 overs are not replaced (10 wickets in 2026). Rishabh Pant came the other way (312 runs in 2026).
+
+The holes, from every ball of IPL 2026: powerplay runs (10th of 10 in 2026, and 58% of those runs have left); middle-overs spin (10th of 10 in 2026, and 48% of those overs have left); death bowling (45% of their death overs have left).
+
+Plan A → B → C
+• Powerplay runs: Rachin Ravindra. Best on the list for this job: Pathum Nissanka, the player DC released: buying him back is the other route
+• Middle-overs spin: Maheesh Theekshana → Wanindu Hasaranga → Allah Mohammad Ghazanfar (also after Theekshana: MI, RR)
+• Death bowling: Trent Boult → Avesh Khan → Matheesha Pathirana (also after Boult: LSG, PBKS, GT, SRH)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win two bidding wars, then ₹5.7 cr is left for the other 7 places.
+
+Ravindra or Theekshana first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #DC #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, DC IPL 2027, DC auction 2027, DC target players 2027, DC retained players 2027, DC released players 2027, DC playing 11 2027, DC squad 2027, IPL 2027 mini auction, DC, Delhi Capitals, Kuldeep Yadav, Rachin Ravindra, Pathum Nissanka, Maheesh Theekshana, Wanindu Hasaranga, Trent Boult, Avesh Khan, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` Kuldeep is gone. What do DC buy now?
+- `0:03.8` 16 players kept. 9 places open, 4 of them overseas.
+- `0:08.0` Is Kuldeep a hole? Yes. Pant came the other way. But Kuldeep's 37 overs are not replaced.
+- `0:14.8` The real holes. One: powerplay batting, last of ten. Two: middle-overs bowling, last of ten.
+- `0:21.0` A bidding war costs about 17 crore. DC have 40: two big buys, then 6 crore for 7 places.
+- `0:28.5` Powerplay runs. Plan A: Rachin Ravindra, strike rate 118. Or buy Nissanka back.
+- `0:35.1` Middle-overs spin. Plan A: Maheesh Theekshana, economy 8.7 in the middle overs. If he goes: Hasaranga, then Ghazanfar.
+- `0:42.3` Death bowling. Plan A: Trent Boult, 12 wickets in the death overs. If he goes: Avesh Khan, then Pathirana.
+- `0:49.8` Ravindra or Theekshana first? Tell me your Plan A.
+- `0:53.6` All ten teams are in the free Overlytix app.
+
+## auction-plan-rr-2027.mp4 (52 seconds)
+
+**Title:** RR kept their core. So who do they buy? 🩷 IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+RR kept their core. Rajasthan Royals walk into the IPL 2027 auction (Goa, 16 Dec) with ₹27.05 cr and 6 places, 3 of them overseas.
+
+The holes, from every ball of IPL 2026: middle-overs spin (8th of 10 in the middle overs in 2026).
+
+Plan A → B → C
+• Middle-overs spin: Maheesh Theekshana → Wanindu Hasaranga → Allah Mohammad Ghazanfar (also after Theekshana: DC, MI)
+• A finisher: Mahipal Lomror (also after Lomror: GT)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win one bidding war, then ₹10.1 cr is left for the other 5 places.
+
+Theekshana or Lomror first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #RR #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, RR IPL 2027, RR auction 2027, RR target players 2027, RR retained players 2027, RR released players 2027, RR playing 11 2027, RR squad 2027, IPL 2027 mini auction, RR, Rajasthan Royals, Maheesh Theekshana, Wanindu Hasaranga, Mahipal Lomror, Halla Bol, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` RR kept their core. So what do they buy?
+- `0:04.1` 19 players kept. 6 places open, 3 of them overseas.
+- `0:08.3` Nobody big left. 96 per cent of their 2026 runs and 91 per cent of their overs stay.
+- `0:15.5` The one real hole: middle-overs bowling, eighth of ten.
+- `0:21.7` A bidding war costs about 17 crore. RR have 27: one big buy, then 10 crore for 5 places.
+- `0:29.2` Middle-overs spin. Plan A: Maheesh Theekshana, economy 8.7 in the middle overs. Delhi and Mumbai want him too. If he goes: Hasaranga, then Ghazanfar.
+- `0:38.6` A finisher. Plan A: Mahipal Lomror, strike rate 165.
+- `0:45.2` Theekshana or Lomror first? Tell me your Plan A.
+- `0:49.0` All ten teams are in the free Overlytix app.
+
+## auction-plan-pbks-2027.mp4 (56 seconds)
+
+**Title:** Arshdeep traded. Jansen retired. Who do PBKS buy now? ❤️ IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+Arshdeep traded. Jansen retired. Punjab Kings walk into the IPL 2027 auction (Goa, 16 Dec) with ₹24.6 cr and 7 places, 3 of them overseas.
+
+Is Arshdeep Singh a hole? A real hole. His 53 overs are not replaced (14 wickets in 2026). Hardik Pandya came the other way (206 runs and 4 wickets in 22 overs in 2026).
+
+The holes, from every ball of IPL 2026: death bowling (10th of 10 in 2026, and 48% of those overs have left); new-ball pace (8th of 10 in 2026, and 62% of those overs have left).
+
+Plan A → B → C
+• Death bowling: Trent Boult → Avesh Khan → Matheesha Pathirana (also after Boult: LSG, DC, GT, SRH)
+• New-ball pace: Deepak Chahar → Jaydev Unadkat → Umesh Yadav (also after Chahar: SRH, CSK)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). They can win one bidding war, then ₹7.7 cr is left for the other 6 places.
+
+Boult or Chahar first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #PBKS #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, PBKS IPL 2027, PBKS auction 2027, PBKS target players 2027, PBKS retained players 2027, PBKS released players 2027, PBKS playing 11 2027, PBKS squad 2027, IPL 2027 mini auction, PBKS, Punjab Kings, Arshdeep Singh, Trent Boult, Avesh Khan, Deepak Chahar, Jaydev Unadkat, Sadda Punjab, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` Arshdeep traded. Jansen retired. What do PBKS buy now?
+- `0:04.1` 18 players kept. 7 places open, 3 of them overseas.
+- `0:08.3` Is Arshdeep a hole? Yes. Hardik came the other way. But Arshdeep's 53 overs are not replaced.
+- `0:15.1` The real holes. One: death bowling, last of ten. Two: powerplay bowling, eighth of ten. And Jansen's 47 overs have gone too.
+- `0:23.7` A bidding war costs about 17 crore. PBKS have 25: one big buy, then 8 crore for 6 places.
+- `0:31.2` Death bowling. Plan A: Trent Boult, 12 wickets in the death overs. Lucknow and Delhi want him too. If he goes: Avesh Khan, then Pathirana.
+- `0:41.0` New-ball pace. Plan A: Deepak Chahar, 14 wickets in the powerplay. If he goes: Unadkat, then Umesh Yadav.
+- `0:48.2` Boult or Chahar first? Tell me your Plan A.
+- `0:52.0` All ten teams are in the free Overlytix app.
+
+## auction-plan-gt-2027.mp4 (52 seconds)
+
+**Title:** GT kept their core. So who do they buy? 💙 IPL auction 2027: Plan A, B, C
+
+**Description:**
+
+```
+GT kept their core. Gujarat Titans walk into the IPL 2027 auction (Goa, 16 Dec) with ₹9.05 cr and 3 places, 2 of them overseas.
+
+The holes, from every ball of IPL 2026: a finisher (10th of 10 in the death overs in 2026); death bowling (8th of 10 in the death overs in 2026).
+
+Plan A → B → C
+• A finisher: Mahipal Lomror → Shimron Hetmyer (also after Lomror: RR)
+• Death bowling: Trent Boult → Avesh Khan → Matheesha Pathirana (also after Boult: LSG, DC, PBKS, SRH)
+
+The money: a bidding war cost about ₹16.9 cr at the last auction (the average of its top five buys). No room for a bidding war, ₹9.05 cr for 3 places: value buys only.
+
+Lomror or Boult first? Tell me your Plan A in the comments.
+
+How it is worked out: every ball of IPL 2025 and 2026 (Cricsheet), the official retention lists and the official auction list.
+
+All 10 teams, with every purse, squad and fair price, are in the free Overlytix app: the link is on the channel page.
+
+#IPLAuction2027 #GT #IPL2027
+
+Overlytix is independent fan analytics, not affiliated with the BCCI, the IPL or any team. Team emblems are original artwork. Data: Cricsheet (ODbL) and official league releases.
+Full analysis: https://prashobhpaul.github.io/OverlytiX/
+
+#Shorts #IPL #Cricket #CricketAnalytics
+```
+
+**Tags:** IPL auction 2027, IPL 2027 auction, IPL 2027, GT IPL 2027, GT auction 2027, GT target players 2027, GT retained players 2027, GT released players 2027, GT playing 11 2027, GT squad 2027, IPL 2027 mini auction, GT, Gujarat Titans, Mahipal Lomror, Shimron Hetmyer, Trent Boult, Avesh Khan, Aava De, IPL auction analysis, cricket analytics, Overlytix
+
+**Voice (yours):** record these lines as one audio clip, with a pause of about a second between lines, and send it in the chat. The scenes are then fitted to your pace and the finished video comes back with your voice on it.
+
+- `0:00.3` GT kept their core. So what do they buy?
+- `0:04.1` 22 players kept. 3 places open, 2 of them overseas.
+- `0:08.3` Nobody big left. 99 per cent of their 2026 runs and 99 per cent of their overs stay.
+- `0:15.5` The real holes. One: death-overs batting, last of ten. Two: death bowling, eighth of ten.
+- `0:21.7` A bidding war costs about 17 crore. GT have 9: no big buy, value picks only.
+- `0:28.1` A finisher. Plan A: Mahipal Lomror, strike rate 165. Rajasthan want him too. If he goes: Hetmyer.
+- `0:34.9` Death bowling. Plan A: Trent Boult, 12 wickets in the death overs. Only if his price falls. If he goes: Avesh Khan, then Pathirana.
+- `0:44.3` Lomror or Boult first? Tell me your Plan A.
+- `0:48.1` All ten teams are in the free Overlytix app.
 

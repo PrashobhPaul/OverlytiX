@@ -1,5 +1,5 @@
 {
- "_how": "Picks you noted from watching an expert's video. Each: team code, player (as spelt in the auction list), channel, video id, title, published date.",
+ "_how": "Picks you noted from watching an expert's video. Each: team code, player (as spelt in the auction list), channel, video id, title, published date. Optional \"angle\": \"captain\" when the video pitched him as a captaincy option.",
  "picks": [
   {
    "team": "CSK",
@@ -39,7 +39,8 @@
    "title": "Who should #CSK target at the 2027 #IPLAuction❓",
    "published": "2026-12-06T00:00:00+00:00",
    "noted": "2026-12-12",
-   "how": "the owner shared screenshots of the Short in chat"
+   "how": "the owner shared screenshots of the Short in chat",
+   "angle": "captain"
   },
   {
    "team": "RCB",

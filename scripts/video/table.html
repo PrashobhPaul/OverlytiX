@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Overlytix auction table Short</title>
+<style>
+/* One 1080 x 1920 frame of an Overlytix "auction table" Short: the squad and the room, whether the big name who left
+   is a real hole, the phases that cost games and what walked out, what the purse can do, then Plan A, B and C for
+   each need with the teams chasing the same player. render(t) places everything for time t, so every frame can be
+   captured exactly. Players appear only as initials badges; teams only as our own emblems. */
+@font-face{font-family:'Teko';src:url(../../fonts/teko-var-latin.woff2) format('woff2');font-weight:500 700}
+@font-face{font-family:'DM Sans';src:url(../../fonts/dm-sans-var-latin.woff2) format('woff2');font-weight:400 500}
+@font-face{font-family:'Barlow Condensed';src:url(../../fonts/barlow-condensed-600-latin.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url(../../fonts/barlow-condensed-700-latin.woff2) format('woff2');font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#010c2c}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#eef2fc;font-family:'DM Sans',sans-serif;
+  background:radial-gradient(110% 55% at 88% 0%,color-mix(in srgb,var(--tc) 62%,transparent),transparent 64%),
+             radial-gradient(80% 40% at 0% 100%,color-mix(in srgb,var(--tc) 30%,transparent),transparent 70%),
+             linear-gradient(180deg,color-mix(in srgb,var(--tc) 26%,#06173f) 0%,#03123a 44%,#00061a 100%)}
+#mark{position:absolute;right:-260px;bottom:-200px;width:980px;height:980px;opacity:.07;filter:saturate(.6)}
+#mark img{width:100%;height:100%;object-fit:contain}
+#sweep{position:absolute;inset:-200px;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.05) 50%,transparent 58%)}
+#stage::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.02) 0 2px,transparent 2px 46px);pointer-events:none}
+.abs{position:absolute}
+.em{position:absolute;border-radius:50%;background:#0b1c45;border:6px solid var(--c);overflow:hidden}
+.em img{width:100%;height:100%;display:block;border-radius:50%;object-fit:contain}
+.badge{display:grid;place-items:center;container-type:size;border-radius:50%;
+  background:radial-gradient(circle at 34% 28%,color-mix(in srgb,var(--c) 70%,#fff) 0%,var(--c) 52%,color-mix(in srgb,var(--c) 62%,#000) 100%);box-shadow:0 10px 24px -10px rgba(0,0,0,.7)}
+.badge b{font:600 44cqw/1 'Teko',sans-serif;color:var(--ink);padding-top:7cqw;letter-spacing:-.01em}
+.badge.tg{background:radial-gradient(circle at 34% 28%,#ffffff 0%,#dfe7fb 46%,#9fb2dc 100%);border:5px solid #ffb21f}
+.badge.tg b{color:#06173f}
+.hdr{left:60px;top:92px;display:flex;align-items:center;gap:18px}
+.hdr img{width:80px;height:80px;border-radius:20px}
+.hdr b{font:700 58px/1 'Teko',sans-serif;letter-spacing:3px;padding-top:7px}
+.hdr b i{font-style:normal;color:#ffb21f}
+.hdr span{font:700 38px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:#ffb21f;text-transform:uppercase;padding-top:4px;margin-left:6px}
+.who{left:60px;right:60px;top:212px;height:132px;border-radius:30px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12)}
+.who .em{left:14px;top:12px;width:104px;height:104px;border-width:5px}
+.who > b{position:absolute;left:140px;top:20px;font:700 60px/1 'Teko',sans-serif;color:var(--ts)}
+.who small{position:absolute;left:142px;top:84px;font:600 28px/1 'Barlow Condensed',sans-serif;letter-spacing:3px;color:#9fb0d6;text-transform:uppercase}
+.kick{left:60px;top:400px;font:700 42px/1 'Barlow Condensed',sans-serif;letter-spacing:6px;color:#ffb21f;text-transform:uppercase}
+.big{left:60px;right:60px;top:448px;font:700 104px/.92 'Teko',sans-serif}
+.big em{font-style:normal;color:#ffb21f}
+.note{left:90px;right:90px;top:1520px;text-align:center;font:400 23px/1.4 'DM Sans',sans-serif;color:#7f93c2}
+/* hook */
+.hook-em{left:380px;top:400px;width:320px;height:320px;border-width:10px;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}
+.hkick{left:40px;right:40px;top:756px;text-align:center;font:700 44px/1 'Barlow Condensed',sans-serif;letter-spacing:7px;color:#9fb0d6;text-transform:uppercase}
+.htitle{left:40px;right:40px;top:826px;text-align:center;font:700 158px/.86 'Teko',sans-serif;color:#fff}
+.hplan{left:40px;right:40px;top:962px;text-align:center;font:700 158px/.86 'Teko',sans-serif;color:#ffb21f}
+.hstats{left:60px;right:60px;top:1150px;display:flex;gap:24px}
+.hstat{flex:1;height:190px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);text-align:center}
+.hstat b{display:block;margin-top:26px;font:700 96px/1 'Teko',sans-serif;white-space:nowrap}
+.hstat:first-child b{color:#ffb21f}
+.hstat span{display:block;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:#9fb0d6;text-transform:uppercase}
+/* squad */
+.grid{left:60px;top:590px;width:960px}
+.tile{position:absolute;width:176px;height:172px;border-radius:24px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1);text-align:center}
+.tile .badge{position:absolute;left:42px;top:10px;width:92px;height:92px}
+.tile .nm{position:absolute;left:4px;right:4px;top:108px;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.tile .rl{position:absolute;left:0;right:0;top:142px;font:600 19px/1 'Barlow Condensed',sans-serif;letter-spacing:3px;color:#9fb0d6;text-transform:uppercase}
+.tile .os,.tile .tr{position:absolute;top:6px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:700 17px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px}
+.tile .os{right:6px;background:#ffb21f;color:#1a1200}
+.tile .tr{left:6px;background:#18b26b;color:#fff;font-size:24px}
+.tile.open{background:rgba(255,178,31,.06);border:3px dashed rgba(255,178,31,.75)}
+.tile.open .plus{position:absolute;left:0;right:0;top:20px;font:500 88px/1 'Teko',sans-serif;color:#ffb21f}
+.tile.open .nm{top:122px;color:#ffb21f}
+.tile.open .glb{position:absolute;left:50%;top:24px;width:76px;height:76px;margin-left:-38px;color:#ffb21f}
+.pill{left:60px;right:60px;height:96px;border-radius:48px;background:rgba(24,178,107,.14);border:3px solid #18b26b;display:flex;align-items:center;gap:20px;padding:0 30px}
+.pill.warn{background:rgba(255,178,31,.12);border-color:#ffb21f}
+.pill i{flex:none;width:56px;height:56px;border-radius:50%;background:#18b26b;display:grid;place-items:center}
+.pill.warn i{background:#ffb21f}
+.pill i svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.pill b{font:500 40px/1.1 'DM Sans',sans-serif;white-space:nowrap}
+/* the big name */
+.bn .badge{position:absolute;left:60px;top:480px;width:230px;height:230px;border:8px solid rgba(255,255,255,.85);filter:saturate(.35) brightness(.8)}
+.bn .out{position:absolute;left:214px;top:470px;height:60px;padding:0 20px;border-radius:30px;background:#e2434f;font:700 34px/60px 'Barlow Condensed',sans-serif;letter-spacing:4px;box-shadow:0 8px 22px rgba(0,0,0,.5)}
+.bn .nm{position:absolute;left:330px;right:50px;top:476px;font:700 118px/.9 'Teko',sans-serif;white-space:nowrap}
+.bn .sb{position:absolute;left:332px;top:590px;font:700 34px/1 'Barlow Condensed',sans-serif;letter-spacing:4px;color:#9fb0d6;text-transform:uppercase;white-space:nowrap}
+.bn .wh{position:absolute;left:332px;top:644px;height:54px;padding:0 22px;border-radius:27px;border:2px solid rgba(255,255,255,.3);font:700 28px/50px 'Barlow Condensed',sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c9d3ea;white-space:nowrap}
+.bn .q{position:absolute;left:60px;right:60px;top:760px;font:700 104px/1 'Teko',sans-serif;color:#ffb21f}
+.row{position:absolute;left:60px;right:60px;height:150px}
+.row .ic{position:absolute;left:0;top:10px;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:#18b26b;box-shadow:0 10px 24px -8px rgba(24,178,107,.7)}
+.row.no .ic{background:#e2434f;box-shadow:0 10px 24px -8px rgba(226,67,79,.7)}
+.row.gn .ic{background:#2f6fe4;box-shadow:0 10px 24px -8px rgba(47,111,228,.7)}
+.row .ic svg{width:48px;height:48px;fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.row b{position:absolute;left:112px;right:0;top:6px;font:500 50px/1.1 'DM Sans',sans-serif;white-space:nowrap}
+.row small{position:absolute;left:114px;right:0;top:72px;font:400 36px/1.1 'DM Sans',sans-serif;color:#9fb0d6;white-space:nowrap}
+.stamp{position:absolute;left:50%;top:1400px;padding:14px 46px 2px;border:9px solid var(--sc);border-radius:22px;color:var(--sc);font:700 124px/1 'Teko',sans-serif;letter-spacing:6px;text-transform:uppercase;white-space:nowrap;background:rgba(0,6,26,.55)}
+/* phases */
+.grp{position:absolute;left:60px;font:700 32px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:#9fb0d6;text-transform:uppercase}
+.grp b{color:#eef2fc}
+.bar{position:absolute;left:60px;right:60px;height:74px}
+.bar .ph{position:absolute;left:0;top:18px;width:190px;font:700 38px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
+.bar .tk{position:absolute;left:200px;top:8px;width:500px;height:58px;border-radius:16px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar .fl{position:absolute;left:0;top:0;bottom:0;border-radius:16px;background:linear-gradient(90deg,color-mix(in srgb,var(--bc) 60%,#000),var(--bc))}
+.bar .vl{position:absolute;left:214px;top:19px;font:700 34px/1 'Barlow Condensed',sans-serif;letter-spacing:1px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.bar .rk{position:absolute;left:718px;top:8px;font:700 62px/1 'Teko',sans-serif;color:var(--bc)}
+.bar .rk small{font:700 28px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#9fb0d6;margin-left:8px}
+.bar .tag{position:absolute;right:0;top:15px;height:44px;padding:0 12px;border-radius:10px;background:#e2434f;font:700 26px/44px 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;white-space:nowrap}
+.ring{position:absolute;left:60px;top:1250px;width:200px;height:200px}
+.ring svg{width:200px;height:200px;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 66px/1 'Teko',sans-serif;padding-top:8px;color:#ff6b75}
+.lft{position:absolute;left:290px;right:60px;top:1262px}
+.lft b{display:block;font:500 46px/1.15 'DM Sans',sans-serif}
+.lft small{display:block;margin-top:14px;font:700 32px/1.2 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#9fb0d6;text-transform:uppercase}
+.needs{position:absolute;left:60px;right:60px;top:1490px;display:flex;flex-wrap:wrap;gap:14px}
+.need{height:76px;padding:0 26px 0 12px;border-radius:38px;background:#ffb21f;color:#1a1200;display:flex;align-items:center;gap:14px;font:700 40px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap}
+.need i{width:52px;height:52px;border-radius:50%;background:#1a1200;color:#ffb21f;display:grid;place-items:center;font:700 40px/1 'Teko',sans-serif;font-style:normal;padding-top:5px}
+.need.up{background:#dfe7fb;color:#06173f}
+.need.up i{background:#06173f;color:#dfe7fb}
+.need.x{background:transparent;border:3px solid rgba(255,178,31,.6);color:#ffcf6b;padding-left:26px}
+/* money */
+.purse{left:0;right:0;top:450px;text-align:center;font:700 270px/1 'Teko',sans-serif;color:#ffb21f;letter-spacing:-2px;white-space:nowrap}
+.purse small{font-size:110px;margin-left:12px;color:#ffcf6b}
+.per{left:0;right:0;top:740px;text-align:center;font:700 44px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:#c9d3ea;text-transform:uppercase}
+.warl{left:60px;right:60px;top:870px;font:500 42px/1.15 'DM Sans',sans-serif}
+.warl b{color:#ffb21f;font-weight:500}
+.meter{left:60px;top:950px;width:960px;height:110px;border-radius:22px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16);overflow:hidden}
+.meter .blk{position:absolute;top:0;bottom:0;border-right:4px solid #03123a;background:linear-gradient(180deg,#ffcf6b,#ffb21f);display:grid;place-items:center;font:700 44px/1 'Barlow Condensed',sans-serif;letter-spacing:4px;color:#1a1200;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.meter .blk.no{background:repeating-linear-gradient(135deg,rgba(226,67,79,.5) 0 14px,rgba(226,67,79,.2) 14px 28px);color:#ffd0d4}
+.mv{left:60px;right:60px;top:1116px;font:700 132px/.9 'Teko',sans-serif}
+.mv em{font-style:normal;color:#ffb21f}
+.mt{left:60px;right:60px;top:1372px;font:500 46px/1.1 'DM Sans',sans-serif;color:#dfe6f6;white-space:nowrap}
+/* wish list */
+.wneed{left:60px;right:60px;top:446px;font:700 112px/.92 'Teko',sans-serif;color:#ffb21f;white-space:nowrap}
+.wwhy{left:60px;right:60px;top:566px;font:500 40px/1.15 'DM Sans',sans-serif;color:#c9d3ea;white-space:nowrap}
+.pa{left:60px;top:660px;width:960px;height:544px;border-radius:36px;background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.05));border:3px solid #ffb21f;box-shadow:0 30px 70px -30px rgba(0,0,0,.9)}
+.ptag{position:absolute;left:34px;top:-30px;height:60px;padding:0 24px;border-radius:14px;background:#ffb21f;color:#1a1200;font:700 40px/60px 'Barlow Condensed',sans-serif;letter-spacing:4px;text-transform:uppercase}
+.pa .badge{position:absolute;left:36px;top:58px;width:176px;height:176px}
+.pa .pn{position:absolute;left:244px;right:30px;top:56px;font:700 104px/.9 'Teko',sans-serif;white-space:nowrap}
+.chipz{position:absolute;left:244px;top:164px;display:flex;gap:12px}
+.chp{height:50px;padding:0 18px;border-radius:12px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);font:700 28px/46px 'Barlow Condensed',sans-serif;letter-spacing:3px;text-transform:uppercase;white-space:nowrap}
+.chp.o{background:#ffb21f;border-color:#ffb21f;color:#1a1200}
+.fact{position:absolute;left:40px;right:30px;height:62px}
+.fact i{position:absolute;left:0;top:10px;width:40px;height:40px;border-radius:50%;background:#ffb21f;display:grid;place-items:center}
+.fact i svg{width:24px;height:24px;fill:none;stroke:#1a1200;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.fact b{position:absolute;left:60px;top:6px;font:500 40px/1.1 'DM Sans',sans-serif;white-space:nowrap}
+.opt{position:absolute;left:36px;right:30px;height:120px}
+.pa .opt .badge{left:0;top:4px;width:108px;height:108px}
+.opt > b{position:absolute;left:136px;top:0;font:700 84px/.95 'Teko',sans-serif;white-space:nowrap}
+.opt > small{position:absolute;left:138px;top:78px;font:700 28px/1 'Barlow Condensed',sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#9fb0d6;white-space:nowrap}
+.pa .ft{position:absolute;left:40px;right:30px;bottom:26px;display:flex;align-items:center;gap:16px;font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#9fb0d6;white-space:nowrap}
+.pa .ft b{color:#eef2fc}
+.talk{height:50px;padding:0 16px;border-radius:12px;border:2px solid #18b26b;color:#5fe0a3;font:700 28px/46px 'Barlow Condensed',sans-serif;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap}
+.pa .talk{margin-left:auto}
+.rv{left:60px;right:60px;top:1232px;height:140px;display:flex;align-items:flex-start;gap:26px}
+.rv .lb{font:700 34px/1.05 'Barlow Condensed',sans-serif;letter-spacing:3px;text-transform:uppercase;color:#ff8a92;width:190px;padding-top:22px}
+.rv .rt{position:relative;width:150px;height:112px}
+.rv .rt .em{left:27px;top:0;width:84px;height:84px;border-width:4px}
+.rv .rt span{position:absolute;left:0;right:0;top:88px;text-align:center;font:700 26px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#c9d3ea}
+.rv .rt small{position:absolute;left:-10px;right:-10px;top:114px;text-align:center;font:600 20px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;color:#ff8a92;text-transform:uppercase;white-space:nowrap}
+.rv .none{font:500 36px/1.1 'DM Sans',sans-serif;color:#5fe0a3;padding-top:26px}
+.ifg{left:60px;top:1392px;font:700 36px/1 'Barlow Condensed',sans-serif;letter-spacing:5px;color:#ffb21f;text-transform:uppercase}
+.pb{position:absolute;top:1462px;width:468px;height:210px;border-radius:28px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.18)}
+.pb .ptag{left:22px;top:-22px;height:44px;font-size:28px;line-height:44px;padding:0 16px;background:#dfe7fb;color:#06173f}
+.pb .badge{position:absolute;left:22px;top:38px;width:96px;height:96px}
+.pb .badge.tg{border-width:4px;border-color:#dfe7fb}
+.pb .pn{position:absolute;left:134px;right:14px;top:34px;font:700 60px/.95 'Teko',sans-serif;white-space:nowrap}
+.pb .pf{position:absolute;left:134px;right:14px;top:92px;font:700 26px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#9fb0d6;white-space:nowrap}
+.pb .ps{position:absolute;left:24px;right:14px;top:150px;font:500 31px/1 'DM Sans',sans-serif;white-space:nowrap}
+.pb .talk{position:absolute;right:14px;top:-22px;height:44px;line-height:40px;font-size:24px;background:#03123a}
+.pb.bk{border:2px dashed #ffb21f;background:rgba(255,178,31,.07)}
+.pb.bk .ptag{background:#ffb21f;color:#1a1200}
+.pb.bk .pf{color:#ffcf6b}
+/* also in the talk */
+.wl{position:absolute;left:60px;right:60px;height:372px;border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.05));border:2px solid rgba(255,255,255,.18);box-shadow:0 30px 70px -34px rgba(0,0,0,.9)}
+.wl .badge{position:absolute;left:32px;top:34px;width:150px;height:150px}
+.wl .pn{position:absolute;left:212px;right:20px;top:30px;font:700 92px/.95 'Teko',sans-serif;white-space:nowrap}
+.wl .by{position:absolute;left:214px;top:124px;height:50px;padding:0 16px;border-radius:12px;border:2px solid #18b26b;color:#5fe0a3;font:700 28px/46px 'Barlow Condensed',sans-serif;letter-spacing:2.5px;text-transform:uppercase;white-space:nowrap}
+.wl .nt{position:absolute;left:36px;right:24px;top:214px;font:500 44px/1.1 'DM Sans',sans-serif;white-space:nowrap}
+.wl .ag{position:absolute;left:36px;right:24px;top:286px;height:62px;display:flex;align-items:center;gap:16px;font:500 40px/1 'DM Sans',sans-serif;color:#ffcf6b;white-space:nowrap}
+.wl .ag i{flex:none;width:44px;height:44px;border-radius:50%;background:#ffb21f;display:grid;place-items:center}
+.wl .ag i svg{width:26px;height:26px;fill:none;stroke:#1a1200;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+/* ask, outro */
+.ask{left:40px;right:40px;top:520px;text-align:center;font:700 160px/.9 'Teko',sans-serif}
+.ask span{display:block}
+.asub{left:60px;right:60px;top:1260px;text-align:center;font:500 54px/1.2 'DM Sans',sans-serif;color:#dfe6f6}
+#outro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;padding:0 90px 240px}
+#outro img{width:300px;height:300px;border-radius:64px}
+#outro .w{font:700 150px/1 'Teko',sans-serif;letter-spacing:6px}
+#outro .w i{font-style:normal;color:#ffb21f}
+#outro .l{font:500 52px/1.2 'DM Sans',sans-serif}
+#outro .g{margin-top:6px;height:92px;padding:0 40px;border-radius:46px;background:#ffb21f;color:#1a1200;font:700 46px/92px 'Barlow Condensed',sans-serif;letter-spacing:3px;text-transform:uppercase;white-space:nowrap}
+#outro .s{font-size:36px;color:#9fb0d6}
+</style>
+</head>
+<body>
+<div id="stage"><div id="mark"></div><div id="sweep"></div><div id="layers"></div></div>
+<script>
+(function(){
+  var S = window.SPEC, TM = S.timing, TEAM = S.team;
+  var stage = document.getElementById('stage');
+  stage.style.setProperty('--tc', TEAM.color); stage.style.setProperty('--ts', TEAM.shown);
+  document.getElementById('mark').innerHTML = '<img src="../../logos/' + TEAM.emblem + '.webp" alt="">';
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  var clamp = function(x){ return Math.max(0, Math.min(1, x)); };
+  var ease = function(x){ x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+  var springIn = function(x){ x = Math.max(0, x); return x === 0 ? 0 : 1 - Math.exp(-6 * x) * Math.cos(11 * x); };
+  var lum = function(hex){ var n = parseInt(hex.slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255; return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  var INK = lum(TEAM.shown) > 0.5 ? '#1a1200' : '#ffffff';
+  var badge = function(ini, cls, style){ return '<span class="badge ' + (cls || '') + '" style="--c:' + TEAM.shown + ';--ink:' + INK + ';' + (style || '') + '"><b>' + esc(ini) + '</b></span>'; };
+  var target = function(ini){ return '<span class="badge tg"><b>' + esc(ini) + '</b></span>'; };   // a player nobody has bought yet
+  var emblem = function(cls, style, code){ return '<span class="em ' + (cls || '') + '" style="--c:' + (code ? '#dfe7fb' : TEAM.shown) + ';' + (style || '') + '"><img src="../../logos/' + (code || TEAM.emblem).toLowerCase() + '.webp" alt=""></span>'; };
+  var GLOBE = '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="20" cy="20" r="15"/><path d="M5 20h30M20 5c5 4 7 9.5 7 15s-2 11-7 15c-5-4-7-9.5-7-15s2-11 7-15z"/></svg>';
+  var CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var CROSS = '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  var SWAP = '<svg viewBox="0 0 24 24"><path d="M4 9h15M15 5l4 4-4 4M20 15H5M9 11l-4 4 4 4"/></svg>';
+  var set = function(el, o, tf){ if (!el) return; el.style.opacity = o; if (tf !== undefined) el.style.transform = tf; };
+  var layers = document.getElementById('layers');
+  var add = function(html){ var d = document.createElement('div'); d.innerHTML = html; var el = d.firstElementChild; layers.appendChild(el); return el; };
+  var scene = function(html){ var el = add('<div class="abs" style="inset:0"></div>'); el.innerHTML = html || ''; el.style.opacity = 0; return el; };
+  var q = function(root, sel){ return Array.prototype.slice.call(root.querySelectorAll(sel)); };
+  var rise = function(el, u, at, dy){ var a = ease((u - at) / 0.45); set(el, a, 'translateY(' + (1 - a) * (dy || 30) + 'px)'); return a; };
+  var pop = function(el, u, at){ var a = springIn(u - at); set(el, clamp(a * 2), 'scale(' + Math.max(0, a) + ')'); return a; };
+
+  var NOM = {hook: 2.6, squad: 4.2, big: 5.6, holes: 6.4, money: 5.4, wish: 5.6, talk: 3.6, ask: 1.6, outro: 0.8};   // seconds each scene's build-up takes at its own speed
+  var order = Object.keys(TM), scenes = [], t = 0;
+  order.forEach(function(k){ if (TM[k]) { scenes.push({type: k, start: t, dur: TM[k]}); t += TM[k]; } });
+  window.DURATION = t; window.SCENES = scenes.map(function(s){ return [s.start, s.start + s.dur]; }); window.POSTER_AT = Math.min(2.7, TM.hook - 0.8);
+
+  var hdr = add('<div class="abs hdr"><img src="../../logo.png" alt=""><b>OVERLY<i>TIX</i></b><span>· ' + esc(S.kicker) + '</span></div>');
+  var who = add('<div class="abs who">' + emblem() + '<b>' + esc(TEAM.name) + '</b><small>' + esc(S.sub) + '</small></div>');
+  var draw = {};
+
+  // ---- hook: the team, the purse, the question
+  (function(){
+    var el = scene(emblem('hook-em') + '<div class="abs hkick">' + esc(S.hookKick) + '</div><div class="abs htitle">' + esc(S.title[0]) + '</div><div class="abs hplan">' + esc(S.title[1]) + '</div>' +
+      '<div class="abs hstats">' + S.stats.map(function(x){ return '<div class="hstat"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div>' +
+      '<div class="abs note">' + esc(S.note) + '</div>');
+    var em = el.querySelector('.hook-em'), hk = el.querySelector('.hkick'), t1 = el.querySelector('.htitle'), t2 = el.querySelector('.hplan'), st = q(el, '.hstat'), nt = el.querySelector('.note');
+    draw.hook = function(u, out){
+      el.style.opacity = out;
+      var g = springIn(u - 0.05); set(em, clamp(g * 2), 'scale(' + Math.max(0, g) + ')');
+      set(hk, ease((u - 0.2) / 0.4));
+      var a1 = springIn((u - 0.25) * 1.2); set(t1, clamp(a1 * 2), 'scale(' + (0.7 + 0.3 * Math.max(0, a1)) + ')');   // the line a fan stops for lands first
+      rise(t2, u, 0.8, 50);
+      st.forEach(function(x, i){ pop(x, u, 1.25 + i * 0.16); });
+      set(nt, ease((u - 1.9) / 0.5));
+    };
+    draw.hook.fit = function(){ fit(t1, 1000); fit(t2, 1000); st.forEach(function(x){ fit(x.querySelector('b'), 280, 40); }); };
+    draw.hook.el = el;
+  })();
+
+  // ---- squad: who is kept, the open places, and how much room that leaves
+  (function(){
+    var ROLE = {bat: 'Batter', wk: 'Keeper', ar: 'All-rounder', bowl: 'Bowler'};
+    var cells = S.squad.map(function(p){
+      return '<div class="tile">' + badge(p.initials) + (p.overseas ? '<span class="os">OS</span>' : '') + (p.traded ? '<span class="tr">↗</span>' : '') +
+        '<span class="nm">' + esc(p.short) + '</span><span class="rl">' + ROLE[p.role] + '</span></div>';
+    });
+    for (var k = 0; k < S.open; k++) {
+      var os = k >= S.open - S.openOverseas;
+      cells.push('<div class="tile open">' + (os ? '<span class="glb">' + GLOBE + '</span>' : '<span class="plus">+</span>') + '<span class="nm">' + (os ? 'Overseas' : 'Open') + '</span></div>');
+    }
+    var must = /must buy/.test(S.room);
+    var el = scene('<div class="abs kick">The squad so far</div><div class="abs big"><em>' + S.open + '</em> places to fill</div>' +
+      '<div class="abs grid">' + cells.map(function(c, i){ return c.replace('class="tile', 'style="left:' + (i % 5) * 196 + 'px;top:' + Math.floor(i / 5) * 188 + 'px" class="tile'); }).join('') + '</div>' +
+      '<div class="abs pill' + (must ? ' warn' : '') + '" style="top:' + (600 + Math.ceil(cells.length / 5) * 188 + 6) + 'px"><i>' + CHECK + '</i><b>' + esc(S.room) + '</b></div>');
+    var head = q(el, '.kick, .big'), tiles = q(el, '.tile'), pill = el.querySelector('.pill'), nKept = S.squad.length;
+    draw.squad = function(u, out){
+      el.style.opacity = out;
+      head.forEach(function(x, i){ rise(x, u, i * 0.15); });
+      tiles.forEach(function(x, i){
+        var open = i >= nKept, k = open ? u - 0.55 - nKept * 0.07 - 0.25 - (i - nKept) * 0.16 : u - 0.55 - i * 0.07, a = springIn(k);
+        set(x, clamp(a * 2), 'scale(' + (0.6 + 0.4 * Math.max(0, Math.min(1.1, a))) + ')');
+        if (open && k > 0.6) x.style.boxShadow = '0 0 ' + (18 + 14 * Math.sin(u * 4 + i)) + 'px rgba(255,178,31,.35)';
+      });
+      var pa = ease((u - 1.2 - tiles.length * 0.08) / 0.5); set(pill, pa, 'translateY(' + (1 - pa) * 40 + 'px)');
+    };
+    draw.squad.fit = function(){ q(el, '.tile .nm').forEach(function(x){ fit(x, 168, 18); }); fit(pill.querySelector('b'), 830, 26); };
+    draw.squad.el = el;
+  })();
+
+  // ---- the big name who left: a hole, or already covered?
+  (function(){
+    var B = S.big, C = S.core, rows = (B || C).rows, tone = B ? B.tone : 'ok', sc = {ok: '#2fd98a', mid: '#ffb21f', bad: '#ff5d68'}[tone];
+    var pitch = rows.length > 3 ? 138 : 158;
+    var rowHtml = rows.map(function(r, i){ return '<div class="row' + (r.gain ? ' gn' : r.ok ? '' : ' no') + '" style="top:' + ((B ? 900 : 760) + i * pitch) + 'px"><span class="ic">' + (r.gain ? SWAP : r.ok ? CHECK : CROSS) + '</span><b>' + esc(r.text) + '</b><small>' + esc(r.sub || '') + '</small></div>'; }).join('');
+    var el = B ? scene('<div class="abs kick">The big name</div><div class="abs bn" style="inset:0">' + badge(B.initials) + '<span class="out">OUT</span>' +
+        '<div class="nm">' + esc(B.name) + '</div><div class="sb">' + esc(B.sub) + '</div><div class="wh">' + esc(B.where) + '</div>' +
+        '<div class="q">Is it a hole?</div></div>' + rowHtml + '<div class="stamp" style="--sc:' + sc + (rows.length > 3 ? ';top:1476px' : '') + '">' + esc(B.verdict) + '</div>')
+      : scene('<div class="abs kick">The big name</div><div class="abs big">Nobody big <em>left</em></div>' + rowHtml + '<div class="stamp" style="--sc:' + sc + ';top:1300px">Core kept</div>');
+    var parts = q(el, '.kick, .big, .bn .badge, .bn .nm, .bn .sb, .bn .wh'), outc = el.querySelector('.out'), qq = el.querySelector('.q'), rws = q(el, '.row'), stamp = el.querySelector('.stamp');
+    draw.big = function(u, out){
+      el.style.opacity = out;
+      parts.forEach(function(x, i){ if (x.classList.contains('badge')) pop(x, u, 0.15); else rise(x, u, 0.1 + i * 0.1); });
+      if (outc) { var o = springIn(u - 0.8); set(outc, clamp(o * 2), 'scale(' + Math.max(0, o) + ') rotate(' + (1 - clamp(o)) * -30 + 'deg)'); }
+      if (qq) rise(qq, u, 1.2);
+      rws.forEach(function(x, i){
+        var at = (B ? 1.9 : 0.9) + i * 0.85, a = ease((u - at) / 0.4); set(x, a, 'translateX(' + (1 - a) * -60 + 'px)');
+        var ic = x.querySelector('.ic'), ia = springIn(u - at - 0.12); ic.style.transform = 'scale(' + Math.max(0, ia) + ')';
+      });
+      var sa = springIn((u - ((B ? 1.9 : 0.9) + rws.length * 0.85 + 0.15)) * 1.3);
+      set(stamp, clamp(sa * 3), 'translateX(-50%) rotate(-5deg) scale(' + (sa === 0 ? 2.2 : 2.2 - 1.2 * Math.min(1.08, sa)) + ')');
+    };
+    draw.big.fit = function(){ var nm = el.querySelector('.bn .nm'); if (nm) fit(nm, 690, 60); rws.forEach(function(x){ fit(x.querySelector('b'), 850, 30); fit(x.querySelector('small'), 850, 24); }); fit(stamp, 900, 60); };
+    draw.big.el = el;
+  })();
+
+  // ---- the six phases of 2026, what walked out, and so the needs
+  (function(){
+    var col = function(r){ return r <= 3 ? '#2fd98a' : r <= 6 ? '#ffb21f' : '#ff5d68'; };
+    var html = '<div class="abs kick">IPL 2026, phase by phase</div><div class="abs big">' + (S.anyHole ? 'Where it <em>hurt</em>' : 'Strong in <em>every phase</em>') + '</div>';
+    var y = 596;
+    ['bat', 'bowl'].forEach(function(side){
+      html += '<div class="grp" style="top:' + y + 'px"><b>' + (side === 'bat' ? 'Batting' : 'Bowling') + '</b> · runs an over · rank of 10</div>'; y += 50;
+      S.bars.filter(function(b){ return b.side === side; }).forEach(function(b){
+        html += '<div class="bar" style="top:' + y + 'px;--bc:' + col(b.rank) + '" data-w="' + (11 - b.rank) / 10 + '" data-hole="' + (b.hole ? 1 : 0) + '"><span class="ph">' + esc(b.phase) + '</span>' +
+          '<span class="tk"><span class="fl"></span></span><span class="vl">' + esc(b.value) + '</span><span class="rk">' + esc(b.rankText) + '</span>' + (b.hole ? '<span class="tag">' + esc(b.tag) + '</span>' : '') + '</div>'; y += 84;
+      });
+      y += 26;
+    });
+    var L = S.left;
+    if (L) html += '<div class="ring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="22"/>' +
+      '<circle class="arc" cx="100" cy="100" r="84" fill="none" stroke="#ff5d68" stroke-width="22" stroke-linecap="round" stroke-dasharray="528" stroke-dashoffset="528"/></svg><b>0%</b></div>' +
+      '<div class="lft"><b>of their ' + esc(L.what) + ' have left</b><small>' + L.names.map(esc).join(' · ') + '</small></div>';
+    html += '<div class="needs" style="top:' + (L ? 1490 : 1290) + 'px">' + S.needs.map(function(n, i){ return '<span class="need' + (S.wish[i].real ? '' : ' up') + '"><i>' + (i + 1) + '</i>' + (S.wish[i].real ? '' : 'Upgrade: ') + esc(n) + '</span>'; }).join('') +
+      S.extra.map(function(n){ return '<span class="need x">+ ' + esc(n) + '</span>'; }).join('') + '</div>';
+    var el = scene(html);
+    var head = q(el, '.kick, .big'), grps = q(el, '.grp'), bars = q(el, '.bar'), arc = el.querySelector('.arc'), ringB = el.querySelector('.ring b'), ring = el.querySelector('.ring'), lft = el.querySelector('.lft'), needs = q(el, '.need');
+    draw.holes = function(u, out){
+      el.style.opacity = out;
+      head.forEach(function(x, i){ rise(x, u, i * 0.15); });
+      grps.forEach(function(x, i){ set(x, ease((u - 0.5 - i * 1.0) / 0.4)); });
+      bars.forEach(function(x, i){
+        var at = 0.65 + i * 0.28 + (i > 2 ? 0.25 : 0), a = ease((u - at) / 0.7);
+        set(x, ease((u - at) / 0.3)); x.querySelector('.fl').style.width = (a * parseFloat(x.dataset.w) * 100) + '%';
+        var rk = x.querySelector('.rk'), ra = springIn(u - at - 0.45); set(rk, clamp(ra * 2), 'scale(' + Math.max(0, ra) + ')');
+        var tag = x.querySelector('.tag'); if (tag) { var ta = springIn(u - at - 0.8); set(tag, clamp(ta * 2), 'scale(' + Math.max(0, ta) * (1 + 0.06 * Math.sin(u * 7)) + ')'); }
+      });
+      if (L) {
+        var la = ease((u - 3.4) / 0.9); set(ring, ease((u - 3.3) / 0.3)); arc.setAttribute('stroke-dashoffset', 528 - 528 * (L.pct / 100) * la); ringB.textContent = Math.round(L.pct * la) + '%';
+        rise(lft, u, 3.6);
+      }
+      needs.forEach(function(x, i){ pop(x, u, (L ? 5.0 : 3.6) + i * 0.3); });
+    };
+    draw.holes.fit = function(){ if (lft) { fit(lft.querySelector('b'), 720, 30); fit(lft.querySelector('small'), 720, 20); } };
+    draw.holes.el = el;
+  })();
+
+  // ---- the money: what one bidding war costs, and how many this purse can win
+  (function(){
+    var M = S.money, n = Math.max(1, Math.ceil(M.blocks)), blocks = '';
+    for (var i = 0; i < Math.min(4, n); i++) {
+      var w = Math.min(1, 1 / M.blocks), left = i * w, full = (i + 1) <= M.blocks + 1e-9;
+      if (left >= 1) break;
+      blocks += '<span class="blk' + (full ? '' : ' no') + '" style="left:' + left * 100 + '%;width:' + Math.min(w, 1 - left) * 100 + '%">' + (Math.min(w, 1 - left) < 0.24 ? '' : full ? 'War ' + (i + 1) : 'Not enough') + '</span>';
+    }
+    var el = scene('<div class="abs kick">The purse</div>' +
+      '<div class="abs purse">₹<span class="num">0</span><small>cr</small></div><div class="abs per">÷ ' + M.slots + ' places = ' + esc(M.avg) + ' each</div>' +
+      '<div class="abs warl">One bidding war last year: <b>' + esc(M.war) + '</b> <span style="color:#9fb0d6">(average of the top five buys)</span></div>' +
+      '<div class="abs meter">' + blocks + '</div>' +
+      '<div class="abs mv">' + esc(M.head[0]) + '<br><em>' + esc(M.head[1]) + '</em></div><div class="abs mt">' + esc(M.then) + '</div>' +
+      '<div class="abs pill' + (/must buy/.test(M.room) ? ' warn' : '') + '" style="top:1466px"><i>' + CHECK + '</i><b>' + esc(M.room) + '</b></div>');
+    var num = el.querySelector('.num'), parts = q(el, '.kick, .purse, .per, .warl'), meter = el.querySelector('.meter'), blk = q(el, '.blk'), mv = el.querySelector('.mv'), mt = el.querySelector('.mt'), pill = el.querySelector('.pill');
+    draw.money = function(u, out){
+      el.style.opacity = out;
+      parts.forEach(function(x, i){ rise(x, u, i * 0.35, 36); });
+      num.textContent = (parseFloat(M.purse) * ease((u - 0.1) / 0.9)).toFixed(2);
+      set(meter, ease((u - 1.5) / 0.4));
+      blk.forEach(function(x, i){ var a = ease((u - 1.8 - i * 0.55) / 0.5); x.style.clipPath = 'inset(0 ' + (1 - a) * 100 + '% 0 0)'; if (x.classList.contains('no')) x.style.opacity = 0.6 + 0.4 * Math.sin(u * 6); });
+      var va = springIn(u - 2.0 - blk.length * 0.55); set(mv, clamp(va * 2), 'scale(' + (0.7 + 0.3 * Math.max(0, va)) + ')'); mv.style.transformOrigin = 'left center';
+      rise(mt, u, 2.5 + blk.length * 0.55, 24);
+      var pa = ease((u - 3.1 - blk.length * 0.55) / 0.5); set(pill, pa, 'translateY(' + (1 - pa) * 40 + 'px)');
+    };
+    draw.money.fit = function(){ fit(el.querySelector('.warl'), 960, 26); fit(pill.querySelector('b'), 830, 26); fitBox(mv, 960, 250); fit(mt, 960, 28); };
+    draw.money.el = el;
+  })();
+
+  // ---- the wish list: Plan A with the facts and the rivals, then B and C if he goes
+  S.wish.forEach(function(Wn){
+    var A = Wn.plans[0], rest = Wn.plans.slice(1);
+    var chips = '<span class="chp' + (A.overseas ? ' o' : '') + '">' + (A.overseas ? 'Overseas' : 'Indian') + '</span>' + (A.own ? '<span class="chp">Already in the squad</span>' : A.style ? '<span class="chp">' + esc(A.style) + '</span>' : '');
+    var facts = A.options ? A.options.map(function(o, i){ return '<div class="opt" style="top:' + (64 + i * 132) + 'px">' + badge(o.initials) + '<b>' + esc(o.name) + '</b><small>' + esc(o.note) + '</small></div>'; }).join('')
+      : A.facts.map(function(f, i){ return '<div class="fact" style="top:' + (252 + i * 70) + 'px"><i>' + CHECK + '</i><b>' + esc(f) + '</b></div>'; }).join('');
+    var riv = Wn.rivals.length ? Wn.rivals.map(function(r){ return '<span class="rt">' + emblem('', '', r.code) + '<span>' + esc(r.code) + '</span><small>' + (r.plan ? 'their Plan ' + r.plan : 'same need') + '</small></span>'; }).join('')
+      : '<span class="none">' + (A.own ? 'No bid needed: the purse stays whole' : 'No team has him ahead of you: a chance at base price') + '</span>';
+    var html = '<div class="abs kick">Need ' + Wn.n + ' of ' + Wn.of + '</div><div class="abs wneed">' + esc(Wn.need) + '</div><div class="abs wwhy">' + esc(Wn.why) + '</div>' +
+      '<div class="abs pa"><span class="ptag">' + esc(A.own ? 'From inside' : A.tag) + '</span>' + (A.options ? '' : (A.own ? badge(A.initials) : target(A.initials)) + '<div class="pn">' + esc(A.name) + '</div><div class="chipz">' + chips + '</div>') + facts +
+      '<div class="ft">' + (A.options ? '<span>' + esc(A.by || 'Already in the squad') + '</span><span>·</span><span>Kept for ' + esc(S.sub.split(' ')[1]) + '</span>' : A.own ? '<span>Kept for ' + esc(S.sub.split(' ')[1]) + '</span>' : '<span>' + esc(A.span) + '</span><span>·</span><span>Base <b>' + esc(A.base) + '</b></span>' + (A.lastPrice ? '<span>·</span><span>' + esc(A.lastYear) + ' fee <b>' + esc(A.lastPrice) + '</b></span>' : '')) +
+      (A.talk.length ? '<span class="talk">In the talk: ' + esc(A.talk.join(', ')) + '</span>' : '') + '</div></div>' +
+      '<div class="abs rv"><span class="lb">' + (Wn.rivals.length ? 'Also after him' : A.own ? 'At the auction' : 'Rivals') + '</span>' + riv + '</div>' +
+      (rest.length ? '<div class="abs ifg">' + (A.own ? 'Or from the auction list ↓' : rest[0].own ? 'Or from inside ↓' : 'If he goes ↓') + '</div>' : '') +
+      rest.map(function(p, i){ return '<div class="pb' + (p.back ? ' bk' : '') + '" style="left:' + (60 + i * 492) + 'px"><span class="ptag">' + esc(p.tag) + '</span>' + (p.talk.length ? '<span class="talk">In the talk: ' + esc(p.talk.join(', ')) + '</span>' : '') +
+        (p.own ? badge(p.initials) : target(p.initials)) + '<div class="pn">' + esc(p.name) + '</div><div class="pf">' + (p.own ? 'Already in the squad' : p.back ? esc(p.was) : (p.overseas ? 'Overseas' : 'Indian') + (p.style ? ' · ' + esc(p.style) : '')) + '</div><div class="ps">' + esc(p.facts[0]) + '</div></div>'; }).join('');
+    var el = scene(html);
+    var head = q(el, '.kick, .wneed, .wwhy'), pa = el.querySelector('.pa'), bd = A.options ? null : pa.querySelector('.badge'), fs = q(pa, '.fact, .opt'), ft = pa.querySelector('.ft'), rv = el.querySelector('.rv'), rts = q(rv, '.rt, .none'), ifg = el.querySelector('.ifg'), pbs = q(el, '.pb');
+    draw['wish' + Wn.n] = function(u, out){
+      el.style.opacity = out;
+      head.forEach(function(x, i){ rise(x, u, i * 0.14); });
+      var a = ease((u - 0.6) / 0.55); set(pa, a, 'translateY(' + (1 - a) * 120 + 'px) scale(' + (0.96 + 0.04 * a) + ')');
+      var b = springIn(u - 0.95); if (bd) bd.style.transform = 'scale(' + Math.max(0, b) + ')';
+      fs.forEach(function(x, i){ var fa = ease((u - 1.35 - i * 0.45) / 0.4); set(x, fa, 'translateX(' + (1 - fa) * -40 + 'px)'); });
+      set(ft, ease((u - 2.3) / 0.4));
+      set(rv.querySelector('.lb'), ease((u - 2.8) / 0.35));
+      rts.forEach(function(x, i){ var ra = springIn(u - 3.0 - i * 0.22), k = u - 3.0 - i * 0.22; set(x, clamp(ra * 2), 'scale(' + Math.max(0, ra) + ') rotate(' + (k > 0 && k < 0.5 ? Math.sin(k * 40) * 6 * (1 - k * 2) : 0) + 'deg)'); });
+      if (ifg) rise(ifg, u, 4.2, 20);
+      pbs.forEach(function(x, i){ var pa2 = ease((u - 4.45 - i * 0.4) / 0.5); set(x, pa2, 'translateY(' + (1 - pa2) * 80 + 'px)'); });
+      pa.style.filter = u > 4.2 ? 'brightness(' + (1 - 0.22 * ease((u - 4.2) / 0.5)) + ')' : '';
+    };
+    draw['wish' + Wn.n].fit = function(){
+      fit(head[1], 960, 50); fit(head[2], 960, 24); fit(pa.querySelector('.pn'), 680, 50); fs.forEach(function(x){ var o = x.classList.contains('opt'); fit(x.querySelector(o ? ':scope > b' : 'b'), o ? 770 : 850, 26); if (o) fit(x.querySelector(':scope > small'), 770, 18); });
+      fitRow(ft); pbs.forEach(function(x){ fit(x.querySelector('.pn'), 318, 30); fit(x.querySelector('.pf'), 318, 16); fit(x.querySelector('.ps'), 430, 18); });
+    };
+    draw['wish' + Wn.n].el = el;
+  });
+
+  // ---- also in the talk: named by the experts for this team, not in our plans, and the reason from our numbers
+  if (S.talk && S.talk.length) (function(){
+    var ARROW = '<svg viewBox="0 0 24 24"><path d="M5 12h13M12.5 6l6 6-6 6"/></svg>';
+    var el = scene('<div class="abs kick">Also in the talk</div><div class="abs big">Named by the <em>experts</em></div><div class="abs wwhy" style="top:566px">Not in our plans. Here is why.</div>' +
+      S.talk.map(function(x, i){ return '<div class="wl" style="top:' + (676 + i * 410) + 'px">' + target(x.initials) + '<div class="pn">' + esc(x.name) + '</div><div class="by">In the talk: ' + esc(x.by.join(' · ')) + '</div>' +
+        '<div class="nt">' + esc(x.fact) + '</div><div class="ag"><i>' + ARROW + '</i><span>' + esc(x.read) + '</span></div></div>'; }).join(''));
+    var head = q(el, '.kick, .big, .wwhy'), rows = q(el, '.wl');
+    draw.talk = function(u, out){
+      el.style.opacity = out;
+      head.forEach(function(x, i){ rise(x, u, i * 0.15); });
+      rows.forEach(function(x, i){
+        var at = 0.7 + i * 1.1, a = ease((u - at) / 0.5); set(x, a, 'translateX(' + (1 - a) * 90 + 'px)');
+        var b = springIn(u - at - 0.2); x.querySelector('.badge').style.transform = 'scale(' + Math.max(0, b) + ')';
+        set(x.querySelector('.nt'), ease((u - at - 0.35) / 0.4));
+        var ag = x.querySelector('.ag'), g = ease((u - at - 0.75) / 0.4); set(ag, g, 'translateX(' + (1 - g) * -30 + 'px)');
+      });
+    };
+    draw.talk.fit = function(){
+      rows.forEach(function(x){ fit(x.querySelector('.pn'), 730, 40); fit(x.querySelector('.nt'), 890, 26); fit(x.querySelector('.by'), 700, 18); fit(x.querySelector('.ag span'), 830, 24); });
+      ['.nt', '.ag span'].forEach(function(sel){                     // the same size on every card: the smallest any of them needed
+        var els = q(el, sel), fs = Math.min.apply(null, els.map(function(e){ return parseFloat(getComputedStyle(e).fontSize); }));
+        els.forEach(function(e){ e.style.fontSize = fs + 'px'; });
+      });
+    };
+    draw.talk.el = el;
+  })();
+
+  // ---- ask and outro
+  (function(){
+    var words = S.ask.split(' '), half = Math.ceil(words.length / 2);
+    var el = scene('<div class="abs ask"><span>' + esc(words.slice(0, half).join(' ')) + '</span><span style="color:' + TEAM.shown + '">' + esc(words.slice(half).join(' ')) + '</span></div>' +
+      emblem('', 'left:390px;top:880px;width:300px;height:300px;border-width:8px') + '<div class="abs asub">' + esc(S.askSub) + '</div>');
+    var lines = q(el, '.ask span'), em = el.querySelector('.em'), sub = el.querySelector('.asub');
+    draw.ask = function(u, out){
+      el.style.opacity = out;
+      lines.forEach(function(l, i){ pop(l, u, 0.1 + i * 0.2); });
+      var ea = ease((u - 0.5) / 0.4); em.style.opacity = ea; em.style.transform = 'translateY(' + (-18 * Math.abs(Math.sin(u * 3.2)) * ea + (1 - ea) * 60) + 'px)';
+      set(sub, ease((u - 0.9) / 0.5));
+    };
+    draw.ask.fit = function(){ lines.forEach(function(l){ fit(l, 1000); }); };
+    draw.ask.el = el;
+    var o = scene('<div id="outro"><img src="../../logo.png" alt=""><div class="w">OVERLY<i>TIX</i></div><div class="l">' + esc(S.cta) + '</div><div class="g">' + esc(S.cta2) + '</div><div class="s">Beyond the Game. Into Intelligence.</div></div><div class="abs note" style="top:1560px">' + esc(S.note) + '</div>');
+    draw.outro = function(u){ var a = ease(u / 0.6); o.style.opacity = a; o.style.transform = 'scale(' + (1.04 - 0.04 * a) + ')'; };
+    draw.outro.el = o;
+  })();
+
+  var all = Object.keys(draw).map(function(k){ return draw[k].el; }), sweep = document.getElementById('sweep'), mark = document.getElementById('mark');
+  window.render = function(t){
+    sweep.style.transform = 'translateX(' + ((t * 38) % 1400 - 700) + 'px)';
+    mark.style.transform = 'rotate(' + (-8 + t * 0.4) + 'deg)';
+    all.forEach(function(s){ s.style.opacity = 0; });
+    var s = scenes.filter(function(x){ return t >= x.start && t < x.start + x.dur; })[0] || scenes[scenes.length - 1];
+    var u = t - s.start, out = 1 - ease((u - (s.dur - 0.35)) / 0.35);
+    var k = Math.max(1, (NOM[s.type.replace(/\d+$/, '')] || 0) / (0.85 * s.dur));     // a short scene plays its build-up faster, so it still finishes
+    set(hdr, s.type === 'outro' ? 1 - ease(u / 0.4) : 1);
+    var whoOn = ['hook', 'ask', 'outro'].indexOf(s.type) < 0;
+    set(who, whoOn ? 1 : s.type === 'hook' ? ease((u - (s.dur - 0.6)) / 0.5) : s.type === 'ask' ? 1 - ease(u / 0.35) : 0);
+    draw[s.type](u * k, out);
+  };
+  // Text is measured on a canvas in the element's own font, so the result does not depend on the box it sits in
+  // or on any transform an animation has left on it.
+  var cv = document.createElement('canvas').getContext('2d');
+  function textW(el, fs){ var cs = getComputedStyle(el), tx = el.textContent; if (cs.textTransform === 'uppercase') tx = tx.toUpperCase();
+    cv.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + fs + 'px ' + cs.fontFamily; return cv.measureText(tx).width + (parseFloat(cs.letterSpacing) || 0) * tx.length; }
+  function fit(el, maxW, min){ if (!el) return; el.style.whiteSpace = 'nowrap'; var fs = parseFloat(getComputedStyle(el).fontSize); while (textW(el, fs) > maxW && fs > (min || 24)) fs -= 2; el.style.fontSize = fs + 'px'; }
+  function fitBox(el, maxW, maxH){ var fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollHeight > maxH && fs > 30) { fs -= 2; el.style.fontSize = fs + 'px'; } }
+  function fitRow(el){ var fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 1 && fs > 16) { fs -= 1; el.style.fontSize = fs + 'px'; q(el, '.talk').forEach(function(x){ x.style.fontSize = (fs - 2) + 'px'; }); } }
+  window.render(0);
+  window.READY = Promise.all([document.fonts.ready].concat(Array.prototype.map.call(document.images, function(im){ return im.complete ? null : new Promise(function(r){ im.onload = im.onerror = r; }); }))).then(function(){
+    all.forEach(function(e){ e.style.opacity = 1; });               // measure with everything laid out
+    Object.keys(draw).forEach(function(k){ if (draw[k].fit) draw[k].fit(); });
+    fit(who.querySelector(':scope > b'), 780);
+    window.render(0);
+  });
+})();
+</script>
+</body>
+</html>

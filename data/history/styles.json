@@ -1,0 +1,2139 @@
+{
+ "source": "English Wikipedia infoboxes (CC BY-SA), found through Cricsheet's people register and Wikidata (ESPNcricinfo id, P2697); bowlers on the official IPL 2027 auction list take pace or spin from its set code",
+ "generatedAt": "2026-12-12T14:26:58Z",
+ "counts": {
+  "players": 499,
+  "withHand": 262,
+  "withBowl": 307
+ },
+ "clashes": [
+  "Ajay Yadav: Wikipedia 'Off break', auction set UFA6",
+  "Amit Kumar: Wikipedia 'Left arm medium-fast', auction set USP2",
+  "Lalit Yadav: Wikipedia 'Right-arm offbreak', auction set UFA5",
+  "Mayur Patel: Wikipedia 'Right arm fast medium', auction set USP3",
+  "Ramesh Kumar: Wikipedia 'Right-arm medium-fast', auction set USP3"
+ ],
+ "players": {
+  "AM Ghazanfar": {
+   "bat": "R",
+   "bowlRaw": "Right arm off spin",
+   "bowl": "spin",
+   "wiki": "Allah Ghazanfar",
+   "revid": 1388449690
+  },
+  "Abdul Samad": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Abdul Samad (Indian cricketer)",
+   "revid": 1390048576
+  },
+  "Abhilash Shetty": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Abhinav Manohar": {
+   "bat": "R",
+   "bowlRaw": "Leg break googly",
+   "bowl": "spin",
+   "wiki": "Abhinav Manohar",
+   "revid": 1389967428
+  },
+  "Abhishek Porel": {
+   "bat": "L",
+   "wiki": "Abishek Porel",
+   "revid": 1390906922
+  },
+  "Abhishek Sharma": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox spin",
+   "bowl": "spin",
+   "wiki": "Abhishek Sharma",
+   "revid": 1388448933
+  },
+  "Abishek Porel": {
+   "bat": "L",
+   "wiki": "Abishek Porel",
+   "revid": 1390906922
+  },
+  "Adam Milne": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Adam Milne",
+   "revid": 1389391223
+  },
+  "Aiden Markram": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Aiden Markram",
+   "revid": 1389648157
+  },
+  "Ajay Yadav": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Ajinkya Rahane": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off spin",
+   "bowl": "spin",
+   "wiki": "Ajinkya Rahane",
+   "revid": 1389967731
+  },
+  "Akash Deep": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Akash Deep",
+   "revid": 1388100744
+  },
+  "Akash Madhwal": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Akash Madhwal",
+   "revid": 1388945704
+  },
+  "Akash Singh": {
+   "bat": "R",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Akash Singh (cricketer, born 2002)",
+   "revid": 1388945708
+  },
+  "Akeal Hosein": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Akeal Hosein",
+   "revid": 1389648211
+  },
+  "Akshat Raghuwanshi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Akshat Raghuwanshi",
+   "revid": 1389967792
+  },
+  "Allah Mohammad Ghazanfar": {
+   "bat": "R",
+   "bowlRaw": "Right arm off spin",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set SP1",
+   "wiki": "Allah Ghazanfar",
+   "revid": 1388449690
+  },
+  "Amit Kumar": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Angkrish Raghuvanshi": {
+   "bat": "R",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Angkrish Raghuvanshi",
+   "revid": 1389968408
+  },
+  "Aniket Rahal": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Aniket Verma": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Aniket Verma",
+   "revid": 1390300322
+  },
+  "Anirudh Singh": {
+   "bat": "L",
+   "wiki": "Anirudh Singh (cricketer)",
+   "revid": 1390300328
+  },
+  "Ankit Kumar": {
+   "bat": "L",
+   "bowlRaw": "Left arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Ashwani Kumar (cricketer)",
+   "revid": 1390936010
+  },
+  "Anrich Nortje": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Anrich Nortje",
+   "revid": 1390703956
+  },
+  "Anshul Kamboj": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Anshul Kamboj",
+   "revid": 1389648940
+  },
+  "Anshuman Hooda": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Anuj Rawat": {
+   "bat": "L",
+   "bowlRaw": "|                role = Wicket-keeper-batter",
+   "bowl": null,
+   "wiki": "Anuj Rawat",
+   "revid": 1389311928
+  },
+  "Anukul Roy": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Anukul Roy",
+   "revid": 1390300470
+  },
+  "Arab Gul": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set SP1"
+  },
+  "Arbind Rai": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Arjun Tendulkar": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Arjun Tendulkar",
+   "revid": 1390049707
+  },
+  "Arshdeep Singh": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Arshdeep Singh",
+   "revid": 1387744944
+  },
+  "Ashutosh Sharma": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Ashutosh Sharma (cricketer)",
+   "revid": 1388450518
+  },
+  "Ashwani Kumar": {
+   "bat": "L",
+   "bowlRaw": "Left arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Ashwani Kumar (cricketer)",
+   "revid": 1390936010
+  },
+  "Atharva Taide": {
+   "bat": "L",
+   "bowlRaw": "Left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Atharva Taide",
+   "revid": 1389649421
+  },
+  "Atif Mushtaq": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Auqib Dar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Auqib Nabi",
+   "revid": 1389312259
+  },
+  "Avesh Khan": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Avesh Khan",
+   "revid": 1390703819
+  },
+  "Axar Patel": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Axar Patel",
+   "revid": 1390051319
+  },
+  "Ayush Badoni": {
+   "bat": "R",
+   "bowlRaw": "Right arm off break",
+   "bowl": "spin",
+   "wiki": "Ayush Badoni",
+   "revid": 1389969177
+  },
+  "Ayush Mhatre": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Ayush Mhatre",
+   "revid": 1390935493
+  },
+  "Azmatullah Omarzai": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Azmatullah Omarzai",
+   "revid": 1390301396
+  },
+  "Badal Rawat": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Bailapudi Yeswanth": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Ben Dwarshuis": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Ben Dwarshuis",
+   "revid": 1388451159
+  },
+  "Ben Stokes": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Ben Stokes",
+   "revid": 1390340161
+  },
+  "Bhuvneshwar Kumar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Bhuvneshwar Kumar",
+   "revid": 1390255176
+  },
+  "Billy Stanlake": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA4",
+   "wiki": "Billy Stanlake",
+   "revid": 1389313019
+  },
+  "Blair Tickner": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA5"
+  },
+  "Blessing Muzarabani": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Blessing Muzarabani",
+   "revid": 1388451489
+  },
+  "Cameron Green": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Cameron Green",
+   "revid": 1390283624
+  },
+  "Chetan Sakariya": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2",
+   "wiki": "Chetan Sakariya",
+   "revid": 1389651164
+  },
+  "Cooper Connolly": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Cooper Connolly",
+   "revid": 1389823782
+  },
+  "Corbin Bosch": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast medium",
+   "bowl": "pace",
+   "wiki": "Corbin Bosch",
+   "revid": 1389808561
+  },
+  "Daniel Sams": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Daniel Sams",
+   "revid": 1389652053
+  },
+  "Daryl Mitchell": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Daryl Mitchell (New Zealand cricketer)",
+   "revid": 1389408994
+  },
+  "Dasun Shanaka": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Dasun Shanaka",
+   "revid": 1391089438
+  },
+  "David Miller": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "David Miller (South African cricketer)",
+   "revid": 1389652300
+  },
+  "David Payne": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "David Payne (cricketer)",
+   "revid": 1391106727
+  },
+  "David Wiese": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "wiki": "David Wiese",
+   "revid": 1388453390
+  },
+  "Deepak Chahar": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Deepak Chahar",
+   "revid": 1388950796
+  },
+  "Deepak Hooda": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Deepak Hooda",
+   "revid": 1389652798
+  },
+  "Devdutt Padikkal": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Devdutt Padikkal",
+   "revid": 1390304158
+  },
+  "Dewald Brevis": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg-break",
+   "bowl": "spin",
+   "wiki": "Dewald Brevis",
+   "revid": 1390785492
+  },
+  "Dhruv Jurel": {
+   "bat": "R",
+   "wiki": "Dhruv Jurel",
+   "revid": 1390304223
+  },
+  "Dilshan Madushanka": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Dilshan Madushanka",
+   "revid": 1389315110
+  },
+  "Divansh Rawat": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "Donovan Ferreira": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Donovan Ferreira",
+   "revid": 1390786021
+  },
+  "Duan Jansen": {
+   "bat": "R",
+   "bowlRaw": "Left-arm Fast",
+   "bowl": "pace",
+   "wiki": "Duan Jansen",
+   "revid": 1390264795
+  },
+  "Dushmantha Chameera": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA4",
+   "wiki": "Dushmantha Chameera",
+   "revid": 1390710448
+  },
+  "Eshan Malinga": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast medium",
+   "bowl": "pace",
+   "wiki": "Eshan Malinga",
+   "revid": 1388952339
+  },
+  "Fazalhaq Farooqi": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Fazalhaq Farooqi",
+   "revid": 1388537203
+  },
+  "Finn Allen": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Finn Allen",
+   "revid": 1391106871
+  },
+  "Ganesh Suthar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "George Linde": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "George Linde",
+   "revid": 1389316664
+  },
+  "Gerald Coetzee": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Gerald Coetzee",
+   "revid": 1388953471
+  },
+  "Gideon Peters": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Glenn Phillips": {
+   "bat": "R",
+   "bowlRaw": "Right arm off-break",
+   "bowl": "spin",
+   "wiki": "Glenn Phillips (cricketer)",
+   "revid": 1390933506
+  },
+  "Gurdeep Singh Sodhi": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Gurjapneet Singh": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Gurjapneet Singh",
+   "revid": 1389975332
+  },
+  "Gurnoor Singh Brar": {
+   "bat": "L",
+   "bowlRaw": "Right-Arm fast",
+   "bowl": "pace",
+   "wiki": "Gurnoor Brar",
+   "revid": 1390934417
+  },
+  "Hardik Pandya": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Hardik Pandya",
+   "revid": 1389655019
+  },
+  "Harpreet Brar": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Harpreet Brar",
+   "revid": 1389655067
+  },
+  "Harsh Dubey": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Harsh Dubey",
+   "revid": 1390306328
+  },
+  "Harsh Raj": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2"
+  },
+  "Harsh Tanna": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Harshal Patel": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Harshal Patel",
+   "revid": 1389655156
+  },
+  "Harshit Rana": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Harshit Rana",
+   "revid": 1389975667
+  },
+  "Heinrich Klaasen": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off spin",
+   "bowl": "spin",
+   "wiki": "Heinrich Klaasen",
+   "revid": 1390934432
+  },
+  "Himmat Singh": {
+   "bat": "R",
+   "bowlRaw": "Right arm off break",
+   "bowl": "spin",
+   "wiki": "Himmat Singh (cricketer)",
+   "revid": 1390704204
+  },
+  "Hrithik Shokeen": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Hrithik Shokeen",
+   "revid": 1388457420
+  },
+  "Irfan Umair": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Ishan Kishan": {
+   "bat": "L",
+   "bowlRaw": "Leg break, Off-break",
+   "bowl": "spin",
+   "wiki": "Ishan Kishan",
+   "revid": 1390749482
+  },
+  "Ishant Bhardwaj": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Ishant Sharma": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2",
+   "wiki": "Ishant Sharma",
+   "revid": 1389656213
+  },
+  "JJ Basson": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Jacob Bethell": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Jacob Bethell",
+   "revid": 1388468274
+  },
+  "Jacob Duffy": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Jacob Duffy",
+   "revid": 1389005898
+  },
+  "Jake Fraser-McGurk": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Jake Fraser-McGurk",
+   "revid": 1390307587
+  },
+  "Jakeem Pollard": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Jamie Overton": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Jamie Overton",
+   "revid": 1390307761
+  },
+  "Jason Holder": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Jason Holder",
+   "revid": 1390307815
+  },
+  "Jasprit Bumrah": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Jasprit Bumrah",
+   "revid": 1389080511
+  },
+  "Jassinder Singh": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Jayant Yadav": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off-break",
+   "bowl": "spin",
+   "wiki": "Jayant Yadav",
+   "revid": 1389656716
+  },
+  "Jayden Seales": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA5"
+  },
+  "Jaydev Unadkat": {
+   "bat": "R",
+   "bowlRaw": "Left-arm medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Jaydev Unadkat",
+   "revid": 1389052941
+  },
+  "Jhathavedh Subramanyan": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Jikku Bright": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Jishan Adil": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Jitender Rana": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "Jitesh Sharma": {
+   "bat": "R",
+   "wiki": "Jitesh Sharma",
+   "revid": 1388459107
+  },
+  "Jofra Archer": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Jofra Archer",
+   "revid": 1390308136
+  },
+  "Jordan Cox": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off-break",
+   "bowl": "spin",
+   "wiki": "Jordan Cox (cricketer)",
+   "revid": 1390308504
+  },
+  "Jos Buttler": {
+   "bat": "R",
+   "bowlRaw": "none}}",
+   "bowl": null,
+   "wiki": "Jos Buttler",
+   "revid": 1388538263
+  },
+  "Josh Hazlewood": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Josh Hazlewood",
+   "revid": 1390750426
+  },
+  "Josh Inglis": {
+   "bat": "R",
+   "bowlRaw": "| role = Wicket-keeper-batter",
+   "bowl": null,
+   "wiki": "Josh Inglis",
+   "revid": 1389320510
+  },
+  "KL Rahul": {
+   "bat": "R",
+   "wiki": "KL Rahul",
+   "revid": 1390247828
+  },
+  "KM Asif": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3",
+   "wiki": "KM Asif",
+   "revid": 1389979011
+  },
+  "Kagiso Rabada": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Kagiso Rabada",
+   "revid": 1389893264
+  },
+  "Kamindu Mendis": {
+   "bat": "L",
+   "wiki": "Kamindu Mendis",
+   "revid": 1390308707
+  },
+  "Karthik B Nair": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2",
+   "wiki": "Karun Nair",
+   "revid": 1390710219
+  },
+  "Kartik Chadha": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Kartik Sharma": {
+   "bat": "R",
+   "bowlRaw": "| role = Wicket keeper batter",
+   "bowl": null,
+   "wiki": "Kartik Sharma",
+   "revid": 1390934151
+  },
+  "Kartik Tyagi": {
+   "bat": "R",
+   "bowlRaw": "Right arm fast",
+   "bowl": "pace",
+   "wiki": "Kartik Tyagi",
+   "revid": 1389657546
+  },
+  "Karun Nair": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Karun Nair",
+   "revid": 1390710219
+  },
+  "Keemo Paul": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Keemo Paul",
+   "revid": 1388460708
+  },
+  "Keshav Maharaj": {
+   "bat": "R",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Keshav Maharaj",
+   "revid": 1390265270
+  },
+  "Khairullah Nikmal": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Khaleel Ahmed": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast medium",
+   "bowl": "pace",
+   "wiki": "Khaleel Ahmed",
+   "revid": 1388957801
+  },
+  "Krunal Pandya": {
+   "bat": "L",
+   "bowlRaw": "Slow left arm orthodox",
+   "bowl": "spin",
+   "wiki": "Krunal Pandya",
+   "revid": 1389979122
+  },
+  "Kuldeep Sen": {
+   "bat": "R",
+   "bowlRaw": "Right arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Kuldeep Sen",
+   "revid": 1389392630
+  },
+  "Kuldeep Yadav": {
+   "bat": "L",
+   "bowlRaw": "Left-arm wrist spin",
+   "bowl": "spin",
+   "wiki": "Kuldeep Yadav",
+   "revid": 1390707013
+  },
+  "Kuldip Yadav": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Kulwant Khejroliya": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Kulwant Khejroliya",
+   "revid": 1388957972
+  },
+  "Kumar Kartikeya": {
+   "bat": "R",
+   "bowlRaw": "Slow Left arm Orthodox, Left arm Wrist spin",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1",
+   "wiki": "Kumar Kartikeya",
+   "revid": 1389979149
+  },
+  "Kumar Kushagra": {
+   "bat": "R",
+   "bowlRaw": "|                role = Wicket-keeper batsman",
+   "bowl": null,
+   "wiki": "Kumar Kushagra",
+   "revid": 1388461390
+  },
+  "Kwena Maphaka": {
+   "bat": "L",
+   "bowlRaw": "Left-arm Fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA4",
+   "wiki": "Kwena Maphaka",
+   "revid": 1389391988
+  },
+  "Kyle Jamieson": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Kyle Jamieson",
+   "revid": 1391091225
+  },
+  "Lalit Yadav": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "Liam Livingstone": {
+   "bat": "R",
+   "wiki": "Liam Livingstone",
+   "revid": 1389321984
+  },
+  "Lizaad Williams": {
+   "bat": "L",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA4",
+   "wiki": "Lizaad Williams",
+   "revid": 1389323106
+  },
+  "Lockie Ferguson": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Lockie Ferguson",
+   "revid": 1390489599
+  },
+  "Luke Wood": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Luke Wood (cricketer)",
+   "revid": 1389659302
+  },
+  "Lungisani Ngidi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Lungi Ngidi",
+   "revid": 1390265370
+  },
+  "M Nidheesh": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2"
+  },
+  "MS Dhoni": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "MS Dhoni",
+   "revid": 1390060328
+  },
+  "Maheesh Theekshana": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set SP1",
+   "wiki": "Maheesh Theekshana",
+   "revid": 1388959348
+  },
+  "Mahipal Lamror": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Mahipal Lomror",
+   "revid": 1388959387
+  },
+  "Mahipal Lomror": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Mahipal Lomror",
+   "revid": 1388959387
+  },
+  "Mahli Beardman": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2"
+  },
+  "Manan Vohra": {
+   "bat": "R",
+   "bowlRaw": "Right arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Manan Vohra",
+   "revid": 1388959476
+  },
+  "Manav Suthar": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox spin",
+   "bowl": "spin",
+   "wiki": "Manav Suthar",
+   "revid": 1389323450
+  },
+  "Manimaran Siddharth": {
+   "bat": "R",
+   "bowlRaw": "Slow left arm orthodox",
+   "bowl": "spin",
+   "wiki": "Manimaran Siddharth",
+   "revid": 1390706322
+  },
+  "Manish Pandey": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Manish Pandey",
+   "revid": 1390750802
+  },
+  "Manit Jasrotia": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "Marco Jansen": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast",
+   "bowl": "pace",
+   "wiki": "Marco Jansen",
+   "revid": 1390490306
+  },
+  "Marcus Stoinis": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Marcus Stoinis",
+   "revid": 1389323553
+  },
+  "Matheesha Pathirana": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Matheesha Pathirana",
+   "revid": 1390311262
+  },
+  "Matt Henry": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Matt Henry (cricketer)",
+   "revid": 1390366779
+  },
+  "Matthew Breetzke": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Matthew Breetzke",
+   "revid": 1390703887
+  },
+  "Matthew Fisher": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA4"
+  },
+  "Matthew Potts": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA5"
+  },
+  "Matthew Short": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Matthew Short",
+   "revid": 1388539354
+  },
+  "Mayank Markande": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1",
+   "wiki": "Mayank Markande",
+   "revid": 1388959991
+  },
+  "Mayank Yadav": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Mayank Yadav",
+   "revid": 1389981680
+  },
+  "Mayur Patel": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Michael Bracewell": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Michael Bracewell (cricketer)",
+   "revid": 1391120592
+  },
+  "Mitch Owen": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Mitchell Owen",
+   "revid": 1390489709
+  },
+  "Mitchell Marsh": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Mitchell Marsh",
+   "revid": 1390750191
+  },
+  "Mitchell Santner": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Mitchell Santner",
+   "revid": 1388960263
+  },
+  "Mitchell Starc": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast",
+   "bowl": "pace",
+   "wiki": "Mitchell Starc",
+   "revid": 1390708912
+  },
+  "Mohammad Nabi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off spin",
+   "bowl": "spin",
+   "wiki": "Mohammad Nabi",
+   "revid": 1389324396
+  },
+  "Mohammad Siraj": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Mohammed Siraj",
+   "revid": 1389660539
+  },
+  "Mohammed Izhar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Mohammed Shami": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Mohammed Shami",
+   "revid": 1390706557
+  },
+  "Mohd. Arshad Khan": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Shahrukh Khan (cricketer)",
+   "revid": 1390316010
+  },
+  "Mohit Rathee": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Mohsin Khan": {
+   "bat": "L",
+   "bowlRaw": "Left arm medium fast",
+   "bowl": "pace",
+   "wiki": "Mohsin Khan (Indian cricketer)",
+   "revid": 1389982287
+  },
+  "Money Grewal": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Mujeeb Ur Rahman": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set SP1",
+   "wiki": "Mujeeb Ur Rahman",
+   "revid": 1388539895
+  },
+  "Mukesh Choudhary": {
+   "bat": "L",
+   "bowlRaw": "Left arm medium",
+   "bowl": "pace",
+   "wiki": "Mukesh Choudhary",
+   "revid": 1388465985
+  },
+  "Mukesh Kumar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Mukesh Kumar (cricketer)",
+   "revid": 1389982410
+  },
+  "Musheer Khan": {
+   "bat": "R",
+   "bowlRaw": "Left-arm orthodox spin",
+   "bowl": "spin",
+   "wiki": "Musheer Khan",
+   "revid": 1389670095
+  },
+  "Mustafizur Rahman": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Mustafizur Rahman",
+   "revid": 1391120762
+  },
+  "Naman Dhir": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Naman Dhir",
+   "revid": 1386044727
+  },
+  "Naman Tiwari": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Nandre Burger": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Nandre Burger",
+   "revid": 1390312261
+  },
+  "Nathan Ellis": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Nathan Ellis",
+   "revid": 1388960817
+  },
+  "Navdeep Saini": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Navdeep Saini",
+   "revid": 1390312395
+  },
+  "Navpreet Singh": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Nehal Wadhera": {
+   "bat": "L",
+   "bowlRaw": "Right-arm Legbreak",
+   "bowl": "spin",
+   "wiki": "Nehal Wadhera",
+   "revid": 1390489351
+  },
+  "Nicholas Pooran": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Nicholas Pooran",
+   "revid": 1388961219
+  },
+  "Nishant Sindhu": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Nishant Sindhu",
+   "revid": 1389661594
+  },
+  "Nitish Kumar Reddy": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Nitish Kumar Reddy",
+   "revid": 1389729922
+  },
+  "Nitish Rana": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Nitish Rana",
+   "revid": 1390709254
+  },
+  "Noor Ahmad": {
+   "bat": "R",
+   "bowlRaw": "Left-arm unorthodox spin",
+   "bowl": "spin",
+   "wiki": "Noor Ahmad",
+   "revid": 1389661691
+  },
+  "Nuwan Thushara": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Nuwan Thushara",
+   "revid": 1390934865
+  },
+  "Onkar Tarmale": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Ottneil Baartman": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3"
+  },
+  "Parush Mandal": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA5"
+  },
+  "Pat Cummins": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Pat Cummins",
+   "revid": 1390571511
+  },
+  "Pathum Nissanka": {
+   "bat": "R",
+   "bowlRaw": "|role = Top-order batter",
+   "bowl": null,
+   "wiki": "Pathum Nissanka",
+   "revid": 1390934923
+  },
+  "Phil Salt": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off spin",
+   "bowl": "spin",
+   "wiki": "Phil Salt",
+   "revid": 1390313977
+  },
+  "Prabhsimran Singh": {
+   "bat": "R",
+   "wiki": "Prabhsimran Singh",
+   "revid": 1389326417
+  },
+  "Praful Hinge": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Praful Hinge",
+   "revid": 1389326428
+  },
+  "Pranav Ragavendra": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Prashant Solanki": {
+   "bat": "R",
+   "bowlRaw": "Right-arm Legbreak",
+   "bowl": "spin",
+   "wiki": "Prashant Solanki",
+   "revid": 1389663332
+  },
+  "Prashant Veer": {
+   "bat": "L",
+   "bowlRaw": "Left-arm orthodox spin",
+   "bowl": "spin",
+   "wiki": "Prashant Veer",
+   "revid": 1385299931
+  },
+  "Prasidh Krishna": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Prasidh Krishna",
+   "revid": 1390314122
+  },
+  "Pratyush Kumar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Praveen Dubey": {
+   "bat": "R",
+   "bowlRaw": "Leg break googly",
+   "bowl": "spin",
+   "wiki": "Praveen Dubey",
+   "revid": 1390489870
+  },
+  "Pravin Dubey": {
+   "bat": "R",
+   "bowlRaw": "Leg break googly",
+   "bowl": "spin",
+   "wiki": "Praveen Dubey",
+   "revid": 1390489870
+  },
+  "Prince Yadav": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "wiki": "Prince Yadav",
+   "revid": 1388962453
+  },
+  "Prithvi Shaw": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Prithvi Shaw",
+   "revid": 1388962467
+  },
+  "Quinton de Kock": {
+   "bat": "L",
+   "bowlRaw": "| role = Wicket-keeper",
+   "bowl": null,
+   "wiki": "Quinton de Kock",
+   "revid": 1390263782
+  },
+  "R. Sai Kishore": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Sai Kishore",
+   "revid": 1389328159
+  },
+  "Rachin Ravindra": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Rachin Ravindra",
+   "revid": 1390662314
+  },
+  "Raghu Sharma": {
+   "bat": "R",
+   "bowlRaw": "Legbreak googly",
+   "bowl": "spin",
+   "wiki": "Raghu Sharma (cricketer)",
+   "revid": 1388962596
+  },
+  "Rahul Bhutra": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Rahul Chahar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Rahul Chahar",
+   "revid": 1388468711
+  },
+  "Rahul Kumar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Vinay Kumar",
+   "revid": 1388474604
+  },
+  "Rahul Tewatia": {
+   "bat": "L",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Rahul Tewatia",
+   "revid": 1390061895
+  },
+  "Rahul Tripathi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Rahul Tripathi",
+   "revid": 1388962627
+  },
+  "Raj Angad Bawa": {
+   "bat": "L",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Raj Angad Bawa",
+   "revid": 1389984484
+  },
+  "Raj Limbani": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1"
+  },
+  "Rajat Patidar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Rajat Patidar",
+   "revid": 1389984503
+  },
+  "Rakshan Readdi": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Ramandeep Singh": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Ramandeep Singh (cricketer)",
+   "revid": 1388468896
+  },
+  "Ramesh Kumar": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Rashid Khan": {
+   "bat": "R",
+   "bowlRaw": "Leg break googly",
+   "bowl": "spin",
+   "wiki": "Rashid Khan",
+   "revid": 1389663932
+  },
+  "Rasikh Dar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast medium",
+   "bowl": "pace",
+   "wiki": "Rasikh Salam",
+   "revid": 1389556133
+  },
+  "Ravi Bishnoi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm legbreak",
+   "bowl": "spin",
+   "wiki": "Ravi Bishnoi",
+   "revid": 1388962900
+  },
+  "Ravindra Jadeja": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Ravindra Jadeja",
+   "revid": 1391092084
+  },
+  "Reece Topley": {
+   "bat": "R",
+   "bowlRaw": "Left-arm Fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA5",
+   "wiki": "Reece Topley",
+   "revid": 1389607616
+  },
+  "Richard Gleeson": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA5",
+   "wiki": "Richard Gleeson",
+   "revid": 1388963146
+  },
+  "Riley Meredith": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Riley Meredith",
+   "revid": 1389664366
+  },
+  "Rishabh Pant": {
+   "bat": "L",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Rishabh Pant",
+   "revid": 1390712573
+  },
+  "Rishabh Rajput": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2"
+  },
+  "Riyan Parag": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break, leg break",
+   "bowl": "spin",
+   "wiki": "Riyan Parag",
+   "revid": 1388963262
+  },
+  "Robin Minz": {
+   "bat": "L",
+   "bowlRaw": "Slow left arm orthodox",
+   "bowl": "spin",
+   "wiki": "Robin Minz",
+   "revid": 1385299401
+  },
+  "Rohan Bhutra": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Rohit Kumar": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Vinay Kumar",
+   "revid": 1388474604
+  },
+  "Romario Shepherd": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Romario Shepherd",
+   "revid": 1388469932
+  },
+  "Rovman Powell": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Rovman Powell",
+   "revid": 1388963581
+  },
+  "Ruturaj Gaikwad": {
+   "bat": "R",
+   "bowlRaw": "Right arm off break",
+   "bowl": "spin",
+   "wiki": "Ruturaj Gaikwad",
+   "revid": 1390930277
+  },
+  "Ryan Rickelton": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Ryan Rickelton",
+   "revid": 1389373534
+  },
+  "Safvan Patel": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2"
+  },
+  "Sahil Bhaskar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Sai Sudharsan": {
+   "bat": "L",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Sai Sudharsan",
+   "revid": 1390062666
+  },
+  "Sakib Hussain": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Sakib Hussain",
+   "revid": 1375585137
+  },
+  "Salil Arora": {
+   "bat": "R",
+   "wiki": "Salil Arora",
+   "revid": 1390842105
+  },
+  "Sam Curran": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Sam Curran",
+   "revid": 1390706779
+  },
+  "Sameer Rizvi": {
+   "bat": "R",
+   "bowlRaw": "Right arm off break",
+   "bowl": "spin",
+   "wiki": "Sameer Rizvi",
+   "revid": 1389665251
+  },
+  "Sandeep Sharma": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast medium",
+   "bowl": "pace",
+   "wiki": "Sandeep Sharma",
+   "revid": 1390315548
+  },
+  "Sanju Samson": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off-spin",
+   "bowl": "spin",
+   "wiki": "Sanju Samson",
+   "revid": 1390304887
+  },
+  "Sanvir Singh": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium",
+   "bowl": "pace",
+   "wiki": "Sanvir Singh",
+   "revid": 1390315659
+  },
+  "Sarfaraz Khan": {
+   "bat": "R",
+   "bowlRaw": "Legbreak",
+   "bowl": "spin",
+   "wiki": "Sarfaraz Khan (cricketer)",
+   "revid": 1389328410
+  },
+  "Satvik Deswal": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Satyanarayana Raju": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA1",
+   "wiki": "Satyanarayana Raju (cricketer)",
+   "revid": 1389665476
+  },
+  "Saurabh Dubey": {
+   "bat": null,
+   "bowlRaw": "|                role =",
+   "bowl": null,
+   "wiki": "Saurabh Dubey (Maharashtra cricketer)",
+   "revid": 1388104783
+  },
+  "Sayan Ghosh": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Sayed Irfan Aftab": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Shahbaz Ahmed": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Shahbaz Ahmed (cricketer)",
+   "revid": 1390315926
+  },
+  "Shai Hope": {
+   "bat": "R",
+   "bowlRaw": "Left-arm medium",
+   "bowl": "pace",
+   "wiki": "Shai Hope",
+   "revid": 1389665693
+  },
+  "Shamar Joseph": {
+   "bat": "L",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Shamar Joseph",
+   "revid": 1389328693
+  },
+  "Shardul Thakur": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Shardul Thakur",
+   "revid": 1389328744
+  },
+  "Shashank Singh": {
+   "bat": "R",
+   "wiki": "Shashank Singh",
+   "revid": 1388471271
+  },
+  "Sherfane Rutherford": {
+   "bat": "L",
+   "bowlRaw": "Right-arm Fast medium",
+   "bowl": "pace",
+   "wiki": "Sherfane Rutherford",
+   "revid": 1389328847
+  },
+  "Shimron Hetmyer": {
+   "bat": "L",
+   "wiki": "Shimron Hetmyer",
+   "revid": 1390316288
+  },
+  "Shivam Dube": {
+   "bat": "L",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Shivam Dube",
+   "revid": 1389328927
+  },
+  "Shivam Mavi": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Shivam Mavi",
+   "revid": 1389053072
+  },
+  "Shivam Shukla": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP1"
+  },
+  "Shreyas Gopal": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Shreyas Gopal",
+   "revid": 1390653330
+  },
+  "Shreyas Iyer": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Shreyas Iyer",
+   "revid": 1389604410
+  },
+  "Shubham Dubey": {
+   "bat": "L",
+   "bowlRaw": "Right-arm offbreak",
+   "bowl": "spin",
+   "wiki": "Shubham Dubey",
+   "revid": 1389986522
+  },
+  "Shubman Gill": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Shubman Gill",
+   "revid": 1390749226
+  },
+  "Simarjeet Singh": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2",
+   "wiki": "Simarjeet Singh",
+   "revid": 1389666085
+  },
+  "Sonny Baker": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2"
+  },
+  "Spencer Johnson": {
+   "bat": "L",
+   "bowlRaw": "Left-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Spencer Johnson (cricketer)",
+   "revid": 1390316728
+  },
+  "Sunil Kumar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA6"
+  },
+  "Sunil Narine": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Sunil Narine",
+   "revid": 1389330183
+  },
+  "Suryakumar Yadav": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Suryakumar Yadav",
+   "revid": 1389330235
+  },
+  "Suryansh Shedge": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Suryansh Shedge",
+   "revid": 1390934451
+  },
+  "Sushant Mishra": {
+   "bat": "L",
+   "bowlRaw": "Left arm medium fast",
+   "bowl": "pace",
+   "wiki": "Sushant Mishra",
+   "revid": 1390317263
+  },
+  "Suyash Sharma": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg-break",
+   "bowl": "spin",
+   "wiki": "Suyash Sharma",
+   "revid": 1390317286
+  },
+  "Swapnil Singh": {
+   "bat": "R",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Swapnil Singh",
+   "revid": 1390317293
+  },
+  "T. Natarajan": {
+   "bat": "L",
+   "bowlRaw": "Left-arm medium",
+   "bowl": "pace",
+   "wiki": "T. Natarajan",
+   "revid": 1390711011
+  },
+  "Tanush Kotian": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Tanush Kotian",
+   "revid": 1390317373
+  },
+  "Tejpreet Singh": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP3"
+  },
+  "Tilak Varma": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off-break",
+   "bowl": "spin",
+   "wiki": "Tilak Varma",
+   "revid": 1390971643
+  },
+  "Tim David": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Tim David",
+   "revid": 1389279665
+  },
+  "Tim Seifert": {
+   "bat": "R",
+   "bowlRaw": "|               role = Wicket-keeper-batsman",
+   "bowl": null,
+   "wiki": "Tim Seifert",
+   "revid": 1391116570
+  },
+  "Tom Balkin": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA3"
+  },
+  "Tom Banton": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Tom Banton",
+   "revid": 1389750665
+  },
+  "Tom Curran": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Tom Curran (cricketer)",
+   "revid": 1388473765
+  },
+  "Travis Head": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Travis Head",
+   "revid": 1389667729
+  },
+  "Trent Boult": {
+   "bat": "R",
+   "bowlRaw": "Left-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Trent Boult",
+   "revid": 1390317983
+  },
+  "Tristan Stubbs": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Tristan Stubbs",
+   "revid": 1390785787
+  },
+  "Tushar Deshpande": {
+   "bat": "L",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA1",
+   "wiki": "Tushar Deshpande",
+   "revid": 1389392177
+  },
+  "Umesh Yadav": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Umesh Yadav",
+   "revid": 1390072145
+  },
+  "Umran Malik": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA2",
+   "wiki": "Umran Malik",
+   "revid": 1390318153
+  },
+  "Urvil Patel": {
+   "bat": "R",
+   "bowlRaw": "|                role = Wicket keeper batter",
+   "bowl": null,
+   "wiki": "Urvil Patel",
+   "revid": 1390318199
+  },
+  "Vaibhav Arora": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Vaibhav Arora",
+   "revid": 1389988416
+  },
+  "Vaibhav Sooryavanshi": {
+   "bat": "L",
+   "bowlRaw": "Slow left-arm orthodox",
+   "bowl": "spin",
+   "wiki": "Vaibhav Sooryavanshi",
+   "revid": 1390957057
+  },
+  "Varun Chakaravarthy": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break googly",
+   "bowl": "spin",
+   "wiki": "Varun Chakravarthy",
+   "revid": 1390318317
+  },
+  "Venkatesh Iyer": {
+   "bat": "L",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Venkatesh Iyer",
+   "revid": 1389668082
+  },
+  "Vidwath Kaverappa": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4",
+   "wiki": "Vidwath Kaverappa",
+   "revid": 1389668162
+  },
+  "Vignesh Puthur": {
+   "bat": "L",
+   "bowlRaw": "Left-arm wrist spin",
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2",
+   "wiki": "Vignesh Puthur",
+   "revid": 1389393008
+  },
+  "Vijay Kumar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA4"
+  },
+  "Virat Kohli": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Virat Kohli",
+   "revid": 1390599953
+  },
+  "Vishal Nishad": {
+   "bowl": "spin",
+   "bowlFrom": "official auction list, set USP2"
+  },
+  "Vishnu Vinod": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Vishnu Vinod",
+   "revid": 1389668279
+  },
+  "Vivek Shelar": {
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set UFA2"
+  },
+  "Vyshak Vijaykumar": {
+   "bat": "R",
+   "bowlRaw": "Right arm medium",
+   "bowl": "pace",
+   "wiki": "Vijaykumar Vyshak",
+   "revid": 1389668173
+  },
+  "Wanindu Hasaranga": {
+   "bat": "R",
+   "bowlRaw": "Right-arm Leg break",
+   "bowl": "spin",
+   "wiki": "Wanindu Hasaranga",
+   "revid": 1390704070
+  },
+  "Washington Sundar": {
+   "bat": "L",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Washington Sundar",
+   "revid": 1390749352
+  },
+  "Will Jacks": {
+   "bat": "R",
+   "bowlRaw": "Right-arm off break",
+   "bowl": "spin",
+   "wiki": "Will Jacks",
+   "revid": 1388734001
+  },
+  "Will O'Rourke": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast",
+   "bowl": "pace",
+   "bowlFrom": "official auction list, set FA3",
+   "wiki": "Will O'Rourke (cricketer)",
+   "revid": 1388967732
+  },
+  "Xavier Bartlett": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Xavier Bartlett",
+   "revid": 1389278934
+  },
+  "Yajas Sharma": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium",
+   "bowl": "pace",
+   "wiki": "Yashpal Sharma (cricketer)",
+   "revid": 1388475806
+  },
+  "Yash Dayal": {
+   "bat": "R",
+   "bowlRaw": "Left arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Yash Dayal",
+   "revid": 1389989671
+  },
+  "Yash Dhull": {
+   "bat": "R",
+   "bowlRaw": "Right arm off break",
+   "bowl": "spin",
+   "wiki": "Yash Dhull",
+   "revid": 1390319274
+  },
+  "Yash Thakur": {
+   "bat": "R",
+   "bowlRaw": "Right-arm fast-medium",
+   "bowl": "pace",
+   "wiki": "Yash Thakur",
+   "revid": 1389332499
+  },
+  "Yashasvi Jaiswal": {
+   "bat": "L",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Yashasvi Jaiswal",
+   "revid": 1390742122
+  },
+  "Yudhvir Charak": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Yudhvir Singh (cricketer)",
+   "revid": 1390319325
+  },
+  "Yudhvir Singh": {
+   "bat": "R",
+   "bowlRaw": "Right-arm medium-fast",
+   "bowl": "pace",
+   "wiki": "Yudhvir Singh (cricketer)",
+   "revid": 1390319325
+  },
+  "Yuzvendra Chahal": {
+   "bat": "R",
+   "bowlRaw": "Right-arm leg break",
+   "bowl": "spin",
+   "wiki": "Yuzvendra Chahal",
+   "revid": 1388542739
+  },
+  "Zeeshan Ansari": {
+   "bat": "R",
+   "bowlRaw": "Legbreak googly",
+   "bowl": "spin",
+   "wiki": "Zeeshan Ansari",
+   "revid": 1390712723
+  }
+ }
+}

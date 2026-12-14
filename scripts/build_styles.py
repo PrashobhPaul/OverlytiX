@@ -9,7 +9,7 @@ article, found without guessing names:
   1. Cricsheet's own register of the IPL matches maps each player name to a Cricsheet id;
      Cricsheet's people register maps that id to the player's ESPNcricinfo id.
   2. Wikidata maps the ESPNcricinfo id (property P2697) to the Wikipedia article.
-  3. The article's infobox gives "batting" (Right-handed / Left-handed) and "bowling"
+  3. The article's infobox (read through Special:Export, 40 pages a request) gives "batting" and "bowling"
      (for example "Right-arm fast-medium" or "Slow left-arm orthodox").
 
 Players on the official auction list with no IPL match in Cricsheet have no id to start from:
@@ -20,7 +20,8 @@ disagree for a bowler, the official list wins and the clash is logged.
 Each entry records the Wikipedia revision it was read from. Runs in GitHub Actions with the
 history data; CRICSHEET_ZIP may point to a local copy of ipl_json.zip.
 """
-import csv, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import csv, hashlib, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 UA = "OverlytixBot/1.0 (https://prashobhpaul.github.io/OverlytiX/; data job)"
@@ -71,7 +72,9 @@ def infobox(wikitext):
     for key in ("batting", "bowling"):
         m = re.search(r"^\s*\|\s*" + key + r"\s*=\s*(.*)$", wikitext, flags=re.M | re.I)
         if m:
-            v = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", m.group(1))
+            v = html.unescape(m.group(1))
+            v = re.split(r"\{\{\s*efn|<ref", v)[0]                  # footnotes hold other sources' wording; keep the main line
+            v = re.sub(r"<!--.*?-->", "", v)
             v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
             v = re.sub(r"\{\{[^}]*\}\}", "", v).strip(" '")
             out[key] = v
@@ -96,10 +99,22 @@ def main():
     raw = open(os.environ["CRICSHEET_ZIP"], "rb").read() if os.environ.get("CRICSHEET_ZIP") else fetch(ZIP_URL)
     z = zipfile.ZipFile(io.BytesIO(raw))
     reg, teams_of = {}, {}                                      # Cricsheet name -> id, as the IPL matches record it
+    full = {t["name"]: t["abbr"] for t in csv.DictReader(open(os.path.join(ROOT, "data", "seasons", "2026", "Teams.csv"), encoding="utf-8-sig"))}
     for n in z.namelist():
         if n.endswith(".json"):
             d = json.loads(z.read(n))
             reg.update(d["info"].get("registry", {}).get("people", {}))
+            if str(d["info"]["season"])[:4] in ("2025", "2026"):
+                for tm, xi in d["info"].get("players", {}).items():
+                    for pl in xi:
+                        teams_of.setdefault(pl, set()).add(full.get(tm, tm))
+    hint = {}                                                   # full name -> the team he was with (2027 squad, released by, or 2026 team)
+    for code, tm in a["teams"].items():
+        for r in tm["retained"] + tm["released"]:
+            hint.setdefault(r["name"], set()).add(code)
+    for pl in a["finalList"]["players"]:
+        if pl.get("ipl2026"):
+            hint.setdefault(pl["name"], set()).add(pl["ipl2026"])
     people = {r["identifier"]: r for r in csv.DictReader(io.StringIO(fetch(PEOPLE_URL).decode("utf-8")))}
 
     claimed = {v for k, v in to_cs.items()}                     # short names that already belong to a known full name
@@ -110,7 +125,10 @@ def main():
         if name in reg:
             return name
         w = name.split()                                        # "Hardik Pandya" -> the one "H... Pandya" in the IPL register,
-        hits = [k for k in reg if k.split()[-1] == w[-1] and k.split()[0][0] == w[0][0] and k not in claimed]
+        hits = [k for k in reg if k.split()[-1] == w[-1] and k.split()[0][0] == w[0][0] and k not in claimed
+                and (k.split()[0].isupper() or k.split()[0] == w[0])]   # "RG Sharma" yes; "Raghu Sharma" is not Rohit
+        if len(hits) > 1 and hint.get(name):                    # several "R Sharma": the one who played for his team in 2025-26
+            hits = [k for k in hits if teams_of.get(k, set()) & hint[name]]
         return hits[0] if len(hits) == 1 else None              # never one claimed by someone else ("SA Yadav")
 
     rows, cid_of = {}, {}
@@ -131,16 +149,26 @@ def main():
             title_of[b["cid"]["value"]] = urllib.parse.unquote(b["article"]["value"].rsplit("/", 1)[1]).replace("_", " ")
         time.sleep(1)
 
-    text_of = {}                                                # Wikipedia title -> (wikitext, revision id), 50 a query
-    titles = sorted(set(title_of.values()))
-    for k in range(0, len(titles), 20):
-        q = {"action": "query", "prop": "revisions", "rvprop": "content|ids", "rvslots": "main", "format": "json",
-             "formatversion": "2", "maxlag": "5", "titles": "|".join(titles[k:k + 20])}
-        res = json.loads(fetch("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q)))
-        for p in res["query"]["pages"]:
-            if p.get("revisions"):
-                r = p["revisions"][0]
-                text_of[p["title"]] = (r["slots"]["main"]["content"], r["revid"])
+    text_of = {}                                                # Wikipedia title -> (wikitext, revision id), 40 pages a request
+    titles = sorted(set(title_of.values()))                     # through Special:Export, which serves cached page text
+    cdir = os.environ.get("STYLES_CACHE")                       # optional: one file per page already read (for reruns)
+    cfile = lambda title: os.path.join(cdir, hashlib.sha1(title.encode()).hexdigest() + ".json")
+    if cdir:
+        for title in titles:
+            if os.path.exists(cfile(title)):
+                text_of[title] = tuple(json.load(open(cfile(title))))
+    todo = [x for x in titles if x not in text_of]
+    for k in range(0, len(todo), 40):
+        body = urllib.parse.urlencode({"pages": "\n".join(todo[k:k + 40]), "curonly": "1", "action": "submit"}).encode()
+        root = ET.fromstring(fetch("https://en.wikipedia.org/wiki/Special:Export", data=body))
+        ns = root.tag.split("}")[0] + "}" if root.tag.startswith("{") else ""
+        for pg in root.iter(ns + "page"):
+            rev = pg.find(ns + "revision")
+            if rev is not None:
+                title = pg.find(ns + "title").text
+                text_of[title] = (rev.find(ns + "text").text or "", int(rev.find(ns + "id").text))
+                if cdir:
+                    json.dump(text_of[title], open(cfile(title), "w"))
         time.sleep(4)
 
     clashes, out = [], {}
@@ -156,8 +184,9 @@ def main():
         code = sets.get(name, "")
         listed = "pace" if code[:2] in ("FA", "UF") else "spin" if code[:2] in ("SP", "US") else None
         if listed:
-            if e.get("bowl") and e["bowl"] != listed:
+            if e.get("bowl") and e["bowl"] != listed:           # most likely another player of the same name: drop his page
                 clashes.append(f"{name}: Wikipedia '{e.get('bowlRaw')}', auction set {code}")
+                e, title = {}, None
             e["bowl"], e["bowlFrom"] = listed, f"official auction list, set {code}"
         if title in text_of:
             e["wiki"], e["revid"] = title, text_of[title][1]
