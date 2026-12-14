@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T19:27:13Z",
+ "generatedAt": "2026-12-14T02:02:24Z",
  "windowDays": 5,
  "counts": {
-  "reported": 18,
+  "reported": 19,
   "unconfirmed": 2,
   "analysis": 5,
   "official": 2
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "a802c6cce0",
+   "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "PBKS"
+   ],
+   "firstSeen": "2026-12-14T01:14:08Z",
+   "lastUpdate": "2026-12-14T01:14:08Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFVORzFXQlNIN0V2NXFEUnFKdnMyOGJJc0JORi0yUVYtU1p4NlMyRzhoM1Bac2NLQWZTVGNJTEZRN3Y5cmhBTFlERXZhbjNVRUpjTFNORkVONGRIVTJHZ1FtOFRYQWFLelo1YzZfRXhraGQ2eHhCbjQ2MnpDMElhVVN1Q1JzQUVlaWwtR3A0ZERqTXc?oc=5",
+     "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
+     "time": "2026-12-14T01:14:08Z"
+    }
+   ]
+  },
   {
    "id": "bab485ad23",
    "title": "PSL-IPL tussle over players heats up",
@@ -149,7 +170,7 @@
   },
   {
    "id": "225b5e5dce",
-   "title": "Will Pat Cummins be available to play IPL 2027?",
+   "title": "Will Cummins be available to play IPL 2027?",
    "by": "ESPNcricinfo",
    "status": "unconfirmed",
    "teams": [],
@@ -161,7 +182,7 @@
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkpDZThTTFdaT2dKOHZqMVFucFhXNWJjdnJXRDh4VW91d0s4VnItWGhua2NjMnE2dV9oS3JhS3lTWE5YZlZhVnVzeXBsY3RNOUZqUk81REl5bGg0RTl6WG1qajJyZktLWnRwZFljSmd5b0QzS252aURScC1rLVVGQ1pHQnRSYkxWckRDSVhqY3NHa1Jla1J5SFZR?oc=5",
-     "title": "Will Pat Cummins be available to play IPL 2027?",
+     "title": "Will Cummins be available to play IPL 2027?",
      "time": "2026-12-13T08:00:00Z"
     }
    ]
@@ -255,12 +276,12 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [
-    "RR",
     "DC",
+    "RR",
     "GT",
     "PBKS"
    ],
-   "firstSeen": "2026-12-11T03:55:44Z",
+   "firstSeen": "2026-12-11T09:41:28Z",
    "lastUpdate": "2026-12-12T05:09:31Z",
    "publishers": 1,
    "sources": [
@@ -305,7 +326,7 @@
    "by": "ESPNcricinfo",
    "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-11T08:00:00Z",
+   "firstSeen": "2026-12-11T22:19:51Z",
    "lastUpdate": "2026-12-11T22:19:51Z",
    "publishers": 1,
    "sources": [
