@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T17:13:26Z",
+ "generatedAt": "2026-12-15T06:30:50Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 3,
-  "reported": 20,
-  "analysis": 6,
-  "official": 2
+  "official": 4,
+  "reported": 18,
+  "unconfirmed": 4,
+  "analysis": 5
  },
  "feeds": [
   {
@@ -46,6 +46,44 @@
  ],
  "stories": [
   {
+   "id": "97da6fecec",
+   "title": "TATA IPL Auction 2027 in Goa...Loading!",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-15T04:30:00Z",
+   "lastUpdate": "2026-12-15T04:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RT3JLWkpjN0sxbDMwRGJFejJsNlZta1hpQU96cW41ZDdsendCNzdKTXlXemlGZGZhLUxmLXo3eGJvcExpSFY0aVdtUkdLQVJvbm9xRE56bzdfX0pnS0pEc01sWEMzMG5SMXFHb0J5cHRId09GV1U3T3hKUGFTMHc?oc=5",
+     "title": "TATA IPL Auction 2027 in Goa...Loading!",
+     "time": "2026-12-15T04:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "123d459157",
+   "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T22:31:16Z",
+   "lastUpdate": "2026-12-14T22:31:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
+     "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+     "time": "2026-12-14T22:31:16Z"
+    }
+   ]
+  },
+  {
    "id": "e7d22cdbbe",
    "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
    "by": "Cricbuzz",
@@ -65,8 +103,29 @@
    ]
   },
   {
+   "id": "8f45f6220f",
+   "title": "2️⃣0️⃣ players retained. 5️⃣ slots to fill. One big question. 👀 | IPL 2027 Auction | RCB 12th Man TV",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-14T15:52:11Z",
+   "lastUpdate": "2026-12-14T15:52:11Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjM0a1d4R0hjbWpWNUdHc1pKZ2FHQU8wX3pERkFTcTI1dHNHTzV3Y0Utdnc5RzVpU1RvRW8wRzdiQmhabHVhcWJrMjdkOWU3YTJfSXV4cWwwbXNTd2lMNDI2bDN0NzkzMGx0TkRxUFpkbG1nVGxCZUxoNXZIZWZuaEhBSFViUmVkVE1QY3FxZTJvLUp1REhqeWI5VjBoNkJVeGRvVy1vMzhlZU1WV0FBOWVMTF96bTltWGVZLTZMVG1kNkVFck91NVhvSGg?oc=5",
+     "title": "2️⃣0️⃣ players retained. 5️⃣ slots to fill. One big question. 👀 | IPL 2027 Auction | RCB 12th Man TV",
+     "time": "2026-12-14T15:52:11Z"
+    }
+   ]
+  },
+  {
    "id": "8efb904bfe",
-   "title": "IPL 2027 auction FAQs - the what, when, where and how",
+   "title": "IPL 2027 auction: the what, when, where and how",
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
@@ -77,8 +136,8 @@
     {
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzdfcXB2SEl6TFBlbUhJZFQ5Ui1xNzVrbklFUDlOSVpUS1RZRkFuVzBCT2tGQnd2N2VSMDU4d1hNeGZQcmJuOFpmNU9NVVRubE1qdEhhOTdBWHNZUGx5Rm5XVFBjQWtNMnVMOFJjS09nZ3dpcFlVUlNMSi0zaUZCSzhxTWRMc2dfYWVVTllNYVBPZw?oc=5",
-     "title": "IPL 2027 auction FAQs - the what, when, where and how",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzdfcXB2SEl6TFBlbUhJZFQ5Ui1xNzVrbklFUDlOSVpUS1RZRkFuVzBCT2tGQnd2N2VSMDU4d1hNeGZQcmJuOFpmNU9NVVRubE1qdEhhOTdBWHNZUGx5Rm5XVFBjQWtNMnVMOFJjS09nZ3dpcFlVUlNMSi0zaUZCSzhxTWRMc2dfYWVVTllNYVBPZ9IBowFBVV95cUxPSlBEMVIzdTVVeFdoS0pZMVR3V3ZLaW5TVnhjMmVSSzBlel81UmZVQjE0SnhWZ0kydEpFWktyZDVKRlRiRUpTRnBiM3Buc1BmZXlNSEF0Vjc3ZU1IZW9TcnFwU0RreXp2cEo5Y3RFazBQRzBseG9EekFUakJaRHMxQVYxVERvQzlwbE15b2wwN0hpb2dTVDZKQnNOcy1EM09XMGo4?oc=5",
+     "title": "IPL 2027 auction: the what, when, where and how",
      "time": "2026-12-14T14:30:00Z"
     }
    ]
@@ -226,12 +285,11 @@
    "id": "3313fa441b",
    "title": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?",
    "by": "Cricbuzz",
-   "status": "analysis",
+   "status": "unconfirmed",
    "teams": [
-    "GT",
-    "PBKS"
+    "GT"
    ],
-   "firstSeen": "2026-12-12T00:37:50Z",
+   "firstSeen": "2026-12-12T07:55:13Z",
    "lastUpdate": "2026-12-14T00:14:55Z",
    "publishers": 1,
    "sources": [
@@ -628,71 +686,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHFOaThvMkRwaGlVc0pxdXFDMjh2eEd6b3FGX1J1ekZ5VlRBVXc1NGJpXzVBWUE3alBuMEk3anMyZzBOaEUtTnVTaUl1LWl0UmlsTE5vRGlBR2dycWJhVktVX3R6RmVPV0xZM2Q3cjFVQnBmZ2ZzaE9qOGh3c2p0cTJJWnBYYVJrcWZkb2w1aFlyMjVQb3l3elZSM1Z1SUpZcUZFblJiTFNTdHI4NTNlei1tT2FuTEYyN0E?oc=5",
      "title": "IPL 2027 - Chatter - Why did the Yashasvi Jaiswal trade talks fall through",
      "time": "2026-12-10T08:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cf57f6c8e5",
-   "title": "CSK vs KKR, Final, Indian Premier League 2021 - Commentary",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "CSK",
-    "KKR"
-   ],
-   "firstSeen": "2026-12-10T03:15:45Z",
-   "lastUpdate": "2026-12-10T03:15:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXdvOFVGbzRqVnljYjVUd19QeGVKTXpYY01uVF9MM3k3ZU4zTW4xQmV1dmQxejh2NkNJbGE0RzRkWjU0ejJPelM5dk1oOFdQV1B5NG5xd1NwZzRTRlZFZ3ItMk9VRDM0TE1vUW9OUGpCeHBrSEhDcl8xV3hFYU1vUGlXLVpvc2tLUVNXdm01OF9HOGgwbE1xVnV3?oc=5",
-     "title": "CSK vs KKR, Final, Indian Premier League 2021 - Commentary",
-     "time": "2026-12-10T03:15:45Z"
-    }
-   ]
-  },
-  {
-   "id": "f2b987111e",
-   "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-10T03:07:51Z",
-   "lastUpdate": "2026-12-10T03:07:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUQ4Rk5HVXJPaTRNX0c4THBDbGYzWWtYOEs5UExuWlppQlNCSzZCaE85MjdVRGp2eVVPbkVkUmNzM3dHUm9sV1ZLZmlZTldJWWxyUk1yWUgtanh0eG84UllsaE1GQllYRTFWWjNIREJZbVNzT3hXV3JzdUdWeUJFeEJCWTVtNUtYbFk5X3Z5RHlHanNLbWE5Qnlad19zcHYtQ042VHQ5QdIBuAFBVV95cUxPcE5QU3RjM1VKVmw1cEU1NU83VTZyYUFESWZkMDZ1MjBTbWlwNnBXZlhTdlRXLURueDA4STNhZWZVRGp5SVdSU3dvcFFrV25iWW5ZcTgzaDNLMGVfdU80RmRTU0Zra2d6RE0xZGx4WGtFQ3daTXhZZjZ2c2VqU2hWcHNFcXpKUU5PTXY2QlNmLTE5V005c0toRFBVRDE1NXNLVEJNemo4QXZlamRCcUF4cll3S1YxVGdB?oc=5",
-     "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
-     "time": "2026-12-10T03:07:51Z"
-    }
-   ]
-  },
-  {
-   "id": "d95e71a1c4",
-   "title": "RR-DC Jaiswal trade in limbo as deadline passes",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "DC",
-    "RR"
-   ],
-   "firstSeen": "2026-12-10T01:02:45Z",
-   "lastUpdate": "2026-12-10T01:02:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3ZJR2tHdTZjU0U4ZElsbC1GYzZmZHBUNkM1VmZhNk5xTXFieUlrRU5QNWg0UWh0X3dTUlZwamllbjJoV0pyYjNjeHBWWm5mXzdLazNXVlp1NlIyWGc5OHZCaXFhb1BlSVFoQVFVdzR2Z1BCa2toUmh4M1dGV1M0QnBfdU84Y2IwSHpZbUozbVAyWDZiOF9Nek1ENC00Y1FDOFNWRWVn0gG3AUFVX3lxTE4zVVQzdkRyamc0YzJSWTE1aUdLXzJ0ZzBJUmNyQS12WFN1UEVwNHJoU25DdnZnVzdOUnJmQW1acHBsaC1HZ3ZpUXdjRTRsV2JWYno5V0VnQkxPWEZQMHVRMmNHSWlGa2dBQlhnbFdVUlBoMEVyZ29tSHJ1QlM5Q0ltVUJHRko3NUowOE1uelRnNm8yWjk1U3dtQU91cHFiUEt1cl82QU5lbWJsZllpSWo0N3NiRC1yNA?oc=5",
-     "title": "RR-DC Jaiswal trade in limbo as deadline passes",
-     "time": "2026-12-10T01:02:45Z"
     }
    ]
   }
