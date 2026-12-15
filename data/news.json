@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-15T06:30:50Z",
+ "generatedAt": "2026-12-15T13:19:10Z",
  "windowDays": 5,
  "counts": {
+  "reported": 20,
+  "unconfirmed": 5,
   "official": 4,
-  "reported": 18,
-  "unconfirmed": 4,
-  "analysis": 5
+  "analysis": 6
  },
  "feeds": [
   {
@@ -46,6 +46,112 @@
  ],
  "stories": [
   {
+   "id": "27f69591a0",
+   "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "PBKS"
+   ],
+   "firstSeen": "2026-12-15T12:56:15Z",
+   "lastUpdate": "2026-12-15T12:56:15Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1hVY0N6NmR6M1drZ2YwZGszSHBVcjViR21vS19sSzNSQXlieUFCUmVEWDU1b2FGalpGZ0t2SWNPUlBnaGc5TGtiai1yeFpJNzlPNFZCNlI5STh5VVMyeHJncXowVG4wcVlzMUtlcENGZk5DMFNEbjdScEZDS3ExWWNnSDYwVzhYUDV6bU5xbXNhQmoxNjJjNUZVb1d5VjRuZHhrR2NSaW42UTY0R1E?oc=5",
+     "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
+     "time": "2026-12-15T12:56:15Z"
+    }
+   ]
+  },
+  {
+   "id": "784d33c0e4",
+   "title": "Highlights: Abu Dhabi Knight Riders vs Dubai Capitals | ILT20 2026",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-15T12:46:35Z",
+   "lastUpdate": "2026-12-15T12:46:35Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHZwaHIyUTFzUy03dDFjS1FjR0wzTHN4Z3FUcWRsVjRUOVdnMHpwVHdBS0I0emdhS2tobEx5WjF1SnJ5cW1WeFJ4YXF5Y1htaHk5cXVJald6NHl6RElnQnFKYldXdWRybDBOcVlrVkVZQ1ZQalV0ZU1uVXFXMHpZZHlYdkY5alRLSHNYWlJHQVZ1bkFyRkZ6ZzZ0TWRVUlV0V3Ita3JhSXdNOHdWcXRv?oc=5",
+     "title": "Highlights: Abu Dhabi Knight Riders vs Dubai Capitals | ILT20 2026",
+     "time": "2026-12-15T12:46:35Z"
+    }
+   ]
+  },
+  {
+   "id": "f429efdc6f",
+   "title": "IPL vs PSL: Who are the players to have switched leagues?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-15T11:28:00Z",
+   "lastUpdate": "2026-12-15T11:28:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1hoU3VOS3VlcDlzaFJ2S3NsNkF5SmNlWF9pRDhzRlZFX3pObTBReENlWmRiMGd4NlJ4N01rWkY5YWpDYlVnd1Y1OVhRUER2YUl3TUVoWlpiU3FJRWlQbXhtS0ppSEFUcktiZUIxZUloTmYwcF9WWldUTnllY3QwT1RuS0F4ZWxpX1NtVE1LRG1TUFVlQ0Q3ZjhZZ0s5OC0tWTk1M25FVTZwRUN0VDVtVEduRk54dTA2YV9pWlZHNE5jbWxSV0JvSHpPd29iYTVybk50ckI4Z1RyRXFNcGI3TVlqNNIB4wFBVV95cUxOM1hoU3VOS3VlcDlzaFJ2S3NsNkF5SmNlWF9pRDhzRlZFX3pObTBReENlWmRiMGd4NlJ4N01rWkY5YWpDYlVnd1Y1OVhRUER2YUl3TUVoWlpiU3FJRWlQbXhtS0ppSEFUcktiZUIxZUloTmYwcF9WWldUTnllY3QwT1RuS0F4ZWxpX1NtVE1LRG1TUFVlQ0Q3ZjhZZ0s5OC0tWTk1M25FVTZwRUN0VDVtVEduRk54dTA2YV9pWlZHNE5jbWxSV0JvSHpPd29iYTVybk50ckI4Z1RyRXFNcGI3TVlqNA?oc=5",
+     "title": "IPL vs PSL: Who are the players to have switched leagues?",
+     "time": "2026-12-15T11:28:00Z"
+    }
+   ]
+  },
+  {
+   "id": "da76d50f1d",
+   "title": "See what fans think in the IPL 2027 auction fan polls",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T09:56:53Z",
+   "lastUpdate": "2026-12-15T09:56:53Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
+     "title": "See what fans think in the IPL 2027 auction fan polls",
+     "time": "2026-12-15T09:56:53Z"
+    }
+   ]
+  },
+  {
+   "id": "670f25cc32",
+   "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T07:39:50Z",
+   "lastUpdate": "2026-12-15T09:53:31Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
+     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+     "time": "2026-12-14T07:39:50Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espn.in",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUW1pZnk1cmJiczVjOE5mUWFNZzNkdjZNX0FXdW5CZlBjRnp0dXo2V2JqZVlhMFV0VmczaUlBM2JpbXJ4MXdiTmpBUUVkaWlfb1l5ak9YYXA1RTRsOHJYQzJFMWtIUzlURVhfdTQ2V3dCMUszZXJoZVd5ZjNhQjY4ZkM5c3RHZHJJQWZ5Wk5PUTJnY2JLQmRsRXYtdlp0UllZN3ctd3JRWTlSeGZ1N1E5aUtCWmdyWGQzMmp3eFU1bnVueFpmRjFHYUhn?oc=5",
+     "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+     "time": "2026-12-15T09:53:31Z"
+    }
+   ]
+  },
+  {
    "id": "97da6fecec",
    "title": "TATA IPL Auction 2027 in Goa...Loading!",
    "by": "IPL",
@@ -65,6 +171,27 @@
    ]
   },
   {
+   "id": "109991c185",
+   "title": "Why Mumbai Indians went back to Rohit Sharma?",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-15T00:11:27Z",
+   "lastUpdate": "2026-12-15T00:11:27Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWx0RjM0a3ZfbG9pYkZyZndwU1BMUnBfalJUU0VLdTJUa2dNOElaUnVlcWlQdHBiT0VXZDVWT0U0OU8zaElpRktVaERhRjRaNjlGWlNyakpMX3FJYVYtdlIyeENMSjBvX0JsSnNTbUhIeW9yaS1VTWV5Y1kxdkI3TWZSX1p1WFNhVjUxUS0zTkdINTE5b3c?oc=5",
+     "title": "Why Mumbai Indians went back to Rohit Sharma?",
+     "time": "2026-12-15T00:11:27Z"
+    }
+   ]
+  },
+  {
    "id": "123d459157",
    "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
    "by": "ESPNcricinfo",
@@ -80,6 +207,25 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
      "time": "2026-12-14T22:31:16Z"
+    }
+   ]
+  },
+  {
+   "id": "3313fa441b",
+   "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-14T00:14:55Z",
+   "lastUpdate": "2026-12-14T22:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnN2aWhCMS04WjRid0lRUjZZMEtNWlJraVhqaEl2ekFJSXhRRFZnUE10eWt0LWU0bTI4dGw0ZkxNZ1M1ZXFPSE1CQU9YRkk4N3NhLU9TWXBDcm5ZdEZjcVRtbGVJWVZQbVd2REsxdDhHT2NDUUwtMUl0clFYU2xzRmV3Q1RZYThBZTF1QUhhaFdmM1hWSk9EVUNLTUp6M3BXN1R0M3lOajhMbHFEbUtZdlltVjl4dWJa?oc=5",
+     "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
+     "time": "2026-12-14T22:30:00Z"
     }
    ]
   },
@@ -235,32 +381,6 @@
    ]
   },
   {
-   "id": "670f25cc32",
-   "title": "Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T07:39:50Z",
-   "lastUpdate": "2026-12-14T10:09:08Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
-     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
-     "time": "2026-12-14T07:39:50Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUtuWEVPN210d0lZQ1Ewd3NqZ0Zpd0VLQlRPSGd2Y05mOGdwTEtNdFI3Vm1kTnBXU0x3R3BNN3FsVU5hSTQyXzhCUE1xZGZrQ3VHX0dPX2o5b1BTV2lBaVFrVUUyZ2F1T3hfWEZZOVJkNzBzNUdzck10ZnB6Q01qc2I3SXBYSzJncHNqQm9wSjdpa3dRa2wySmJKbER2bkhjbklMSU5Fck9tUG5EamplclF3TUxUV1hVelp6c1kza9IB0AFBVV95cUxNXzlmYnh1cmI1WHV4VHg1MER0bU9tSEs3a3NQdGltUDR1TjVxUmtJdkJuT0xJTktaTWxpdE0yT084MkMzN0labFdmaXFKZDY3REF6b0xJM0VjUnkzOVBsTG43Y2VPcG01RGNZakhveng3R1NLd1A5blN2cHNyVEhvdndIR1NrX1dpbVZNOER1YWlvcE9kVC1aNjRKX3FudTNRQmYyQjl3eVVYRU1Rc05HVUo5ckI4SG85UVlQOTVQbGVQYkV0ZFlFY2FRS0E1b2pl?oc=5",
-     "title": "Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans",
-     "time": "2026-12-14T10:09:08Z"
-    }
-   ]
-  },
-  {
    "id": "a802c6cce0",
    "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
    "by": "Cricbuzz",
@@ -278,27 +398,6 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFVORzFXQlNIN0V2NXFEUnFKdnMyOGJJc0JORi0yUVYtU1p4NlMyRzhoM1Bac2NLQWZTVGNJTEZRN3Y5cmhBTFlERXZhbjNVRUpjTFNORkVONGRIVTJHZ1FtOFRYQWFLelo1YzZfRXhraGQ2eHhCbjQ2MnpDMElhVVN1Q1JzQUVlaWwtR3A0ZERqTXc?oc=5",
      "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
      "time": "2026-12-14T01:14:08Z"
-    }
-   ]
-  },
-  {
-   "id": "3313fa441b",
-   "title": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-12T07:55:13Z",
-   "lastUpdate": "2026-12-14T00:14:55Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWV0Rk00NUZ3a3c3THJPX0VmTk4wazlwa0JJcTFtZk0tLTVqZXFyeS1GemI1VVhQX0tKSV9BdzlZenZEZkVqSld6cThpQTNyYU5oQjJuT3FQc0lHS19uQ2pNY2hXeHRfNmJJVldiWWlRZXp3TnpXZUxWcExNT2pVT2prNS1QTUFGTlhLMkNQaVZuZTlGa3A1TndFWHFSTFc3Z0hMXzh3TGQzRXNDLWpYVg?oc=5",
-     "title": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?",
-     "time": "2026-12-14T00:14:55Z"
     }
    ]
   },
@@ -346,7 +445,7 @@
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-13T13:53:51Z",
+   "firstSeen": "2026-12-13T16:23:57Z",
    "lastUpdate": "2026-12-13T16:23:57Z",
    "publishers": 1,
    "sources": [
@@ -379,6 +478,32 @@
    ]
   },
   {
+   "id": "4152ab944b",
+   "title": "IPL 2027 - Australia's Mitchell Marsh retires from IPL to play in PSL",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-13T04:23:19Z",
+   "lastUpdate": "2026-12-13T11:51:09Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
+     "title": "Mitchell Marsh retires from IPL; confirms taking up PSL opportunity",
+     "time": "2026-12-13T05:33:17Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQQ?oc=5",
+     "title": "IPL 2027 - Australia's Mitchell Marsh retires from IPL to play in PSL",
+     "time": "2026-12-13T11:51:09Z"
+    }
+   ]
+  },
+  {
    "id": "f32249153c",
    "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
    "by": "ESPNcricinfo",
@@ -394,32 +519,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0k3WFJsdmM5VDRBZ0ZGZ05lY1FiOW85RGFjRWdtUEFpUzh6TEtfV3VWbllRaE9hc2J1QTdmQ3dMYVV6QkcySkpGWkpQQm9taHdjaVlFUVFlWTJxMUJoQnBkanNMb2p4Z2lDUV9TNm1RSkM3VXYxdlBjNGRZQmtrOUlXcU51QW9hd0VZRDU0ekdaZGkwbzEyTTdweGxfN21FSE4wMGd6emlyZjjSAbwBQVVfeXFMTkdad1FuSjN4MWxKNGMzSlRMMDA0LUtiS1NGQlRxSjI0U2oxLVpuQ0RfQkhjSGVHUEdrUTJkOV90SXc5V2RyWm5HeURPODJvLUFQeHVwaklaU25Wa3FiS1ZMNWRaMl9CQVRPWVpzSkNia1dnLVVadEF5ZzY4YzBFOElJUS05THZFUFM0YlhWVjZjWng5WEVRcW5zT1dQaWFuOFp1TXdDcWYzZzFac25RdnpZanF6bElBZVlQdWE?oc=5",
      "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
      "time": "2026-12-13T10:29:00Z"
-    }
-   ]
-  },
-  {
-   "id": "4152ab944b",
-   "title": "Mitchell Marsh retires from IPL to play PSL",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T04:23:19Z",
-   "lastUpdate": "2026-12-13T08:56:41Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
-     "title": "Mitchell Marsh retires from IPL; confirms taking up PSL opportunity",
-     "time": "2026-12-13T05:33:17Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc=5",
-     "title": "Mitchell Marsh retires from IPL to play PSL",
-     "time": "2026-12-13T08:56:41Z"
     }
    ]
   },
@@ -667,25 +766,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbU9TOEhmR1hWVlJleEZQaHdJdzk3NHR1WUdMZ2c2YzY5UjljbzRSNVdKWER6VGVtU2VrMWpaQzVtcndmRU1BNEY2OXh5TmlvZ3NRX2pJdG5iVWdTRkx3Qk4xdjI5TUx4TkMxN25YaUhIdHN4V1p3Q1pBVE5NN0FKYlpGZWF4ZC1YcWxueVkzRUROMFZTNjE2MW0tRXRodmloRVJUQ2pJMkNnaldLaEVrSUcxbUNqSGxmZFgwOE8xb0xTRjFZbDRISkF3bV9FLUk0YWo3ekVEVWJjdzhVdlJvNV9jWDNTV3ZDM3dmMjQyY1ZwdlZIOUZiNnFR?oc=5",
      "title": "Jaiswal trade stalls, Rahul emerges as DC captaincy frontrunner",
      "time": "2026-12-11T05:40:18Z"
-    }
-   ]
-  },
-  {
-   "id": "f02d88b27e",
-   "title": "IPL 2027 - Chatter - Why did the Yashasvi Jaiswal trade talks fall through",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-10T08:00:00Z",
-   "lastUpdate": "2026-12-10T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHFOaThvMkRwaGlVc0pxdXFDMjh2eEd6b3FGX1J1ekZ5VlRBVXc1NGJpXzVBWUE3alBuMEk3anMyZzBOaEUtTnVTaUl1LWl0UmlsTE5vRGlBR2dycWJhVktVX3R6RmVPV0xZM2Q3cjFVQnBmZ2ZzaE9qOGh3c2p0cTJJWnBYYVJrcWZkb2w1aFlyMjVQb3l3elZSM1Z1SUpZcUZFblJiTFNTdHI4NTNlei1tT2FuTEYyN0E?oc=5",
-     "title": "IPL 2027 - Chatter - Why did the Yashasvi Jaiswal trade talks fall through",
-     "time": "2026-12-10T08:00:00Z"
     }
    ]
   }
