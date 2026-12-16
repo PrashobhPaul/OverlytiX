@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:17:15Z",
- "checked": "2026-12-16T08:17:15Z",
+ "updated": "2026-12-16T08:21:22Z",
+ "checked": "2026-12-16T08:21:22Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T08:17:15Z",
+  "lastOk": "2026-12-16T08:21:22Z",
   "errors": []
  },
  "counts": {
-  "sold": 18,
-  "unsold": 23,
-  "spent": 90.2,
+  "sold": 20,
+  "unsold": 24,
+  "spent": 91.5,
   "overseasSold": 7,
   "manual": 0
  },
@@ -254,6 +254,32 @@
    "set": "UAL1",
    "lot": 47,
    "seenAt": "2026-12-16T08:17:15Z"
+  },
+  {
+   "player": "Sukhdeep Singh Bajwa",
+   "team": "DC",
+   "price": 1.0,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 46,
+   "seenAt": "2026-12-16T08:19:19Z"
+  },
+  {
+   "player": "Manvanth Kumar",
+   "team": "RCB",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 43,
+   "seenAt": "2026-12-16T08:20:20Z"
   }
  ],
  "unsold": [
@@ -420,6 +446,15 @@
    "lot": 39
   },
   {
+   "player": "Khilan Patel",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL1",
+   "lot": 40
+  },
+  {
    "player": "Krish Bhagat",
    "base": 0.3,
    "overseas": false,
@@ -494,16 +529,16 @@
   },
   "RCB": {
    "start": 14.15,
-   "spent": 1.6,
-   "left": 12.55,
-   "bought": 1,
-   "squad": 21,
-   "slotsLeft": 4,
+   "spent": 1.9,
+   "left": 12.25,
+   "bought": 2,
+   "squad": 22,
+   "slotsLeft": 3,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 12.55,
-    "squad": 21,
+    "left": 12.25,
+    "squad": 22,
     "overseas": 7
    },
    "check": "ok"
@@ -542,16 +577,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 1.0,
-   "left": 38.5,
-   "bought": 1,
-   "squad": 17,
-   "slotsLeft": 8,
+   "spent": 2.0,
+   "left": 37.5,
+   "bought": 2,
+   "squad": 18,
+   "slotsLeft": 7,
    "overseasLeft": 4,
    "overseas": 4,
    "official": {
-    "left": 38.5,
-    "squad": 17,
+    "left": 37.5,
+    "squad": 18,
     "overseas": 4
    },
    "check": "ok"
@@ -629,10 +664,10 @@
    "bought": 5
   },
   "DC": {
-   "left": 38.5,
-   "players": 17,
+   "left": 37.5,
+   "players": 18,
    "overseas": 4,
-   "bought": 1
+   "bought": 2
   },
   "GT": {
    "left": 5.85,
@@ -671,10 +706,10 @@
    "bought": 1
   },
   "RCB": {
-   "left": 12.55,
-   "players": 21,
+   "left": 12.25,
+   "players": 22,
    "overseas": 7,
-   "bought": 1
+   "bought": 2
   },
   "SRH": {
    "left": 34.35,
