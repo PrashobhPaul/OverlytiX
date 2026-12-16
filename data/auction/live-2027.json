@@ -1,16 +1,16 @@
 {
  "season": 2027,
- "status": "pre",
- "officialStatus": "upcoming",
+ "status": "live",
+ "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T04:30:01Z",
- "checked": "2026-12-16T04:30:01Z",
+ "updated": "2026-12-16T05:32:43Z",
+ "checked": "2026-12-16T05:32:43Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T04:30:01Z",
+  "lastOk": "2026-12-16T05:32:43Z",
   "errors": []
  },
  "counts": {
