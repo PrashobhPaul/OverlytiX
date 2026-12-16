@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:13:08Z",
- "checked": "2026-12-16T08:13:08Z",
+ "updated": "2026-12-16T08:17:15Z",
+ "checked": "2026-12-16T08:17:15Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T08:13:08Z",
+  "lastOk": "2026-12-16T08:17:15Z",
   "errors": []
  },
  "counts": {
-  "sold": 17,
+  "sold": 18,
   "unsold": 23,
-  "spent": 87.6,
+  "spent": 90.2,
   "overseasSold": 7,
   "manual": 0
  },
@@ -241,6 +241,19 @@
    "set": "UAL1",
    "lot": 45,
    "seenAt": "2026-12-16T08:13:08Z"
+  },
+  {
+   "player": "Vikalp Tiwari",
+   "team": "RR",
+   "price": 2.6,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 47,
+   "seenAt": "2026-12-16T08:17:15Z"
   }
  ],
  "unsold": [
@@ -561,16 +574,16 @@
   },
   "RR": {
    "start": 27.05,
-   "spent": 0,
-   "left": 27.05,
-   "bought": 0,
-   "squad": 19,
-   "slotsLeft": 6,
+   "spent": 2.6,
+   "left": 24.45,
+   "bought": 1,
+   "squad": 20,
+   "slotsLeft": 5,
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 27.05,
-    "squad": 19,
+    "left": 24.45,
+    "squad": 20,
     "overseas": 5
    },
    "check": "ok"
@@ -652,10 +665,10 @@
    "bought": 2
   },
   "RR": {
-   "left": 27.05,
-   "players": 19,
+   "left": 24.45,
+   "players": 20,
    "overseas": 5,
-   "bought": 0
+   "bought": 1
   },
   "RCB": {
    "left": 12.55,
