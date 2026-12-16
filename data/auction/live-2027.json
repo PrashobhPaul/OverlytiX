@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:39:40Z",
- "checked": "2026-12-16T11:39:40Z",
+ "updated": "2026-12-16T11:46:51Z",
+ "checked": "2026-12-16T11:46:51Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:39:40Z",
+  "lastOk": "2026-12-16T11:46:51Z",
   "errors": []
  },
  "counts": {
-  "sold": 41,
-  "unsold": 56,
-  "spent": 183.45,
-  "overseasSold": 12,
+  "sold": 43,
+  "unsold": 60,
+  "spent": 188.95,
+  "overseasSold": 13,
   "manual": 0
  },
  "sold": [
@@ -553,6 +553,32 @@
    "set": "USP2",
    "lot": 121,
    "seenAt": "2026-12-16T11:35:34Z"
+  },
+  {
+   "player": "Paul Walter",
+   "team": "DC",
+   "price": 5.2,
+   "base": 0.5,
+   "overseas": true,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA3",
+   "lot": 148,
+   "seenAt": "2026-12-16T11:43:47Z"
+  },
+  {
+   "player": "Rahul Kumar",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA3",
+   "lot": 149,
+   "seenAt": "2026-12-16T11:44:48Z"
   }
  ],
  "unsold": [
@@ -1034,6 +1060,42 @@
    "lot": 141
   },
   {
+   "player": "Arjun Rajput",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 150
+  },
+  {
+   "player": "Billy Stanlake",
+   "base": 1.25,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA4",
+   "lot": 187
+  },
+  {
+   "player": "Dushmantha Chameera",
+   "base": 1.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA4",
+   "lot": 188
+  },
+  {
+   "player": "Kwena Maphaka",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA4",
+   "lot": 189
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -1074,16 +1136,16 @@
   },
   "MI": {
    "start": 30.25,
-   "spent": 28.3,
-   "left": 1.95,
-   "bought": 2,
-   "squad": 18,
-   "slotsLeft": 7,
+   "spent": 28.6,
+   "left": 1.65,
+   "bought": 3,
+   "squad": 19,
+   "slotsLeft": 6,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 1.95,
-    "squad": 18,
+    "left": 1.65,
+    "squad": 19,
     "overseas": 7
    },
    "check": "ok"
@@ -1138,17 +1200,17 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 30.7,
-   "left": 8.8,
-   "bought": 5,
-   "squad": 21,
-   "slotsLeft": 4,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 35.9,
+   "left": 3.6,
+   "bought": 6,
+   "squad": 22,
+   "slotsLeft": 3,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 8.8,
-    "squad": 21,
-    "overseas": 6
+    "left": 3.6,
+    "squad": 22,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -1225,10 +1287,10 @@
    "bought": 6
   },
   "DC": {
-   "left": 8.8,
-   "players": 21,
-   "overseas": 6,
-   "bought": 5
+   "left": 3.6,
+   "players": 22,
+   "overseas": 7,
+   "bought": 6
   },
   "GT": {
    "left": 5.55,
@@ -1249,10 +1311,10 @@
    "bought": 5
   },
   "MI": {
-   "left": 1.95,
-   "players": 18,
+   "left": 1.65,
+   "players": 19,
    "overseas": 7,
-   "bought": 2
+   "bought": 3
   },
   "PBKS": {
    "left": 14.75,
