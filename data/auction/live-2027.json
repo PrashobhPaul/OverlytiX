@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:15:09Z",
- "checked": "2026-12-16T06:15:09Z",
+ "updated": "2026-12-16T06:23:21Z",
+ "checked": "2026-12-16T06:23:21Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:15:09Z",
+  "lastOk": "2026-12-16T06:23:21Z",
   "errors": []
  },
  "counts": {
-  "sold": 2,
-  "unsold": 7,
-  "spent": 4.0,
-  "overseasSold": 2,
+  "sold": 3,
+  "unsold": 9,
+  "spent": 18.0,
+  "overseasSold": 3,
   "manual": 0
  },
  "sold": [
@@ -46,6 +46,19 @@
    "set": "AL1",
    "lot": 12,
    "seenAt": "2026-12-16T06:15:09Z"
+  },
+  {
+   "player": "Ben Stokes",
+   "team": "KKR",
+   "price": 14.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL1",
+   "lot": 8,
+   "seenAt": "2026-12-16T06:21:19Z"
   }
  ],
  "unsold": [
@@ -84,6 +97,24 @@
    "source": "official",
    "set": "AL1",
    "lot": 10
+  },
+  {
+   "player": "Duan Jansen",
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 11
+  },
+  {
+   "player": "Rachin Ravindra",
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 13
   },
   {
    "player": "Shamar Springer",
@@ -160,17 +191,17 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 0,
-   "left": 41.65,
-   "bought": 0,
-   "squad": 17,
-   "slotsLeft": 8,
-   "overseasLeft": 3,
-   "overseas": 5,
+   "spent": 14.0,
+   "left": 27.65,
+   "bought": 1,
+   "squad": 18,
+   "slotsLeft": 7,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
-    "left": 41.65,
-    "squad": 17,
-    "overseas": 5
+    "left": 27.65,
+    "squad": 18,
+    "overseas": 6
    },
    "check": "ok"
   },
@@ -291,10 +322,10 @@
    "bought": 0
   },
   "KKR": {
-   "left": 41.65,
-   "players": 17,
-   "overseas": 5,
-   "bought": 0
+   "left": 27.65,
+   "players": 18,
+   "overseas": 6,
+   "bought": 1
   },
   "LSG": {
    "left": 50.85,
