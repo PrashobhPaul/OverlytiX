@@ -3,19 +3,19 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:28:01Z",
- "checked": "2026-12-16T07:28:01Z",
+ "updated": "2026-12-16T07:29:04Z",
+ "checked": "2026-12-16T07:29:04Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:28:01Z",
+  "lastOk": "2026-12-16T07:29:04Z",
   "errors": []
  },
  "counts": {
   "sold": 12,
-  "unsold": 14,
+  "unsold": 16,
   "spent": 72.8,
   "overseasSold": 7,
   "manual": 0
@@ -261,6 +261,15 @@
    "lot": 18
   },
   {
+   "player": "Allah Mohammad Ghazanfar",
+   "base": 1.5,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "SP1",
+   "lot": 28
+  },
+  {
    "player": "Arab Gul",
    "base": 0.75,
    "overseas": true,
@@ -277,6 +286,15 @@
    "source": "official",
    "set": "SP1",
    "lot": 30
+  },
+  {
+   "player": "Mujeeb Ur Rahman",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "SP1",
+   "lot": 31
   },
   {
    "player": "Devon Conway",
