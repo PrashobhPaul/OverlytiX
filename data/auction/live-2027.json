@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:33:05Z",
- "checked": "2026-12-16T10:33:05Z",
+ "updated": "2026-12-16T10:39:15Z",
+ "checked": "2026-12-16T10:39:15Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:33:05Z",
+  "lastOk": "2026-12-16T10:39:15Z",
   "errors": []
  },
  "counts": {
-  "sold": 33,
+  "sold": 34,
   "unsold": 41,
-  "spent": 146.65,
-  "overseasSold": 9,
+  "spent": 170.65,
+  "overseasSold": 10,
   "manual": 0
  },
  "sold": [
@@ -449,6 +449,19 @@
    "set": "AL2",
    "lot": 72,
    "seenAt": "2026-12-16T10:33:05Z"
+  },
+  {
+   "player": "Sonny Baker",
+   "team": "DC",
+   "price": 24.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA2",
+   "lot": 85,
+   "seenAt": "2026-12-16T10:39:15Z"
   }
  ],
  "unsold": [
@@ -899,17 +912,17 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 2.0,
-   "left": 37.5,
-   "bought": 2,
-   "squad": 18,
-   "slotsLeft": 7,
-   "overseasLeft": 4,
-   "overseas": 4,
+   "spent": 26.0,
+   "left": 13.5,
+   "bought": 3,
+   "squad": 19,
+   "slotsLeft": 6,
+   "overseasLeft": 3,
+   "overseas": 5,
    "official": {
-    "left": 37.5,
-    "squad": 18,
-    "overseas": 4
+    "left": 13.5,
+    "squad": 19,
+    "overseas": 5
    },
    "check": "ok"
   },
@@ -986,10 +999,10 @@
    "bought": 5
   },
   "DC": {
-   "left": 37.5,
-   "players": 18,
-   "overseas": 4,
-   "bought": 2
+   "left": 13.5,
+   "players": 19,
+   "overseas": 5,
+   "bought": 3
   },
   "GT": {
    "left": 5.85,
