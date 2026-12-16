@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:13:05Z",
- "checked": "2026-12-16T06:13:05Z",
+ "updated": "2026-12-16T06:15:09Z",
+ "checked": "2026-12-16T06:15:09Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:13:05Z",
+  "lastOk": "2026-12-16T06:15:09Z",
   "errors": []
  },
  "counts": {
-  "sold": 1,
+  "sold": 2,
   "unsold": 7,
-  "spent": 2.0,
-  "overseasSold": 1,
+  "spent": 4.0,
+  "overseasSold": 2,
   "manual": 0
  },
  "sold": [
@@ -33,6 +33,19 @@
    "set": "BA1",
    "lot": 6,
    "seenAt": "2026-12-16T06:08:59Z"
+  },
+  {
+   "player": "Nathan Smith",
+   "team": "CSK",
+   "price": 2.0,
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL1",
+   "lot": 12,
+   "seenAt": "2026-12-16T06:15:09Z"
   }
  ],
  "unsold": [
@@ -99,17 +112,17 @@
  "purses": {
   "CSK": {
    "start": 28.05,
-   "spent": 0,
-   "left": 28.05,
-   "bought": 0,
-   "squad": 19,
-   "slotsLeft": 6,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 2.0,
+   "left": 26.05,
+   "bought": 1,
+   "squad": 20,
+   "slotsLeft": 5,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 34.05,
-    "squad": 18,
-    "overseas": 5
+    "left": 32.05,
+    "squad": 19,
+    "overseas": 6
    },
    "check": "diff"
   },
@@ -260,10 +273,10 @@
  },
  "officialTeams": {
   "CSK": {
-   "left": 34.05,
-   "players": 18,
-   "overseas": 5,
-   "bought": 0
+   "left": 32.05,
+   "players": 19,
+   "overseas": 6,
+   "bought": 1
   },
   "DC": {
    "left": 39.5,
@@ -324,7 +337,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 28.05, official 34.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 26.05, official 32.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
   }
  ]
 }
