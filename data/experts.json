@@ -1,9 +1,75 @@
 {
- "generatedAt": "2026-12-14T05:00:02Z",
+ "generatedAt": "2026-12-16T06:39:43Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "n_2suAipEJg",
+   "title": "Harsha Bhogle on GT's auction requirement",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:55:28+00:00",
+   "url": "https://www.youtube.com/watch?v=n_2suAipEJg",
+   "teams": [
+    "GT"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "c8xOY6tXIgc",
+   "title": "Harsha Bhogle on KKR's auction plans",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:48:57+00:00",
+   "url": "https://www.youtube.com/watch?v=c8xOY6tXIgc",
+   "teams": [
+    "KKR"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "AN5-FwnxW7Y",
+   "title": "Harsha Bhogle on LSG leadership",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:43:09+00:00",
+   "url": "https://www.youtube.com/watch?v=AN5-FwnxW7Y",
+   "teams": [
+    "LSG"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "47-72vrMoR4",
+   "title": "Harsha Bhogle on DC and RR's IPL 2027 auction hopes",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-14T16:54:21+00:00",
+   "url": "https://www.youtube.com/watch?v=47-72vrMoR4",
+   "teams": [
+    "DC",
+    "RR"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "SyZyNzs1jac",
+   "title": "Harsha Bhogle on the CSK reset",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-14T12:25:44+00:00",
+   "url": "https://www.youtube.com/watch?v=SyZyNzs1jac",
+   "teams": [
+    "CSK"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
   {
    "id": "LlU-FyMVrXM",
    "title": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement",
@@ -12,59 +78,6 @@
    "url": "https://www.youtube.com/watch?v=LlU-FyMVrXM",
    "teams": [
     "KKR",
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "xAFjsJ51cLE",
-   "title": "How CSK beat Mumbai Indians to get MS Dhoni? 🤔 #CSK #MSDhoni",
-   "channel": "Cricbuzz",
-   "published": "2026-12-13T03:30:09+00:00",
-   "url": "https://www.youtube.com/watch?v=xAFjsJ51cLE",
-   "teams": [
-    "CSK",
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "5kfhjnIyLRg",
-   "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-12T15:44:18+00:00",
-   "url": "https://www.youtube.com/watch?v=5kfhjnIyLRg",
-   "teams": [],
-   "players": [
-    "Ashwin Hebbar"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "2PbhLvSSiJo",
-   "title": "𝐏𝐮𝐫𝐬𝐞: ₹9.05 cr 💰 Where should #GujaratTitans prioritise at the 2027 #IPLAuction❓#GT #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T15:00:08+00:00",
-   "url": "https://www.youtube.com/watch?v=2PbhLvSSiJo",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "3Z_s75ouOCk",
-   "title": "IPL 2027: Who can Gujarat Titans buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T14:30:38+00:00",
-   "url": "https://www.youtube.com/watch?v=3Z_s75ouOCk",
-   "teams": [
     "GT"
    ],
    "players": [],
@@ -86,72 +99,6 @@
    "short": false
   },
   {
-   "id": "OSpxq7cpj0Q",
-   "title": "Who should #RR target at the 2027 #IPLAuction❓#IPL2027 #RR",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T12:00:06+00:00",
-   "url": "https://www.youtube.com/watch?v=OSpxq7cpj0Q",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "1bhWkytMa_w",
-   "title": "IPL 2027: Who can Rajasthan Royals buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T11:30:24+00:00",
-   "url": "https://www.youtube.com/watch?v=1bhWkytMa_w",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "49XldwFy7B0",
-   "title": "Who should #PBKS target at the 2027 #IPLAuction❓ #PBKS #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T04:00:07+00:00",
-   "url": "https://www.youtube.com/watch?v=49XldwFy7B0",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "FWcJ4HHwEMw",
-   "title": "IPL 2027: Who can PBKS buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-12T03:30:37+00:00",
-   "url": "https://www.youtube.com/watch?v=FWcJ4HHwEMw",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "HMPOoqfrWDE",
-   "title": "How CSK beat Mumbai Indians to get MS Dhoni?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-11T12:54:38+00:00",
-   "url": "https://www.youtube.com/watch?v=HMPOoqfrWDE",
-   "teams": [
-    "CSK",
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "oc3Y0umlSUU",
    "title": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs",
    "channel": "Harsha Bhogle",
@@ -166,123 +113,6 @@
    "short": false
   },
   {
-   "id": "xLrhyKHwkZA",
-   "title": "CSK fans! Which players do you want to target?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-11T11:30:34+00:00",
-   "url": "https://www.youtube.com/watch?v=xLrhyKHwkZA",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "PgsomErBKNs",
-   "title": "IPL 2027: Who can Delhi Capitals buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-11T03:30:23+00:00",
-   "url": "https://www.youtube.com/watch?v=PgsomErBKNs",
-   "teams": [
-    "DC"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "R_wgT6qzEhg",
-   "title": "CSK Pre-Auction Huddle | Episode Drops Today! | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T18:37:41+00:00",
-   "url": "https://www.youtube.com/watch?v=R_wgT6qzEhg",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "WNEm9Cm5W7o",
-   "title": "GT Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T17:28:20+00:00",
-   "url": "https://www.youtube.com/watch?v=WNEm9Cm5W7o",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "lt0qOcJP0GI",
-   "title": "MI Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T16:33:59+00:00",
-   "url": "https://www.youtube.com/watch?v=lt0qOcJP0GI",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "Q4VfDZjy5xU",
-   "title": "RCB Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #talent #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T15:29:59+00:00",
-   "url": "https://www.youtube.com/watch?v=Q4VfDZjy5xU",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "TeLAb71y78E",
-   "title": "4️⃣𝐭𝐡 𝐨𝐯𝐞𝐫𝐬𝐞𝐚𝐬 𝐩𝐢𝐜𝐤 𝐢𝐧 𝐭𝐡𝐞 𝐗𝐈❓Who should #LSG target at the 2027 #IPLAuction❓#IPL2027 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-10T15:00:22+00:00",
-   "url": "https://www.youtube.com/watch?v=TeLAb71y78E",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "F55tUURasa4",
-   "title": "IPL 2027: Who can LSG buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-10T14:30:10+00:00",
-   "url": "https://www.youtube.com/watch?v=F55tUURasa4",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "CBDnDfQv8eo",
-   "title": "RR Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T14:29:52+00:00",
-   "url": "https://www.youtube.com/watch?v=CBDnDfQv8eo",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "3iqIoznTUUc",
    "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
    "channel": "Harsha Bhogle",
@@ -294,273 +124,29 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "dfBycEP4li0",
-   "title": "LSG Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T12:26:23+00:00",
-   "url": "https://www.youtube.com/watch?v=dfBycEP4li0",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "-ZCUWFATBTI",
-   "title": "KKR Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T10:30:46+00:00",
-   "url": "https://www.youtube.com/watch?v=-ZCUWFATBTI",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "r4Jk3jMO3j4",
-   "title": "DC Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T08:48:05+00:00",
-   "url": "https://www.youtube.com/watch?v=r4Jk3jMO3j4",
-   "teams": [
-    "DC"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "BBP20fEa8MY",
-   "title": "PBKS Pre-Auction Huddle | Episode Drops Tomorrow #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T05:31:22+00:00",
-   "url": "https://www.youtube.com/watch?v=BBP20fEa8MY",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "a4V_vMc50Ko",
-   "title": "Who should #KKR target at the 2027 #IPLAuction❓",
-   "channel": "Cricbuzz",
-   "published": "2026-12-10T04:00:20+00:00",
-   "url": "https://www.youtube.com/watch?v=a4V_vMc50Ko",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "80WuSDmnOrg",
-   "title": "SRH Pre-Auction Huddle | Episode Drops Tomorrow #ashwin #cricket #mockauction",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T03:56:12+00:00",
-   "url": "https://www.youtube.com/watch?v=80WuSDmnOrg",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "KL2OCopA2Cw",
-   "title": "IPL 2027: Who can KKR buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-10T03:30:19+00:00",
-   "url": "https://www.youtube.com/watch?v=KL2OCopA2Cw",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "6P7_oO-jG6g",
-   "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-09T08:33:29+00:00",
-   "url": "https://www.youtube.com/watch?v=6P7_oO-jG6g",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Trent Boult"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "3IxLBS_NPd0",
-   "title": "IPL Mini Auction 2027 Preview: CSK's Plan? | RCB, GT, MI settled | LSG, KKR, SRH, DC with big purse",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-08T08:18:27+00:00",
-   "url": "https://www.youtube.com/watch?v=3IxLBS_NPd0",
-   "teams": [
-    "CSK",
-    "MI",
-    "RCB",
-    "KKR",
-    "SRH",
-    "DC",
-    "GT",
-    "LSG"
-   ],
-   "players": [],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "FCApCXh39Ng",
-   "title": "IPL 2027: Who can SRH buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-08T03:30:39+00:00",
-   "url": "https://www.youtube.com/watch?v=FCApCXh39Ng",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "YCHNV5pIEuU",
-   "title": "IPL 2027: Who can RCB buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-07T12:30:02+00:00",
-   "url": "https://www.youtube.com/watch?v=YCHNV5pIEuU",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "609TG8asI_I",
-   "title": "IPL 2027: Who can CSK buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-06T12:30:36+00:00",
-   "url": "https://www.youtube.com/watch?v=609TG8asI_I",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "_JBCS9IUwKI",
-   "title": "IPL 2027: Who can Mumbai Indians buy at the auction?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-05T12:30:34+00:00",
-   "url": "https://www.youtube.com/watch?v=_JBCS9IUwKI",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "8RzMw1j-SYY",
-   "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-   "channel": "R Ashwin",
-   "published": "2026-11-30T10:01:15+00:00",
-   "url": "https://www.youtube.com/watch?v=8RzMw1j-SYY",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Ben Stokes",
-    "Trent Boult"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "_HYBZm6tK1I",
-   "title": "Mumbai Cha Raja Rohit Returns as MI Captain | Siraj's Exclusion | Is Cricket Falling Behind in R&D?",
-   "channel": "R Ashwin",
-   "published": "2026-11-27T12:16:20+00:00",
-   "url": "https://www.youtube.com/watch?v=_HYBZm6tK1I",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
   }
  ],
- "teams": {
-  "CSK": [
-   {
-    "player": "Trent Boult",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "6P7_oO-jG6g",
-      "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-      "published": "2026-12-09T08:33:29+00:00",
-      "short": false
-     },
-     {
-      "channel": "R Ashwin",
-      "kind": "expert",
-      "id": "8RzMw1j-SYY",
-      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-      "published": "2026-11-30T10:01:15+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "R Ashwin",
-      "kind": "expert",
-      "id": "8RzMw1j-SYY",
-      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-      "published": "2026-11-30T10:01:15+00:00",
-      "short": false
-     }
-    ]
-   }
-  ]
- },
+ "teams": {},
  "channels": [
   {
    "channel": "Cricbuzz",
-   "ok": true,
-   "uploads": 36
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 30
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
    "ok": true,
-   "uploads": 30
+   "uploads": 15
   },
   {
    "channel": "Ashwath Bobo",
-   "ok": true,
-   "uploads": 30
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ]
 }
