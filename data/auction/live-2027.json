@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T12:46:15Z",
- "checked": "2026-12-16T12:46:15Z",
+ "updated": "2026-12-16T12:52:25Z",
+ "checked": "2026-12-16T12:52:25Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T12:46:15Z",
+  "lastOk": "2026-12-16T12:52:25Z",
   "errors": []
  },
  "counts": {
-  "sold": 54,
-  "unsold": 66,
-  "spent": 209.1,
-  "overseasSold": 15,
+  "sold": 56,
+  "unsold": 65,
+  "spent": 216.6,
+  "overseasSold": 16,
   "manual": 0
  },
  "sold": [
@@ -720,6 +720,32 @@
    "set": "UWK1",
    "lot": 52,
    "seenAt": "2026-12-16T12:46:15Z"
+  },
+  {
+   "player": "James Coles",
+   "team": "RR",
+   "price": 7.2,
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL2",
+   "lot": 73,
+   "seenAt": "2026-12-16T12:50:22Z"
+  },
+  {
+   "player": "Kodimela Himateja",
+   "team": "RR",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA2",
+   "lot": 93,
+   "seenAt": "2026-12-16T12:52:25Z"
   }
  ],
  "unsold": [
@@ -974,15 +1000,6 @@
    "source": "official",
    "set": "USP1",
    "lot": 71
-  },
-  {
-   "player": "James Coles",
-   "base": 0.75,
-   "overseas": true,
-   "role": "ar",
-   "source": "official",
-   "set": "AL2",
-   "lot": 73
   },
   {
    "player": "Keemo Paul",
@@ -1413,17 +1430,17 @@
   },
   "RR": {
    "start": 27.05,
-   "spent": 17.9,
-   "left": 9.15,
-   "bought": 3,
-   "squad": 22,
-   "slotsLeft": 3,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 25.4,
+   "left": 1.65,
+   "bought": 5,
+   "squad": 24,
+   "slotsLeft": 1,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 9.15,
-    "squad": 22,
-    "overseas": 6
+    "left": 1.65,
+    "squad": 24,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -1504,10 +1521,10 @@
    "bought": 4
   },
   "RR": {
-   "left": 9.15,
-   "players": 22,
-   "overseas": 6,
-   "bought": 3
+   "left": 1.65,
+   "players": 24,
+   "overseas": 7,
+   "bought": 5
   },
   "RCB": {
    "left": 9.65,
