@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:29:32Z",
- "checked": "2026-12-16T06:29:32Z",
+ "updated": "2026-12-16T06:41:49Z",
+ "checked": "2026-12-16T06:41:49Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:29:32Z",
+  "lastOk": "2026-12-16T06:41:49Z",
   "errors": []
  },
  "counts": {
-  "sold": 4,
+  "sold": 5,
   "unsold": 12,
-  "spent": 21.8,
+  "spent": 25.0,
   "overseasSold": 4,
   "manual": 0
  },
@@ -72,6 +72,19 @@
    "set": "WK1",
    "lot": 19,
    "seenAt": "2026-12-16T06:28:29Z"
+  },
+  {
+   "player": "Avesh Khan",
+   "team": "CSK",
+   "price": 3.2,
+   "base": 2.0,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 22,
+   "seenAt": "2026-12-16T06:41:49Z"
   }
  ],
  "unsold": [
@@ -181,16 +194,16 @@
  "purses": {
   "CSK": {
    "start": 28.05,
-   "spent": 2.0,
-   "left": 26.05,
-   "bought": 1,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 5.2,
+   "left": 22.85,
+   "bought": 2,
+   "squad": 21,
+   "slotsLeft": 4,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 32.05,
-    "squad": 19,
+    "left": 28.85,
+    "squad": 20,
     "overseas": 6
    },
    "check": "diff"
@@ -342,10 +355,10 @@
  },
  "officialTeams": {
   "CSK": {
-   "left": 32.05,
-   "players": 19,
+   "left": 28.85,
+   "players": 20,
    "overseas": 6,
-   "bought": 1
+   "bought": 2
   },
   "DC": {
    "left": 39.5,
@@ -406,7 +419,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 26.05, official 32.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 22.85, official 28.85), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
   }
  ]
 }
