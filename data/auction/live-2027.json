@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:11:33Z",
- "checked": "2026-12-16T07:11:33Z",
+ "updated": "2026-12-16T07:13:39Z",
+ "checked": "2026-12-16T07:13:39Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:11:33Z",
+  "lastOk": "2026-12-16T07:13:39Z",
   "errors": []
  },
  "counts": {
-  "sold": 8,
+  "sold": 9,
   "unsold": 12,
-  "spent": 57.2,
-  "overseasSold": 5,
+  "spent": 60.4,
+  "overseasSold": 6,
   "manual": 0
  },
  "sold": [
@@ -124,6 +124,19 @@
    "set": "FA1",
    "lot": 20,
    "seenAt": "2026-12-16T07:11:33Z"
+  },
+  {
+   "player": "Anrich Nortje",
+   "team": "GT",
+   "price": 3.2,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 21,
+   "seenAt": "2026-12-16T07:13:39Z"
   }
  ],
  "unsold": [
@@ -361,17 +374,17 @@
   },
   "GT": {
    "start": 9.05,
-   "spent": 0,
-   "left": 9.05,
-   "bought": 0,
-   "squad": 22,
-   "slotsLeft": 3,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 3.2,
+   "left": 5.85,
+   "bought": 1,
+   "squad": 23,
+   "slotsLeft": 2,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 9.05,
-    "squad": 22,
-    "overseas": 6
+    "left": 5.85,
+    "squad": 23,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -406,10 +419,10 @@
    "bought": 1
   },
   "GT": {
-   "left": 9.05,
-   "players": 22,
-   "overseas": 6,
-   "bought": 0
+   "left": 5.85,
+   "players": 23,
+   "overseas": 7,
+   "bought": 1
   },
   "KKR": {
    "left": 27.65,
