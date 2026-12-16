@@ -1,9 +1,40 @@
 {
- "generatedAt": "2026-12-16T18:46:26Z",
+ "generatedAt": "2026-12-16T23:34:23Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "U0MePr9IygM",
+   "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-16T21:25:14+00:00",
+   "url": "https://www.youtube.com/watch?v=U0MePr9IygM",
+   "teams": [
+    "CSK"
+   ],
+   "players": [
+    "Avesh Khan",
+    "Tushar Deshpande"
+   ],
+   "kind": "fan",
+   "short": false
+  },
+  {
+   "id": "XkfSDuz7YEE",
+   "title": "IPL 2027 Auction Review | Pathirana ₹28 CR, Sonny Baker ₹24 CR, Siddharth Joon ₹19.75 CR! 🤯",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-16T21:09:14+00:00",
+   "url": "https://www.youtube.com/watch?v=XkfSDuz7YEE",
+   "teams": [],
+   "players": [
+    "Matheesha Pathirana",
+    "Siddharth Joon",
+    "Sonny Baker"
+   ],
+   "kind": "fan",
+   "short": false
+  },
   {
    "id": "-1nTIuyLEdU",
    "title": "MI auction review ft. Ajinkya Rahane #iplauction",
@@ -641,6 +672,19 @@
     ]
    },
    {
+    "player": "Avesh Khan",
+    "by": [
+     {
+      "channel": "Ashwath Bobo",
+      "kind": "fan",
+      "id": "U0MePr9IygM",
+      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+      "published": "2026-12-16T21:25:14+00:00",
+      "short": false
+     }
+    ]
+   },
+   {
     "player": "Daryl Mitchell",
     "by": [
      {
@@ -676,6 +720,19 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Tushar Deshpande",
+    "by": [
+     {
+      "channel": "Ashwath Bobo",
+      "kind": "fan",
+      "id": "U0MePr9IygM",
+      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+      "published": "2026-12-16T21:25:14+00:00",
+      "short": false
      }
     ]
    }
