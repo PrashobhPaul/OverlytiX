@@ -3,14 +3,14 @@
  "status": "done",
  "officialStatus": "completed",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T13:23:09Z",
- "checked": "2026-12-16T13:23:09Z",
+ "updated": "2026-12-16T17:15:03Z",
+ "checked": "2026-12-16T17:15:03Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T13:23:09Z",
+  "lastOk": "2026-12-16T17:15:03Z",
   "errors": []
  },
  "counts": {
@@ -2915,20 +2915,20 @@
  ],
  "purses": {
   "CSK": {
-   "start": 28.05,
+   "start": 34.05,
    "spent": 14.7,
-   "left": 13.35,
+   "left": 19.35,
    "bought": 7,
-   "squad": 26,
-   "slotsLeft": -1,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
     "left": 19.35,
     "squad": 25,
     "overseas": 6
    },
-   "check": "diff"
+   "check": "ok"
   },
   "MI": {
    "start": 30.25,
@@ -3011,20 +3011,20 @@
    "check": "ok"
   },
   "PBKS": {
-   "start": 17.6,
+   "start": 24.6,
    "spent": 12.65,
-   "left": 4.95,
+   "left": 11.95,
    "bought": 7,
-   "squad": 26,
-   "slotsLeft": -1,
-   "overseasLeft": -1,
-   "overseas": 9,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 0,
+   "overseas": 8,
    "official": {
     "left": 11.95,
     "squad": 25,
     "overseas": 8
    },
-   "check": "diff"
+   "check": "ok"
   },
   "RR": {
    "start": 27.05,
@@ -3059,20 +3059,20 @@
    "check": "diff"
   },
   "LSG": {
-   "start": 47.45,
+   "start": 50.85,
    "spent": 34.05,
-   "left": 13.4,
+   "left": 16.8,
    "bought": 8,
-   "squad": 26,
-   "slotsLeft": -1,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
     "left": 16.8,
     "squad": 25,
     "overseas": 6
    },
-   "check": "diff"
+   "check": "ok"
   }
  },
  "officialTeams": {
@@ -3141,12 +3141,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 4.95, official 11.95), GT (ours 5.25, official 5.25), LSG (ours 13.40, official 16.80)"
-  },
-  {
-   "check": "purse and slot limits",
-   "ok": false,
-   "detail": "over a limit: CSK, PBKS, LSG"
+   "detail": "differs for GT (ours 5.25, official 5.25)"
   }
  ]
 }

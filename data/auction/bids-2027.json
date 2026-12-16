@@ -1,0 +1,132 @@
+{
+ "_how": "Who bid for whom at the IPL 2027 auction (Goa, 16 Dec 2026): for each team, every player it bid on, how many bids it made, its last bid in crore and whether it won. The official iplt20.com feed gives only the winner and the price, so these rows come from the auction room's bidding record as shown in a live auction tracker (screenshots supplied by the owner on 16 Dec 2026). scripts/build_auction_review.py accepts them only if every winning row equals the official sold price and team, and every losing row's player was sold to another team for more than the last bid. Names are the official auction-list names.",
+ "season": 2027,
+ "source": "Auction-room bidding record (live auction tracker screenshots, 16 Dec 2026), checked against the official iplt20.com sold feed",
+ "teams": {
+  "CSK": [
+   {"player": "Daksh Kamra", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Samant Jakhar", "bids": 21, "last": 5.2, "won": true},
+   {"player": "Dan Lawrence", "bids": 18, "last": 8.8, "won": false},
+   {"player": "Prashant Veer", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Nitish Rana", "bids": 1, "last": 0.5, "won": true},
+   {"player": "Tushar Deshpande", "bids": 9, "last": 3.2, "won": true},
+   {"player": "Matheesha Pathirana", "bids": 12, "last": 6.4, "won": false},
+   {"player": "Avesh Khan", "bids": 4, "last": 3.2, "won": true},
+   {"player": "Nathan Smith", "bids": 6, "last": 2.0, "won": true}
+  ],
+  "MI": [
+   {"player": "Navpreet Singh", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Kartik Yadav", "bids": 1, "last": 0.3, "won": true},
+   {"player": "SDNV Prasad", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Krish Bhagat", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Divyansh Joshi", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Rahul Kumar", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Jhathavedh Subramanyan", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Kartik Chadha", "bids": 4, "last": 0.6, "won": false},
+   {"player": "Matheesha Pathirana", "bids": 45, "last": 28.0, "won": true}
+  ],
+  "RCB": [
+   {"player": "Tom Curran", "bids": 1, "last": 2.0, "won": true},
+   {"player": "Badal Rawat", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Bailapudi Yeswanth", "bids": 17, "last": 3.6, "won": false},
+   {"player": "Pratyush Kumar", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Manvanth Kumar", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Shahrukh Khan", "bids": 11, "last": 1.6, "won": true},
+   {"player": "Ben Stokes", "bids": 28, "last": 13.75, "won": false}
+  ],
+  "KKR": [
+   {"player": "Shamar Joseph", "bids": 1, "last": 0.75, "won": true},
+   {"player": "Rahul Tripathi", "bids": 1, "last": 0.75, "won": true},
+   {"player": "Sairaj Patil", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Samant Jakhar", "bids": 20, "last": 5.0, "won": false},
+   {"player": "Yudhvir Singh", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Dan Lawrence", "bids": 18, "last": 9.0, "won": true},
+   {"player": "Bailapudi Yeswanth", "bids": 26, "last": 15.0, "won": false},
+   {"player": "Onkar Tarmale", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Abishek Porel", "bids": 14, "last": 2.8, "won": false},
+   {"player": "Nehal Wadhera", "bids": 23, "last": 6.0, "won": true},
+   {"player": "Sukhdeep Singh Bajwa", "bids": 7, "last": 0.95, "won": false},
+   {"player": "Shahrukh Khan", "bids": 10, "last": 1.5, "won": false},
+   {"player": "Deepak Chahar", "bids": 5, "last": 3.8, "won": false},
+   {"player": "Akash Deep", "bids": 3, "last": 1.4, "won": false},
+   {"player": "Ben Stokes", "bids": 29, "last": 14.0, "won": true},
+   {"player": "Avesh Khan", "bids": 3, "last": 3.0, "won": false}
+  ],
+  "SRH": [
+   {"player": "Rachin Ravindra", "bids": 1, "last": 2.0, "won": true},
+   {"player": "Bailapudi Yeswanth", "bids": 23, "last": 15.25, "won": true},
+   {"player": "Abhilash Shetty", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Ravi Singh", "bids": 16, "last": 3.2, "won": true},
+   {"player": "Abishek Porel", "bids": 14, "last": 3.0, "won": true},
+   {"player": "Shai Hope", "bids": 5, "last": 3.8, "won": true},
+   {"player": "Shimron Hetmyer", "bids": 1, "last": 2.0, "won": true}
+  ],
+  "DC": [
+   {"player": "Vivek Shelar", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Sahil Parakh", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Aryaman Singh", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Paul Walter", "bids": 19, "last": 5.2, "won": true},
+   {"player": "Ashwin Hebbar", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Sonny Baker", "bids": 49, "last": 24.0, "won": true},
+   {"player": "Mahli Beardman", "bids": 7, "last": 4.4, "won": true},
+   {"player": "Siddharth Joon", "bids": 52, "last": 19.5, "won": false},
+   {"player": "Sukhdeep Singh Bajwa", "bids": 8, "last": 1.0, "won": true},
+   {"player": "Tushar Deshpande", "bids": 8, "last": 3.0, "won": false},
+   {"player": "Trent Boult", "bids": 8, "last": 5.0, "won": false},
+   {"player": "Matheesha Pathirana", "bids": 11, "last": 27.75, "won": false},
+   {"player": "Jaydev Unadkat", "bids": 1, "last": 1.0, "won": true},
+   {"player": "Shai Hope", "bids": 5, "last": 3.6, "won": false}
+  ],
+  "PBKS": [
+   {"player": "Aman Khan", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Richard Gleeson", "bids": 1, "last": 1.5, "won": true},
+   {"player": "Nikhil Chaudhary", "bids": 1, "last": 1.0, "won": true},
+   {"player": "Mahli Beardman", "bids": 6, "last": 4.2, "won": false},
+   {"player": "Kartik Chadha", "bids": 4, "last": 0.65, "won": true},
+   {"player": "Bailapudi Yeswanth", "bids": 20, "last": 5.0, "won": false},
+   {"player": "Ravi Singh", "bids": 15, "last": 3.0, "won": false},
+   {"player": "Tejasvi Dahiya", "bids": 6, "last": 0.8, "won": true},
+   {"player": "Vikalp Tiwari", "bids": 1, "last": 2.4, "won": false},
+   {"player": "Uday Saharan", "bids": 23, "last": 6.2, "won": false},
+   {"player": "Trent Boult", "bids": 9, "last": 5.2, "won": true},
+   {"player": "Akash Deep", "bids": 6, "last": 3.2, "won": true},
+   {"player": "Matheesha Pathirana", "bids": 45, "last": 22.25, "won": false},
+   {"player": "Nathan Smith", "bids": 5, "last": 1.9, "won": false}
+  ],
+  "RR": [
+   {"player": "JJ Basson", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Kodimela Himateja", "bids": 1, "last": 0.3, "won": true},
+   {"player": "James Coles", "bids": 21, "last": 7.2, "won": true},
+   {"player": "Pukhraj Mann", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Nahid Rana", "bids": 22, "last": 15.0, "won": true},
+   {"player": "Sonny Baker", "bids": 8, "last": 23.75, "won": false},
+   {"player": "Tejasvi Dahiya", "bids": 5, "last": 0.75, "won": false},
+   {"player": "Vikalp Tiwari", "bids": 14, "last": 2.6, "won": true},
+   {"player": "Anrich Nortje", "bids": 3, "last": 3.0, "won": false}
+  ],
+  "GT": [
+   {"player": "Yash Rathod", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Nahid Rana", "bids": 9, "last": 5.2, "won": false},
+   {"player": "Md Kounain Quraishi", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Nehal Wadhera", "bids": 22, "last": 5.8, "won": false},
+   {"player": "Uday Saharan", "bids": 22, "last": 5.6, "won": false},
+   {"player": "Anrich Nortje", "bids": 4, "last": 3.2, "won": true},
+   {"player": "Akash Deep", "bids": 8, "last": 3.0, "won": false}
+  ],
+  "LSG": [
+   {"player": "Emanjot Singh Chahal", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Rohan Rana", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Dushmantha Chameera", "bids": 1, "last": 1.0, "won": true},
+   {"player": "James Coles", "bids": 21, "last": 7.0, "won": false},
+   {"player": "Nahid Rana", "bids": 30, "last": 14.75, "won": false},
+   {"player": "Paul Walter", "bids": 18, "last": 5.0, "won": false},
+   {"player": "Spencer Johnson", "bids": 1, "last": 2.0, "won": true},
+   {"player": "Sonny Baker", "bids": 40, "last": 19.75, "won": false},
+   {"player": "Siddharth Joon", "bids": 52, "last": 19.75, "won": true},
+   {"player": "Raj Limbani", "bids": 1, "last": 0.3, "won": true},
+   {"player": "Vikalp Tiwari", "bids": 13, "last": 2.0, "won": false},
+   {"player": "Uday Saharan", "bids": 2, "last": 6.4, "won": true},
+   {"player": "Deepak Chahar", "bids": 6, "last": 4.0, "won": true}
+  ]
+ }
+}

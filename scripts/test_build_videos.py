@@ -133,6 +133,16 @@ class Playlist(unittest.TestCase):
         listed, _ = V.from_playlist([], page, self.details(unlisted={"AAAAAAAAAA1"}), public=set())   # Unlisted stays out
         self.assertEqual(listed, [])
 
+    def test_a_walled_public_video_takes_its_date_from_the_channel_feed(self):
+        # 16 Dec 2026: 7 of the 9 public playlist members answered with a sign-in check, so the app listed only 2.
+        # The channel feed (public uploads only) gives their real dates; "now" is only the last resort.
+        page = V.playlist_members(fixture("playlist.html"))
+        walled = lambda vid: {"public": False}
+        listed, waiting = V.from_playlist([], page, walled, public={"AAAAAAAAAA2"}, now="2026-12-16T12:00:00+00:00",
+                                          dated={"AAAAAAAAAA2": "2026-12-14T13:45:12+00:00"})
+        self.assertEqual([(v["id"], v["published"]) for v in listed], [("AAAAAAAAAA2", "2026-12-14T13:45:12+00:00")])
+        self.assertEqual(waiting, 2)
+
     def test_a_video_already_listed_is_not_looked_up_again(self):
         page = V.playlist_members(fixture("playlist.html"))
         prev = [{"id": "AAAAAAAAAA1", "title": "Known", "published": "2026-12-13T07:30:00+00:00", "kind": "short"}]

@@ -18,19 +18,20 @@
   "status": "official"
  },
  "totals": {
-  "retained": 182,
-  "retainedOverseas": 53,
+  "retained": 181,
+  "retainedOverseas": 52,
   "released": 89,
   "releasedOverseas": 34,
-  "purseLeft": 305.3,
-  "slots": 68,
-  "overseasSlots": 27
+  "purseLeft": 311.3,
+  "slots": 69,
+  "overseasSlots": 28
  },
  "teams": {
   "CSK": {
-   "purseLeft": 28.05,
-   "slots": 6,
-   "overseasSlots": 2,
+   "purseLeft": 34.05,
+   "slots": 7,
+   "overseasSlots": 3,
+   "purseNote": "Rs 28.05 cr plus Liam Livingstone's Rs 6 cr fee, put back in the purse after he retired from the IPL on the morning of the auction (16 Dec 2026; CricTracker, IANS); the official auction feed's retained total for CSK, Rs 95.95 cr, gives the same Rs 34.05 cr.",
    "retained": [
     {
      "name": "Akeal Hosein",
@@ -60,11 +61,6 @@
     },
     {
      "name": "Kartik Sharma"
-    },
-    {
-     "name": "Liam Livingstone",
-     "overseas": true,
-     "traded": true
     },
     {
      "name": "Mukesh Choudhary"
@@ -5208,6 +5204,14 @@
    "say": "has retired from the IPL",
    "source": "Announced on 13 Dec 2026 that he has retired from the IPL, after Lucknow Super Giants had retained him for Rs 3.40 cr (myKhel, 14 Dec 2026; Khel Now)",
    "url": "https://mykhel.com/cricket/why-has-mitchell-marsh-suddenly-retired-from-ipl-reason-behind-lsg-star-pulling-out-of-ipl-2027-461699.html"
+  },
+  "Liam Livingstone": {
+   "status": "retired",
+   "date": "2026-12-16",
+   "label": "Retired from the IPL",
+   "say": "has retired from the IPL",
+   "source": "Announced on 16 Dec 2026, the morning of the auction, that he has retired from the IPL, weeks after Chennai Super Kings traded for him at Rs 6 cr; the fee went back into CSK's purse (CricTracker, 16 Dec 2026; IANS)",
+   "url": "https://www.crictracker.com/cricket-news/liam-livingstone-announces-ipl-retirement-csks-auction-purse-rises-to-inr-3405-crore/"
   }
  }
 }

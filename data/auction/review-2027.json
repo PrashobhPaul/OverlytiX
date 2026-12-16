@@ -1,0 +1,4714 @@
+{
+ "season": 2027,
+ "generatedAt": "2026-12-16T17:27:38Z",
+ "event": {
+  "date": "2026-12-16",
+  "venue": "ITC Grand Goa",
+  "startIST": "11:00",
+  "status": "official"
+ },
+ "summary": {
+  "sold": 68,
+  "unsold": 227,
+  "spent": 223.25,
+  "overseas": 21,
+  "top": [
+   {
+    "name": "Matheesha Pathirana",
+    "team": "MI",
+    "price": 28.0
+   },
+   {
+    "name": "Sonny Baker",
+    "team": "DC",
+    "price": 24.0
+   },
+   {
+    "name": "Siddharth Joon",
+    "team": "LSG",
+    "price": 19.75
+   },
+   {
+    "name": "Bailapudi Yeswanth",
+    "team": "SRH",
+    "price": 15.25
+   },
+   {
+    "name": "Nahid Rana",
+    "team": "RR",
+    "price": 15.0
+   }
+  ],
+  "wars": [
+   {
+    "name": "Matheesha Pathirana",
+    "bids": 113,
+    "team": "MI",
+    "price": 28.0
+   },
+   {
+    "name": "Siddharth Joon",
+    "bids": 104,
+    "team": "LSG",
+    "price": 19.75
+   },
+   {
+    "name": "Sonny Baker",
+    "bids": 97,
+    "team": "DC",
+    "price": 24.0
+   },
+   {
+    "name": "Bailapudi Yeswanth",
+    "bids": 86,
+    "team": "SRH",
+    "price": 15.25
+   },
+   {
+    "name": "Nahid Rana",
+    "bids": 61,
+    "team": "RR",
+    "price": 15.0
+   }
+  ]
+ },
+ "table": [
+  "PBKS",
+  "SRH",
+  "CSK",
+  "MI",
+  "RCB",
+  "KKR",
+  "GT",
+  "DC",
+  "RR",
+  "LSG"
+ ],
+ "teams": {
+  "CSK": {
+   "code": "CSK",
+   "name": "Chennai Super Kings",
+   "grade": "B+",
+   "score": 72,
+   "parts": {
+    "needs": 30.4,
+    "targets": 14.0,
+    "money": 9.8,
+    "bidding": 18
+   },
+   "headline": "Plan A Nitish Rana for ₹50 L, Prashant Veer back for ₹30 L (₹14.2 Cr last time), but ₹19.35 Cr left unspent.",
+   "before": {
+    "purse": 34.05,
+    "slots": 7,
+    "overseasSlots": 3,
+    "kept": 18,
+    "purseNote": "Rs 28.05 cr plus Liam Livingstone's Rs 6 cr fee, put back in the purse after he retired from the IPL on the morning of the auction (16 Dec 2026; CricTracker, IANS); the official auction feed's retained total for CSK, Rs 95.95 cr, gives the same Rs 34.05 cr.",
+    "captain": "Ruturaj Gaikwad",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 6,
+     "bat_mid": 9,
+     "bat_death": 6,
+     "bowl_pp": 4,
+     "bowl_mid": 2,
+     "bowl_death": 6
+    },
+    "needs": [
+     {
+      "key": "bat_mid",
+      "label": "Middle-overs runs",
+      "real": true,
+      "rank": 9,
+      "walked": 0.075,
+      "score": 0.965,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Nitish Rana",
+        "base": 0.5,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 0.5
+        },
+        "bid": {
+         "bids": 1,
+         "last": 0.5,
+         "won": true
+        }
+       },
+       {
+        "tier": "B",
+        "name": "Shimron Hetmyer",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Daryl Mitchell",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "real": true,
+      "rank": 4,
+      "walked": 0.357,
+      "score": 0.893,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Deepak Chahar",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "LSG",
+         "price": 4.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Jaydev Unadkat",
+        "base": 1.0,
+        "overseas": false,
+        "went": {
+         "team": "DC",
+         "price": 1.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [],
+    "exits": [
+     {
+      "name": "MS Dhoni",
+      "label": "Retired · now CSK's team mentor"
+     },
+     {
+      "name": "Liam Livingstone",
+      "label": "Retired from the IPL"
+     }
+    ],
+    "cap": 32.05
+   },
+   "buys": [
+    {
+     "name": "Samant Jakhar",
+     "price": 5.2,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 17.3,
+     "buyBack": false,
+     "bids": 21,
+     "war": 41,
+     "age": 23,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Avesh Khan",
+     "price": 3.2,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 20,
+     "last": null,
+     "jobs": [
+      "bowl_pp"
+     ],
+     "x": 1.6,
+     "buyBack": false,
+     "bids": 4,
+     "war": 7,
+     "age": 30,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Tushar Deshpande",
+     "price": 3.2,
+     "base": 1.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 17,
+     "last": null,
+     "jobs": [
+      "bowl_pp"
+     ],
+     "x": 3.2,
+     "buyBack": false,
+     "bids": 9,
+     "war": 17,
+     "age": 31,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Nathan Smith",
+     "price": 2.0,
+     "base": 1.0,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 2.0,
+     "buyBack": false,
+     "bids": 6,
+     "war": 11,
+     "age": 28,
+     "country": "New Zealand",
+     "costliest": false
+    },
+    {
+     "name": "Nitish Rana",
+     "price": 0.5,
+     "base": 0.5,
+     "role": "Batter",
+     "kind": "spin",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 20,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 33,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Prashant Veer",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": "spin",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 6,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": true,
+     "bids": 1,
+     "war": 1,
+     "age": 21,
+     "country": "India",
+     "costliest": false,
+     "saved": 13.9,
+     "was": {
+      "price": 14.2,
+      "season": 2026
+     }
+    },
+    {
+     "name": "Daksh Kamra",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bat_mid",
+     "label": "Middle-overs runs",
+     "status": "proof",
+     "by": [
+      "Nitish Rana",
+      "Samant Jakhar",
+      "Nathan Smith"
+     ],
+     "detail": "1st of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": "A"
+    },
+    {
+     "key": "bowl_pp",
+     "label": "New-ball pace",
+     "status": "potential",
+     "by": [
+      "Tushar Deshpande",
+      "Avesh Khan"
+     ],
+     "detail": "he ranks 5th of 9 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [],
+   "money": {
+    "start": 34.05,
+    "spent": 14.7,
+    "left": 19.35,
+    "squad": 25,
+    "overseas": 6,
+    "placesLeft": 0,
+    "officialLeft": 19.35
+   },
+   "lost": [
+    {
+     "name": "Dan Lawrence",
+     "bids": 18,
+     "last": 8.8,
+     "winner": "KKR",
+     "price": 9.0,
+     "oneMore": 9.2,
+     "purseThen": 24.85,
+     "fits": [
+      "bat_mid"
+     ],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Samant Jakhar",
+       "price": 5.2
+      }
+     ],
+     "war": 36
+    },
+    {
+     "name": "Matheesha Pathirana",
+     "bids": 12,
+     "last": 6.4,
+     "winner": "MI",
+     "price": 28.0,
+     "oneMore": 28.25,
+     "purseThen": 28.85,
+     "fits": [
+      "bowl_pp"
+     ],
+     "fitsOpen": [
+      "bowl_pp"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Samant Jakhar",
+       "price": 5.2
+      },
+      {
+       "name": "Tushar Deshpande",
+       "price": 3.2
+      }
+     ],
+     "war": 113
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Samant Jakhar",
+     "bids": 21,
+     "price": 5.2,
+     "war": 41
+    },
+    {
+     "name": "Tushar Deshpande",
+     "bids": 9,
+     "price": 3.2,
+     "war": 17
+    },
+    {
+     "name": "Nathan Smith",
+     "bids": 6,
+     "price": 2.0,
+     "war": 11
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Mostly",
+     "lines": [
+      "Middle-overs runs (9th of 10 in 2026): covered by Nitish Rana, 1st of 5 in the auction pool for this job on 2025-26 IPL numbers.",
+      "New-ball pace (4th of 10 in 2026, then 36% of those overs walked out): Tushar Deshpande can do the job, but he ranks 5th of 9 in the auction pool for this job on 2025-26 IPL numbers; we rate it covered on potential, not proof."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Partly our plan",
+     "lines": [
+      "Middle-overs runs: got Plan A, Nitish Rana, for ₹50 L.",
+      "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Tushar Deshpande and Avesh Khan instead.",
+      "Released Prashant Veer and bought him back for ₹30 L: ₹13.9 Cr less than his IPL 2026 price of ₹14.2 Cr.",
+      "Biggest buy: Samant Jakhar for ₹5.2 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Maybe",
+     "lines": [
+      "Dan Lawrence: they stopped at ₹8.8 Cr (KKR paid ₹9 Cr). One more bid was affordable, but the job was already covered.",
+      "Matheesha Pathirana: they stopped at ₹6.4 Cr; MI paid ₹28 Cr. One more bid (₹28.25 Cr) would have used 98% of the ₹28.85 Cr they had then; they spent on Samant Jakhar (₹5.2 Cr) and Tushar Deshpande (₹3.2 Cr) instead.",
+      "They finished with ₹19.35 Cr unspent."
+     ]
+    }
+   ]
+  },
+  "MI": {
+   "code": "MI",
+   "name": "Mumbai Indians",
+   "grade": "B+",
+   "score": 70,
+   "parts": {
+    "needs": 21.6,
+    "targets": 8.0,
+    "money": 20.0,
+    "bidding": 20
+   },
+   "headline": "₹28 Cr on Matheesha Pathirana, the costliest buy of the auction.",
+   "before": {
+    "purse": 30.25,
+    "slots": 9,
+    "overseasSlots": 2,
+    "kept": 16,
+    "purseNote": null,
+    "captain": "Rohit Sharma",
+    "captainStatus": "named",
+    "ranks": {
+     "bat_pp": 8,
+     "bat_mid": 5,
+     "bat_death": 9,
+     "bowl_pp": 9,
+     "bowl_mid": 5,
+     "bowl_death": 7
+    },
+    "needs": [
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "real": true,
+      "rank": 9,
+      "walked": 0.214,
+      "score": 1.313,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Jaydev Unadkat",
+        "base": 1.0,
+        "overseas": false,
+        "went": {
+         "team": "DC",
+         "price": 1.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Umesh Yadav",
+        "base": 1.0,
+        "overseas": false,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_death",
+      "label": "A finisher",
+      "real": true,
+      "rank": 9,
+      "walked": 0.196,
+      "score": 1.269,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Shimron Hetmyer",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Aman Khan",
+        "base": 0.3,
+        "overseas": false,
+        "went": {
+         "team": "PBKS",
+         "price": 0.3
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "real": true,
+      "rank": 5,
+      "walked": 0.385,
+      "score": 0.963,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Maheesh Theekshana",
+        "base": 1.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Wanindu Hasaranga",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "wk",
+      "label": "An Indian keeper",
+      "rank": null
+     },
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "rank": 7
+     },
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "rank": 8
+     }
+    ],
+    "exits": [
+     {
+      "name": "Hardik Pandya",
+      "label": "Traded to PBKS"
+     }
+    ],
+    "cap": 27.25
+   },
+   "buys": [
+    {
+     "name": "Matheesha Pathirana",
+     "price": 28.0,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 13,
+     "last": null,
+     "jobs": [
+      "bowl_pp",
+      "bowl_death"
+     ],
+     "x": 14.0,
+     "buyBack": false,
+     "bids": 45,
+     "war": 113,
+     "age": 24,
+     "country": "Sri Lanka",
+     "costliest": true
+    },
+    {
+     "name": "Jhathavedh Subramanyan",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "spin",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 27,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Rahul Kumar",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": "pace",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death",
+      "bat_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 19,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Divyansh Joshi",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Krish Bhagat",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 3,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": true,
+     "bids": 1,
+     "war": 1,
+     "age": 22,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "SDNV Prasad",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Keeper-batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death",
+      "bat_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 23,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Kartik Yadav",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 3,
+     "last": 2023,
+     "jobs": [
+      "bowl_pp",
+      "bat_death",
+      "bowl_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 20,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Navpreet Singh",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 2,
+     "last": 2017,
+     "jobs": [
+      "bowl_pp",
+      "bowl_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bowl_pp",
+     "label": "New-ball pace",
+     "status": "potential",
+     "by": [
+      "Matheesha Pathirana",
+      "Kartik Yadav",
+      "Navpreet Singh"
+     ],
+     "detail": "he did little of this job in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bat_death",
+     "label": "A finisher",
+     "status": "potential",
+     "by": [
+      "Rahul Kumar",
+      "Divyansh Joshi",
+      "Krish Bhagat"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bowl_mid",
+     "label": "Middle-overs spin",
+     "status": "potential",
+     "by": [
+      "Jhathavedh Subramanyan"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "potential",
+     "by": [
+      "SDNV Prasad"
+     ],
+     "detail": "he has no recent IPL record",
+     "key": "wk",
+     "label": "An Indian keeper"
+    },
+    {
+     "status": "proof",
+     "by": [
+      "Matheesha Pathirana",
+      "Kartik Yadav",
+      "Navpreet Singh"
+     ],
+     "detail": "3rd of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "key": "bowl_death",
+     "label": "Death bowling"
+    },
+    {
+     "status": "potential",
+     "by": [
+      "Rahul Kumar",
+      "SDNV Prasad"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "key": "bat_pp",
+     "label": "Powerplay runs"
+    }
+   ],
+   "money": {
+    "start": 30.25,
+    "spent": 30.1,
+    "left": 0.15,
+    "squad": 24,
+    "overseas": 7,
+    "placesLeft": 1,
+    "officialLeft": 0.15
+   },
+   "lost": [
+    {
+     "name": "Kartik Chadha",
+     "bids": 4,
+     "last": 0.6,
+     "winner": "PBKS",
+     "price": 0.65,
+     "oneMore": 0.7,
+     "purseThen": 2.25,
+     "fits": [
+      "bowl_mid"
+     ],
+     "fitsOpen": [
+      "bowl_mid"
+     ],
+     "verdict": "chose",
+     "spentOn": [],
+     "war": 8
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Matheesha Pathirana",
+     "bids": 45,
+     "price": 28.0,
+     "war": 113
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "New-ball pace (9th of 10 in 2026, then 21% of those overs walked out): Matheesha Pathirana can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
+      "A finisher (9th of 10 in 2026, then 20% of those runs walked out): Rahul Kumar can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Middle-overs spin (5th of 10 in 2026, then 38% of those overs walked out): Jhathavedh Subramanyan can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Also fixed: death bowling, by Matheesha Pathirana, 3rd of 5 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "New-ball pace: Plan A Jaydev Unadkat went to DC for ₹1 Cr; they did not bid; they took Matheesha Pathirana and Kartik Yadav instead.",
+      "A finisher: Plan A Shimron Hetmyer went to SRH for ₹2 Cr; they did not bid; they took Rahul Kumar and Divyansh Joshi instead.",
+      "Middle-overs spin: Plan A Maheesh Theekshana went unsold; they did not bid; they took Jhathavedh Subramanyan instead."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Maybe",
+     "lines": [
+      "Kartik Chadha: they stopped at ₹60 L; PBKS paid ₹65 L. One more bid (₹70 L) would have used 31% of the ₹2.25 Cr they had then; they spent on players later in the day instead."
+     ]
+    }
+   ]
+  },
+  "RCB": {
+   "code": "RCB",
+   "name": "Royal Challengers Bengaluru",
+   "grade": "B",
+   "score": 62,
+   "parts": {
+    "needs": 20.0,
+    "targets": 8.0,
+    "money": 14.0,
+    "bidding": 20
+   },
+   "headline": "Chased Ben Stokes to ₹13.75 Cr before KKR won him, but ₹9.65 Cr left unspent.",
+   "before": {
+    "purse": 14.15,
+    "slots": 5,
+    "overseasSlots": 1,
+    "kept": 20,
+    "purseNote": null,
+    "captain": "Rajat Patidar",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 4,
+     "bat_mid": 2,
+     "bat_death": 2,
+     "bowl_pp": 2,
+     "bowl_mid": 4,
+     "bowl_death": 4
+    },
+    "needs": [
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "real": false,
+      "rank": 4,
+      "walked": 0.088,
+      "score": 0.219,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Pathum Nissanka",
+        "base": 0.75,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Abishek Porel",
+        "base": 0.4,
+        "overseas": false,
+        "went": {
+         "team": "SRH",
+         "price": 3.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Rachin Ravindra",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "real": false,
+      "rank": 4,
+      "walked": 0.0,
+      "score": 0.0,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Avesh Khan",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Matheesha Pathirana",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "MI",
+         "price": 28.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Tushar Deshpande",
+        "base": 1.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [],
+    "exits": [],
+    "cap": 12.15
+   },
+   "buys": [
+    {
+     "name": "Tom Curran",
+     "price": 2.0,
+     "base": 2.0,
+     "role": "All-rounder",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 8,
+     "last": 2021,
+     "jobs": [
+      "bowl_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 32,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Shahrukh Khan",
+     "price": 1.6,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": "spin",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 24,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 5.3,
+     "buyBack": false,
+     "bids": 11,
+     "war": 21,
+     "age": 31,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Manvanth Kumar",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 23,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Pratyush Kumar",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 22,
+     "last": 2017,
+     "jobs": [
+      "bowl_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 19,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Badal Rawat",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "spin",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 18,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bat_pp",
+     "label": "Powerplay runs",
+     "status": "potential",
+     "by": [
+      "Shahrukh Khan"
+     ],
+     "detail": "he did little of this job in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bowl_death",
+     "label": "Death bowling",
+     "status": "potential",
+     "by": [
+      "Tom Curran",
+      "Pratyush Kumar"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [],
+   "money": {
+    "start": 14.15,
+    "spent": 4.5,
+    "left": 9.65,
+    "squad": 25,
+    "overseas": 8,
+    "placesLeft": 0,
+    "officialLeft": 9.65
+   },
+   "lost": [
+    {
+     "name": "Bailapudi Yeswanth",
+     "bids": 17,
+     "last": 3.6,
+     "winner": "SRH",
+     "price": 15.25,
+     "oneMore": 15.5,
+     "purseThen": 11.95,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "priced",
+     "spentOn": [
+      {
+       "name": "Tom Curran",
+       "price": 2.0
+      }
+     ],
+     "war": 86
+    },
+    {
+     "name": "Ben Stokes",
+     "bids": 28,
+     "last": 13.75,
+     "winner": "KKR",
+     "price": 14.0,
+     "oneMore": 14.25,
+     "purseThen": 14.15,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "priced",
+     "spentOn": [
+      {
+       "name": "Tom Curran",
+       "price": 2.0
+      }
+     ],
+     "war": 57
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Shahrukh Khan",
+     "bids": 11,
+     "price": 1.6,
+     "war": 21
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "Powerplay runs (4th of 10 in 2026): Shahrukh Khan can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
+      "Death bowling (4th of 10 in 2026): Tom Curran can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "Powerplay runs: Plan A Pathum Nissanka went unsold; they did not bid; they took Shahrukh Khan instead.",
+      "Death bowling: Plan A Avesh Khan went to CSK for ₹3.2 Cr; they did not bid; they took Tom Curran and Pratyush Kumar instead."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "No",
+     "lines": [
+      "Bailapudi Yeswanth: SRH paid ₹15.25 Cr; one more bid (₹15.5 Cr) was beyond the ₹11.95 Cr they had at that moment.",
+      "Ben Stokes: KKR paid ₹14 Cr; one more bid (₹14.25 Cr) was beyond the ₹14.15 Cr they had at that moment.",
+      "They finished with ₹9.65 Cr unspent."
+     ]
+    }
+   ]
+  },
+  "KKR": {
+   "code": "KKR",
+   "name": "Kolkata Knight Riders",
+   "grade": "C+",
+   "score": 58,
+   "parts": {
+    "needs": 23.0,
+    "targets": 10.3,
+    "money": 18.6,
+    "bidding": 6
+   },
+   "headline": "Nehal Wadhera for middle-overs runs at ₹6 Cr, but let Abishek Porel go at ₹2.8 Cr with ₹10.25 Cr unspent.",
+   "before": {
+    "purse": 41.65,
+    "slots": 8,
+    "overseasSlots": 3,
+    "kept": 17,
+    "purseNote": null,
+    "captain": null,
+    "captainStatus": "vacant",
+    "ranks": {
+     "bat_pp": 9,
+     "bat_mid": 8,
+     "bat_death": 5,
+     "bowl_pp": 6,
+     "bowl_mid": 1,
+     "bowl_death": 3
+    },
+    "needs": [
+     {
+      "key": "lead",
+      "label": "A captain",
+      "real": true,
+      "rank": null,
+      "walked": null,
+      "score": 3.0,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Nitish Rana",
+        "base": 0.5,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 0.5
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "real": true,
+      "rank": 9,
+      "walked": 0.294,
+      "score": 1.514,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Pathum Nissanka",
+        "base": 0.75,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Abishek Porel",
+        "base": 0.4,
+        "overseas": false,
+        "went": {
+         "team": "SRH",
+         "price": 3.0
+        },
+        "bid": {
+         "bids": 14,
+         "last": 2.8,
+         "won": false
+        }
+       }
+      ]
+     },
+     {
+      "key": "bat_mid",
+      "label": "Middle-overs runs",
+      "real": true,
+      "rank": 8,
+      "walked": 0.133,
+      "score": 0.888,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Shimron Hetmyer",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Nehal Wadhera",
+        "base": 0.3,
+        "overseas": false,
+        "went": {
+         "team": "KKR",
+         "price": 6.0
+        },
+        "bid": {
+         "bids": 23,
+         "last": 6.0,
+         "won": true
+        }
+       },
+       {
+        "tier": "C",
+        "name": "Daryl Mitchell",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "wk",
+      "label": "An Indian keeper",
+      "rank": null
+     }
+    ],
+    "exits": [
+     {
+      "name": "Ajinkya Rahane",
+      "label": "Retired in July 2026"
+     }
+    ],
+    "cap": 38.9
+   },
+   "buys": [
+    {
+     "name": "Ben Stokes",
+     "price": 14.0,
+     "base": 2.0,
+     "role": "All-rounder",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 3,
+     "last": 2023,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 7.0,
+     "buyBack": false,
+     "bids": 29,
+     "war": 57,
+     "age": 35,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Dan Lawrence",
+     "price": 9.0,
+     "base": 2.0,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 4.5,
+     "buyBack": false,
+     "bids": 18,
+     "war": 36,
+     "age": 29,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Nehal Wadhera",
+     "price": 6.0,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": "spin",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 25,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 20.0,
+     "buyBack": false,
+     "bids": 23,
+     "war": 45,
+     "age": 26,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Rahul Tripathi",
+     "price": 0.75,
+     "base": 0.75,
+     "role": "Keeper-batter",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 5,
+     "last": null,
+     "jobs": [
+      "bat_pp",
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": true,
+     "bids": 1,
+     "war": 1,
+     "age": 36,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Shamar Joseph",
+     "price": 0.75,
+     "base": 0.75,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 1,
+     "last": 2024,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 27,
+     "country": "West Indies",
+     "costliest": false
+    },
+    {
+     "name": "Onkar Tarmale",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Yudhvir Singh",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 4,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 29,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Sairaj Patil",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 30,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "lead",
+     "label": "A captain",
+     "status": "potential",
+     "by": [
+      "Rinku Singh"
+     ],
+     "detail": "no captain bought; the squad already has Rinku Singh (vice-captain in 2026)",
+     "planHit": null
+    },
+    {
+     "key": "bat_pp",
+     "label": "Powerplay runs",
+     "status": "potential",
+     "by": [
+      "Rahul Tripathi"
+     ],
+     "detail": "he did little of this job in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bat_mid",
+     "label": "Middle-overs runs",
+     "status": "proof",
+     "by": [
+      "Nehal Wadhera",
+      "Ben Stokes",
+      "Dan Lawrence"
+     ],
+     "detail": "3rd of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": "B"
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "potential",
+     "by": [
+      "Rahul Tripathi"
+     ],
+     "detail": "he has no recent IPL record",
+     "key": "wk",
+     "label": "An Indian keeper"
+    }
+   ],
+   "money": {
+    "start": 41.65,
+    "spent": 31.4,
+    "left": 10.25,
+    "squad": 25,
+    "overseas": 8,
+    "placesLeft": 0,
+    "officialLeft": 10.25
+   },
+   "lost": [
+    {
+     "name": "Abishek Porel",
+     "bids": 14,
+     "last": 2.8,
+     "winner": "SRH",
+     "price": 3.0,
+     "oneMore": 3.2,
+     "purseThen": 21.65,
+     "fits": [
+      "bat_pp",
+      "bat_mid"
+     ],
+     "fitsOpen": [
+      "bat_pp"
+     ],
+     "verdict": "miss",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      }
+     ],
+     "war": 28
+    },
+    {
+     "name": "Shahrukh Khan",
+     "bids": 10,
+     "last": 1.5,
+     "winner": "RCB",
+     "price": 1.6,
+     "oneMore": 1.7,
+     "purseThen": 27.65,
+     "fits": [
+      "bat_pp",
+      "bat_mid"
+     ],
+     "fitsOpen": [
+      "bat_pp"
+     ],
+     "verdict": "miss",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      },
+      {
+       "name": "Nehal Wadhera",
+       "price": 6.0
+      }
+     ],
+     "war": 21
+    },
+    {
+     "name": "Samant Jakhar",
+     "bids": 20,
+     "last": 5.0,
+     "winner": "CSK",
+     "price": 5.2,
+     "oneMore": 5.4,
+     "purseThen": 12.35,
+     "fits": [
+      "bat_mid"
+     ],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 41
+    },
+    {
+     "name": "Deepak Chahar",
+     "bids": 5,
+     "last": 3.8,
+     "winner": "LSG",
+     "price": 4.0,
+     "oneMore": 4.2,
+     "purseThen": 27.65,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      },
+      {
+       "name": "Nehal Wadhera",
+       "price": 6.0
+      }
+     ],
+     "war": 11
+    },
+    {
+     "name": "Akash Deep",
+     "bids": 3,
+     "last": 1.4,
+     "winner": "PBKS",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 27.65,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      },
+      {
+       "name": "Nehal Wadhera",
+       "price": 6.0
+      }
+     ],
+     "war": 17
+    },
+    {
+     "name": "Avesh Khan",
+     "bids": 3,
+     "last": 3.0,
+     "winner": "CSK",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 27.65,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      },
+      {
+       "name": "Nehal Wadhera",
+       "price": 6.0
+      }
+     ],
+     "war": 7
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "bids": 7,
+     "last": 0.95,
+     "winner": "DC",
+     "price": 1.0,
+     "oneMore": 1.1,
+     "purseThen": 21.65,
+     "fits": [
+      "bat_mid"
+     ],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      }
+     ],
+     "war": 15
+    },
+    {
+     "name": "Bailapudi Yeswanth",
+     "bids": 26,
+     "last": 15.0,
+     "winner": "SRH",
+     "price": 15.25,
+     "oneMore": 15.5,
+     "purseThen": 21.35,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Dan Lawrence",
+       "price": 9.0
+      }
+     ],
+     "war": 86
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Ben Stokes",
+     "bids": 29,
+     "price": 14.0,
+     "war": 57
+    },
+    {
+     "name": "Dan Lawrence",
+     "bids": 18,
+     "price": 9.0,
+     "war": 36
+    },
+    {
+     "name": "Nehal Wadhera",
+     "bids": 23,
+     "price": 6.0,
+     "war": 45
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Mostly",
+     "lines": [
+      "A captain: no captain bought; the squad already has Rinku Singh (vice-captain in 2026).",
+      "Powerplay runs (9th of 10 in 2026, then 29% of those runs walked out): Rahul Tripathi can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
+      "Middle-overs runs (8th of 10 in 2026): covered by Nehal Wadhera, 3rd of 5 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Partly our plan",
+     "lines": [
+      "A captain: Plan A Nitish Rana went to CSK for ₹50 L; they did not bid.",
+      "Powerplay runs: Plan A Pathum Nissanka went unsold; they did not bid; they took Rahul Tripathi instead.",
+      "Middle-overs runs: got Plan B, Nehal Wadhera, for ₹6 Cr."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Yes",
+     "lines": [
+      "Abishek Porel: they stopped at ₹2.8 Cr and SRH took him for ₹3 Cr. They finished with ₹10.25 Cr unspent, so one more bid (₹3.2 Cr) was there, and the job he does is not covered with proof.",
+      "Shahrukh Khan: they stopped at ₹1.5 Cr and RCB took him for ₹1.6 Cr. They finished with ₹10.25 Cr unspent, so one more bid (₹1.7 Cr) was there, and the job he does is not covered with proof.",
+      "Samant Jakhar: they stopped at ₹5 Cr (CSK paid ₹5.2 Cr). One more bid was affordable, but the job was already covered.",
+      "Deepak Chahar: they stopped at ₹3.8 Cr (LSG paid ₹4 Cr). One more bid was affordable, but the job was already covered.",
+      "Akash Deep: they stopped at ₹1.4 Cr (PBKS paid ₹3.2 Cr). One more bid was affordable, but the job was already covered.",
+      "They finished with ₹10.25 Cr unspent."
+     ]
+    }
+   ]
+  },
+  "SRH": {
+   "code": "SRH",
+   "name": "Sunrisers Hyderabad",
+   "grade": "B+",
+   "score": 75,
+   "parts": {
+    "needs": 28.2,
+    "targets": 11.5,
+    "money": 14.8,
+    "bidding": 20
+   },
+   "headline": "Abishek Porel for powerplay runs at ₹3 Cr, but ₹15.25 Cr on Bailapudi Yeswanth, who has no IPL games in 2025-26.",
+   "before": {
+    "purse": 40.15,
+    "slots": 7,
+    "overseasSlots": 3,
+    "kept": 18,
+    "purseNote": null,
+    "captain": "Pat Cummins",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 2,
+     "bat_mid": 1,
+     "bat_death": 4,
+     "bowl_pp": 10,
+     "bowl_mid": 7,
+     "bowl_death": 1
+    },
+    "needs": [
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "real": true,
+      "rank": 10,
+      "walked": 0.0,
+      "score": 1.0,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Deepak Chahar",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "LSG",
+         "price": 4.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Umesh Yadav",
+        "base": 1.0,
+        "overseas": false,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "real": true,
+      "rank": 2,
+      "walked": 0.37,
+      "score": 0.926,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Pathum Nissanka",
+        "base": 0.75,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Abishek Porel",
+        "base": 0.4,
+        "overseas": false,
+        "went": {
+         "team": "SRH",
+         "price": 3.0
+        },
+        "bid": {
+         "bids": 14,
+         "last": 3.0,
+         "won": true
+        }
+       },
+       {
+        "tier": "C",
+        "name": "Shai Hope",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 3.8
+        },
+        "bid": {
+         "bids": 5,
+         "last": 3.8,
+         "won": true
+        }
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "rank": 7
+     }
+    ],
+    "exits": [
+     {
+      "name": "Liam Livingstone",
+      "label": "Retired from the IPL"
+     },
+     {
+      "name": "Travis Head",
+      "label": "Opted out of IPL 2027"
+     }
+    ],
+    "cap": 39.4
+   },
+   "buys": [
+    {
+     "name": "Bailapudi Yeswanth",
+     "price": 15.25,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "spin",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_mid"
+     ],
+     "x": 50.8,
+     "buyBack": false,
+     "bids": 23,
+     "war": 86,
+     "age": 22,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Shai Hope",
+     "price": 3.8,
+     "base": 2.0,
+     "role": "Keeper-batter",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 9,
+     "last": 2024,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 1.9,
+     "buyBack": false,
+     "bids": 5,
+     "war": 10,
+     "age": 33,
+     "country": "West Indies",
+     "costliest": false
+    },
+    {
+     "name": "Ravi Singh",
+     "price": 3.2,
+     "base": 0.3,
+     "role": "Keeper-batter",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 1,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 10.7,
+     "buyBack": false,
+     "bids": 16,
+     "war": 31,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Abishek Porel",
+     "price": 3.0,
+     "base": 0.4,
+     "role": "Keeper-batter",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 18,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 7.5,
+     "buyBack": false,
+     "bids": 14,
+     "war": 28,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Shimron Hetmyer",
+     "price": 2.0,
+     "base": 2.0,
+     "role": "Batter",
+     "kind": null,
+     "overseas": true,
+     "capped": true,
+     "iplGames": 22,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 30,
+     "country": "West Indies",
+     "costliest": false
+    },
+    {
+     "name": "Rachin Ravindra",
+     "price": 2.0,
+     "base": 2.0,
+     "role": "All-rounder",
+     "kind": "spin",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 8,
+     "last": null,
+     "jobs": [
+      "bat_pp",
+      "bowl_mid"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 27,
+     "country": "New Zealand",
+     "costliest": false
+    },
+    {
+     "name": "Abhilash Shetty",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 28,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bowl_pp",
+     "label": "New-ball pace",
+     "status": "potential",
+     "by": [
+      "Abhilash Shetty"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bat_pp",
+     "label": "Powerplay runs",
+     "status": "proof",
+     "by": [
+      "Abishek Porel",
+      "Rachin Ravindra",
+      "Shai Hope"
+     ],
+     "detail": "2nd of 4 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": "B"
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "potential",
+     "by": [
+      "Bailapudi Yeswanth",
+      "Rachin Ravindra"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "key": "bowl_mid",
+     "label": "Middle-overs spin"
+    }
+   ],
+   "money": {
+    "start": 40.15,
+    "spent": 29.55,
+    "left": 10.6,
+    "squad": 25,
+    "overseas": 8,
+    "placesLeft": 0,
+    "officialLeft": 10.6
+   },
+   "lost": [],
+   "wonWars": [
+    {
+     "name": "Bailapudi Yeswanth",
+     "bids": 23,
+     "price": 15.25,
+     "war": 86
+    },
+    {
+     "name": "Shai Hope",
+     "bids": 5,
+     "price": 3.8,
+     "war": 10
+    },
+    {
+     "name": "Ravi Singh",
+     "bids": 16,
+     "price": 3.2,
+     "war": 31
+    },
+    {
+     "name": "Abishek Porel",
+     "bids": 14,
+     "price": 3.0,
+     "war": 28
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Mostly",
+     "lines": [
+      "New-ball pace (10th of 10 in 2026): Abhilash Shetty can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Powerplay runs (2nd of 10 in 2026, then 37% of those runs walked out): covered by Abishek Porel, 2nd of 4 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Partly our plan",
+     "lines": [
+      "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Abhilash Shetty instead.",
+      "Powerplay runs: got Plan B, Abishek Porel, for ₹3 Cr.",
+      "Biggest buy: Bailapudi Yeswanth for ₹15.25 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "No",
+     "lines": [
+      "They lost no bidding war: every player they bid on, they bought.",
+      "They finished with ₹10.6 Cr unspent."
+     ]
+    }
+   ]
+  },
+  "DC": {
+   "code": "DC",
+   "name": "Delhi Capitals",
+   "grade": "C",
+   "score": 53,
+   "parts": {
+    "needs": 13.4,
+    "targets": 5.3,
+    "money": 14.5,
+    "bidding": 20
+   },
+   "headline": "₹24 Cr on Sonny Baker, who has no IPL games in 2025-26; middle-overs spin still open.",
+   "before": {
+    "purse": 39.5,
+    "slots": 9,
+    "overseasSlots": 4,
+    "kept": 16,
+    "purseNote": null,
+    "captain": "KL Rahul",
+    "captainStatus": "reported",
+    "ranks": {
+     "bat_pp": 10,
+     "bat_mid": 7,
+     "bat_death": 3,
+     "bowl_pp": 5,
+     "bowl_mid": 10,
+     "bowl_death": 2
+    },
+    "needs": [
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "real": true,
+      "rank": 10,
+      "walked": 0.512,
+      "score": 2.279,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Rachin Ravindra",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "real": true,
+      "rank": 10,
+      "walked": 0.475,
+      "score": 2.188,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Maheesh Theekshana",
+        "base": 1.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Wanindu Hasaranga",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Allah Mohammad Ghazanfar",
+        "base": 1.5,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "real": true,
+      "rank": 2,
+      "walked": 0.453,
+      "score": 1.134,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": {
+         "bids": 8,
+         "last": 5.0,
+         "won": false
+        }
+       },
+       {
+        "tier": "B",
+        "name": "Avesh Khan",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Matheesha Pathirana",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "MI",
+         "price": 28.0
+        },
+        "bid": {
+         "bids": 11,
+         "last": 27.75,
+         "won": false
+        }
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "rank": 5
+     }
+    ],
+    "exits": [
+     {
+      "name": "Kuldeep Yadav",
+      "label": "Traded to LSG"
+     }
+    ],
+    "cap": 36.5
+   },
+   "buys": [
+    {
+     "name": "Sonny Baker",
+     "price": 24.0,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 12.0,
+     "buyBack": false,
+     "bids": 49,
+     "war": 97,
+     "age": 24,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Paul Walter",
+     "price": 5.2,
+     "base": 0.5,
+     "role": "Batter",
+     "kind": null,
+     "overseas": true,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 10.4,
+     "buyBack": false,
+     "bids": 19,
+     "war": 37,
+     "age": 32,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Mahli Beardman",
+     "price": 4.4,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 2.2,
+     "buyBack": false,
+     "bids": 7,
+     "war": 13,
+     "age": 21,
+     "country": "Australia",
+     "costliest": false
+    },
+    {
+     "name": "Jaydev Unadkat",
+     "price": 1.0,
+     "base": 1.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 11,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 35,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "price": 1.0,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 3.3,
+     "buyBack": false,
+     "bids": 8,
+     "war": 15,
+     "age": 26,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Ashwin Hebbar",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 31,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Aryaman Singh",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 18,
+     "last": 2012,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Sahil Parakh",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 4,
+     "last": null,
+     "jobs": [
+      "bat_pp"
+     ],
+     "x": 1.0,
+     "buyBack": true,
+     "bids": 1,
+     "war": 1,
+     "age": 19,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Vivek Shelar",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 27,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bat_pp",
+     "label": "Powerplay runs",
+     "status": "potential",
+     "by": [
+      "Paul Walter",
+      "Ashwin Hebbar",
+      "Sahil Parakh"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bowl_mid",
+     "label": "Middle-overs spin",
+     "status": "open",
+     "by": [],
+     "detail": "no buy for a middle-overs spinner",
+     "planHit": null
+    },
+    {
+     "key": "bowl_death",
+     "label": "Death bowling",
+     "status": "potential",
+     "by": [
+      "Sonny Baker",
+      "Mahli Beardman",
+      "Jaydev Unadkat"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "proof",
+     "by": [
+      "Jaydev Unadkat",
+      "Sonny Baker",
+      "Mahli Beardman"
+     ],
+     "detail": "2nd of 9 in the auction pool for this job on 2025-26 IPL numbers",
+     "key": "bowl_pp",
+     "label": "New-ball pace"
+    }
+   ],
+   "money": {
+    "start": 39.5,
+    "spent": 36.8,
+    "left": 2.7,
+    "squad": 25,
+    "overseas": 7,
+    "placesLeft": 0,
+    "officialLeft": 2.7
+   },
+   "lost": [
+    {
+     "name": "Matheesha Pathirana",
+     "bids": 11,
+     "last": 27.75,
+     "winner": "MI",
+     "price": 28.0,
+     "oneMore": 28.25,
+     "purseThen": 39.5,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Sonny Baker",
+       "price": 24.0
+      },
+      {
+       "name": "Paul Walter",
+       "price": 5.2
+      }
+     ],
+     "war": 113
+    },
+    {
+     "name": "Siddharth Joon",
+     "bids": 52,
+     "last": 19.5,
+     "winner": "LSG",
+     "price": 19.75,
+     "oneMore": 20.0,
+     "purseThen": 37.5,
+     "fits": [
+      "bat_pp"
+     ],
+     "fitsOpen": [
+      "bat_pp"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Sonny Baker",
+       "price": 24.0
+      },
+      {
+       "name": "Paul Walter",
+       "price": 5.2
+      }
+     ],
+     "war": 104
+    },
+    {
+     "name": "Trent Boult",
+     "bids": 8,
+     "last": 5.0,
+     "winner": "PBKS",
+     "price": 5.2,
+     "oneMore": 5.4,
+     "purseThen": 38.5,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Sonny Baker",
+       "price": 24.0
+      },
+      {
+       "name": "Paul Walter",
+       "price": 5.2
+      }
+     ],
+     "war": 17
+    },
+    {
+     "name": "Shai Hope",
+     "bids": 5,
+     "last": 3.6,
+     "winner": "SRH",
+     "price": 3.8,
+     "oneMore": 4.0,
+     "purseThen": 39.5,
+     "fits": [
+      "bat_pp"
+     ],
+     "fitsOpen": [
+      "bat_pp"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Sonny Baker",
+       "price": 24.0
+      },
+      {
+       "name": "Paul Walter",
+       "price": 5.2
+      }
+     ],
+     "war": 10
+    },
+    {
+     "name": "Tushar Deshpande",
+     "bids": 8,
+     "last": 3.0,
+     "winner": "CSK",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 38.5,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Sonny Baker",
+       "price": 24.0
+      },
+      {
+       "name": "Paul Walter",
+       "price": 5.2
+      }
+     ],
+     "war": 17
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Sonny Baker",
+     "bids": 49,
+     "price": 24.0,
+     "war": 97
+    },
+    {
+     "name": "Paul Walter",
+     "bids": 19,
+     "price": 5.2,
+     "war": 37
+    },
+    {
+     "name": "Mahli Beardman",
+     "bids": 7,
+     "price": 4.4,
+     "war": 13
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "bids": 8,
+     "price": 1.0,
+     "war": 15
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "Powerplay runs (10th of 10 in 2026, then 51% of those runs walked out): Paul Walter can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Middle-overs spin (10th of 10 in 2026, then 48% of those overs walked out): still open, no buy for a middle-overs spinner.",
+      "Death bowling (2nd of 10 in 2026, then 45% of those overs walked out): Sonny Baker can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Also fixed: new-ball pace, by Jaydev Unadkat, 2nd of 9 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "Powerplay runs: Plan A Rachin Ravindra went to SRH for ₹2 Cr; they did not bid; they took Paul Walter and Ashwin Hebbar instead.",
+      "Middle-overs spin: Plan A Maheesh Theekshana went unsold; they did not bid.",
+      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they bid 8 times, up to ₹5 Cr; they took Sonny Baker and Mahli Beardman instead.",
+      "Biggest buy: Sonny Baker for ₹24 Cr, an international with no IPL games in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Maybe",
+     "lines": [
+      "Matheesha Pathirana: they stopped at ₹27.75 Cr; MI paid ₹28 Cr. One more bid (₹28.25 Cr) would have used 72% of the ₹39.5 Cr they had then; they spent on Sonny Baker (₹24 Cr) and Paul Walter (₹5.2 Cr) instead.",
+      "Siddharth Joon: they stopped at ₹19.5 Cr; LSG paid ₹19.75 Cr. One more bid (₹20 Cr) would have used 53% of the ₹37.5 Cr they had then; they spent on Sonny Baker (₹24 Cr) and Paul Walter (₹5.2 Cr) instead.",
+      "Trent Boult: they stopped at ₹5 Cr; PBKS paid ₹5.2 Cr. One more bid (₹5.4 Cr) would have used 14% of the ₹38.5 Cr they had then; they spent on Sonny Baker (₹24 Cr) and Paul Walter (₹5.2 Cr) instead.",
+      "Shai Hope: they stopped at ₹3.6 Cr; SRH paid ₹3.8 Cr. One more bid (₹4 Cr) would have used 10% of the ₹39.5 Cr they had then; they spent on Sonny Baker (₹24 Cr) and Paul Walter (₹5.2 Cr) instead.",
+      "Tushar Deshpande: they stopped at ₹3 Cr; CSK paid ₹3.2 Cr. One more bid (₹3.4 Cr) would have used 9% of the ₹38.5 Cr they had then; they spent on Sonny Baker (₹24 Cr) and Paul Walter (₹5.2 Cr) instead."
+     ]
+    }
+   ]
+  },
+  "PBKS": {
+   "code": "PBKS",
+   "name": "Punjab Kings",
+   "grade": "A+",
+   "score": 87,
+   "parts": {
+    "needs": 38.3,
+    "targets": 14.0,
+    "money": 16.6,
+    "bidding": 18
+   },
+   "headline": "Plan A Trent Boult for ₹5.2 Cr, but ₹11.95 Cr left unspent.",
+   "before": {
+    "purse": 24.6,
+    "slots": 7,
+    "overseasSlots": 3,
+    "kept": 18,
+    "purseNote": "Rs 17.60 cr plus Marco Jansen's Rs 7 cr fee, put back in the purse after he retired from the IPL (reported 14 Dec 2026, myKhel citing Cricbuzz; the IPL has not published a new purse table). Reports that print Rs 25.60 cr leave out the 9 Dec trade with Gujarat Titans.",
+    "captain": "Shreyas Iyer",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 3,
+     "bat_mid": 3,
+     "bat_death": 1,
+     "bowl_pp": 8,
+     "bowl_mid": 6,
+     "bowl_death": 10
+    },
+    "needs": [
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "real": true,
+      "rank": 10,
+      "walked": 0.439,
+      "score": 2.098,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": {
+         "bids": 9,
+         "last": 5.2,
+         "won": true
+        }
+       },
+       {
+        "tier": "B",
+        "name": "Avesh Khan",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Matheesha Pathirana",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "MI",
+         "price": 28.0
+        },
+        "bid": {
+         "bids": 45,
+         "last": 22.25,
+         "won": false
+        }
+       }
+      ]
+     },
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "real": true,
+      "rank": 8,
+      "walked": 0.527,
+      "score": 1.872,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Deepak Chahar",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "LSG",
+         "price": 4.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Jaydev Unadkat",
+        "base": 1.0,
+        "overseas": false,
+        "went": {
+         "team": "DC",
+         "price": 1.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Umesh Yadav",
+        "base": 1.0,
+        "overseas": false,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "rank": 6
+     }
+    ],
+    "exits": [
+     {
+      "name": "Marco Jansen",
+      "label": "Retired from the IPL"
+     },
+     {
+      "name": "Arshdeep Singh",
+      "label": "Traded to MI"
+     }
+    ],
+    "cap": 22.6
+   },
+   "buys": [
+    {
+     "name": "Trent Boult",
+     "price": 5.2,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 21,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 2.6,
+     "buyBack": false,
+     "bids": 9,
+     "war": 17,
+     "age": 37,
+     "country": "New Zealand",
+     "costliest": false
+    },
+    {
+     "name": "Akash Deep",
+     "price": 3.2,
+     "base": 1.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 6,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 3.2,
+     "buyBack": false,
+     "bids": 6,
+     "war": 17,
+     "age": 30,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Richard Gleeson",
+     "price": 1.5,
+     "base": 1.5,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 1,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 39,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "price": 1.0,
+     "base": 1.0,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 30,
+     "country": "Australia",
+     "costliest": false
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "price": 0.8,
+     "base": 0.3,
+     "role": "Keeper-batter",
+     "kind": null,
+     "overseas": false,
+     "capped": true,
+     "iplGames": 2,
+     "last": null,
+     "jobs": [],
+     "x": 2.7,
+     "buyBack": false,
+     "bids": 6,
+     "war": 11,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Kartik Chadha",
+     "price": 0.65,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "spin",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_mid"
+     ],
+     "x": 2.2,
+     "buyBack": false,
+     "bids": 4,
+     "war": 8,
+     "age": 23,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Aman Khan",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 12,
+     "last": 2023,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 30,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bowl_death",
+     "label": "Death bowling",
+     "status": "proof",
+     "by": [
+      "Trent Boult",
+      "Akash Deep",
+      "Richard Gleeson"
+     ],
+     "detail": "1st of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": "A"
+    },
+    {
+     "key": "bowl_pp",
+     "label": "New-ball pace",
+     "status": "proof",
+     "by": [
+      "Trent Boult",
+      "Akash Deep",
+      "Richard Gleeson"
+     ],
+     "detail": "3rd of 9 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "potential",
+     "by": [
+      "Kartik Chadha"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "key": "bowl_mid",
+     "label": "Middle-overs spin"
+    }
+   ],
+   "money": {
+    "start": 24.6,
+    "spent": 12.65,
+    "left": 11.95,
+    "squad": 25,
+    "overseas": 8,
+    "placesLeft": 0,
+    "officialLeft": 11.95
+   },
+   "lost": [
+    {
+     "name": "Uday Saharan",
+     "bids": 23,
+     "last": 6.2,
+     "winner": "LSG",
+     "price": 6.4,
+     "oneMore": 6.6,
+     "purseThen": 16.2,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 47
+    },
+    {
+     "name": "Mahli Beardman",
+     "bids": 6,
+     "last": 4.2,
+     "winner": "DC",
+     "price": 4.4,
+     "oneMore": 4.6,
+     "purseThen": 14.75,
+     "fits": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 13
+    },
+    {
+     "name": "Ravi Singh",
+     "bids": 15,
+     "last": 3.0,
+     "winner": "SRH",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 16.2,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 31
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "bids": 1,
+     "last": 2.4,
+     "winner": "RR",
+     "price": 2.6,
+     "oneMore": 2.8,
+     "purseThen": 16.2,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 28
+    },
+    {
+     "name": "Nathan Smith",
+     "bids": 5,
+     "last": 1.9,
+     "winner": "CSK",
+     "price": 2.0,
+     "oneMore": 2.2,
+     "purseThen": 24.6,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [
+      {
+       "name": "Trent Boult",
+       "price": 5.2
+      },
+      {
+       "name": "Akash Deep",
+       "price": 3.2
+      }
+     ],
+     "war": 11
+    },
+    {
+     "name": "Matheesha Pathirana",
+     "bids": 45,
+     "last": 22.25,
+     "winner": "MI",
+     "price": 28.0,
+     "oneMore": 28.25,
+     "purseThen": 24.6,
+     "fits": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "fitsOpen": [],
+     "verdict": "priced",
+     "spentOn": [
+      {
+       "name": "Trent Boult",
+       "price": 5.2
+      },
+      {
+       "name": "Akash Deep",
+       "price": 3.2
+      }
+     ],
+     "war": 113
+    },
+    {
+     "name": "Bailapudi Yeswanth",
+     "bids": 20,
+     "last": 5.0,
+     "winner": "SRH",
+     "price": 15.25,
+     "oneMore": 15.5,
+     "purseThen": 15.4,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "priced",
+     "spentOn": [],
+     "war": 86
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Trent Boult",
+     "bids": 9,
+     "price": 5.2,
+     "war": 17
+    },
+    {
+     "name": "Akash Deep",
+     "bids": 6,
+     "price": 3.2,
+     "war": 17
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "bids": 6,
+     "price": 0.8,
+     "war": 11
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Yes",
+     "lines": [
+      "Death bowling (10th of 10 in 2026, then 44% of those overs walked out): covered by Trent Boult, 1st of 5 in the auction pool for this job on 2025-26 IPL numbers.",
+      "New-ball pace (8th of 10 in 2026, then 53% of those overs walked out): covered by Trent Boult, 3rd of 9 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Partly our plan",
+     "lines": [
+      "Death bowling: got Plan A, Trent Boult, for ₹5.2 Cr.",
+      "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Trent Boult and Akash Deep instead."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Maybe",
+     "lines": [
+      "Uday Saharan: they stopped at ₹6.2 Cr (LSG paid ₹6.4 Cr). One more bid was affordable, but the job was already covered.",
+      "Mahli Beardman: they stopped at ₹4.2 Cr (DC paid ₹4.4 Cr). One more bid was affordable, but the job was already covered.",
+      "Ravi Singh: they stopped at ₹3 Cr (SRH paid ₹3.2 Cr). One more bid was affordable, but the job was already covered.",
+      "Vikalp Tiwari: they stopped at ₹2.4 Cr (RR paid ₹2.6 Cr). One more bid was affordable, but the job was already covered.",
+      "Nathan Smith: they stopped at ₹1.9 Cr (CSK paid ₹2 Cr). One more bid was affordable, but the job was already covered.",
+      "They finished with ₹11.95 Cr unspent."
+     ]
+    }
+   ]
+  },
+  "RR": {
+   "code": "RR",
+   "name": "Rajasthan Royals",
+   "grade": "D",
+   "score": 46,
+   "parts": {
+    "needs": 9.9,
+    "targets": 4.0,
+    "money": 17.6,
+    "bidding": 15
+   },
+   "headline": "₹15 Cr on Nahid Rana, but let Tejasvi Dahiya go at ₹75 L with ₹1.35 Cr unspent.",
+   "before": {
+    "purse": 27.05,
+    "slots": 6,
+    "overseasSlots": 3,
+    "kept": 19,
+    "purseNote": null,
+    "captain": "Riyan Parag",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 1,
+     "bat_mid": 4,
+     "bat_death": 7,
+     "bowl_pp": 7,
+     "bowl_mid": 8,
+     "bowl_death": 5
+    },
+    "needs": [
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "real": true,
+      "rank": 8,
+      "walked": 0.0,
+      "score": 0.556,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Maheesh Theekshana",
+        "base": 1.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Wanindu Hasaranga",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Allah Mohammad Ghazanfar",
+        "base": 1.5,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_death",
+      "label": "A finisher",
+      "real": false,
+      "rank": 7,
+      "walked": 0.083,
+      "score": 0.542,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Mahipal Lomror",
+        "base": 0.4,
+        "overseas": false,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [],
+    "exits": [],
+    "cap": 26.65
+   },
+   "buys": [
+    {
+     "name": "Nahid Rana",
+     "price": 15.0,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 20,
+     "last": null,
+     "jobs": [],
+     "x": 7.5,
+     "buyBack": false,
+     "bids": 22,
+     "war": 61,
+     "age": null,
+     "country": null,
+     "costliest": false
+    },
+    {
+     "name": "James Coles",
+     "price": 7.2,
+     "base": 0.75,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": true,
+     "capped": true,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 9.6,
+     "buyBack": false,
+     "bids": 21,
+     "war": 42,
+     "age": 22,
+     "country": "England",
+     "costliest": false
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "price": 2.6,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 8.7,
+     "buyBack": false,
+     "bids": 14,
+     "war": 28,
+     "age": 17,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Pukhraj Mann",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Kodimela Himateja",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "JJ Basson",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 18,
+     "country": "South Africa",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bowl_mid",
+     "label": "Middle-overs spin",
+     "status": "open",
+     "by": [],
+     "detail": "no buy for a middle-overs spinner",
+     "planHit": null
+    },
+    {
+     "key": "bat_death",
+     "label": "A finisher",
+     "status": "potential",
+     "by": [
+      "James Coles",
+      "Vikalp Tiwari",
+      "Pukhraj Mann"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [],
+   "money": {
+    "start": 27.05,
+    "spent": 25.7,
+    "left": 1.35,
+    "squad": 25,
+    "overseas": 8,
+    "placesLeft": 0,
+    "officialLeft": 1.35
+   },
+   "lost": [
+    {
+     "name": "Tejasvi Dahiya",
+     "bids": 5,
+     "last": 0.75,
+     "winner": "PBKS",
+     "price": 0.8,
+     "oneMore": 0.85,
+     "purseThen": 24.45,
+     "fits": [
+      "bat_death"
+     ],
+     "fitsOpen": [
+      "bat_death"
+     ],
+     "verdict": "miss",
+     "spentOn": [
+      {
+       "name": "Nahid Rana",
+       "price": 15.0
+      },
+      {
+       "name": "James Coles",
+       "price": 7.2
+      }
+     ],
+     "war": 11
+    },
+    {
+     "name": "Sonny Baker",
+     "bids": 8,
+     "last": 23.75,
+     "winner": "DC",
+     "price": 24.0,
+     "oneMore": 24.25,
+     "purseThen": 24.45,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Nahid Rana",
+       "price": 15.0
+      },
+      {
+       "name": "James Coles",
+       "price": 7.2
+      }
+     ],
+     "war": 97
+    },
+    {
+     "name": "Anrich Nortje",
+     "bids": 3,
+     "last": 3.0,
+     "winner": "GT",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 27.05,
+     "fits": [],
+     "fitsOpen": [],
+     "verdict": "chose",
+     "spentOn": [
+      {
+       "name": "Nahid Rana",
+       "price": 15.0
+      },
+      {
+       "name": "James Coles",
+       "price": 7.2
+      }
+     ],
+     "war": 7
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Nahid Rana",
+     "bids": 22,
+     "price": 15.0,
+     "war": 61
+    },
+    {
+     "name": "James Coles",
+     "bids": 21,
+     "price": 7.2,
+     "war": 42
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "bids": 14,
+     "price": 2.6,
+     "war": 28
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "Middle-overs spin (8th of 10 in 2026): still open, no buy for a middle-overs spinner.",
+      "A finisher (7th of 10 in 2026): James Coles can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "Middle-overs spin: Plan A Maheesh Theekshana went unsold; they did not bid.",
+      "A finisher: Plan A Mahipal Lomror went unsold; they did not bid; they took James Coles and Vikalp Tiwari instead."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Yes",
+     "lines": [
+      "Tejasvi Dahiya: they stopped at ₹75 L and PBKS took him for ₹80 L. They finished with ₹1.35 Cr unspent, so one more bid (₹85 L) was there, and the job he does is not covered with proof.",
+      "Sonny Baker: they stopped at ₹23.75 Cr; DC paid ₹24 Cr. One more bid (₹24.25 Cr) would have used 99% of the ₹24.45 Cr they had then; they spent on Nahid Rana (₹15 Cr) and James Coles (₹7.2 Cr) instead.",
+      "Anrich Nortje: they stopped at ₹3 Cr; GT paid ₹3.2 Cr. One more bid (₹3.4 Cr) would have used 13% of the ₹27.05 Cr they had then; they spent on Nahid Rana (₹15 Cr) and James Coles (₹7.2 Cr) instead."
+     ]
+    }
+   ]
+  },
+  "GT": {
+   "code": "GT",
+   "name": "Gujarat Titans",
+   "grade": "C+",
+   "score": 57,
+   "parts": {
+    "needs": 20.0,
+    "targets": 8.0,
+    "money": 14.0,
+    "bidding": 15
+   },
+   "headline": "Let Akash Deep go at ₹3 Cr with ₹5.25 Cr unspent.",
+   "before": {
+    "purse": 9.05,
+    "slots": 3,
+    "overseasSlots": 2,
+    "kept": 22,
+    "purseNote": "Rs 8.75 cr in the 25 Nov advisory, then the 9 Dec trade with Punjab Kings (Gurnoor Brar's Rs 1.30 cr out, Suryansh Shedge's revised Rs 1 cr in), worked out here as Rs 9.05 cr: the IPL has not published a new purse table. Reports still print Rs 8.75 cr.",
+    "captain": "Shubman Gill",
+    "captainStatus": "continuing",
+    "ranks": {
+     "bat_pp": 7,
+     "bat_mid": 6,
+     "bat_death": 10,
+     "bowl_pp": 3,
+     "bowl_mid": 3,
+     "bowl_death": 8
+    },
+    "needs": [
+     {
+      "key": "bat_death",
+      "label": "A finisher",
+      "real": true,
+      "rank": 10,
+      "walked": 0.0,
+      "score": 1.0,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Mahipal Lomror",
+        "base": 0.4,
+        "overseas": false,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Shimron Hetmyer",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "real": true,
+      "rank": 8,
+      "walked": 0.0,
+      "score": 0.556,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Avesh Khan",
+        "base": 2.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Matheesha Pathirana",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "MI",
+         "price": 28.0
+        },
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [],
+    "exits": [],
+    "cap": 7.05
+   },
+   "buys": [
+    {
+     "name": "Anrich Nortje",
+     "price": 3.2,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 3,
+     "last": null,
+     "jobs": [
+      "bowl_death"
+     ],
+     "x": 1.6,
+     "buyBack": false,
+     "bids": 4,
+     "war": 7,
+     "age": 33,
+     "country": "South Africa",
+     "costliest": false
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 24,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Yash Rathod",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 26,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "bat_death",
+     "label": "A finisher",
+     "status": "potential",
+     "by": [
+      "Md Kounain Quraishi",
+      "Yash Rathod"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bowl_death",
+     "label": "Death bowling",
+     "status": "potential",
+     "by": [
+      "Anrich Nortje"
+     ],
+     "detail": "he did little of this job in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [],
+   "money": {
+    "start": 9.05,
+    "spent": 3.8,
+    "left": 5.25,
+    "squad": 24,
+    "overseas": 7,
+    "placesLeft": 1,
+    "officialLeft": 5.25
+   },
+   "lost": [
+    {
+     "name": "Akash Deep",
+     "bids": 8,
+     "last": 3.0,
+     "winner": "PBKS",
+     "price": 3.2,
+     "oneMore": 3.4,
+     "purseThen": 9.05,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "miss",
+     "spentOn": [
+      {
+       "name": "Anrich Nortje",
+       "price": 3.2
+      }
+     ],
+     "war": 17
+    },
+    {
+     "name": "Nahid Rana",
+     "bids": 9,
+     "last": 5.2,
+     "winner": "RR",
+     "price": 15.0,
+     "oneMore": 15.25,
+     "purseThen": 5.55,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "priced",
+     "spentOn": [],
+     "war": 61
+    },
+    {
+     "name": "Uday Saharan",
+     "bids": 22,
+     "last": 5.6,
+     "winner": "LSG",
+     "price": 6.4,
+     "oneMore": 6.6,
+     "purseThen": 5.85,
+     "fits": [
+      "bat_death"
+     ],
+     "fitsOpen": [
+      "bat_death"
+     ],
+     "verdict": "priced",
+     "spentOn": [],
+     "war": 47
+    },
+    {
+     "name": "Nehal Wadhera",
+     "bids": 22,
+     "last": 5.8,
+     "winner": "KKR",
+     "price": 6.0,
+     "oneMore": 6.2,
+     "purseThen": 5.85,
+     "fits": [
+      "bat_death"
+     ],
+     "fitsOpen": [
+      "bat_death"
+     ],
+     "verdict": "priced",
+     "spentOn": [],
+     "war": 45
+    }
+   ],
+   "wonWars": [],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "A finisher (10th of 10 in 2026): Md Kounain Quraishi can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Death bowling (8th of 10 in 2026): Anrich Nortje can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "A finisher: Plan A Mahipal Lomror went unsold; they did not bid; they took Md Kounain Quraishi and Yash Rathod instead.",
+      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Anrich Nortje instead."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Yes",
+     "lines": [
+      "Akash Deep: they stopped at ₹3 Cr and PBKS took him for ₹3.2 Cr. They finished with ₹5.25 Cr unspent, so one more bid (₹3.4 Cr) was there, and the job he does is not covered with proof.",
+      "Nahid Rana: RR paid ₹15 Cr; one more bid (₹15.25 Cr) was beyond the ₹5.55 Cr they had at that moment.",
+      "Uday Saharan: LSG paid ₹6.4 Cr; one more bid (₹6.6 Cr) was beyond the ₹5.85 Cr they had at that moment.",
+      "Nehal Wadhera: KKR paid ₹6 Cr; one more bid (₹6.2 Cr) was beyond the ₹5.85 Cr they had at that moment.",
+      "They finished with ₹5.25 Cr unspent and 1 place empty."
+     ]
+    }
+   ]
+  },
+  "LSG": {
+   "code": "LSG",
+   "name": "Lucknow Super Giants",
+   "grade": "D",
+   "score": 34,
+   "parts": {
+    "needs": 20.0,
+    "targets": 8.0,
+    "money": 6.3,
+    "bidding": 0.0
+   },
+   "headline": "₹19.75 Cr on Siddharth Joon, who has no IPL games in 2025-26; let Nahid Rana go at ₹14.75 Cr with ₹16.8 Cr unspent.",
+   "before": {
+    "purse": 50.85,
+    "slots": 8,
+    "overseasSlots": 4,
+    "kept": 17,
+    "purseNote": "Rs 47.45 cr plus Mitchell Marsh's Rs 3.40 cr fee, put back in the purse after he retired from the IPL (reported 14 Dec 2026, myKhel citing Cricbuzz; the IPL has not published a new purse table).",
+    "captain": null,
+    "captainStatus": "vacant",
+    "ranks": {
+     "bat_pp": 5,
+     "bat_mid": 10,
+     "bat_death": 8,
+     "bowl_pp": 1,
+     "bowl_mid": 9,
+     "bowl_death": 9
+    },
+    "needs": [
+     {
+      "key": "lead",
+      "label": "A captain",
+      "real": true,
+      "rank": null,
+      "walked": null,
+      "score": 3.0,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Nitish Rana",
+        "base": 0.5,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 0.5
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_mid",
+      "label": "Middle-overs runs",
+      "real": true,
+      "rank": 10,
+      "walked": 0.428,
+      "score": 2.069,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Shimron Hetmyer",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Nehal Wadhera",
+        "base": 0.3,
+        "overseas": false,
+        "went": {
+         "team": "KKR",
+         "price": 6.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Daryl Mitchell",
+        "base": 2.0,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bowl_death",
+      "label": "Death bowling",
+      "real": true,
+      "rank": 9,
+      "walked": 0.378,
+      "score": 1.722,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Trent Boult",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "PBKS",
+         "price": 5.2
+        },
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Matheesha Pathirana",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "MI",
+         "price": 28.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Tushar Deshpande",
+        "base": 1.0,
+        "overseas": false,
+        "went": {
+         "team": "CSK",
+         "price": 3.2
+        },
+        "bid": null
+       }
+      ]
+     },
+     {
+      "key": "bat_pp",
+      "label": "Powerplay runs",
+      "real": true,
+      "rank": 5,
+      "walked": 0.45,
+      "score": 1.125,
+      "plan": [
+       {
+        "tier": "A",
+        "name": "Pathum Nissanka",
+        "base": 0.75,
+        "overseas": true,
+        "went": "unsold",
+        "bid": null
+       },
+       {
+        "tier": "B",
+        "name": "Abishek Porel",
+        "base": 0.4,
+        "overseas": false,
+        "went": {
+         "team": "SRH",
+         "price": 3.0
+        },
+        "bid": null
+       },
+       {
+        "tier": "C",
+        "name": "Rachin Ravindra",
+        "base": 2.0,
+        "overseas": true,
+        "went": {
+         "team": "SRH",
+         "price": 2.0
+        },
+        "bid": null
+       }
+      ]
+     }
+    ],
+    "alsoWeak": [
+     {
+      "key": "bat_death",
+      "label": "A finisher",
+      "rank": 8
+     },
+     {
+      "key": "bowl_pp",
+      "label": "New-ball pace",
+      "rank": 1
+     },
+     {
+      "key": "bowl_mid",
+      "label": "Middle-overs spin",
+      "rank": 9
+     },
+     {
+      "key": "wk",
+      "label": "An Indian keeper",
+      "rank": null
+     }
+    ],
+    "exits": [
+     {
+      "name": "Mitchell Marsh",
+      "label": "Retired from the IPL"
+     },
+     {
+      "name": "Rishabh Pant",
+      "label": "Traded to DC"
+     }
+    ],
+    "cap": 46.1
+   },
+   "buys": [
+    {
+     "name": "Siddharth Joon",
+     "price": 19.75,
+     "base": 0.3,
+     "role": "Keeper-batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid",
+      "bat_pp",
+      "bat_death"
+     ],
+     "x": 65.8,
+     "buyBack": false,
+     "bids": 52,
+     "war": 104,
+     "age": 20,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Uday Saharan",
+     "price": 6.4,
+     "base": 0.3,
+     "role": "Batter",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid",
+      "bat_pp",
+      "bat_death"
+     ],
+     "x": 21.3,
+     "buyBack": false,
+     "bids": 2,
+     "war": 47,
+     "age": 22,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Deepak Chahar",
+     "price": 4.0,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": true,
+     "iplGames": 22,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 2.0,
+     "buyBack": false,
+     "bids": 6,
+     "war": 11,
+     "age": 34,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Spencer Johnson",
+     "price": 2.0,
+     "base": 2.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 7,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 31,
+     "country": "Australia",
+     "costliest": false
+    },
+    {
+     "name": "Dushmantha Chameera",
+     "price": 1.0,
+     "base": 1.0,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": true,
+     "capped": true,
+     "iplGames": 8,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 35,
+     "country": "Sri Lanka",
+     "costliest": false
+    },
+    {
+     "name": "Raj Limbani",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "Bowler",
+     "kind": "pace",
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bowl_death",
+      "bowl_pp"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 22,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Rohan Rana",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid",
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 25,
+     "country": "India",
+     "costliest": false
+    },
+    {
+     "name": "Emanjot Singh Chahal",
+     "price": 0.3,
+     "base": 0.3,
+     "role": "All-rounder",
+     "kind": null,
+     "overseas": false,
+     "capped": false,
+     "iplGames": 0,
+     "last": null,
+     "jobs": [
+      "bat_mid",
+      "bat_death"
+     ],
+     "x": 1.0,
+     "buyBack": false,
+     "bids": 1,
+     "war": 1,
+     "age": 22,
+     "country": "India",
+     "costliest": false
+    }
+   ],
+   "after": [
+    {
+     "key": "lead",
+     "label": "A captain",
+     "status": "potential",
+     "by": [
+      "Aiden Markram",
+      "Nicholas Pooran"
+     ],
+     "detail": "no captain bought; the squad already has Aiden Markram and Nicholas Pooran (named by the team as its options)",
+     "planHit": null
+    },
+    {
+     "key": "bat_mid",
+     "label": "Middle-overs runs",
+     "status": "potential",
+     "by": [
+      "Siddharth Joon",
+      "Uday Saharan",
+      "Rohan Rana"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    },
+    {
+     "key": "bowl_death",
+     "label": "Death bowling",
+     "status": "potential",
+     "by": [
+      "Deepak Chahar",
+      "Spencer Johnson",
+      "Dushmantha Chameera"
+     ],
+     "detail": "he ranks 5th of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "planHit": null
+    },
+    {
+     "key": "bat_pp",
+     "label": "Powerplay runs",
+     "status": "potential",
+     "by": [
+      "Siddharth Joon",
+      "Uday Saharan"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "planHit": null
+    }
+   ],
+   "alsoAfter": [
+    {
+     "status": "potential",
+     "by": [
+      "Siddharth Joon",
+      "Uday Saharan",
+      "Rohan Rana"
+     ],
+     "detail": "he has no IPL games in 2025-26",
+     "key": "bat_death",
+     "label": "A finisher"
+    },
+    {
+     "status": "proof",
+     "by": [
+      "Deepak Chahar",
+      "Spencer Johnson",
+      "Dushmantha Chameera"
+     ],
+     "detail": "1st of 9 in the auction pool for this job on 2025-26 IPL numbers",
+     "key": "bowl_pp",
+     "label": "New-ball pace"
+    },
+    {
+     "status": "open",
+     "by": [],
+     "detail": "no buy for a middle-overs spinner",
+     "key": "bowl_mid",
+     "label": "Middle-overs spin"
+    },
+    {
+     "status": "potential",
+     "by": [
+      "Siddharth Joon"
+     ],
+     "detail": "he has no recent IPL record",
+     "key": "wk",
+     "label": "An Indian keeper"
+    }
+   ],
+   "money": {
+    "start": 50.85,
+    "spent": 34.05,
+    "left": 16.8,
+    "squad": 25,
+    "overseas": 6,
+    "placesLeft": 0,
+    "officialLeft": 16.8
+   },
+   "lost": [
+    {
+     "name": "Nahid Rana",
+     "bids": 30,
+     "last": 14.75,
+     "winner": "RR",
+     "price": 15.0,
+     "oneMore": 15.25,
+     "purseThen": 18.4,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "miss",
+     "spentOn": [],
+     "war": 61
+    },
+    {
+     "name": "James Coles",
+     "bids": 21,
+     "last": 7.0,
+     "winner": "RR",
+     "price": 7.2,
+     "oneMore": 7.4,
+     "purseThen": 18.4,
+     "fits": [
+      "bat_mid"
+     ],
+     "fitsOpen": [
+      "bat_mid"
+     ],
+     "verdict": "miss",
+     "spentOn": [],
+     "war": 42
+    },
+    {
+     "name": "Paul Walter",
+     "bids": 18,
+     "last": 5.0,
+     "winner": "DC",
+     "price": 5.2,
+     "oneMore": 5.4,
+     "purseThen": 18.4,
+     "fits": [
+      "bat_mid",
+      "bat_pp"
+     ],
+     "fitsOpen": [
+      "bat_mid",
+      "bat_pp"
+     ],
+     "verdict": "miss",
+     "spentOn": [],
+     "war": 37
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "bids": 13,
+     "last": 2.0,
+     "winner": "RR",
+     "price": 2.6,
+     "oneMore": 2.8,
+     "purseThen": 40.45,
+     "fits": [
+      "bat_mid"
+     ],
+     "fitsOpen": [
+      "bat_mid"
+     ],
+     "verdict": "miss",
+     "spentOn": [
+      {
+       "name": "Siddharth Joon",
+       "price": 19.75
+      },
+      {
+       "name": "Spencer Johnson",
+       "price": 2.0
+      }
+     ],
+     "war": 28
+    },
+    {
+     "name": "Sonny Baker",
+     "bids": 40,
+     "last": 19.75,
+     "winner": "DC",
+     "price": 24.0,
+     "oneMore": 24.25,
+     "purseThen": 20.4,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [
+      "bowl_death"
+     ],
+     "verdict": "priced",
+     "spentOn": [
+      {
+       "name": "Spencer Johnson",
+       "price": 2.0
+      }
+     ],
+     "war": 97
+    }
+   ],
+   "wonWars": [
+    {
+     "name": "Siddharth Joon",
+     "bids": 52,
+     "price": 19.75,
+     "war": 104
+    },
+    {
+     "name": "Deepak Chahar",
+     "bids": 6,
+     "price": 4.0,
+     "war": 11
+    }
+   ],
+   "answers": [
+    {
+     "q": "Did they fix their weaknesses?",
+     "v": "Partly",
+     "lines": [
+      "A captain: no captain bought; the squad already has Aiden Markram and Nicholas Pooran (named by the team as its options).",
+      "Middle-overs runs (10th of 10 in 2026, then 43% of those runs walked out): Siddharth Joon can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Death bowling (9th of 10 in 2026, then 38% of those overs walked out): Deepak Chahar can do the job, but he ranks 5th of 5 in the auction pool for this job on 2025-26 IPL numbers; we rate it covered on potential, not proof.",
+      "Powerplay runs (5th of 10 in 2026, then 45% of those runs walked out): Siddharth Joon can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Also fixed: new-ball pace, by Deepak Chahar, 1st of 9 in the auction pool for this job on 2025-26 IPL numbers."
+     ]
+    },
+    {
+     "q": "Did they go after the right players?",
+     "v": "Own route",
+     "lines": [
+      "A captain: Plan A Nitish Rana went to CSK for ₹50 L; they did not bid.",
+      "Middle-overs runs: Plan A Shimron Hetmyer went to SRH for ₹2 Cr; they did not bid; they took Siddharth Joon and Uday Saharan instead.",
+      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Deepak Chahar and Spencer Johnson instead.",
+      "Powerplay runs: Plan A Pathum Nissanka went unsold; they did not bid; they took Siddharth Joon and Uday Saharan instead.",
+      "Biggest buy: Siddharth Joon for ₹19.75 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+     ]
+    },
+    {
+     "q": "Could they have gone harder?",
+     "v": "Yes",
+     "lines": [
+      "Nahid Rana: they stopped at ₹14.75 Cr and RR took him for ₹15 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹15.25 Cr) was there, and the job he does is not covered with proof.",
+      "James Coles: they stopped at ₹7 Cr and RR took him for ₹7.2 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹7.4 Cr) was there, and the job he does is not covered with proof.",
+      "Paul Walter: they stopped at ₹5 Cr and DC took him for ₹5.2 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹5.4 Cr) was there, and the job he does is not covered with proof.",
+      "Vikalp Tiwari: they stopped at ₹2 Cr and RR took him for ₹2.6 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹2.8 Cr) was there, and the job he does is not covered with proof.",
+      "Sonny Baker: DC paid ₹24 Cr; one more bid (₹24.25 Cr) was beyond the ₹20.4 Cr they had at that moment.",
+      "They finished with ₹16.8 Cr unspent."
+     ]
+    }
+   ]
+  }
+ },
+ "method": {
+  "needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record.",
+  "grade": "Out of 100: needs covered (40), plan targets bought (20), money used well (20: big money on players with no IPL record and an unspent purse with needs still open cost points) and bidding (20: a lost player who fitted an open need and was affordable costs 6). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
+  "limits": "Uncapped players with no IPL games cannot be judged on IPL numbers, so a need they fill counts as covered on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."
+ },
+ "sources": {
+  "sales": "iplt20.com auction feeds (the JSON behind the official auction page)",
+  "bids": "Auction-room bidding record (live auction tracker screenshots, 16 Dec 2026), checked against the official iplt20.com sold feed",
+  "plans": "Overlytix auction-table plans (16 Dec 2026, before the auction)"
+ }
+}

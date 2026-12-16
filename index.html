@@ -926,6 +926,10 @@ nav button.on::after{width:60%}
   .tabbar button.on{color:var(--gold)}
   .tabbar button.on::before{transform:scaleX(1)}
   .tabbar button:active svg{transform:scale(.9)}
+  .tabbar .vd-tab{display:none}
+  .has-videos .tabbar{grid-template-columns:repeat(6,1fr)}
+  .has-videos .tabbar .vd-tab{display:flex}
+  .has-videos .more-sheet .vd-more{display:none!important}
   .tabbar button:focus-visible,.more-sheet button:focus-visible{outline:2px solid var(--gold);outline-offset:-3px;border-radius:10px}
   .more-open .more-scrim{display:block;position:fixed;inset:0;z-index:140;background:rgba(2,6,16,.6);animation:fadeIn .18s}
   .more-open .more-sheet{display:block;position:fixed;left:0;right:0;bottom:calc(58px + env(safe-area-inset-bottom,0px));z-index:145;
@@ -992,6 +996,7 @@ nav button.on::after{width:60%}
 <div class="tabbar" id="tabbar" role="navigation" aria-label="Main sections">
   <button type="button" id="tab-home" data-v="home" class="on" onclick="showView('home')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
   <button type="button" id="tab-matches" data-v="matches" onclick="showView('matches')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 21V9M11.5 21V9M16.5 21V9M5.5 9h5M12.5 9h5"/><circle cx="19" cy="4.6" r="1.9"/></svg><span>Matches</span></button>
+  <button type="button" id="tab-videos" class="vd-tab" data-v="videos" onclick="showView('videos')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.6"/><path d="m10.4 9.4 4.4 2.6-4.4 2.6z"/></svg><span>Videos</span></button>
   <button type="button" id="tab-news" data-v="news" onclick="showView('news')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.6"/><path d="M8 9h8M8 13h8M8 17h4.5"/></svg><span>News</span></button>
   <button type="button" id="tab-auction" data-v="auction" onclick="showView('auction')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12.6 4.4 5 5-2.6 2.6-5-5zM11.4 9.6 4.5 16.5M13 20h7.5"/></svg><span>Auction</span></button>
   <button type="button" id="tab-more" data-v="more" aria-expanded="false" aria-controls="more-sheet" onclick="toggleMore()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="f" cx="5" cy="12" r="1.7"/><circle class="f" cx="12" cy="12" r="1.7"/><circle class="f" cx="19" cy="12" r="1.7"/></svg><span>More</span></button>
@@ -1637,7 +1642,7 @@ function showView(viewId){
   // renderSchedule() is kept below for reuse in future seasons with upcoming fixtures.
   updateDataStamp(viewId);
   if(targetView){ window.scrollTo({top:0,behavior:'auto'}); Premium.enhance(targetView); }
-  var tabOf = {home:'home', matches:'matches', 'match-detail':'matches', news:'news', auction:'auction', stats:'more', teams:'more', history:'more', videos:'more'}[viewId];
+  var tabOf = {home:'home', matches:'matches', 'match-detail':'matches', news:'news', auction:'auction', stats:'more', teams:'more', history:'more', videos:document.documentElement.classList.contains('has-videos')?'videos':'more'}[viewId];
   document.querySelectorAll('#tabbar button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-v')===tabOf); });
   toggleMore(false);
   recordView(viewId);
@@ -3126,6 +3131,7 @@ document.addEventListener('DOMContentLoaded', async function(){
   if(!slowConnection()) setTimeout(preloadHeavyAssets, 6000);
   var startView=(location.hash||'').slice(1);
   if(startView==='report-cards'){ if(window.Hub) Hub.auctionTab('report'); startView='auction'; }
+  if(startView==='auction-review'){ if(window.Hub) Hub.auctionTab('review'); startView='auction'; }
   showView(['news','videos','auction','history','matches','stats','teams'].indexOf(startView)>=0?startView:'home');
   Loader.done();
   setTimeout(function(){ document.body.classList.add('bg-on'); }, 600);

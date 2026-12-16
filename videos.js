@@ -210,7 +210,7 @@
   function closeFeatured() { var p = document.querySelector('.vd-player'); if (p) { p.remove(); if (!(P.el && P.el.parentNode)) document.body.classList.remove('vd-open'); } }
 
   function wire(root, shots) {
-    root._ssShots = shots;
+    if (!root._ssShots || root.classList.contains('ss-home')) root._ssShots = shots;
     if (root._vdWired) return; root._vdWired = true;
     root.addEventListener('click', function (e) {
       var s = e.target.closest('.ss-card[data-i]');
@@ -243,17 +243,86 @@
   }
 
   // ----------------------------------------------------------------------------------- Videos view
+  // The library: every listed video, newest first, with topic and team filters and a search box, shown 24 at a
+  // time so the page stays light however many videos the channel adds. Topics and teams are read from the titles
+  // by fixed rules (no model); a video with no match is still listed under All.
+  var TOPICS = [['auction', 'Auction', /auction|purse|bargain|retain|released|\bbuys?\b|bought|plan a\b/i],
+    ['legends', 'Best & greatest', /\bbest\b|greatest|legend|all[- ]time/i],
+    ['captains', 'Captains', /captain|vs ipl teams/i],
+    ['keepers', 'Keepers', /keeper/i],
+    ['impact', 'Impact Player', /impact player/i]];
+  var TEAMRX = { CSK: /\bcsk\b|chennai/i, MI: /\bmi\b|mumbai/i, RCB: /\brcb\b|bengaluru|bangalore/i, KKR: /\bkkr\b|kolkata/i,
+    SRH: /\bsrh\b|sunrisers|hyderabad/i, DC: /\bdc\b|delhi capitals/i, PBKS: /\bpbks\b|punjab/i, RR: /\brr\b|rajasthan/i,
+    GT: /\bgt\b|gujarat/i, LSG: /\blsg\b|lucknow/i };
+  var PAGE = 24;
+  var lib = { topic: 'all', team: null, q: '', shown: PAGE };
+  function topicsOf(v) { return TOPICS.filter(function (t) { return t[2].test(v.title); }).map(function (t) { return t[0]; }); }
+  function teamsOf(v) { return Object.keys(TEAMRX).filter(function (c) { return TEAMRX[c].test(v.title); }); }
+  function match(v) {
+    if (lib.topic !== 'all' && topicsOf(v).indexOf(lib.topic) < 0) return false;
+    if (lib.team && teamsOf(v).indexOf(lib.team) < 0) return false;
+    var q = lib.q.trim().toLowerCase();
+    return !q || q.split(/\s+/).every(function (w) { return v.title.toLowerCase().indexOf(w) >= 0; });
+  }
+  function teamChip(c) {
+    var T = (typeof TEAMS !== 'undefined' && TEAMS[c]) || { color: '#4a5878' };
+    var src = window.Badges ? Badges.team(c, T.color) : '';
+    return '<button type="button" class="vd-chip vd-tchip' + (lib.team === c ? ' on' : '') + '" data-team="' + c + '" aria-pressed="' + (lib.team === c) + '">' +
+      (src ? '<img src="' + src + '" alt="">' : '') + c + '</button>';
+  }
+  function results(root, d, next) {
+    var box = root.querySelector('.vd-results'); if (!box) return;
+    var shots = shortsOf(d).filter(match), feat = featuredOf(d).filter(match);
+    var all = lib.topic === 'all' && !lib.team && !lib.q.trim();
+    var shown = shots.slice(0, lib.shown);
+    box.innerHTML =
+      (all && next.length ? '<h3 class="vd-h">Coming up</h3><div class="ss-grid">' + next.map(soonCard).join('') + '</div>' : '') +
+      (feat.length ? '<h3 class="vd-h">Featured videos <span>' + feat.length + '</span></h3><div class="vd-rail vd-rail-feat">' + feat.map(featCard).join('') + '</div>' : '') +
+      (shots.length ? '<h3 class="vd-h">Stat Shots <span>' + shots.length + '</span></h3><div class="ss-grid">' + shown.map(shotCard).join('') + '</div>' +
+        (shots.length > shown.length ? '<button type="button" class="vd-morebtn">Show ' + Math.min(PAGE, shots.length - shown.length) + ' more</button>' : '') : '') +
+      (!shots.length && !feat.length ? '<div class="nw-empty"><img src="logo-nav.webp" alt="">' + (all ? 'No videos yet. The first ones are on their way.' :
+        'No video matches that yet. <button type="button" class="vd-clear">Show all videos</button>') + '</div>' : '');
+    root._ssShots = shots;
+    var more = box.querySelector('.vd-morebtn');
+    if (more) more.addEventListener('click', function () { lib.shown += PAGE; results(root, d, next); });
+    var clr = box.querySelector('.vd-clear');
+    if (clr) clr.addEventListener('click', function () { lib.topic = 'all'; lib.team = null; lib.q = ''; lib.shown = PAGE; draw(root, d, next); });
+  }
+  function draw(root, d, next) {
+    var items = d.items, n = items.length;
+    var topics = TOPICS.filter(function (t) { return items.some(function (v) { return t[2].test(v.title); }); });
+    var teams = Object.keys(TEAMRX).filter(function (c) { return items.some(function (v) { return TEAMRX[c].test(v.title); }); });
+    root.innerHTML = '<div class="hb vd-lib"><div class="vd-top"><div><h2>Videos</h2><div class="hb-sub">' + n + ' video' + (n === 1 ? '' : 's') +
+      ' from Overlytix, newest first. Tap one to watch it here.</div></div></div>' +
+      (n > 6 ? '<label class="vd-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>' +
+        '<input type="search" placeholder="Search videos" value="' + esc(lib.q) + '" aria-label="Search videos"></label>' : '') +
+      (topics.length || teams.length ? '<div class="vd-chips" role="toolbar" aria-label="Filter videos">' +
+        '<button type="button" class="vd-chip' + (lib.topic === 'all' && !lib.team ? ' on' : '') + '" data-topic="all">All</button>' +
+        topics.map(function (t) { return '<button type="button" class="vd-chip' + (lib.topic === t[0] ? ' on' : '') + '" data-topic="' + t[0] + '">' + t[1] + '</button>'; }).join('') +
+        teams.map(teamChip).join('') + '</div>' : '') +
+      '<div class="vd-results"></div></div>';
+    results(root, d, next);
+    root.querySelectorAll('.vd-chip[data-topic]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        lib.topic = b.getAttribute('data-topic'); if (lib.topic === 'all') lib.team = null; lib.shown = PAGE; draw(root, d, next);
+      });
+    });
+    root.querySelectorAll('.vd-chip[data-team]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var c = b.getAttribute('data-team'); lib.team = lib.team === c ? null : c; lib.shown = PAGE; draw(root, d, next);
+      });
+    });
+    var inp = root.querySelector('.vd-search input');
+    if (inp) inp.addEventListener('input', function () { lib.q = inp.value; lib.shown = PAGE; results(root, d, next); });
+  }
   function render() {
     var root = document.getElementById('videos-content'); if (!root) return;
     if (!data) root.innerHTML = window.Loader ? Loader.block('Loading videos…', 'list') : '';
     Promise.all([load(), loadComing()]).then(function (r) {
-      var d = r[0], shots = shortsOf(d), next = upcoming(r[1], shots), feat = featuredOf(d);
+      var d = r[0], next = upcoming(r[1], shortsOf(d));
       reveal(d);
-      root.innerHTML = '<div class="hb"><h2>Videos</h2><div class="hb-sub">Analytics from Overlytix, newest first. Videos play from YouTube when you tap one.</div>' +
-        (shots.length || next.length ? '<h3 class="vd-h">Stat Shots</h3><div class="ss-grid">' + shots.map(shotCard).join('') + next.map(soonCard).join('') + '</div>' : '') +
-        (feat.length ? '<h3 class="vd-h">Featured videos</h3><div class="vd-rail vd-rail-feat">' + feat.map(featCard).join('') + '</div>' : '') +
-        (!shots.length && !next.length && !feat.length ? '<div class="nw-empty"><img src="logo-nav.webp" alt="">No videos yet. The first ones are on their way.</div>' : '') + '</div>';
-      wire(root, shots); tick(root);
+      draw(root, d, next);
+      wire(root, root._ssShots || []); tick(root);
     }).catch(function () {
       root.innerHTML = '<div class="hb"><h2>Videos</h2><div class="nw-empty"><img src="logo-nav.webp" alt="">Videos could not be loaded. Check your connection and open Videos again.</div></div>';
     });

@@ -9,7 +9,9 @@ A video is listed once it is in the playlist AND public. Unlisted videos and pri
 for later) wait until they go public, so the app follows the channel's release plan, and their ids are never
 written to the public file. "Public" is read from the channel's own Shorts and Videos tabs, which list public
 uploads only: YouTube answers a GitHub runner's request for a public video's page with a sign-in check (seen 12 Dec
-2026), so the video's page gives its title and date when it can, and the time it was first seen public when not. A video taken out of the playlist leaves the app on the next run. When the playlist
+2026), so the video's page gives its title and date when it can, else the channel's public feed (public uploads
+only, with dates; it answered 503 to GitHub's runners on 12 Dec 2026, so it is a helper, never required), and the time
+it was first seen public when neither can be read. A video taken out of the playlist leaves the app on the next run. When the playlist
 cannot be read, the previous list is kept as it is.
 
 Posters: our own videos/posters/<id>.webp when present, else the video's own YouTube thumbnail, copied once into
@@ -271,11 +273,13 @@ def merge(previous, feed, manual, classify=None):
     return sorted(items, key=lambda v: v["published"], reverse=True)
 
 
-def from_playlist(previous, page, details_of, include_unlisted=False, public=None, now=None):
+def from_playlist(previous, page, details_of, include_unlisted=False, public=None, now=None, dated=None):
     """The listed videos from a read of the playlist page. previous: the last list (its public videos are not
     looked up again). details_of(id) -> video_details(...) for a member not yet known as public. public: the ids on
     the channel's public tabs (None when they could not be read: the video page's own visibility decides). A public
-    video whose page gave no date is dated now, the first time it was seen public."""
+    video whose page gave no date takes its date from the channel's public feed (dated: id -> UTC ISO), else now,
+    the first time it was seen public."""
+    dated = dated or {}
     now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     known = {v["id"]: v for v in previous if ID.match(v.get("id", ""))}
     listed, waiting = [], 0
@@ -290,7 +294,7 @@ def from_playlist(previous, page, details_of, include_unlisted=False, public=Non
         if not (is_public or include_unlisted) or not (d.get("published") or is_public):
             waiting += 1
             continue
-        item = {"id": m["id"], "title": d.get("title") or m["title"], "published": d.get("published") or now}
+        item = {"id": m["id"], "title": d.get("title") or m["title"], "published": d.get("published") or dated.get(m["id"]) or now}
         if m["kind"]:
             item["kind"] = m["kind"]
         if d.get("length"):
@@ -373,7 +377,15 @@ def main():
                 if ids is not None:
                     public = (public or set()) | ids
             print("public uploads on the channel's tabs:", "unread" if public is None else len(public))
-            feed, waiting = from_playlist(previous, page, details_of, a.include_unlisted, public)
+            dated = {}
+            try:                                               # the channel's feed lists public uploads only, with their dates
+                for v in parse_feed(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel}")):
+                    dated[v["id"]] = utc_iso(v["published"]) or v["published"]
+                public = (public or set()) | set(dated) if (public is not None or dated) else None
+            except Exception as e:  # noqa: BLE001 - the tabs and the video pages decide instead
+                print("channel feed could not be read:", e)
+            print("public uploads with a date from the channel feed:", len(dated))
+            feed, waiting = from_playlist(previous, page, details_of, a.include_unlisted, public, dated=dated)
             previous = only_members(previous, page)
             feed_ok = True
             out["playlistId"] = playlist_id

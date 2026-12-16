@@ -253,15 +253,28 @@
 
   // Auction view = two tabs: the IPL 2027 hub (live) and report cards for past auctions.
   var LIVE_URL = 'data/auction/live-2027.json';
-  var onAuctionDay = Date.now() > AUCTION_START - 2 * 3600e3 && Date.now() < AUCTION_START + 40 * 3600e3;
-  var auctionTab = onAuctionDay ? 'track' : 'live';
+  var T0 = AUCTION_START.getTime();                              // a number: Date + number would join them as text
+  var onAuctionDay = Date.now() > T0 - 2 * 3600e3 && Date.now() < T0 + 40 * 3600e3;
+  var reviewReady = Date.now() > T0 + 8 * 3600e3;               // the auction ended on 16 Dec evening; the review leads from then
+  var auctionTab = reviewReady ? 'review' : onAuctionDay ? 'track' : 'live';
+  var TABS = ['review', 'live', 'track', 'report'];
+  function loadReview(root) {
+    if (window.Review) { Review.render(root); return; }
+    root.innerHTML = loading('Loading the auction review…', 'hub');
+    var s = document.createElement('script');
+    s.src = 'review.js';
+    s.onload = function () { if (window.Review && auctionTab === 'review') Review.render(document.getElementById('hb-auc-body') || root); };
+    s.onerror = function () { root.innerHTML = '<div class="hb"><div class="hb-empty">The auction review could not load. Check your connection and try again.</div></div>'; };
+    document.head.appendChild(s);
+  }
   function renderAuction() {
     var host = document.getElementById('auction-content');
     if (!host) return;
     host.innerHTML = '<div class="hb" style="padding-bottom:0"><div class="atabs hb-atabs" id="hb-auc-tabs">' +
-      [['live', 'IPL 2027 auction'], ['track', 'Live tracker'], ['report', 'Report cards 2025–26']].map(function (t) {
+      (reviewReady ? [['review', '2027 review'], ['live', 'Team plans'], ['track', 'Every sale'], ['report', 'Report cards 2025–26']]
+        : [['live', 'IPL 2027 auction'], ['track', 'Live tracker'], ['report', 'Report cards 2025–26']]).map(function (t) {
         return '<button class="atab' + (auctionTab === t[0] ? ' on' : '') + '" data-t="' + t[0] + '">' +
-          (t[0] === 'track' ? '<i class="lt-dot"></i>' : '') + t[1] + '</button>';
+          (t[0] === 'track' && !reviewReady ? '<i class="lt-dot"></i>' : '') + t[1] + '</button>';
       }).join('') + '</div></div><div id="hb-auc-body"></div>';
     host.querySelectorAll('#hb-auc-tabs .atab').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -272,7 +285,7 @@
     });
     var body = document.getElementById('hb-auc-body');
     clearTimeout(trackTimer);
-    if (auctionTab === 'report') renderReport(body); else if (auctionTab === 'track') renderTrack(body); else renderLive(body);
+    if (auctionTab === 'review') loadReview(body); else if (auctionTab === 'report') renderReport(body); else if (auctionTab === 'track') renderTrack(body); else renderLive(body);
   }
 
   function renderLive(root) {
@@ -827,6 +840,14 @@
     var div = document.createElement('div');
     div.className = 'hb hb-home';
     div.style.paddingBottom = '0';
+    if (reviewReady) {
+      div.innerHTML = '<div class="hb-hero" style="cursor:pointer"><div class="hb-kicker">IPL 2027 auction · the review</div>' +
+        '<h2>Who fixed what?</h2><div class="hb-meta"><span>All ten teams: the weak spots they took to Goa, what they bought, and where they stopped bidding</span></div>' +
+        '<div class="hb-chips" style="margin-top:12px"><span class="hb-chip gold">See the report card →</span></div></div>';
+      div.firstChild.addEventListener('click', function () { auctionTab = 'review'; showView('auction'); });
+      home.insertBefore(div, home.firstChild);
+      return;
+    }
     div.innerHTML = '<div class="hb-hero" style="cursor:pointer"><div class="hb-kicker">Next up · IPL 2027 Player Auction</div>' +
       '<h2>Wed 16 Dec · Goa</h2><div class="hb-meta"><span>Purses, slots, retentions and the released pool for all ten teams</span></div>' +
       '<div class="hb-count" data-hb-count>' + countdownHTML() + '</div>' +
@@ -838,6 +859,6 @@
 
   window.Hub = {
     renderAuction: renderAuction, renderHistory: renderHistory, homeBanner: homeBanner,
-    auctionTab: function (t) { auctionTab = t === 'report' || t === 'track' ? t : 'live'; }
+    auctionTab: function (t) { auctionTab = TABS.indexOf(t) >= 0 ? t : (reviewReady ? 'review' : 'live'); }
   };
 })();

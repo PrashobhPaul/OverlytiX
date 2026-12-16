@@ -151,12 +151,12 @@ class Story(unittest.TestCase):
         kept = {r["name"] for r in self.team["retained"]}
         self.assertTrue({"Ayush Mhatre", "Urvil Patel", "Sanju Samson", "Ruturaj Gaikwad"} <= kept)   # "already in the squad"
 
-    def test_livingstone_came_in_a_trade_and_his_two_seasons_add_up(self):
-        lv = self.F["players"]["Liam Livingstone"]
-        row = next(r for r in self.team["retained"] if r["name"] == "Liam Livingstone")
-        self.assertTrue(row.get("traded"))
-        runs, balls = lv["y26"]["runs"] + lv["y25"]["runs"], lv["y26"]["balls"] + lv["y25"]["balls"]
-        self.assertIn(f"{runs} runs from {balls} balls", self.line("Chennai have already tried"))
+    def test_livingstone_retired_on_auction_day(self):
+        """He came in a trade for Rs 6 cr and retired from the IPL on the morning of the auction (16 Dec 2026): off the
+        retained list, his fee back in the purse. The long plan video was written before that and was not recorded."""
+        self.assertNotIn("Liam Livingstone", {r["name"] for r in self.team["retained"]})
+        self.assertEqual(self.W.a["exits"]["Liam Livingstone"]["status"], "retired")
+        self.assertEqual(self.team["purseLeft"], 34.05)
 
     # ---- the new ball
     def test_powerplay_wickets_are_counted_over_the_same_fourteen_games(self):
@@ -199,17 +199,17 @@ class Story(unittest.TestCase):
     def test_the_money(self):
         Mo = self.F["money"]
         self.assertEqual(Mo["purse"], self.team["purseLeft"]); self.assertEqual(Mo["slots"], self.team["slots"])
-        self.assertEqual(len(Mo["richer"]), 5)
+        self.assertEqual(len(Mo["richer"]), 4)                                                   # LSG, KKR, SRH, DC once Livingstone's Rs 6 cr came back
         self.assertAlmostEqual(Mo["war"], M.war_price())
-        self.assertEqual(Mo["wars"], 1); self.assertAlmostEqual(Mo["rest"], Mo["purse"] - Mo["war"])
-        self.assertEqual((Mo["kept"], Mo["min"]), (19, 18))
-        self.assertEqual(len(self.team["retained"]), 19)
+        self.assertEqual(Mo["wars"], 2); self.assertAlmostEqual(Mo["rest"], Mo["purse"] - Mo["wars"] * Mo["war"])   # Rs 34.05 cr pays for two wars at that price
+        self.assertEqual((Mo["kept"], Mo["min"]), (18, 18))
+        self.assertEqual(len(self.team["retained"]), 18)
         late = [c for c, t in self.W.a["teams"].items() if t.get("purseNote")]
         self.assertTrue(all(c in self.X["money"]["note"] for c in late))                         # a reported purse is marked as one
 
     def test_the_overseas_squeeze(self):
         Q = self.F["squeeze"]
-        self.assertEqual(len(Q["overseas"]), 6); self.assertEqual(Q["xi"], 4)
+        self.assertEqual(len(Q["overseas"]), 5); self.assertEqual(Q["xi"], 4)
         self.assertEqual({n for _, n in Q["spinTop"]}, {"Noor Ahmad", "Akeal Hosein"})
         top, total = sum(v for v, _ in Q["spinTop"]), Q["spinAll"]
         shown = [round(s["balls"] / 6) for s in self.X["squeeze"]["spin"][:2]]
