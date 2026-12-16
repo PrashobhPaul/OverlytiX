@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T02:36:05Z",
+ "generatedAt": "2026-12-16T06:39:32Z",
  "windowDays": 5,
  "counts": {
-  "analysis": 8,
-  "unconfirmed": 6,
-  "reported": 23,
-  "official": 4
+  "official": 11,
+  "unconfirmed": 8,
+  "reported": 26,
+  "analysis": 8
  },
  "feeds": [
   {
@@ -46,6 +46,270 @@
  ],
  "stories": [
   {
+   "id": "8a9ddee91c",
+   "title": "KKR are stoked! Ben Stokes joins them for a whopping INR 14 Crore",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-16T06:29:00Z",
+   "lastUpdate": "2026-12-16T06:29:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlZLYmcwanF4MWdsaFdQSkxlY09VaTliSUo2cnhiQmpnd0pEaG9YNk5iME5XQW5ic1BvRHpCYWtIRnJCQ0hiMWNJOHRJWFdhN3NfeEQwbGdXRnRtUXZkUUFkMUxJRkU1eG8ya2s0UVpUamVySDZEZ3RsNUlpTXF0dks2WmVOQ3ZnN2wxLTROSjZhY2hmRy15TVJMSElqY3hDQTk4Ng?oc=5",
+     "title": "KKR are stoked! Ben Stokes joins them for a whopping INR 14 Crore",
+     "time": "2026-12-16T06:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a998c04bf4",
+   "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-16T06:24:00Z",
+   "lastUpdate": "2026-12-16T06:24:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk1GMXhZNHltd0Y3MzlyQkVyZDQ2UGZ5bnBsZmgtTjlTTEVxbEFTTTZLbUt3dk5vMUZ5SVZsQmNDSE93M0JCcHllLS1ncTlMb1BsU3BkYWpmOFRhR2JCdXUwTl9aUkd1MEpsMHhhOXF3OTVibnpyeU5qSjNFLWZMZzlLMldKN2tOcDBKNHFEZnB4cVpTX1hOLUJFTXhFa0szRUsw?oc=5",
+     "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
+     "time": "2026-12-16T06:24:00Z"
+    }
+   ]
+  },
+  {
+   "id": "6f89aa63ee",
+   "title": "First pick of TATA IPL Auction 2027: Shimron Hetmyer goes to SRH",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "SRH"
+   ],
+   "firstSeen": "2026-12-16T06:16:00Z",
+   "lastUpdate": "2026-12-16T06:16:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODVQcUFKeFh4eWYyLW91YlBnY0FUcTZFVzJsSmNWOXlEZnhyTUIwX0hQVDN0VUsweHNtZnZvMUdiaDBfazllcGJXTHRQZHljcEZyQXNSb0FfeS1mSmtLVElfTGZaYzZpR21yc1N4RmZsSUY5UklCTFVGUDF2N3VNd3RsN2JLMlotWEhyQzNRbEpKRGlVSlYyc2JOaG1FT1dRWDhqdw?oc=5",
+     "title": "First pick of TATA IPL Auction 2027: Shimron Hetmyer goes to SRH",
+     "time": "2026-12-16T06:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": "59828cb82d",
+   "title": "Celebrating 20 Glorious Years: Presenting the IPL Opus",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T06:08:00Z",
+   "lastUpdate": "2026-12-16T06:08:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWo4ZDdMZ2x1eHhKdi1JV0NJSVRjVmdzS3pFM2Y5TERCNzRCQm83ejhSYl8talNWSDNOMkdTVC1UVERjR3UySGxZajFfY1ZiTXczWjVlQm0tMnYwNzdmSUJmTV81Ul9CUmpIVzhtMzJVYm5maEV5aFJfWmVVVF9TZEQ0N0wtLTZ6TWtkRG1MR0ZBZlg3dlE?oc=5",
+     "title": "Celebrating 20 Glorious Years: Presenting the IPL Opus",
+     "time": "2026-12-16T06:08:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a35c22401d",
+   "title": "IPL 2027 to begin on March 27",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-16T03:42:06Z",
+   "lastUpdate": "2026-12-16T06:06:23Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ENWNWbXZJbkJ2elVzOGhzT2ZPU1l2UkdSX09KYmp4ZEhwZmhTSUhpanFKeGpSOGlQdmJBRmhMbk8yZU1fQ3d5RjROTl9hRzR3Nk9QUWFTZmNQY2hib1hrYjNnSGtCMXU4SGdMWkwyZ2gwd1VBVTVtYWVvMjRGUUU?oc=5",
+     "title": "IPL 2027 to begin on March 27",
+     "time": "2026-12-16T03:42:06Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
+     "title": "IPL 2027 to be played from March 27 to May 30",
+     "time": "2026-12-16T06:06:23Z"
+    }
+   ]
+  },
+  {
+   "id": "331b415597",
+   "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:51:00Z",
+   "lastUpdate": "2026-12-16T05:51:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd09BMVh1SXlFVGQ5X1pKS2VSdnZBODZheFlMU0VJcjFLRlVyNHZVQjNQUFVNbGxFS012bGhVQm1vTUd4SmRiMVk0MzIwVk8yZjBQWlJNRVNSRFZvblBRZ1h6STJVbWk3MmNybXhhaHRvTi1BY0JUSzNmdzh2M2ZiUERsd2pwQkpwVC1tUUE2T252OVhfNmpTSk5tTGY4QUd4eUR6VlpIZkNsMDBqc2ZVemp5RjBBTDA?oc=5",
+     "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
+     "time": "2026-12-16T05:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": "fb6747d21c",
+   "title": "IPL 2027 Auction: Squads As They Happen",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:46:17Z",
+   "lastUpdate": "2026-12-16T05:46:17Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblV3OEd0TmhxT1hzMDV0aEo1N3JsZUk5N25VemRHY3pZc2V1OXRWRm1nOHB3RlF0QjV6d2taSHctZFo3YTFsa3hCM0Vic1FYTFhmYk9lU05OVWo3QjdkNVVoN0ZVNDZsTFpSNmdYNGRnYm41OGt5YVFTR0hmZkFsYU1yWG5ZMEFuZV9B?oc=5",
+     "title": "IPL 2027 Auction: Squads As They Happen",
+     "time": "2026-12-16T05:46:17Z"
+    }
+   ]
+  },
+  {
+   "id": "3a81109f27",
+   "title": "IPL 2027 auction LIVE: Who will the ten teams splurge on?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:26:35Z",
+   "lastUpdate": "2026-12-16T05:26:35Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUU2UkJRS2luUGdhV3k3VHJ0dzZfLWhBNk9aT01QRE9XSDhwVU9NeVV3dktBNTBaVDhiSmFOTm5kSzNhQnE5bXJpRkkzZjMwN0pEb1BYUi1HdHVWbTllQ3RiWE5TLW43dktFNUMteHpyZ3RTalVRWnhxZUxoa2l2NTZaSHgzemg5TzRYR0xFNjFQa05aUlFMTnRfaldVbVZMbWFJTExGck96azgxUzFJcnp3VDJFUGc?oc=5",
+     "title": "IPL 2027 auction LIVE: Who will the ten teams splurge on?",
+     "time": "2026-12-16T05:26:35Z"
+    }
+   ]
+  },
+  {
+   "id": "e5b8d4ba4e",
+   "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T18:56:47Z",
+   "lastUpdate": "2026-12-16T05:23:57Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567137.html?ex_cid=OTC-RSS",
+     "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
+     "time": "2026-12-16T05:23:57Z"
+    }
+   ]
+  },
+  {
+   "id": "ba06d1bbba",
+   "title": "LIVE: TATA IPL 2027 | Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:22:52Z",
+   "lastUpdate": "2026-12-16T05:22:52Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
+     "title": "LIVE: TATA IPL 2027 | Player Auction",
+     "time": "2026-12-16T05:22:52Z"
+    }
+   ]
+  },
+  {
+   "id": "7980ef50eb",
+   "title": "MI LIVE BLOG: IPL Auction 2027",
+   "by": "Mumbai Indians | Official website",
+   "status": "official",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T05:13:41Z",
+   "lastUpdate": "2026-12-16T05:13:41Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Mumbai Indians | Official website",
+     "site": "mumbaiindians.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
+     "title": "MI LIVE BLOG: IPL Auction 2027",
+     "time": "2026-12-16T05:13:41Z"
+    }
+   ]
+  },
+  {
+   "id": "5b2c4c4714",
+   "title": "LIVE: TATA IPL Auction 2027",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:05:27Z",
+   "lastUpdate": "2026-12-16T05:05:27Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iMVNKTUV2SWkyZFJtbEhMMDlkX2lHLUtVLXZ2MlNwdkJZRzN2SGZBa05reG1GeTdfUndFQW1YejlPUUlfdlg0a2wtclc0SmE5VmdQcDBXXzVmTlpTSGtJbGdRVUU5aXdTNXlrUnpTUk5fam9EU0VYc3lUNmJYUQ?oc=5",
+     "title": "LIVE: TATA IPL Auction 2027",
+     "time": "2026-12-16T05:05:27Z"
+    }
+   ]
+  },
+  {
+   "id": "91f477971d",
+   "title": "Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-16T04:10:12Z",
+   "lastUpdate": "2026-12-16T04:10:12Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVhOeVpUOGdzVmwxeG1mbVc3WmFMUjdJajU5azZ0a29nem5nUklhenBvZGlqUHJzWUtnR1FoazdJMk1sZ0V2SWJMUEJvN1VDMXFndHN6NWVIUDJoZTVLNXpRMzlDTmw1Qkp6OVlINzZSajRQdUZWeEhMSnRCLTV3SEZ6SkVWVnZr?oc=5",
+     "title": "Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction",
+     "time": "2026-12-16T04:10:12Z"
+    }
+   ]
+  },
+  {
    "id": "57a6e541fd",
    "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
    "by": "Cricbuzz",
@@ -80,25 +344,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
      "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
      "time": "2026-12-15T21:00:12Z"
-    }
-   ]
-  },
-  {
-   "id": "e5b8d4ba4e",
-   "title": "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T18:56:47Z",
-   "lastUpdate": "2026-12-15T18:56:47Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzZxSkxIYzZpOWZsUGJtREEtT0Mxd2g1NHBLVUpsdlJpMkhaWDAyblRWWWN6OWMzbjduZE0xZGpSQm1PWWhyMTdfNkt2eHU5LWVLU2ZwWUNHc2x5d0dKRUZMVi1lRWE5S0cwRWtUZEh6Vld0NlkwOEN1b1Y1eEhvZ2dfajIzNVg2cGNTWFVRY3FPUHFOckFid1NHMTZiZ25JUjFya2FQazA0YWtHZTduejdLR2xLc1ZiWXfSAcsBQVVfeXFMUHJSLTJHdVZhLWtWQXQwLUFVdll4LUpBemY2dC1yYWZGTmhILTgyZS1lTnpQYlUyeVJ6MTBBcWFIdUxva2hQb2tCLVhpUmRPUFowenBVT1hSU2ZOd0s3VHZKMmx4MzNwek9pZUd2LUM4R1hRNmNGM0tBVjBtRE9VaU9JbEs5RVVHZ2ZNdjJiT29SSllzMHRtMWpCdzU2VWwyY25SWUJaR2ZBT3hwQmV5SXZkM2YxenNHTWRYU2JKZ01mMG81ZkhTT0ZLN0U?oc=5",
-     "title": "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
-     "time": "2026-12-15T18:56:47Z"
     }
    ]
   },
@@ -221,6 +466,51 @@
    ]
   },
   {
+   "id": "670f25cc32",
+   "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T07:39:50Z",
+   "lastUpdate": "2026-12-15T11:18:15Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
+     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+     "time": "2026-12-14T07:39:50Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
+     "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+     "time": "2026-12-15T11:18:15Z"
+    }
+   ]
+  },
+  {
+   "id": "27a9f7c05f",
+   "title": "Sold | TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-15T10:35:20Z",
+   "lastUpdate": "2026-12-15T10:35:20Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
+     "title": "Sold | TATA IPL Auction",
+     "time": "2026-12-15T10:35:20Z"
+    }
+   ]
+  },
+  {
    "id": "da76d50f1d",
    "title": "See what fans think in the IPL 2027 auction fan polls",
    "by": "Cricbuzz",
@@ -236,32 +526,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
      "title": "See what fans think in the IPL 2027 auction fan polls",
      "time": "2026-12-15T09:56:53Z"
-    }
-   ]
-  },
-  {
-   "id": "670f25cc32",
-   "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T07:39:50Z",
-   "lastUpdate": "2026-12-15T09:53:31Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
-     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
-     "time": "2026-12-14T07:39:50Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "espn.in",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUW1pZnk1cmJiczVjOE5mUWFNZzNkdjZNX0FXdW5CZlBjRnp0dXo2V2JqZVlhMFV0VmczaUlBM2JpbXJ4MXdiTmpBUUVkaWlfb1l5ak9YYXA1RTRsOHJYQzJFMWtIUzlURVhfdTQ2V3dCMUszZXJoZVd5ZjNhQjY4ZkM5c3RHZHJJQWZ5Wk5PUTJnY2JLQmRsRXYtdlp0UllZN3ctd3JRWTlSeGZ1N1E5aUtCWmdyWGQzMmp3eFU1bnVueFpmRjFHYUhn?oc=5",
-     "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
-     "time": "2026-12-15T09:53:31Z"
     }
    ]
   },
@@ -528,7 +792,7 @@
    "by": "ESPNcricinfo",
    "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-13T08:00:00Z",
+   "firstSeen": "2026-12-13T22:26:14Z",
    "lastUpdate": "2026-12-13T22:26:14Z",
    "publishers": 1,
    "sources": [
@@ -604,7 +868,7 @@
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-13T04:23:19Z",
+   "firstSeen": "2026-12-13T05:33:17Z",
    "lastUpdate": "2026-12-13T11:51:09Z",
    "publishers": 2,
    "sources": [
@@ -859,27 +1123,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUEJxT1BoN085VnlHVHpsUldudWRnR2IxeVFhV1ZCQmdXOFhtNFVLUGNjMTRlaW9rbk56QUNjaFB1a1JKZEpqQUZIRjdwOS1XMjlyU0lLYS1xeWU2Q0VhVEczN01SWHhodzN6V1lFV1ZlVHM5Z3NFb3ZueThVU2o4VEF6S0hYY1o2UTRWV2M3VkJBQWNNTWpaNjUyYm0yeGNwUUhJWVZNTElzbi1ZbUJBcklHZW1XMVpNV3JhZjlSZThBSFE?oc=5",
      "title": "Our core is strong - Rajat Patidar on RCB's preparations for the IPL 2027 auction",
      "time": "2026-12-11T07:55:24Z"
-    }
-   ]
-  },
-  {
-   "id": "f02d88b27e",
-   "title": "Jaiswal trade stalls, Rahul emerges as DC captaincy frontrunner",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-11T05:40:18Z",
-   "lastUpdate": "2026-12-11T05:40:18Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbU9TOEhmR1hWVlJleEZQaHdJdzk3NHR1WUdMZ2c2YzY5UjljbzRSNVdKWER6VGVtU2VrMWpaQzVtcndmRU1BNEY2OXh5TmlvZ3NRX2pJdG5iVWdTRkx3Qk4xdjI5TUx4TkMxN25YaUhIdHN4V1p3Q1pBVE5NN0FKYlpGZWF4ZC1YcWxueVkzRUROMFZTNjE2MW0tRXRodmloRVJUQ2pJMkNnaldLaEVrSUcxbUNqSGxmZFgwOE8xb0xTRjFZbDRISkF3bV9FLUk0YWo3ekVEVWJjdzhVdlJvNV9jWDNTV3ZDM3dmMjQyY1ZwdlZIOUZiNnFR?oc=5",
-     "title": "Jaiswal trade stalls, Rahul emerges as DC captaincy frontrunner",
-     "time": "2026-12-11T05:40:18Z"
     }
    ]
   }
