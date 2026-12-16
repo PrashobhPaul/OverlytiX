@@ -3,14 +3,14 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:41:49Z",
- "checked": "2026-12-16T06:57:09Z",
+ "updated": "2026-12-16T06:59:14Z",
+ "checked": "2026-12-16T06:59:14Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:57:09Z",
+  "lastOk": "2026-12-16T06:59:14Z",
   "errors": []
  },
  "counts": {
@@ -137,7 +137,7 @@
    "player": "Rachin Ravindra",
    "base": 2.0,
    "overseas": true,
-   "role": "ar",
+   "role": "bat",
    "source": "official",
    "set": "AL1",
    "lot": 13
@@ -164,7 +164,7 @@
    "player": "Rahul Tripathi",
    "base": 0.75,
    "overseas": false,
-   "role": "wk",
+   "role": "bat",
    "source": "official",
    "set": "WK1",
    "lot": 18
