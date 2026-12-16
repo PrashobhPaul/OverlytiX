@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:26:54Z",
- "checked": "2026-12-16T10:26:54Z",
+ "updated": "2026-12-16T10:33:05Z",
+ "checked": "2026-12-16T10:33:05Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:26:54Z",
+  "lastOk": "2026-12-16T10:33:05Z",
   "errors": []
  },
  "counts": {
-  "sold": 32,
+  "sold": 33,
   "unsold": 41,
-  "spent": 137.65,
-  "overseasSold": 8,
+  "spent": 146.65,
+  "overseasSold": 9,
   "manual": 0
  },
  "sold": [
@@ -436,6 +436,19 @@
    "set": "AL2",
    "lot": 77,
    "seenAt": "2026-12-16T10:26:54Z"
+  },
+  {
+   "player": "Dan Lawrence",
+   "team": "KKR",
+   "price": 9.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL2",
+   "lot": 72,
+   "seenAt": "2026-12-16T10:33:05Z"
   }
  ],
  "unsold": [
@@ -854,17 +867,17 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 20.3,
-   "left": 21.35,
-   "bought": 3,
-   "squad": 20,
-   "slotsLeft": 5,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 29.3,
+   "left": 12.35,
+   "bought": 4,
+   "squad": 21,
+   "slotsLeft": 4,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 21.35,
-    "squad": 20,
-    "overseas": 6
+    "left": 12.35,
+    "squad": 21,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -985,10 +998,10 @@
    "bought": 1
   },
   "KKR": {
-   "left": 21.35,
-   "players": 20,
-   "overseas": 6,
-   "bought": 3
+   "left": 12.35,
+   "players": 21,
+   "overseas": 7,
+   "bought": 4
   },
   "LSG": {
    "left": 20.4,
