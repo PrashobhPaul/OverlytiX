@@ -68,6 +68,12 @@ class Auction(unittest.TestCase):
 
 
 class Tracker(unittest.TestCase):
+    def test_the_clock_is_started_only_when_none_is_queued_waiting_or_running(self):
+        self.assertTrue(P.clock_needed([]))
+        self.assertTrue(P.clock_needed([run("2026-12-17 00:00")]))
+        self.assertFalse(P.clock_needed([run("2026-12-17 00:00", status="waiting", conclusion=None)]))
+        self.assertFalse(P.clock_needed([run("2026-12-17 00:00", status="queued", conclusion=None)]))
+
     def test_steps(self):
         deadline = t("2026-12-15T05:40:00")
         self.assertEqual(L.next_step(t("2026-12-15T00:00:00"), WINDOWS, deadline), ("wait", deadline, "hand over"))

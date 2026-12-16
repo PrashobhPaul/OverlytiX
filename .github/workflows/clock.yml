@@ -1,0 +1,56 @@
+name: Clock
+
+# A ten-minute clock that does not depend on GitHub's schedules (they ran Pulse once in six hours on 16 Dec 2026).
+#
+# Each run waits in the "clock" environment, runs Pulse (which starts the data jobs that are due), then starts the
+# next run. The wait comes from the environment's wait timer, set once in Settings > Environments > clock >
+# Wait timer = 10 minutes. A waiting job holds no runner and costs no minutes, so the clock is about twenty seconds
+# of runner time every ten minutes, the same as a ten-minute schedule.
+#
+# Safe without the timer: a run that started less than eight minutes after it was queued does its Pulse and stops,
+# so the chain never spins. Pulse (schedule, push or by hand) restarts the clock whenever no clock run is queued or
+# waiting, so a broken chain mends itself.
+run-name: Clock
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    environment: clock
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data/auction
+            .github/workflows
+      - name: Start what is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PULSE_FROM_CLOCK: "1"
+        run: python3 scripts/pulse.py || true
+      - name: Start the next tick
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          queued=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .created_at)
+          waited=$(( $(date -u +%s) - $(date -u -d "$queued" +%s) ))
+          if [ "$waited" -lt 480 ]; then
+            echo "This run started ${waited}s after it was queued: the clock environment has no wait timer yet."
+            echo "Set Settings > Environments > clock > Wait timer to 10 minutes and the clock keeps itself going."
+            exit 0
+          fi
+          gh workflow run clock.yml --ref main --repo "${{ github.repository }}"
+          echo "next tick queued (this one waited ${waited}s)"

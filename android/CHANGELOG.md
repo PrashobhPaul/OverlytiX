@@ -2,6 +2,13 @@
 
 Newest first. The release workflow publishes the section for the version in `android/app/build.gradle`.
 
+## 1.2.0
+
+- Stays current by itself: when you open the app, come back to it, or keep it on screen, it checks the central copy and brings in new news, videos and match data on its own, the same as the website. News and videos appear in place; a new version of the app is put in while you are away from it, or offered with an Update button.
+- The 2027 auction review: who fixed their weak spots, who got the players they were after, and where a team could have bid harder, with a report card for all ten teams.
+- A Videos tab in the bottom bar: every Overlytix Short and video in one place, with search and filters by topic and team.
+- Signed with a new key. If 1.1.3 or older is on your phone, uninstall it once, then install this one; later versions update normally.
+
 ## 1.1.3
 
 - Offline from the first launch now covers every season, the record book since 2008 and past auctions, so History, the Analyst and past auctions open with no connection. News, expert talk and the coming auction still need one, because they change by the hour.

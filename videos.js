@@ -328,6 +328,19 @@
     });
   }
   // showView closes the players on its way to another view; it is not a Back, so the history is left alone.
-  window.Videos = { homeRail: homeRail, render: render, close: function () { closePlayer(true); closeFeatured(); } };
+  // A newer list arrived in the background: show it on Home and in the library, without interrupting a Short
+  // someone is watching (the player keeps its own list until it closes).
+  function refresh() {
+    data = null; pending = null; coming = null; comingP = null;
+    load().then(function (d) {
+      reveal(d);
+      if (P.el && P.el.parentNode) return;
+      var rail = document.querySelector('#home-content .ss-home');
+      if (rail) { rail.remove(); homeRail(); }
+      var lib = document.getElementById('view-videos');
+      if (lib && lib.classList.contains('on')) render();
+    }).catch(function () {});
+  }
+  window.Videos = { homeRail: homeRail, render: render, refresh: refresh, close: function () { closePlayer(true); closeFeatured(); } };
   load().then(reveal).catch(function () {});
 })();

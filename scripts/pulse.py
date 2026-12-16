@@ -13,6 +13,11 @@ half before the first window, so the tracker is polling when the auction opens e
 
 It reads the GitHub API (recent runs of each workflow) and two files from the repo, and writes nothing.
 Run with --dry to print what it would start.
+
+The clock (17 Dec 2026). GitHub's schedules ran Pulse once in six hours on 16 Dec, so it also keeps a clock going:
+clock.yml waits ten minutes in the "clock" environment (a wait timer set once in Settings > Environments, which costs no
+runner time while it waits), runs Pulse, and starts itself again. Pulse restarts the clock whenever no clock run is
+queued or waiting, so a broken chain mends itself the next time anything runs Pulse.
 """
 import argparse
 import datetime as dt
@@ -40,6 +45,7 @@ RETRY = dt.timedelta(minutes=60)       # a daily or weekly job that failed is tr
 LEAD = dt.timedelta(minutes=15)        # the tracker starts polling this long before a window opens
 STANDBY = dt.timedelta(hours=36)       # a standby run starts this far ahead of the first window
 LIVE = "live-auction.yml"
+CLOCK = "clock.yml"
 
 
 def parse(s):
@@ -93,6 +99,11 @@ def auction(now, windows, runs, live):
     return None
 
 
+def clock_needed(runs):
+    """Whether to start the clock: no clock run is queued, waiting or running."""
+    return not any(r["status"] in ACTIVE for r in runs)
+
+
 def gh(*args):
     return subprocess.run(["gh", *args], check=True, capture_output=True, text=True).stdout
 
@@ -144,6 +155,13 @@ def main(argv=None):
     except (OSError, subprocess.CalledProcessError, ValueError) as e:
         problems += 1
         print("could not check the auction tracker", getattr(e, "stderr", "") or e)
+    if os.environ.get("PULSE_FROM_CLOCK") != "1":      # the clock starts its own next run
+        try:
+            if clock_needed(recent_runs(CLOCK)):
+                dispatch(CLOCK, dry=a.dry)
+                started += 1
+        except (subprocess.CalledProcessError, KeyError, ValueError) as e:
+            print("could not check the clock", getattr(e, "stderr", "") or e)
     print(f"pulse: started {started}, problems {problems}")
     return 1 if problems and not started else 0
 

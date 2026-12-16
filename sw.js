@@ -70,6 +70,7 @@ self.addEventListener('fetch', (event) => {
 self.addEventListener('message', (event) => {
   const msg = event.data || {};
   if (msg.type === 'sync') { event.waitUntil(syncAll(event.source)); return; }
+  if (msg.type === 'check') { event.waitUntil(checkSome(event.source, msg.urls)); return; }
   if (msg.type !== 'warm' || !Array.isArray(msg.urls)) return;
   event.waitUntil(Promise.all(msg.urls.slice(0, 120).map(async (u) => {
     try {
@@ -103,6 +104,30 @@ async function syncAll(client) {
     }
   }
   if (client) client.postMessage({ type: 'synced', checked, changed, failed });
+}
+
+/** The automatic check (on open, on return to the app, every few minutes): ask the central copy about a short list of
+    the files that change most (the page, news, videos, expert talk, the season index) and keep what is newer. Each
+    unchanged file costs a few hundred bytes, so this stays cheap however many phones run it. Answers with the paths
+    that changed, so the page can show them in place or reload at a quiet moment. */
+async function checkSome(client, urls) {
+  const changed = [];
+  const home = new URL('./', self.location.href).pathname;
+  await Promise.all((Array.isArray(urls) ? urls : []).slice(0, 20).map(async (u) => {
+    try {
+      const url = new URL(u, self.location.href);
+      if (url.origin !== self.location.origin || /\.apk$|\/sw\.js$/.test(url.pathname)) return;
+      const page = url.pathname === home;
+      const cache = await caches.open(page ? SHELL : cacheFor(url.pathname));
+      const key = page ? './' : url.href;
+      const hit = await cache.match(key);
+      const fresh = await fetch(page ? './' : url.href, { cache: 'no-cache', credentials: 'same-origin' });
+      if (!fresh || !fresh.ok) return;
+      if (hit && differs(hit, fresh)) changed.push(url.pathname);
+      await cache.put(key, fresh.clone());
+    } catch (e) { /* offline or blocked: try again next time */ }
+  }));
+  if (client) client.postMessage({ type: 'checked', changed });
 }
 
 /** Fetch from the network and keep the copy. Uses the browser's own cache, so a file just loaded costs nothing. */

@@ -8,18 +8,21 @@ name: Pulse
 # - Its own schedule below is the backstop; it is as late as GitHub's other schedules.
 # - It writes nothing. Each job it starts commits its own data, only when the data changed.
 # - Run it by hand from the Actions tab (Run workflow) to catch everything up.
+# - It keeps the ten-minute clock (clock.yml) going: it restarts it whenever no clock run is queued or waiting.
+#   A push to main that changes Pulse or the clock runs it at once, so a merge restarts the clock straight away.
 run-name: Pulse (${{ github.event_name }})
 on:
   workflow_dispatch:
   schedule:
     - cron: "4,14,24,34,44,54 * * * *"
   push:
-    branches: ["claude/**"]
+    branches: ["main", "claude/**"]
     paths:
       - "scripts/pulse.py"
       - "scripts/tracker_loop.py"
       - "scripts/test_pulse.py"
       - ".github/workflows/pulse.yml"
+      - ".github/workflows/clock.yml"
 
 permissions:
   actions: write
@@ -31,7 +34,7 @@ concurrency:
 
 jobs:
   test:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,7 +42,7 @@ jobs:
         run: python3 scripts/test_pulse.py
 
   pulse:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:

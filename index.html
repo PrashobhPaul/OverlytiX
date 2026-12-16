@@ -1011,7 +1011,7 @@ nav button.on::after{width:60%}
   <a class="ms-app" href="downloads/Overlytix.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg><span><b>Get the Android app</b><small>Opens at once, even on a slow connection</small></span></a>
 </div>
 <div id="sync-note" role="status"></div>
-<div id="app-update" hidden role="status"><span>A newer version is ready</span><button type="button" onclick="location.reload()">Refresh</button></div>
+<div id="app-update" hidden role="status"><span>A newer version is ready</span><button type="button" onclick="reloadNow()">Update</button></div>
 
 <script src="badges.js"></script>
 <script src="hub.js"></script>
@@ -3083,14 +3083,74 @@ function quickChat(msg){
 
 // ═══ INITIALIZATION ═══
 
+// ── Staying current by itself (owner, 17 Dec 2026: every install, web or Android, shows what the central copy holds) ──
+// On open, on coming back to the app and every 10 minutes while it is on screen, the service worker asks the central
+// copy about the few files that change most. News and videos are swapped in where they are shown. Anything else
+// (a new version of the app, new season data) is fetched in the background and the app reloads at a quiet moment:
+// while it is in the background, or at once if Home is on screen and untouched; otherwise "Update" is offered.
+var FAST_FILES = ['./', 'data/news.json', 'data/videos.json', 'data/videos-coming.json', 'data/experts.json', 'data/seasons/index.json'];
+var _autoAt = 0, _hiddenAt = 0, _reloadDue = false, _autoSyncing = false, _dataTimer = null, _dataHits = [];
+var INPLACE = /\/data\/(news|videos|videos-coming|experts)\.json$/;
+function currentView(){ var v = document.querySelector('.view.on'); return v ? v.id.replace(/^view-/, '') : 'home'; }
+function quietMoment(){
+  return currentView()==='home' && window.scrollY < 80 && !document.body.classList.contains('vd-open') &&
+    !document.body.classList.contains('chat-open') && !document.body.classList.contains('more-open');
+}
+function reloadNow(){
+  var v = currentView();
+  if(['news','videos','auction','history','matches','stats','teams'].indexOf(v)>=0 && location.hash.slice(1)!==v){ try{ history.replaceState(history.state, '', '#'+v); }catch(e){} }
+  location.reload();
+}
+function reloadWhenQuiet(){
+  var last = 0; try{ last = +sessionStorage.getItem('oxAutoReload') || 0; }catch(e){}
+  var calm = Date.now() - last > 10 * 60000;          // never more than one automatic reload in 10 minutes
+  if(calm && (document.visibilityState==='hidden' || quietMoment())){ try{ sessionStorage.setItem('oxAutoReload', String(Date.now())); }catch(e){} reloadNow(); return; }
+  _reloadDue = true;
+  var el = document.getElementById('app-update');
+  if(el){ var t = el.querySelector('span'); if(t) t.textContent = 'New updates are ready'; el.hidden = false; }
+}
+function applyInPlace(list){
+  if(list.some(function(u){ return /\/data\/news\.json$/.test(u); }) && window.News) News.refresh();
+  if(list.some(function(u){ return /\/data\/videos(-coming)?\.json$/.test(u); }) && window.Videos && Videos.refresh) Videos.refresh();
+}
+function onChanged(list){
+  if(!list.length) return;
+  applyInPlace(list);
+  if(list.every(function(u){ return INPLACE.test(u); })) { if(typeof updateDataStamp==='function') updateDataStamp(currentView()); return; }
+  var sw = navigator.serviceWorker;
+  if(sw && sw.controller){ _autoSyncing = true; sw.controller.postMessage({type:'sync'}); }   // fetch every stored file that changed, then reload
+  else reloadWhenQuiet();
+}
+function autoCheck(force){
+  var sw = navigator.serviceWorker;
+  if(!(sw && sw.controller) || navigator.onLine === false) return;
+  if(!force && Date.now() - _autoAt < 4 * 60000) return;
+  _autoAt = Date.now();
+  sw.controller.postMessage({type:'check', urls: FAST_FILES});
+  if(sw.getRegistration) sw.getRegistration().then(function(r){ if(r) r.update().catch(function(){}); }).catch(function(){});
+}
+document.addEventListener('visibilitychange', function(){
+  if(document.visibilityState==='hidden'){ _hiddenAt = Date.now(); if(_reloadDue){ _reloadDue = false; reloadNow(); } return; }
+  if(_hiddenAt && Date.now() - _hiddenAt > 60000) autoCheck(true);
+});
+setInterval(function(){ if(document.visibilityState==='visible') autoCheck(false); }, 10 * 60000);
+window.addEventListener('online', function(){ autoCheck(true); });
+
 function enableZeroCostCaching(){
   if(!('serviceWorker' in navigator)) return;
   var sw = navigator.serviceWorker;
   sw.addEventListener('message', function(e){
     var m = e.data || {};
-    if(m.type==='app-updated'){ var el = document.getElementById('app-update'); if(el) el.hidden = false; }
-    else if(m.type==='data-updated' && /\/data\/news\.json$/.test(m.url||'') && window.News) News.refresh();
+    if(m.type==='app-updated'){ _dataHits.push('/'); }
+    else if(m.type==='data-updated'){ _dataHits.push(m.url||''); }
+    else if(m.type==='checked'){ onChanged(m.changed || []); return; }
+    else if(m.type==='synced'){ if(_autoSyncing){ _autoSyncing = false; reloadWhenQuiet(); } return; }   // what changed is already stored; show it
+    else return;
+    // the opening reads report each newer file on its own: gather them for a moment, then act once
+    clearTimeout(_dataTimer);
+    _dataTimer = setTimeout(function(){ var list = _dataHits.splice(0); onChanged(list.filter(function(u, i){ return u && list.indexOf(u)===i; })); }, 1500);
   });
+  sw.ready.then(function(){ setTimeout(function(){ autoCheck(true); }, 3000); }).catch(function(){});
   sw.register('./sw.js').catch(function(err){ console.warn('SW registration failed:', err); });
   // Hand the worker the list of what this visit loaded, so the next launch needs no network at all.
   sw.ready.then(function(reg){

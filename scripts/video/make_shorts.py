@@ -136,6 +136,7 @@ CALL_BY_FIRST = {"Sharma", "Singh", "Kumar", "Khan", "Patel", "Yadav", "Ahmad", 
 COMMON_SURNAMES = {"Sharma", "Singh", "Kumar", "Khan", "Patel", "Yadav", "Ahmad", "Ahmed", "Chahar", "Pandya", "Reddy", "Roy", "Das", "Iyer"}
 WAR_BUYS = 5              # "a bidding war" is priced at the average of this many top buys at the last mini auction
 WPS = 2.7                 # words a second: the pace the scene lengths assume until the owner's recording sets them
+MAX_SECONDS = 70      # the longest an auction-table Short runs (LSG reached 74 s with the experts' line, 17 Dec 2026)
 SCENE_MIN = {"hook": 3.2, "squad": 4.2, "big": 5.6, "holes": 6.2, "money": 5.6, "wish": 6.6, "talk": 4.6, "ask": 3.2, "outro": 3.2}
 ORD_WORD = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "last"}
 PHASE_NOUN = {"bat_pp": "powerplay batting", "bat_mid": "middle-overs batting", "bat_death": "death-overs batting",
@@ -534,6 +535,11 @@ def spec_table(code):
 
     order_k = ["hook", "squad", "big", "holes", "money"] + [f"wish{w['n']}" for w in wish] + (["talk"] if talk else []) + ["ask", "outro"]
     timing = {k: max(SCENE_MIN[k.rstrip("0123456789")], round(len(say[k].split()) / WPS + 0.5, 1)) for k in order_k}
+    if talk and sum(timing.values()) > MAX_SECONDS:    # a Short stays within 70 s: the experts' line is the one to go
+        talk = []
+        say.pop("talk", None)
+        order_k.remove("talk")
+        timing.pop("talk")
     T0, vo = 0.0, []
     for k in order_k:
         vo.append((round(T0 + 0.3, 1), say[k]))
