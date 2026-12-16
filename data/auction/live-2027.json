@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T13:01:38Z",
- "checked": "2026-12-16T13:01:38Z",
+ "updated": "2026-12-16T13:12:53Z",
+ "checked": "2026-12-16T13:12:53Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T13:01:38Z",
+  "lastOk": "2026-12-16T13:12:53Z",
   "errors": []
  },
  "counts": {
-  "sold": 63,
-  "unsold": 67,
-  "spent": 219.4,
-  "overseasSold": 18,
+  "sold": 65,
+  "unsold": 65,
+  "spent": 221.15,
+  "overseasSold": 20,
   "manual": 0
  },
  "sold": [
@@ -837,6 +837,32 @@
    "set": "UAL9",
    "lot": 280,
    "seenAt": "2026-12-16T13:01:38Z"
+  },
+  {
+   "player": "Nikhil Chaudhary",
+   "team": "PBKS",
+   "price": 1.0,
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL2",
+   "lot": 76,
+   "seenAt": "2026-12-16T13:12:53Z"
+  },
+  {
+   "player": "Shamar Joseph",
+   "team": "KKR",
+   "price": 0.75,
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA2",
+   "lot": 83,
+   "seenAt": "2026-12-16T13:12:53Z"
   }
  ],
  "unsold": [
@@ -1102,15 +1128,6 @@
    "lot": 74
   },
   {
-   "player": "Nikhil Chaudhary",
-   "base": 1.0,
-   "overseas": true,
-   "role": "ar",
-   "source": "official",
-   "set": "AL2",
-   "lot": 76
-  },
-  {
    "player": "Wiaan Mulder",
    "base": 2.0,
    "overseas": true,
@@ -1127,15 +1144,6 @@
    "source": "official",
    "set": "FA2",
    "lot": 80
-  },
-  {
-   "player": "Shamar Joseph",
-   "base": 0.75,
-   "overseas": true,
-   "role": "bowl",
-   "source": "official",
-   "set": "FA2",
-   "lot": 83
   },
   {
    "player": "Shivam Mavi",
@@ -1475,17 +1483,17 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 30.65,
-   "left": 11.0,
-   "bought": 7,
-   "squad": 24,
-   "slotsLeft": 1,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "spent": 31.4,
+   "left": 10.25,
+   "bought": 8,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 0,
+   "overseas": 8,
    "official": {
-    "left": 11.0,
-    "squad": 24,
-    "overseas": 7
+    "left": 10.25,
+    "squad": 25,
+    "overseas": 8
    },
    "check": "ok"
   },
@@ -1523,17 +1531,17 @@
   },
   "PBKS": {
    "start": 17.6,
-   "spent": 9.85,
-   "left": 7.75,
-   "bought": 4,
-   "squad": 23,
-   "slotsLeft": 2,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "spent": 10.85,
+   "left": 6.75,
+   "bought": 5,
+   "squad": 24,
+   "slotsLeft": 1,
+   "overseasLeft": 0,
+   "overseas": 8,
    "official": {
-    "left": 14.75,
-    "squad": 22,
-    "overseas": 6
+    "left": 13.75,
+    "squad": 23,
+    "overseas": 7
    },
    "check": "diff"
   },
@@ -1606,10 +1614,10 @@
    "bought": 3
   },
   "KKR": {
-   "left": 11.0,
-   "players": 24,
-   "overseas": 7,
-   "bought": 7
+   "left": 10.25,
+   "players": 25,
+   "overseas": 8,
+   "bought": 8
   },
   "LSG": {
    "left": 17.1,
@@ -1624,10 +1632,10 @@
    "bought": 8
   },
   "PBKS": {
-   "left": 14.75,
-   "players": 22,
-   "overseas": 6,
-   "bought": 4
+   "left": 13.75,
+   "players": 23,
+   "overseas": 7,
+   "bought": 5
   },
   "RR": {
    "left": 1.35,
@@ -1652,7 +1660,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 13.70, official 17.10)"
+   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 6.75, official 13.75), LSG (ours 13.70, official 17.10)"
   },
   {
    "check": "purse and slot limits",
