@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T18:46:29Z",
+ "generatedAt": "2026-12-16T22:09:41Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 11,
+  "unconfirmed": 10,
   "analysis": 9,
-  "official": 22,
-  "reported": 38
+  "official": 24,
+  "reported": 37
  },
  "feeds": [
   {
@@ -177,6 +177,27 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnhOY0E2aXBVUEQ1RDU2VGI0T21oV05RaWZnWWI1TEg5LTRlYjlNclo0V1dLTU9RSUlobkdtQXRQT0QzMjRNVDBWdkgtQjlCd21hU1hzeVNDNFR6d2gtbHVjWDJVUXJCZFBnMGRqcU9UQS1ueGg3R2lNOU5nQ1VlWWFwOWUta2t4aUJtY1BvZ1VoVF93Z21IdjAxdTA5QlZRTG1XY1ZvbGNmNUczLWc?oc=5",
      "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
      "time": "2026-12-16T15:18:24Z"
+    }
+   ]
+  },
+  {
+   "id": "a01e7bc689",
+   "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-16T14:42:00Z",
+   "lastUpdate": "2026-12-16T14:42:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlFQc21Fci16Q0VEemo3dE16VTdUZk1xSXJDZ09sUlpjUUtQTFh4UXRqRERGb3FldFVfY05pdXZvOXZGOEJLaFl3cEdMMUtXb1p6dlZjVy1OVV9Ec01vMGpvT3k3elZ2S205dFQ4S0NhaHJtMFBfS1BVa0lVOHB6VUFPRm12clR5Y290WDUybTVIbThqWDBzSVln?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
+     "time": "2026-12-16T14:42:00Z"
     }
    ]
   },
@@ -775,13 +796,13 @@
   },
   {
    "id": "7bd272aabc",
-   "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
-   "by": "ESPNcricinfo",
+   "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
+   "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
    "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T06:40:00Z",
-   "publishers": 1,
+   "lastUpdate": "2026-12-16T06:46:36Z",
+   "publishers": 2,
    "sources": [
     {
      "name": "ESPNcricinfo",
@@ -789,6 +810,13 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
      "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
      "time": "2026-12-16T06:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
+     "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
+     "time": "2026-12-16T06:46:36Z"
     }
    ]
   },
@@ -1289,6 +1317,27 @@
    ]
   },
   {
+   "id": "fbf45eea4b",
+   "title": "₹14.15 crore, five slots: All of RCB’s numbers you need to know ahead of the IPL 2027 Auction",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-15T14:15:58Z",
+   "lastUpdate": "2026-12-15T14:15:58Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUR3ckRmNHBzUmZLQVl2Y3JwdkVadjFXZ09aLVNGQ3d3TVd6OWY3OHEwNzYyZDdoWk0xbl84NGQwT2M2MkQ3dFRsVlRHcmdWYTBDM0NEZlpDZWFPblE0ZjRjUDlWWjBhcUVXc1Z0Umt2emVhWlZGVlN4bnNaNnRHQV9VazdVeTk5VGxfMHhCOXdBRDJ1Yi1nSWIzbDVCeV9wcUw2aldKWjlVQ0V1TElqNE93cUd0MTRjWmEzTHgxQTdpSlhMVUk4ZkJ6UFo?oc=5",
+     "title": "₹14.15 crore, five slots: All of RCB’s numbers you need to know ahead of the IPL 2027 Auction",
+     "time": "2026-12-15T14:15:58Z"
+    }
+   ]
+  },
+  {
    "id": "0505722366",
    "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
    "by": "Cricbuzz",
@@ -1532,6 +1581,25 @@
    ]
   },
   {
+   "id": "fe951ea4d5",
+   "title": "Mitchell Marsh retires from IPL to play PSL",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T15:11:28Z",
+   "lastUpdate": "2026-12-14T15:11:28Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
+     "title": "Mitchell Marsh retires from IPL to play PSL",
+     "time": "2026-12-14T15:11:28Z"
+    }
+   ]
+  },
+  {
    "id": "8efb904bfe",
    "title": "IPL 2027 auction: the what, when, where and how",
    "by": "ESPNcricinfo",
@@ -1620,65 +1688,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHpKdVVyanBHOTctZGcyNjlMdmVORTFnQTJ3VlZRWXZlRmYzZkY2bklwbDZSODFKVWRLbFd5akVjaWtwS0owRjZaVVo4TkdSRHJHa1RzQlF6cHFSLWNZUmgtb250UWxud0pnM2E4M3BHVldraklMNVNIZzBMZWY2dnFFUUwzc1NqZjRQbUpVbjJiNWUzV2thcEd3ZVQyb3ZMWkVZSmdpT3RNVGN4ZGpCYWNwYnA5TWxC?oc=5",
      "title": "Delhi Capitals appoint KL Rahul as captain ahead of IPL 2027",
      "time": "2026-12-14T13:56:55Z"
-    }
-   ]
-  },
-  {
-   "id": "02acc33922",
-   "title": "IPL open to reviewing players' salaries to deter overseas talent exodus",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T12:25:00Z",
-   "lastUpdate": "2026-12-14T12:25:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSktPem56VHp6T1BTZEdEcVczYjNPdzk0WTZHenNDcVhQd1paN0RiclV6amVxS19SS2FGU2RXaWhBMWpiajhJdWdzQXo4TnVIZERSbkcxZGxyOEEyRVpDRklmSkZONnFRcURwWWFYcDZhV1dWSFNlMmI3WVZqQm04VzFxdmV6RGhnRTBGYmVRM0lYakE3QXhBZzRyRk93bHJHQXRrTktpQUJBY0Y5ZWd6bXFkaXN6UHhQQWdxcnBmSmVJNDd6ZjZtWllGUmxZZ9IB3wFBVV95cUxOaTNUU2p2S2g1QkE5NDYwSTUwWldkMG12US0xenRONy0yUXBqaGdjZ18xdFYwQ0t4RWNIXy15R1R4Z3JEcG1IQTNrSTlaWl83anJveGRtNHhmaE5CZUp0VHgzdGo5YjI0LXN6WE84S0hmaUl5SjVpLXJxQWl1ZDRBNGNodm1PeGtQVW1OV2NRS084dlVGR2pVU3h6VkRmODRpaktRLUI0VVBoNlA3aVB0QnBYX3V3dUVXZF9GNWlMdHBQWktmOHJzQy1vTnB6LVNvWWI2bWdNemh1UUpwZlFn?oc=5",
-     "title": "IPL open to reviewing players' salaries to deter overseas talent exodus",
-     "time": "2026-12-14T12:25:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a802c6cce0",
-   "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "PBKS"
-   ],
-   "firstSeen": "2026-12-14T01:14:08Z",
-   "lastUpdate": "2026-12-14T01:14:08Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFVORzFXQlNIN0V2NXFEUnFKdnMyOGJJc0JORi0yUVYtU1p4NlMyRzhoM1Bac2NLQWZTVGNJTEZRN3Y5cmhBTFlERXZhbjNVRUpjTFNORkVONGRIVTJHZ1FtOFRYQWFLelo1YzZfRXhraGQ2eHhCbjQ2MnpDMElhVVN1Q1JzQUVlaWwtR3A0ZERqTXc?oc=5",
-     "title": "BCCI restores Jansen’s 7 cr fee to PBKS purse",
-     "time": "2026-12-14T01:14:08Z"
-    }
-   ]
-  },
-  {
-   "id": "225b5e5dce",
-   "title": "Will Pat Cummins be available to play IPL 2027?",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-13T22:26:14Z",
-   "lastUpdate": "2026-12-13T22:26:14Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "m.cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2NWRtNFdCd2ZRVTVqUkJBZjR6c2FXakhMZE9wamxUYmNJaHRhYktqRzJCRU9fbDluQUVhNTZBdE0wa3Y5Z0RTS0lyd2QtRDc0dllXNzV6UGpXd2FjZVExSndydTRURk84?oc=5",
-     "title": "Will Pat Cummins be available to play IPL 2027?",
-     "time": "2026-12-13T22:26:14Z"
     }
    ]
   }
