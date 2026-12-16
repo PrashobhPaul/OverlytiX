@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:44:23Z",
- "checked": "2026-12-16T10:44:23Z",
+ "updated": "2026-12-16T10:45:26Z",
+ "checked": "2026-12-16T10:45:26Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:44:23Z",
+  "lastOk": "2026-12-16T10:45:26Z",
   "errors": []
  },
  "counts": {
-  "sold": 35,
+  "sold": 36,
   "unsold": 45,
-  "spent": 175.05,
-  "overseasSold": 11,
+  "spent": 177.05,
+  "overseasSold": 12,
   "manual": 0
  },
  "sold": [
@@ -475,6 +475,19 @@
    "set": "FA2",
    "lot": 81,
    "seenAt": "2026-12-16T10:43:21Z"
+  },
+  {
+   "player": "Spencer Johnson",
+   "team": "LSG",
+   "price": 2.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA2",
+   "lot": 86,
+   "seenAt": "2026-12-16T10:45:26Z"
   }
  ],
  "unsold": [
@@ -1025,17 +1038,17 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 30.45,
-   "left": 17.0,
-   "bought": 4,
-   "squad": 22,
-   "slotsLeft": 3,
-   "overseasLeft": 3,
-   "overseas": 5,
+   "spent": 32.45,
+   "left": 15.0,
+   "bought": 5,
+   "squad": 23,
+   "slotsLeft": 2,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
-    "left": 20.4,
-    "squad": 21,
-    "overseas": 4
+    "left": 18.4,
+    "squad": 22,
+    "overseas": 5
    },
    "check": "diff"
   }
@@ -1066,10 +1079,10 @@
    "bought": 4
   },
   "LSG": {
-   "left": 20.4,
-   "players": 21,
-   "overseas": 4,
-   "bought": 4
+   "left": 18.4,
+   "players": 22,
+   "overseas": 5,
+   "bought": 5
   },
   "MI": {
    "left": 2.25,
@@ -1106,7 +1119,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 7.75, official 14.75), LSG (ours 17.00, official 20.40)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 7.75, official 14.75), LSG (ours 15.00, official 18.40)"
   }
  ]
 }
