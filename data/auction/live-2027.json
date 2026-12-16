@@ -3,25 +3,84 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:07:57Z",
- "checked": "2026-12-16T06:07:57Z",
+ "updated": "2026-12-16T06:13:05Z",
+ "checked": "2026-12-16T06:13:05Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:07:57Z",
+  "lastOk": "2026-12-16T06:13:05Z",
   "errors": []
  },
  "counts": {
-  "sold": 0,
-  "unsold": 2,
-  "spent": 0,
-  "overseasSold": 0,
+  "sold": 1,
+  "unsold": 7,
+  "spent": 2.0,
+  "overseasSold": 1,
   "manual": 0
  },
- "sold": [],
+ "sold": [
+  {
+   "player": "Shimron Hetmyer",
+   "team": "SRH",
+   "price": 2.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "BA1",
+   "lot": 6,
+   "seenAt": "2026-12-16T06:08:59Z"
+  }
+ ],
  "unsold": [
+  {
+   "player": "Karun Nair",
+   "base": 0.75,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "BA1",
+   "lot": 4
+  },
+  {
+   "player": "Sineth Jayawardena",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
+   "source": "official",
+   "set": "BA1",
+   "lot": 7
+  },
+  {
+   "player": "Deepak Hooda",
+   "base": 0.75,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 9
+  },
+  {
+   "player": "Dian Forrester",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 10
+  },
+  {
+   "player": "Shamar Springer",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 14
+  },
   {
    "player": "Devon Conway",
    "base": 2.0,
@@ -104,19 +163,19 @@
   },
   "SRH": {
    "start": 40.15,
-   "spent": 0,
-   "left": 40.15,
-   "bought": 0,
-   "squad": 18,
-   "slotsLeft": 7,
-   "overseasLeft": 3,
-   "overseas": 5,
+   "spent": 2.0,
+   "left": 38.15,
+   "bought": 1,
+   "squad": 19,
+   "slotsLeft": 6,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
     "left": 38.15,
     "squad": 19,
     "overseas": 6
    },
-   "check": "diff"
+   "check": "ok"
   },
   "DC": {
    "start": 39.5,
@@ -265,7 +324,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 28.05, official 34.05), SRH (ours 40.15, official 38.15), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 28.05, official 34.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
   }
  ]
 }
