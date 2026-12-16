@@ -1,21 +1,21 @@
 {
  "season": 2027,
- "status": "live",
- "officialStatus": "live",
+ "status": "done",
+ "officialStatus": "completed",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T13:15:59Z",
- "checked": "2026-12-16T13:15:59Z",
+ "updated": "2026-12-16T13:23:09Z",
+ "checked": "2026-12-16T13:23:09Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T13:15:59Z",
+  "lastOk": "2026-12-16T13:23:09Z",
   "errors": []
  },
  "counts": {
   "sold": 68,
-  "unsold": 62,
+  "unsold": 227,
   "spent": 223.25,
   "overseasSold": 21,
   "manual": 0
@@ -906,6 +906,24 @@
  ],
  "unsold": [
   {
+   "player": "Bevon Jacobs",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bat",
+   "source": "official",
+   "set": "BA1",
+   "lot": 1
+  },
+  {
+   "player": "Daryl Mitchell",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bat",
+   "source": "official",
+   "set": "BA1",
+   "lot": 2
+  },
+  {
    "player": "Karun Nair",
    "base": 0.75,
    "overseas": false,
@@ -913,6 +931,15 @@
    "source": "official",
    "set": "BA1",
    "lot": 4
+  },
+  {
+   "player": "Pathum Nissanka",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
+   "source": "official",
+   "set": "BA1",
+   "lot": 5
   },
   {
    "player": "Sineth Jayawardena",
@@ -958,6 +985,15 @@
    "source": "official",
    "set": "AL1",
    "lot": 14
+  },
+  {
+   "player": "Wanindu Hasaranga",
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL1",
+   "lot": 15
   },
   {
    "player": "Connor Esterhuizen",
@@ -1203,6 +1239,123 @@
    "lot": 87
   },
   {
+   "player": "Aaryavir Sehwag",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 88
+  },
+  {
+   "player": "Abhinav Manohar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 89
+  },
+  {
+   "player": "Atharva Taide",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 91
+  },
+  {
+   "player": "Balasubramaniam Sachin",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 92
+  },
+  {
+   "player": "Shikhar Mohan",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 94
+  },
+  {
+   "player": "Vihaan Malhotra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA2",
+   "lot": 95
+  },
+  {
+   "player": "Karan Lal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL2",
+   "lot": 97
+  },
+  {
+   "player": "Mangesh Yadav",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UAL2",
+   "lot": 98
+  },
+  {
+   "player": "Nachiket Bhute",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL2",
+   "lot": 100
+  },
+  {
+   "player": "Sanvir Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL2",
+   "lot": 102
+  },
+  {
+   "player": "Andries Gous",
+   "base": 0.5,
+   "overseas": true,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 104
+  },
+  {
+   "player": "Aryan Juyal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 105
+  },
+  {
+   "player": "Harvansh Pangalia",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 106
+  },
+  {
    "player": "Harvik Desai",
    "base": 0.3,
    "overseas": false,
@@ -1210,6 +1363,51 @@
    "source": "official",
    "set": "UWK2",
    "lot": 107
+  },
+  {
+   "player": "Kunal Chandela",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 108
+  },
+  {
+   "player": "Kunal Singh Rathore",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 109
+  },
+  {
+   "player": "Robin Minz",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 110
+  },
+  {
+   "player": "Ruchit Ahir",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UWK2",
+   "lot": 111
+  },
+  {
+   "player": "Chetan Sakariya",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA2",
+   "lot": 112
   },
   {
    "player": "Harsh Raj",
@@ -1221,6 +1419,33 @@
    "lot": 113
   },
   {
+   "player": "Ishant Sharma",
+   "base": 0.5,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA2",
+   "lot": 114
+  },
+  {
+   "player": "M Nidheesh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA2",
+   "lot": 115
+  },
+  {
+   "player": "Rishabh Rajput",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA2",
+   "lot": 116
+  },
+  {
    "player": "Safvan Patel",
    "base": 0.3,
    "overseas": false,
@@ -1228,6 +1453,33 @@
    "source": "official",
    "set": "UFA2",
    "lot": 117
+  },
+  {
+   "player": "Simarjeet Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA2",
+   "lot": 118
+  },
+  {
+   "player": "Amit Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP2",
+   "lot": 120
+  },
+  {
+   "player": "Karthik B Nair",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP2",
+   "lot": 122
   },
   {
    "player": "Mohit Rathee",
@@ -1248,6 +1500,60 @@
    "lot": 124
   },
   {
+   "player": "Rohan Bhutra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP2",
+   "lot": 125
+  },
+  {
+   "player": "Vignesh Puthur",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "USP2",
+   "lot": 126
+  },
+  {
+   "player": "Vishal Nishad",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP2",
+   "lot": 127
+  },
+  {
+   "player": "Daniel Sams",
+   "base": 1.5,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL3",
+   "lot": 128
+  },
+  {
+   "player": "Matthew Forde",
+   "base": 1.25,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL3",
+   "lot": 130
+  },
+  {
+   "player": "Mohammad Nabi",
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL3",
+   "lot": 131
+  },
+  {
    "player": "Nqobani Mokoena",
    "base": 0.75,
    "overseas": true,
@@ -1255,6 +1561,24 @@
    "source": "official",
    "set": "AL3",
    "lot": 132
+  },
+  {
+   "player": "Roston Chase",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL3",
+   "lot": 133
+  },
+  {
+   "player": "Adam Milne",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 134
   },
   {
    "player": "Blessing Muzarabani",
@@ -1266,6 +1590,33 @@
    "lot": 135
   },
   {
+   "player": "Dilshan Madushanka",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 136
+  },
+  {
+   "player": "Fazalhaq Farooqi",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 137
+  },
+  {
+   "player": "Gerald Coetzee",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 138
+  },
+  {
    "player": "Ottneil Baartman",
    "base": 1.0,
    "overseas": true,
@@ -1273,6 +1624,15 @@
    "source": "official",
    "set": "FA3",
    "lot": 139
+  },
+  {
+   "player": "Umesh Yadav",
+   "base": 1.0,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 140
   },
   {
    "player": "Will O'Rourke",
@@ -1284,6 +1644,33 @@
    "lot": 141
   },
   {
+   "player": "Ajay Mandal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 142
+  },
+  {
+   "player": "Aman Mokhade",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 143
+  },
+  {
+   "player": "Ankit Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 144
+  },
+  {
    "player": "Anmolpreet Singh",
    "base": 0.3,
    "overseas": false,
@@ -1291,6 +1678,24 @@
    "source": "official",
    "set": "UBA3",
    "lot": 145
+  },
+  {
+   "player": "Jay Jain",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 146
+  },
+  {
+   "player": "Manan Vohra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 147
   },
   {
    "player": "Arjun Rajput",
@@ -1311,6 +1716,60 @@
    "lot": 151
   },
   {
+   "player": "Deepesh Devendran",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 152
+  },
+  {
+   "player": "Mohit Ulva",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 154
+  },
+  {
+   "player": "R S Ambrish",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 155
+  },
+  {
+   "player": "Tripuresh Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 156
+  },
+  {
+   "player": "Varun Bisht",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 157
+  },
+  {
+   "player": "Abhishek Pathak",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 158
+  },
+  {
    "player": "Aditya Raval",
    "base": 0.3,
    "overseas": false,
@@ -1318,6 +1777,240 @@
    "source": "official",
    "set": "UWK3",
    "lot": 159
+  },
+  {
+   "player": "Ashish Siwach",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 160
+  },
+  {
+   "player": "Athish SR",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 161
+  },
+  {
+   "player": "Dinesh Bana",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 162
+  },
+  {
+   "player": "Hardik Tamore",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 163
+  },
+  {
+   "player": "Rituraj Sharma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 164
+  },
+  {
+   "player": "Tushar Raheja",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 165
+  },
+  {
+   "player": "Jakeem Pollard",
+   "base": 0.4,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 166
+  },
+  {
+   "player": "KM Asif",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 167
+  },
+  {
+   "player": "Kuldip Yadav",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 168
+  },
+  {
+   "player": "Pranav Ragavendra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 170
+  },
+  {
+   "player": "Sahil Bhaskar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 171
+  },
+  {
+   "player": "Sayan Ghosh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 172
+  },
+  {
+   "player": "Tom Balkin",
+   "base": 0.3,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA3",
+   "lot": 173
+  },
+  {
+   "player": "Aniket Rahal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 174
+  },
+  {
+   "player": "Jassinder Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 175
+  },
+  {
+   "player": "Jikku Bright",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 176
+  },
+  {
+   "player": "Jishan Adil",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 177
+  },
+  {
+   "player": "Khairullah Nikmal",
+   "base": 0.3,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 178
+  },
+  {
+   "player": "Mayur Patel",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 179
+  },
+  {
+   "player": "Ramesh Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 180
+  },
+  {
+   "player": "Tejpreet Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP3",
+   "lot": 181
+  },
+  {
+   "player": "Chris Green",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL4",
+   "lot": 182
+  },
+  {
+   "player": "Dunith Wellalage",
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL4",
+   "lot": 183
+  },
+  {
+   "player": "Eathan Bosch",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL4",
+   "lot": 184
+  },
+  {
+   "player": "Jason Smith",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL4",
+   "lot": 185
+  },
+  {
+   "player": "Zak Foulkes",
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL4",
+   "lot": 186
   },
   {
    "player": "Billy Stanlake",
@@ -1338,6 +2031,24 @@
    "lot": 189
   },
   {
+   "player": "Lizaad Williams",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA4",
+   "lot": 190
+  },
+  {
+   "player": "Matthew Fisher",
+   "base": 1.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA4",
+   "lot": 191
+  },
+  {
    "player": "Aarya Desai",
    "base": 0.3,
    "overseas": false,
@@ -1345,6 +2056,123 @@
    "source": "official",
    "set": "UBA4",
    "lot": 192
+  },
+  {
+   "player": "Adarsh Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 193
+  },
+  {
+   "player": "Danish Malewar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 194
+  },
+  {
+   "player": "Parth Choudhary",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 195
+  },
+  {
+   "player": "Rohan Kunnummal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 196
+  },
+  {
+   "player": "Sachin Yadav",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 197
+  },
+  {
+   "player": "Salman Nizar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 198
+  },
+  {
+   "player": "Yajas Sharma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 199
+  },
+  {
+   "player": "Aman Bhadoriya",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 200
+  },
+  {
+   "player": "Arjun Azad",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 201
+  },
+  {
+   "player": "Maxwell Swaminathan",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 203
+  },
+  {
+   "player": "Pugazhendi Akash",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 204
+  },
+  {
+   "player": "Ritik Tada",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 205
+  },
+  {
+   "player": "Sunny Sandhu",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 206
   },
   {
    "player": "Yash Kadam",
@@ -1356,6 +2184,114 @@
    "lot": 207
   },
   {
+   "player": "Anshuman Hooda",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 208
+  },
+  {
+   "player": "Arbind Rai",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 209
+  },
+  {
+   "player": "Atif Mushtaq",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 210
+  },
+  {
+   "player": "Ishant Bhardwaj",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 211
+  },
+  {
+   "player": "Rakshan Readdi",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 213
+  },
+  {
+   "player": "Vidwath Kaverappa",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 214
+  },
+  {
+   "player": "Vijay Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA4",
+   "lot": 215
+  },
+  {
+   "player": "Blair Tickner",
+   "base": 1.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA5",
+   "lot": 216
+  },
+  {
+   "player": "Jayden Seales",
+   "base": 1.5,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA5",
+   "lot": 217
+  },
+  {
+   "player": "Matthew Potts",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA5",
+   "lot": 218
+  },
+  {
+   "player": "Reece Topley",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA5",
+   "lot": 219
+  },
+  {
+   "player": "Anirudh Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA5",
+   "lot": 221
+  },
+  {
    "player": "Anmol Sharma",
    "base": 0.3,
    "overseas": false,
@@ -1363,6 +2299,150 @@
    "source": "official",
    "set": "UBA5",
    "lot": 222
+  },
+  {
+   "player": "Matthew de Villiers",
+   "base": 0.3,
+   "overseas": true,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA5",
+   "lot": 223
+  },
+  {
+   "player": "Musaif Ajaz",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA5",
+   "lot": 224
+  },
+  {
+   "player": "Rahul Raj Namala",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA5",
+   "lot": 225
+  },
+  {
+   "player": "Atharva Ankolekar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 226
+  },
+  {
+   "player": "Dev Lakra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 228
+  },
+  {
+   "player": "Eden Apple Tom",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 229
+  },
+  {
+   "player": "Jordan Thompson",
+   "base": 0.5,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 230
+  },
+  {
+   "player": "Madhav Singh Pathania",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 231
+  },
+  {
+   "player": "Swapnil Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL5",
+   "lot": 233
+  },
+  {
+   "player": "Divansh Rawat",
+   "base": 0.5,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 234
+  },
+  {
+   "player": "Ganesh Suthar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 235
+  },
+  {
+   "player": "Jitender Rana",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 236
+  },
+  {
+   "player": "Lalit Yadav",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 237
+  },
+  {
+   "player": "Manit Jasrotia",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 238
+  },
+  {
+   "player": "Parush Mandal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA5",
+   "lot": 239
+  },
+  {
+   "player": "Dheeraj Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA6",
+   "lot": 240
   },
   {
    "player": "S Sooraj Varma",
@@ -1374,10 +2454,364 @@
    "lot": 241
   },
   {
+   "player": "Shubham Khajuria",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA6",
+   "lot": 242
+  },
+  {
+   "player": "Sumeir Zaveri",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA6",
+   "lot": 243
+  },
+  {
+   "player": "Yash Bhatia",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA6",
+   "lot": 244
+  },
+  {
+   "player": "Atit Sheth",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 246
+  },
+  {
+   "player": "Chiragvir Dhindsa",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 247
+  },
+  {
+   "player": "Hrithik Shokeen",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 248
+  },
+  {
+   "player": "Mayank Rawat",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 249
+  },
+  {
+   "player": "Praveen Dubey",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 250
+  },
+  {
+   "player": "Tanush Kotian",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 251
+  },
+  {
+   "player": "Yuvraj Chaudhary",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 252
+  },
+  {
+   "player": "Ajay Yadav",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 253
+  },
+  {
+   "player": "Gideon Peters",
+   "base": 0.3,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 254
+  },
+  {
+   "player": "Harsh Tanna",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 255
+  },
+  {
+   "player": "Irfan Umair",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 256
+  },
+  {
+   "player": "Sayed Irfan Aftab",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 257
+  },
+  {
+   "player": "Sunil Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA6",
+   "lot": 258
+  },
+  {
+   "player": "Kartik Siddhu",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 260
+  },
+  {
+   "player": "R Rajkumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 261
+  },
+  {
+   "player": "Rajandeep Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 262
+  },
+  {
+   "player": "Sammar Gajjar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 263
+  },
+  {
+   "player": "Shubhang Hegde",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 264
+  },
+  {
+   "player": "Vanshaj Sharma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 265
+  },
+  {
+   "player": "Yash Dabas",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL7",
+   "lot": 266
+  },
+  {
+   "player": "Amshi de Silva",
+   "base": 0.4,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 267
+  },
+  {
+   "player": "Aryan Pandey",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 268
+  },
+  {
+   "player": "Ashwanth Valthapa",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 269
+  },
+  {
+   "player": "Harsh Tyagi",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 270
+  },
+  {
+   "player": "Luckyraj Vaghela",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 271
+  },
+  {
+   "player": "Mopada Ravikiran",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 272
+  },
+  {
+   "player": "Rohit Kumar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 273
+  },
+  {
+   "player": "Ankit Dabas",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 275
+  },
+  {
+   "player": "Irfan ul-Haq",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 276
+  },
+  {
+   "player": "Jitender Pal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 277
+  },
+  {
+   "player": "Jonty Sidhu",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 278
+  },
+  {
+   "player": "Pavan Shankar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 279
+  },
+  {
+   "player": "Siddhant Bansal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 281
+  },
+  {
+   "player": "Sumit Sharma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL9",
+   "lot": 282
+  },
+  {
+   "player": "Abhinav Tejrana",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Ajay Kookana",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official"
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
    "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "George Linde",
+   "base": 1.25,
+   "overseas": true,
+   "role": "ar",
    "source": "official"
   },
   {
@@ -1395,10 +2829,24 @@
    "source": "official"
   },
   {
+   "player": "Joshua Brown",
+   "base": 0.4,
+   "overseas": true,
+   "role": "bat",
+   "source": "official"
+  },
+  {
    "player": "Mayank Agarwal",
    "base": 0.75,
    "overseas": false,
    "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Navdeep Saini",
+   "base": 0.5,
+   "overseas": false,
+   "role": "bowl",
    "source": "official"
   },
   {
@@ -1416,9 +2864,23 @@
    "source": "official"
   },
   {
+   "player": "Sam Harper",
+   "base": 0.75,
+   "overseas": true,
+   "role": "wk",
+   "source": "official"
+  },
+  {
    "player": "Shamim Hossain",
    "base": 0.75,
    "overseas": true,
+   "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Swastik Chhikara",
+   "base": 0.3,
+   "overseas": false,
    "role": "bat",
    "source": "official"
   },
@@ -1431,6 +2893,13 @@
   },
   {
    "player": "Tawhid Hridoy",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Tim Robinson",
    "base": 0.75,
    "overseas": true,
    "role": "bat",
@@ -1584,10 +3053,10 @@
    "overseas": 7,
    "official": {
     "left": 5.25,
-    "squad": 25,
+    "squad": 24,
     "overseas": 7
    },
-   "check": "ok"
+   "check": "diff"
   },
   "LSG": {
    "start": 47.45,
@@ -1621,7 +3090,7 @@
   },
   "GT": {
    "left": 5.25,
-   "players": 25,
+   "players": 24,
    "overseas": 7,
    "bought": 3
   },
@@ -1672,7 +3141,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 4.95, official 11.95), LSG (ours 13.40, official 16.80)"
+   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 4.95, official 11.95), GT (ours 5.25, official 5.25), LSG (ours 13.40, official 16.80)"
   },
   {
    "check": "purse and slot limits",
