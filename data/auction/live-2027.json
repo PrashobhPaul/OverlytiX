@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:39:15Z",
- "checked": "2026-12-16T10:39:15Z",
+ "updated": "2026-12-16T10:44:23Z",
+ "checked": "2026-12-16T10:44:23Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:39:15Z",
+  "lastOk": "2026-12-16T10:44:23Z",
   "errors": []
  },
  "counts": {
-  "sold": 34,
-  "unsold": 41,
-  "spent": 170.65,
-  "overseasSold": 10,
+  "sold": 35,
+  "unsold": 45,
+  "spent": 175.05,
+  "overseasSold": 11,
   "manual": 0
  },
  "sold": [
@@ -462,6 +462,19 @@
    "set": "FA2",
    "lot": 85,
    "seenAt": "2026-12-16T10:39:15Z"
+  },
+  {
+   "player": "Mahli Beardman",
+   "team": "DC",
+   "price": 4.4,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA2",
+   "lot": 81,
+   "seenAt": "2026-12-16T10:43:21Z"
   }
  ],
  "unsold": [
@@ -808,6 +821,42 @@
    "lot": 78
   },
   {
+   "player": "Kuldeep Sen",
+   "base": 0.75,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA2",
+   "lot": 80
+  },
+  {
+   "player": "Shamar Joseph",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA2",
+   "lot": 83
+  },
+  {
+   "player": "Shivam Mavi",
+   "base": 0.75,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA2",
+   "lot": 84
+  },
+  {
+   "player": "Umran Malik",
+   "base": 0.75,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA2",
+   "lot": 87
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -912,17 +961,17 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 26.0,
-   "left": 13.5,
-   "bought": 3,
-   "squad": 19,
-   "slotsLeft": 6,
-   "overseasLeft": 3,
-   "overseas": 5,
+   "spent": 30.4,
+   "left": 9.1,
+   "bought": 4,
+   "squad": 20,
+   "slotsLeft": 5,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
-    "left": 13.5,
-    "squad": 19,
-    "overseas": 5
+    "left": 9.1,
+    "squad": 20,
+    "overseas": 6
    },
    "check": "ok"
   },
@@ -999,10 +1048,10 @@
    "bought": 5
   },
   "DC": {
-   "left": 13.5,
-   "players": 19,
-   "overseas": 5,
-   "bought": 3
+   "left": 9.1,
+   "players": 20,
+   "overseas": 6,
+   "bought": 4
   },
   "GT": {
    "left": 5.85,
