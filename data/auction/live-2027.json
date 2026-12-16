@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:36:40Z",
- "checked": "2026-12-16T09:36:40Z",
+ "updated": "2026-12-16T09:37:43Z",
+ "checked": "2026-12-16T09:37:43Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:36:40Z",
+  "lastOk": "2026-12-16T09:37:43Z",
   "errors": []
  },
  "counts": {
-  "sold": 22,
-  "unsold": 25,
-  "spent": 95.5,
+  "sold": 23,
+  "unsold": 26,
+  "spent": 115.25,
   "overseasSold": 7,
   "manual": 0
  },
@@ -306,6 +306,19 @@
    "set": "UWK1",
    "lot": 54,
    "seenAt": "2026-12-16T09:24:23Z"
+  },
+  {
+   "player": "Siddharth Joon",
+   "team": "LSG",
+   "price": 19.75,
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "rtm": false,
+   "source": "official",
+   "set": "UWK1",
+   "lot": 53,
+   "seenAt": "2026-12-16T09:37:43Z"
   }
  ],
  "unsold": [
@@ -499,6 +512,15 @@
    "lot": 42
   },
   {
+   "player": "Bipin Saurabh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK1",
+   "lot": 49
+  },
+  {
    "player": "Mohammed Azharuddeen",
    "base": 0.3,
    "overseas": false,
@@ -676,11 +698,11 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 10.4,
-   "left": 37.05,
-   "bought": 2,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 30.15,
+   "left": 17.3,
+   "bought": 3,
+   "squad": 21,
+   "slotsLeft": 4,
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
@@ -757,7 +779,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 37.05, official 20.70)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 17.30, official 20.70)"
   }
  ]
 }
