@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:54:03Z",
- "checked": "2026-12-16T11:54:03Z",
+ "updated": "2026-12-16T12:02:14Z",
+ "checked": "2026-12-16T12:02:14Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:54:03Z",
+  "lastOk": "2026-12-16T12:02:14Z",
   "errors": []
  },
  "counts": {
-  "sold": 47,
-  "unsold": 67,
-  "spent": 190.15,
-  "overseasSold": 13,
+  "sold": 48,
+  "unsold": 71,
+  "spent": 205.15,
+  "overseasSold": 14,
   "manual": 0
  },
  "sold": [
@@ -631,6 +631,17 @@
    "set": "UAL7",
    "lot": 259,
    "seenAt": "2026-12-16T11:53:02Z"
+  },
+  {
+   "player": "Nahid Rana",
+   "team": "RR",
+   "price": 15.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "seenAt": "2026-12-16T12:00:12Z"
   }
  ],
  "unsold": [
@@ -1207,9 +1218,23 @@
    "source": "official"
   },
   {
+   "player": "Jordan Hermann",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
+   "source": "official"
+  },
+  {
    "player": "Mayank Agarwal",
    "base": 0.75,
    "overseas": false,
+   "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Pavan Rathnayake",
+   "base": 0.75,
+   "overseas": true,
    "role": "bat",
    "source": "official"
   },
@@ -1225,6 +1250,20 @@
    "base": 0.75,
    "overseas": true,
    "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Taskin Ahmed",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official"
+  },
+  {
+   "player": "Utkarsh Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
    "source": "official"
   }
  ],
@@ -1343,17 +1382,17 @@
   },
   "RR": {
    "start": 27.05,
-   "spent": 2.6,
-   "left": 24.45,
-   "bought": 1,
-   "squad": 20,
-   "slotsLeft": 5,
-   "overseasLeft": 3,
-   "overseas": 5,
+   "spent": 17.6,
+   "left": 9.45,
+   "bought": 2,
+   "squad": 21,
+   "slotsLeft": 4,
+   "overseasLeft": 2,
+   "overseas": 6,
    "official": {
-    "left": 24.45,
-    "squad": 20,
-    "overseas": 5
+    "left": 9.45,
+    "squad": 21,
+    "overseas": 6
    },
    "check": "ok"
   },
@@ -1434,10 +1473,10 @@
    "bought": 4
   },
   "RR": {
-   "left": 24.45,
-   "players": 20,
-   "overseas": 5,
-   "bought": 1
+   "left": 9.45,
+   "players": 21,
+   "overseas": 6,
+   "bought": 2
   },
   "RCB": {
    "left": 9.65,
