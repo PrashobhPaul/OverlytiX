@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:45:26Z",
- "checked": "2026-12-16T11:16:06Z",
+ "updated": "2026-12-16T11:26:20Z",
+ "checked": "2026-12-16T11:26:20Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:16:06Z",
+  "lastOk": "2026-12-16T11:26:20Z",
   "errors": []
  },
  "counts": {
-  "sold": 36,
+  "sold": 37,
   "unsold": 45,
-  "spent": 177.05,
+  "spent": 177.35,
   "overseasSold": 12,
   "manual": 0
  },
@@ -488,6 +488,19 @@
    "set": "FA2",
    "lot": 86,
    "seenAt": "2026-12-16T10:45:26Z"
+  },
+  {
+   "player": "Ashwin Hebbar",
+   "team": "DC",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA2",
+   "lot": 90,
+   "seenAt": "2026-12-16T11:26:20Z"
   }
  ],
  "unsold": [
@@ -974,16 +987,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 30.4,
-   "left": 9.1,
-   "bought": 4,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 30.7,
+   "left": 8.8,
+   "bought": 5,
+   "squad": 21,
+   "slotsLeft": 4,
    "overseasLeft": 2,
    "overseas": 6,
    "official": {
-    "left": 9.1,
-    "squad": 20,
+    "left": 8.8,
+    "squad": 21,
     "overseas": 6
    },
    "check": "ok"
@@ -1061,10 +1074,10 @@
    "bought": 5
   },
   "DC": {
-   "left": 9.1,
-   "players": 20,
+   "left": 8.8,
+   "players": 21,
    "overseas": 6,
-   "bought": 4
+   "bought": 5
   },
   "GT": {
    "left": 5.85,
