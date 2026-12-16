@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:52:36Z",
- "checked": "2026-12-16T07:52:36Z",
+ "updated": "2026-12-16T07:55:41Z",
+ "checked": "2026-12-16T07:55:41Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:52:36Z",
+  "lastOk": "2026-12-16T07:55:41Z",
   "errors": []
  },
  "counts": {
-  "sold": 12,
-  "unsold": 17,
-  "spent": 72.8,
+  "sold": 13,
+  "unsold": 19,
+  "spent": 73.3,
   "overseasSold": 7,
   "manual": 0
  },
@@ -176,6 +176,19 @@
    "set": "FA1",
    "lot": 27,
    "seenAt": "2026-12-16T07:25:58Z"
+  },
+  {
+   "player": "Nitish Rana",
+   "team": "CSK",
+   "price": 0.5,
+   "base": 0.5,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA1",
+   "lot": 34,
+   "seenAt": "2026-12-16T07:53:39Z"
   }
  ],
  "unsold": [
@@ -306,6 +319,24 @@
    "lot": 35
   },
   {
+   "player": "Sahil Parakh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA1",
+   "lot": 36
+  },
+  {
+   "player": "Yash Dhull",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA1",
+   "lot": 39
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -330,16 +361,16 @@
  "purses": {
   "CSK": {
    "start": 28.05,
-   "spent": 8.4,
-   "left": 19.65,
-   "bought": 3,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 8.9,
+   "left": 19.15,
+   "bought": 4,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 25.65,
-    "squad": 21,
+    "left": 25.15,
+    "squad": 22,
     "overseas": 6
    },
    "check": "diff"
@@ -491,10 +522,10 @@
  },
  "officialTeams": {
   "CSK": {
-   "left": 25.65,
-   "players": 21,
+   "left": 25.15,
+   "players": 22,
    "overseas": 6,
-   "bought": 3
+   "bought": 4
   },
   "DC": {
    "left": 38.5,
@@ -555,7 +586,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 19.65, official 25.65), PBKS (ours 9.20, official 16.20), LSG (ours 43.45, official 46.85)"
+   "detail": "differs for CSK (ours 19.15, official 25.15), PBKS (ours 9.20, official 16.20), LSG (ours 43.45, official 46.85)"
   }
  ]
 }
