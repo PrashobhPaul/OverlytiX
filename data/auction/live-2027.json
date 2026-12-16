@@ -3,19 +3,19 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T12:02:14Z",
- "checked": "2026-12-16T12:02:14Z",
+ "updated": "2026-12-16T12:03:17Z",
+ "checked": "2026-12-16T12:03:17Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T12:02:14Z",
+  "lastOk": "2026-12-16T12:03:17Z",
   "errors": []
  },
  "counts": {
   "sold": 48,
-  "unsold": 71,
+  "unsold": 72,
   "spent": 205.15,
   "overseasSold": 14,
   "manual": 0
@@ -1257,6 +1257,13 @@
    "base": 0.75,
    "overseas": true,
    "role": "bowl",
+   "source": "official"
+  },
+  {
+   "player": "Tawhid Hridoy",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
    "source": "official"
   },
   {
