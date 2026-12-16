@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T12:42:09Z",
- "checked": "2026-12-16T12:42:09Z",
+ "updated": "2026-12-16T12:46:15Z",
+ "checked": "2026-12-16T12:46:15Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T12:42:09Z",
+  "lastOk": "2026-12-16T12:46:15Z",
   "errors": []
  },
  "counts": {
-  "sold": 49,
-  "unsold": 71,
-  "spent": 207.15,
+  "sold": 54,
+  "unsold": 66,
+  "spent": 209.1,
   "overseasSold": 15,
   "manual": 0
  },
@@ -655,6 +655,71 @@
    "set": "AL1",
    "lot": 13,
    "seenAt": "2026-12-16T12:42:09Z"
+  },
+  {
+   "player": "Rahul Tripathi",
+   "team": "KKR",
+   "price": 0.75,
+   "base": 0.75,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "WK1",
+   "lot": 18,
+   "seenAt": "2026-12-16T12:43:12Z"
+  },
+  {
+   "player": "Pukhraj Mann",
+   "team": "RR",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA1",
+   "lot": 35,
+   "seenAt": "2026-12-16T12:43:12Z"
+  },
+  {
+   "player": "Sahil Parakh",
+   "team": "DC",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA1",
+   "lot": 36,
+   "seenAt": "2026-12-16T12:45:14Z"
+  },
+  {
+   "player": "Krish Bhagat",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 41,
+   "seenAt": "2026-12-16T12:45:14Z"
+  },
+  {
+   "player": "SDNV Prasad",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "rtm": false,
+   "source": "official",
+   "set": "UWK1",
+   "lot": 52,
+   "seenAt": "2026-12-16T12:46:15Z"
   }
  ],
  "unsold": [
@@ -722,15 +787,6 @@
    "lot": 16
   },
   {
-   "player": "Rahul Tripathi",
-   "base": 0.75,
-   "overseas": false,
-   "role": "bat",
-   "source": "official",
-   "set": "WK1",
-   "lot": 18
-  },
-  {
    "player": "Allah Mohammad Ghazanfar",
    "base": 1.5,
    "overseas": true,
@@ -785,24 +841,6 @@
    "lot": 33
   },
   {
-   "player": "Pukhraj Mann",
-   "base": 0.3,
-   "overseas": false,
-   "role": "bat",
-   "source": "official",
-   "set": "UBA1",
-   "lot": 35
-  },
-  {
-   "player": "Sahil Parakh",
-   "base": 0.3,
-   "overseas": false,
-   "role": "bat",
-   "source": "official",
-   "set": "UBA1",
-   "lot": 36
-  },
-  {
    "player": "Yash Dhull",
    "base": 0.3,
    "overseas": false,
@@ -819,15 +857,6 @@
    "source": "official",
    "set": "UAL1",
    "lot": 40
-  },
-  {
-   "player": "Krish Bhagat",
-   "base": 0.3,
-   "overseas": false,
-   "role": "bat",
-   "source": "official",
-   "set": "UAL1",
-   "lot": 41
   },
   {
    "player": "M Hemanth Reddy",
@@ -855,15 +884,6 @@
    "source": "official",
    "set": "UWK1",
    "lot": 50
-  },
-  {
-   "player": "SDNV Prasad",
-   "base": 0.3,
-   "overseas": false,
-   "role": "wk",
-   "source": "official",
-   "set": "UWK1",
-   "lot": 52
   },
   {
    "player": "Yash Dalal",
@@ -1297,16 +1317,16 @@
   },
   "MI": {
    "start": 30.25,
-   "spent": 28.9,
-   "left": 1.35,
-   "bought": 4,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 29.5,
+   "left": 0.75,
+   "bought": 6,
+   "squad": 22,
+   "slotsLeft": 3,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 1.35,
-    "squad": 20,
+    "left": 0.75,
+    "squad": 22,
     "overseas": 7
    },
    "check": "ok"
@@ -1329,16 +1349,16 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 29.9,
-   "left": 11.75,
-   "bought": 6,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 30.65,
+   "left": 11.0,
+   "bought": 7,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 11.75,
-    "squad": 23,
+    "left": 11.0,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -1361,16 +1381,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 36.2,
-   "left": 3.3,
-   "bought": 7,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 36.5,
+   "left": 3.0,
+   "bought": 8,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 3.3,
-    "squad": 23,
+    "left": 3.0,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -1393,16 +1413,16 @@
   },
   "RR": {
    "start": 27.05,
-   "spent": 17.6,
-   "left": 9.45,
-   "bought": 2,
-   "squad": 21,
-   "slotsLeft": 4,
+   "spent": 17.9,
+   "left": 9.15,
+   "bought": 3,
+   "squad": 22,
+   "slotsLeft": 3,
    "overseasLeft": 2,
    "overseas": 6,
    "official": {
-    "left": 9.45,
-    "squad": 21,
+    "left": 9.15,
+    "squad": 22,
     "overseas": 6
    },
    "check": "ok"
@@ -1448,10 +1468,10 @@
    "bought": 7
   },
   "DC": {
-   "left": 3.3,
-   "players": 23,
+   "left": 3.0,
+   "players": 24,
    "overseas": 7,
-   "bought": 7
+   "bought": 8
   },
   "GT": {
    "left": 5.55,
@@ -1460,10 +1480,10 @@
    "bought": 2
   },
   "KKR": {
-   "left": 11.75,
-   "players": 23,
+   "left": 11.0,
+   "players": 24,
    "overseas": 7,
-   "bought": 6
+   "bought": 7
   },
   "LSG": {
    "left": 18.4,
@@ -1472,10 +1492,10 @@
    "bought": 5
   },
   "MI": {
-   "left": 1.35,
-   "players": 20,
+   "left": 0.75,
+   "players": 22,
    "overseas": 7,
-   "bought": 4
+   "bought": 6
   },
   "PBKS": {
    "left": 14.75,
@@ -1484,10 +1504,10 @@
    "bought": 4
   },
   "RR": {
-   "left": 9.45,
-   "players": 21,
+   "left": 9.15,
+   "players": 22,
    "overseas": 6,
-   "bought": 2
+   "bought": 3
   },
   "RCB": {
    "left": 9.65,
