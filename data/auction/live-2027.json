@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:04:22Z",
- "checked": "2026-12-16T07:04:22Z",
+ "updated": "2026-12-16T07:11:33Z",
+ "checked": "2026-12-16T07:11:33Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:04:22Z",
+  "lastOk": "2026-12-16T07:11:33Z",
   "errors": []
  },
  "counts": {
-  "sold": 7,
+  "sold": 8,
   "unsold": 12,
-  "spent": 54.0,
+  "spent": 57.2,
   "overseasSold": 5,
   "manual": 0
  },
@@ -111,6 +111,19 @@
    "set": "FA1",
    "lot": 24,
    "seenAt": "2026-12-16T07:04:22Z"
+  },
+  {
+   "player": "Akash Deep",
+   "team": "PBKS",
+   "price": 3.2,
+   "base": 1.0,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 20,
+   "seenAt": "2026-12-16T07:11:33Z"
   }
  ],
  "unsold": [
@@ -316,16 +329,16 @@
   },
   "PBKS": {
    "start": 17.6,
-   "spent": 0,
-   "left": 17.6,
-   "bought": 0,
-   "squad": 19,
-   "slotsLeft": 6,
+   "spent": 3.2,
+   "left": 14.4,
+   "bought": 1,
+   "squad": 20,
+   "slotsLeft": 5,
    "overseasLeft": 2,
    "overseas": 6,
    "official": {
-    "left": 24.6,
-    "squad": 18,
+    "left": 21.4,
+    "squad": 19,
     "overseas": 5
    },
    "check": "diff"
@@ -417,10 +430,10 @@
    "bought": 1
   },
   "PBKS": {
-   "left": 24.6,
-   "players": 18,
+   "left": 21.4,
+   "players": 19,
    "overseas": 5,
-   "bought": 0
+   "bought": 1
   },
   "RR": {
    "left": 27.05,
@@ -445,7 +458,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 22.85, official 28.85), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 22.85, official 28.85), PBKS (ours 14.40, official 21.40), LSG (ours 47.45, official 50.85)"
   }
  ]
 }
