@@ -3,19 +3,19 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:36:35Z",
- "checked": "2026-12-16T11:36:35Z",
+ "updated": "2026-12-16T11:39:40Z",
+ "checked": "2026-12-16T11:39:40Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:36:35Z",
+  "lastOk": "2026-12-16T11:39:40Z",
   "errors": []
  },
  "counts": {
   "sold": 41,
-  "unsold": 51,
+  "unsold": 56,
   "spent": 183.45,
   "overseasSold": 12,
   "manual": 0
@@ -987,6 +987,51 @@
    "source": "official",
    "set": "USP2",
    "lot": 123
+  },
+  {
+   "player": "Rahul Bhutra",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP2",
+   "lot": 124
+  },
+  {
+   "player": "Nqobani Mokoena",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL3",
+   "lot": 132
+  },
+  {
+   "player": "Blessing Muzarabani",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 135
+  },
+  {
+   "player": "Ottneil Baartman",
+   "base": 1.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 139
+  },
+  {
+   "player": "Will O'Rourke",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA3",
+   "lot": 141
   },
   {
    "player": "Devon Conway",
