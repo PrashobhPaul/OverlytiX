@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:04:21Z",
- "checked": "2026-12-16T10:04:21Z",
+ "updated": "2026-12-16T10:09:29Z",
+ "checked": "2026-12-16T10:09:29Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:04:21Z",
+  "lastOk": "2026-12-16T10:09:29Z",
   "errors": []
  },
  "counts": {
-  "sold": 29,
-  "unsold": 33,
-  "spent": 134.7,
+  "sold": 31,
+  "unsold": 36,
+  "spent": 135.65,
   "overseasSold": 7,
   "manual": 0
  },
@@ -397,6 +397,32 @@
    "set": "USP1",
    "lot": 65,
    "seenAt": "2026-12-16T10:04:21Z"
+  },
+  {
+   "player": "Kartik Chadha",
+   "team": "PBKS",
+   "price": 0.65,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "USP1",
+   "lot": 67,
+   "seenAt": "2026-12-16T10:07:27Z"
+  },
+  {
+   "player": "Badal Rawat",
+   "team": "RCB",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "USP1",
+   "lot": 64,
+   "seenAt": "2026-12-16T10:09:29Z"
   }
  ],
  "unsold": [
@@ -662,6 +688,24 @@
    "lot": 63
   },
   {
+   "player": "Kumar Kartikeya",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP1",
+   "lot": 68
+  },
+  {
+   "player": "Mayank Markande",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP1",
+   "lot": 69
+  },
+  {
    "player": "Satvik Deswal",
    "base": 0.3,
    "overseas": false,
@@ -669,6 +713,15 @@
    "source": "official",
    "set": "USP1",
    "lot": 70
+  },
+  {
+   "player": "Shivam Shukla",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP1",
+   "lot": 71
   },
   {
    "player": "Devon Conway",
@@ -727,16 +780,16 @@
   },
   "RCB": {
    "start": 14.15,
-   "spent": 2.2,
-   "left": 11.95,
-   "bought": 3,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 2.5,
+   "left": 11.65,
+   "bought": 4,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 11.95,
-    "squad": 23,
+    "left": 11.65,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -791,16 +844,16 @@
   },
   "PBKS": {
    "start": 17.6,
-   "spent": 9.2,
-   "left": 8.4,
-   "bought": 3,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 9.85,
+   "left": 7.75,
+   "bought": 4,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 15.4,
-    "squad": 21,
+    "left": 14.75,
+    "squad": 22,
     "overseas": 6
    },
    "check": "diff"
@@ -892,10 +945,10 @@
    "bought": 1
   },
   "PBKS": {
-   "left": 15.4,
-   "players": 21,
+   "left": 14.75,
+   "players": 22,
    "overseas": 6,
-   "bought": 3
+   "bought": 4
   },
   "RR": {
    "left": 24.45,
@@ -904,10 +957,10 @@
    "bought": 1
   },
   "RCB": {
-   "left": 11.95,
-   "players": 23,
+   "left": 11.65,
+   "players": 24,
    "overseas": 7,
-   "bought": 3
+   "bought": 4
   },
   "SRH": {
    "left": 12.6,
@@ -920,7 +973,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 17.00, official 20.40)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 7.75, official 14.75), LSG (ours 17.00, official 20.40)"
   }
  ]
 }
