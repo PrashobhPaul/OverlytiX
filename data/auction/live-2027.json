@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:46:51Z",
- "checked": "2026-12-16T11:46:51Z",
+ "updated": "2026-12-16T11:51:59Z",
+ "checked": "2026-12-16T11:51:59Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:46:51Z",
+  "lastOk": "2026-12-16T11:51:59Z",
   "errors": []
  },
  "counts": {
-  "sold": 43,
-  "unsold": 60,
-  "spent": 188.95,
+  "sold": 46,
+  "unsold": 64,
+  "spent": 189.85,
   "overseasSold": 13,
   "manual": 0
  },
@@ -579,6 +579,45 @@
    "set": "UBA3",
    "lot": 149,
    "seenAt": "2026-12-16T11:44:48Z"
+  },
+  {
+   "player": "Aryaman Singh",
+   "team": "DC",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL4",
+   "lot": 202,
+   "seenAt": "2026-12-16T11:48:55Z"
+  },
+  {
+   "player": "Daksh Kamra",
+   "team": "CSK",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL5",
+   "lot": 227,
+   "seenAt": "2026-12-16T11:50:58Z"
+  },
+  {
+   "player": "Sairaj Patil",
+   "team": "KKR",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL5",
+   "lot": 232,
+   "seenAt": "2026-12-16T11:51:59Z"
   }
  ],
  "unsold": [
@@ -1096,6 +1135,42 @@
    "lot": 189
   },
   {
+   "player": "Aarya Desai",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA4",
+   "lot": 192
+  },
+  {
+   "player": "Yash Kadam",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL4",
+   "lot": 207
+  },
+  {
+   "player": "Richard Gleeson",
+   "base": 1.5,
+   "overseas": true,
+   "role": "bowl",
+   "source": "official",
+   "set": "FA5",
+   "lot": 220
+  },
+  {
+   "player": "Aman Khan",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL6",
+   "lot": 245
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -1120,16 +1195,16 @@
  "purses": {
   "CSK": {
    "start": 28.05,
-   "spent": 14.4,
-   "left": 13.65,
-   "bought": 6,
-   "squad": 25,
-   "slotsLeft": 0,
+   "spent": 14.7,
+   "left": 13.35,
+   "bought": 7,
+   "squad": 26,
+   "slotsLeft": -1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 19.65,
-    "squad": 24,
+    "left": 19.35,
+    "squad": 25,
     "overseas": 6
    },
    "check": "diff"
@@ -1168,16 +1243,16 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 29.6,
-   "left": 12.05,
-   "bought": 5,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 29.9,
+   "left": 11.75,
+   "bought": 6,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 12.05,
-    "squad": 22,
+    "left": 11.75,
+    "squad": 23,
     "overseas": 7
    },
    "check": "ok"
@@ -1200,16 +1275,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 35.9,
-   "left": 3.6,
-   "bought": 6,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 36.2,
+   "left": 3.3,
+   "bought": 7,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 3.6,
-    "squad": 22,
+    "left": 3.3,
+    "squad": 23,
     "overseas": 7
    },
    "check": "ok"
@@ -1281,16 +1356,16 @@
  },
  "officialTeams": {
   "CSK": {
-   "left": 19.65,
-   "players": 24,
+   "left": 19.35,
+   "players": 25,
    "overseas": 6,
-   "bought": 6
+   "bought": 7
   },
   "DC": {
-   "left": 3.6,
-   "players": 22,
+   "left": 3.3,
+   "players": 23,
    "overseas": 7,
-   "bought": 6
+   "bought": 7
   },
   "GT": {
    "left": 5.55,
@@ -1299,10 +1374,10 @@
    "bought": 2
   },
   "KKR": {
-   "left": 12.05,
-   "players": 22,
+   "left": 11.75,
+   "players": 23,
    "overseas": 7,
-   "bought": 5
+   "bought": 6
   },
   "LSG": {
    "left": 18.4,
@@ -1345,7 +1420,12 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.65, official 19.65), PBKS (ours 7.75, official 14.75), LSG (ours 15.00, official 18.40)"
+   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 15.00, official 18.40)"
+  },
+  {
+   "check": "purse and slot limits",
+   "ok": false,
+   "detail": "over a limit: CSK"
   }
  ]
 }
