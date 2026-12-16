@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T17:35:04Z",
+ "generatedAt": "2026-12-16T18:46:29Z",
  "windowDays": 5,
  "counts": {
+  "unconfirmed": 11,
   "analysis": 9,
   "official": 22,
-  "reported": 41,
-  "unconfirmed": 8
+  "reported": 38
  },
  "feeds": [
   {
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
@@ -45,6 +45,44 @@
   }
  ],
  "stories": [
+  {
+   "id": "8cdbd66477",
+   "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:42:37Z",
+   "lastUpdate": "2026-12-16T16:42:37Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9MdjhhN3JadkI0ai1seU1jTmZKN0l6OGhyZ0tEQkpvNWdZVWNDbk52NWMyMHg1b2hIOFoyUEx5OFBFS0VPN1hORlphaS1yQjBrdE9SYjZFbjZpTjM0ZEpHbDAwQUZwRXVGTFhkMVFBRW1pNVFfUTBIekRnM2lJM1MyTXNjc285V3Z3clhEUW5IdzJ4VWlQX0plQWY0SzdOdS1fVHc2MmVISXFUOHc?oc=5",
+     "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
+     "time": "2026-12-16T16:42:37Z"
+    }
+   ]
+  },
+  {
+   "id": "dc3737b678",
+   "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:42:30Z",
+   "lastUpdate": "2026-12-16T16:42:30Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUthRzZRSEZfQ00yeENxMVlLMEV3d1pGVGRLMTUxb2FLeVpNR0c5NWVfVmxyVXdaeUlFU0ZZdHRJZ2FDVUZveml2VE81YW5yM3dnOUR6cDM1ai01bnZGZUg0eW5admZEdzdiRTl4eDhlWVlYM18tUEh6LXJydW1QTmFRQ29CanFpWDZBWXNhdFFSNTc4dHhkVUkxSUptOUxLRF9RZA?oc=5",
+     "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
+     "time": "2026-12-16T16:42:30Z"
+    }
+   ]
+  },
   {
    "id": "9b71d8c493",
    "title": "How Nahid Rana came in late, and earned big in the IPL auction",
@@ -122,6 +160,27 @@
    ]
   },
   {
+   "id": "a446983487",
+   "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-16T15:18:24Z",
+   "lastUpdate": "2026-12-16T15:18:24Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnhOY0E2aXBVUEQ1RDU2VGI0T21oV05RaWZnWWI1TEg5LTRlYjlNclo0V1dLTU9RSUlobkdtQXRQT0QzMjRNVDBWdkgtQjlCd21hU1hzeVNDNFR6d2gtbHVjWDJVUXJCZFBnMGRqcU9UQS1ueGg3R2lNOU5nQ1VlWWFwOWUta2t4aUJtY1BvZ1VoVF93Z21IdjAxdTA5QlZRTG1XY1ZvbGNmNUczLWc?oc=5",
+     "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
+     "time": "2026-12-16T15:18:24Z"
+    }
+   ]
+  },
+  {
    "id": "73e0a6d10c",
    "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
    "by": "Rajasthan Royals",
@@ -129,16 +188,16 @@
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-16T13:38:13Z",
+   "firstSeen": "2026-12-16T09:33:45Z",
    "lastUpdate": "2026-12-16T13:58:47Z",
    "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3ZhTnlUT1c4NDZVMUpzTlRoMG1lTjMycjhoc1c3cUJOM0YyQURudm9LVXhsME81d0l4ckFvd0EwMWdyaUNVSXZYNVBxNHpwSlNRUTB3N1hFVmNqSHUwSDFqUGlRS1FYYlpnVXhmenpzc3RrRFlPU3UzVVRIajJrQU50X0xNWEdqQXg1T2Z5Tlk3LUJkQ3c?oc=5",
-     "title": "James Coles to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T13:38:13Z"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T09:33:45Z"
     },
     {
      "name": "Rajasthan Royals",
@@ -146,6 +205,27 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
      "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
      "time": "2026-12-16T13:58:47Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "James Coles to RR | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T13:38:13Z",
+   "lastUpdate": "2026-12-16T13:38:13Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3ZhTnlUT1c4NDZVMUpzTlRoMG1lTjMycjhoc1c3cUJOM0YyQURudm9LVXhsME81d0l4ckFvd0EwMWdyaUNVSXZYNVBxNHpwSlNRUTB3N1hFVmNqSHUwSDFqUGlRS1FYYlpnVXhmenpzc3RrRFlPU3UzVVRIajJrQU50X0xNWEdqQXg1T2Z5Tlk3LUJkQ3c?oc=5",
+     "title": "James Coles to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T13:38:13Z"
     }
    ]
   },
@@ -229,11 +309,11 @@
   },
   {
    "id": "ad8b6d971b",
-   "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
+   "title": "Cricbuzz Live: IPL 2027 Auction Special",
    "by": "Cricbuzz",
    "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-16T13:04:18Z",
+   "firstSeen": "2026-12-16T06:15:05Z",
    "lastUpdate": "2026-12-16T13:04:18Z",
    "publishers": 1,
    "sources": [
@@ -346,15 +426,25 @@
    ]
   },
   {
-   "id": "3313fa441b",
+   "id": "297099476e",
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
    "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T11:54:16Z",
+   "teams": [
+    "LSG",
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T00:20:56Z",
    "lastUpdate": "2026-12-16T11:54:16Z",
-   "publishers": 1,
+   "publishers": 2,
    "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
+     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
+     "time": "2026-12-16T10:52:09Z"
+    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -391,7 +481,7 @@
    "teams": [
     "SRH"
    ],
-   "firstSeen": "2026-12-16T11:23:15Z",
+   "firstSeen": "2026-12-16T10:27:01Z",
    "lastUpdate": "2026-12-16T11:23:15Z",
    "publishers": 1,
    "sources": [
@@ -454,7 +544,7 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T06:40:00Z",
+   "firstSeen": "2026-12-16T05:24:43Z",
    "lastUpdate": "2026-12-16T10:52:30Z",
    "publishers": 2,
    "sources": [
@@ -494,21 +584,23 @@
    ]
   },
   {
-   "id": "297099476e",
-   "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T10:19:38Z",
-   "lastUpdate": "2026-12-16T10:19:38Z",
+   "id": "554742e966",
+   "title": "Why are LSG not bidding big yet? Rayudu has a theory",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-16T09:12:51Z",
+   "lastUpdate": "2026-12-16T09:12:51Z",
    "publishers": 1,
    "sources": [
     {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREdzNFVLMUp2WnVIcUtNZUpsMEgwaTNwZk04SUc2Zy1TdWdWbWljdkFid192bFdKWHdXcnhnMWtsU3BjMXhidGZCaERvRl9QdlZ0YUVrcDJ2MFZBSjN4S3dZMlhPSldNNHpfT20yd3ZXN2pmVUZGRGlLX3g0V216X2lWVkNFcE5Bd0tXcDBVMEE3ZjFzb3hKclZBODNTS3ZPcDFVamgyaEtsN3puMjZYVWdWZXc2aU5YUzhXeEFVT3VwS1BiS3piMg?oc=5",
-     "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
-     "time": "2026-12-16T10:19:38Z"
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEM3dzJBeWxtQ21HU0twbkQ2eFZrRll3Umg5cS1PZGhEZGc4c0ptNTBSYm9HZ3BCY05lV002OWpTMU9ZeE55NDREZHVLZ3paU05kNjdwV1V4bF91bjgxMXZkU0lZcFprQVl1QngwblRPSFp6S0Z0MjJDZExtQTZwUTl6YUJaWFY5M3RLbTFkTWdvQlY0aFcwVnBRNjByZw?oc=5",
+     "title": "Why are LSG not bidding big yet? Rayudu has a theory",
+     "time": "2026-12-16T09:12:51Z"
     }
    ]
   },
@@ -553,35 +645,6 @@
    ]
   },
   {
-   "id": "7bd272aabc",
-   "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI",
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T08:36:47Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
-     "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
-     "time": "2026-12-16T06:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
-     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:36:47Z"
-    }
-   ]
-  },
-  {
    "id": "2b2ed463d5",
    "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -617,6 +680,27 @@
      "site": "cricinfo.com",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
      "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "6ebf4e35e7",
+   "title": "'Not much doubt about KKR's new captain'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEZjX1M0YzdJSlUxT3FTVVROWWs4bmtIYVZtQi1GU21yWFFfWmpaSE50elprN1ZuUGVGSlIycDZTT2FYdF9aSUVMTUFhZXk4NTRKRUtYYUpRZG1MbWNkaUozQ281TUlBX0J2WDVBNi1lbWprWGR1WHQ2eFNkdEFtc3lhZUxhMDUyLXY3VFdxY1lqUmVtNk1VMXJvRC0ycGpCSm9SY0ZkUE5BMFJVT1hvcU14TUJBcmM?oc=5",
+     "title": "'Not much doubt about KKR's new captain'",
      "time": "2026-12-16T08:00:00Z"
     }
    ]
@@ -686,6 +770,25 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
+    }
+   ]
+  },
+  {
+   "id": "7bd272aabc",
+   "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T06:40:00Z",
+   "lastUpdate": "2026-12-16T06:40:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
+     "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
+     "time": "2026-12-16T06:40:00Z"
     }
    ]
   },
@@ -811,6 +914,25 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd09BMVh1SXlFVGQ5X1pKS2VSdnZBODZheFlMU0VJcjFLRlVyNHZVQjNQUFVNbGxFS012bGhVQm1vTUd4SmRiMVk0MzIwVk8yZjBQWlJNRVNSRFZvblBRZ1h6STJVbWk3MmNybXhhaHRvTi1BY0JUSzNmdzh2M2ZiUERsd2pwQkpwVC1tUUE2T252OVhfNmpTSk5tTGY4QUd4eUR6VlpIZkNsMDBqc2ZVemp5RjBBTDA?oc=5",
      "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
      "time": "2026-12-16T05:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": "f4a2840888",
+   "title": "IPL 2027 Auction: Complete Squads",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T05:47:07Z",
+   "lastUpdate": "2026-12-16T05:47:07Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDVFLVllMGNQLTBZV1k1TFQxZVV5a0lhc2p4ZHN3LVJJTUhVZUI4bVowSTRHZTRhcWp3eUdIWTdwX0paVFF5NXNtMWxUQjJSLUUtZjJ2bUFUREkyT0FlejlQMDU3YjRETGhTYWV6MGVidkJJcTRqc3c4MWJoZlAwb2FWRG5pc1RLZDlVdnpySDFZdzVDNWhzMWx3VQ?oc=5",
+     "title": "IPL 2027 Auction: Complete Squads",
+     "time": "2026-12-16T05:47:07Z"
     }
    ]
   },
@@ -1043,6 +1165,48 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05WMUd5amk4R0xOY0otNzFaS0U2RzJUZkt1SVRuYTB4TkJPSjJldGdBWlo0UDIyOG5vTEVMZ0Faa3Ezb2RfaW83ZlhibmNKM0h0dHZaY0lzeUxTenoxMGhDc2QyVXlQVU5hekltbFlmWlFibFdnLUNVay0xbHc0cFlLam5Hd1lSamtrcU40YmRTcWhEaDZkQU1LRGxJTEN2MjE1eUYtNl9MUXM1?oc=5",
      "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
      "time": "2026-12-16T02:32:33Z"
+    }
+   ]
+  },
+  {
+   "id": "99c0d156db",
+   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T01:18:22Z",
+   "lastUpdate": "2026-12-16T01:18:22Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEFleWN3ekM1aDdVVGZSUU1NR0VQRy03VEdYX243LXFTeGt6SXhmWHowX2Fzdm9LOWtnYTlMUW5SakFkWFFGeERQQXdMdWp5cHpPM2dwMHYwY19jX3dXcHEySDhycXFCQk80QWFVY2wyU01mOUxOdDktUEY3dVktNE1Cd291V3l1WUFsb0dOYWJhLXdBenZYVmU4MmFhZmRmbG93?oc=5",
+     "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
+     "time": "2026-12-16T01:18:22Z"
+    }
+   ]
+  },
+  {
+   "id": "1cb619ff53",
+   "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-16T01:06:28Z",
+   "lastUpdate": "2026-12-16T01:06:28Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRCM21VVUdCb3ptSkQ1eUk2NkM1U2NfR085TGtJRUVhb2IzWkhBR2JDR0ItZEZKcklRRlNoU3lkNGxJMkNvNk1CX3JrUmF0Rl9aUFRFY2RBN09MVlpQLThoblZzTVY2c2xvWVVsdkNaci1LMTFFaUJ3cmxaN3JuNFowMW96TmZtZDg1S3d1LWVyR3B6aV85U2dvQUJ2bWtKTER3NlJPNXFxQzRfQUNYcnBidHFzbUpMMVJIY3h3?oc=5",
+     "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
+     "time": "2026-12-16T01:06:28Z"
     }
    ]
   },
@@ -1515,165 +1679,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2NWRtNFdCd2ZRVTVqUkJBZjR6c2FXakhMZE9wamxUYmNJaHRhYktqRzJCRU9fbDluQUVhNTZBdE0wa3Y5Z0RTS0lyd2QtRDc0dllXNzV6UGpXd2FjZVExSndydTRURk84?oc=5",
      "title": "Will Pat Cummins be available to play IPL 2027?",
      "time": "2026-12-13T22:26:14Z"
-    }
-   ]
-  },
-  {
-   "id": "bab485ad23",
-   "title": "PSL-IPL tussle over players heats up",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T18:01:34Z",
-   "lastUpdate": "2026-12-13T18:01:34Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2w3eXUwbjctTkxqNGo3bzRZTmJneUdkWHpqLW9aYUk5U0dlbV82bENDX2g0N2lJLVRRVVRmTXpuR2ljS0taYmxVbnRkZlFIV0lTOFk0NUtXemRCdFVzUEM3SjlUZzloRjlkNzRQSng1TzZBY3hiUk1HNUtHNjZXQg?oc=5",
-     "title": "PSL-IPL tussle over players heats up",
-     "time": "2026-12-13T18:01:34Z"
-    }
-   ]
-  },
-  {
-   "id": "b3026f2b0f",
-   "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T16:23:57Z",
-   "lastUpdate": "2026-12-13T16:23:57Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalJxeFBhU3NsaWE1RUF1Z2tzbzhlcGdUTFBYdFZxUGUtaFBkU2JjZHNVcS1jSEVlNnBqT0cxYmpYVElEZkRZaHJxMGJiTUpHQ0hWc3dyRkRScThRc3picUhKZFozSERFSHRlNU9wOEF5UWtQdUVsLTMtdTIyQmdpa3RlV3AzQ3pYc2VVTWFpU21uczZteVRCMmdBQ2NQdG4zQkVucFJNbzEyVUMwaTRGbTg5OXRTWlQ0QjlNRjZWekZPVUFHd3o4YjZBSFHSAd4BQVVfeXFMT2Zucy14TlVKdzF3dktKWkZpR1pkb3oyclVXY084WmdPeEQ0YmdBd21yZ2k2LTU5dlpkZE43OC1RNnJSNFpoRWFEZ1A3N196M3VLR1RLVnloTHc1VnByRDRIckNJcGY5LXp6dEk4V0N5bHRVYkdHaHhpTFE0UURzb19tRE9EZGIzQm9FX2VTSmFlT092ZnpYRXBScmZjaG5kcDE3YkF6Y2J0VElDMENmZG5FWmloR1Y4azU5Z1BLa0VQaXRSclA2aWNld0YxdjJ2dUY3Ui1BU2txWmlURVNn?oc=5",
-     "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
-     "time": "2026-12-13T16:23:57Z"
-    }
-   ]
-  },
-  {
-   "id": "e0029dcab0",
-   "title": "Prioritise Indian players, they run the IPL: Rahane on Marsh row",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T14:13:17Z",
-   "lastUpdate": "2026-12-13T14:13:17Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUZEUzNWSzkxMFhjTUF6cXFYQTRjNWprS3R2bTliNGdnQnMwWVBiZjRnRFBJaDVmQldxaU9qaHE5clZTaWJKaGNaMWJSU21VakV3VkFwYURnQVA0NmpKV0FVcFU2NVp2S2NVZVpaNzJLdEIyeXRlQW40X19GRXQ3ZHIwRlVVa1BJTXJydlNFRmJRTEthaVlvNGdfSkxjYldoVG5GSUtXTENMSndLemc?oc=5",
-     "title": "Prioritise Indian players, they run the IPL: Rahane on Marsh row",
-     "time": "2026-12-13T14:13:17Z"
-    }
-   ]
-  },
-  {
-   "id": "4152ab944b",
-   "title": "Mitchell Marsh retires from IPL to play PSL",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T05:33:17Z",
-   "lastUpdate": "2026-12-13T11:51:09Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkpqb0RpVFZkTmRMU1VGclVPX3Jaa01MZFJGUGJGODFINnNCZmZsMndJODcybWJaQml0NjRDdFJtMFhuRmdoSVVCdzVoemJpWnRYOUxXeEhhMnlzaUpCTXZaRTI1T0ZlM0VuQl8wdll5Z1dNR3RLOXZNbGFjc3dmQS1B?oc=5",
-     "title": "Mitchell Marsh retires from IPL; confirms taking up PSL opportunity",
-     "time": "2026-12-13T05:33:17Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc=5",
-     "title": "Mitchell Marsh retires from IPL to play PSL",
-     "time": "2026-12-13T11:51:09Z"
-    }
-   ]
-  },
-  {
-   "id": "f32249153c",
-   "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-13T10:29:00Z",
-   "lastUpdate": "2026-12-13T10:29:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0k3WFJsdmM5VDRBZ0ZGZ05lY1FiOW85RGFjRWdtUEFpUzh6TEtfV3VWbllRaE9hc2J1QTdmQ3dMYVV6QkcySkpGWkpQQm9taHdjaVlFUVFlWTJxMUJoQnBkanNMb2p4Z2lDUV9TNm1RSkM3VXYxdlBjNGRZQmtrOUlXcU51QW9hd0VZRDU0ekdaZGkwbzEyTTdweGxfN21FSE4wMGd6emlyZjjSAbwBQVVfeXFMTkdad1FuSjN4MWxKNGMzSlRMMDA0LUtiS1NGQlRxSjI0U2oxLVpuQ0RfQkhjSGVHUEdrUTJkOV90SXc5V2RyWm5HeURPODJvLUFQeHVwaklaU25Wa3FiS1ZMNWRaMl9CQVRPWVpzSkNia1dnLVVadEF5ZzY4YzBFOElJUS05THZFUFM0YlhWVjZjWng5WEVRcW5zT1dQaWFuOFp1TXdDcWYzZzFac25RdnpZanF6bElBZVlQdWE?oc=5",
-     "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
-     "time": "2026-12-13T10:29:00Z"
-    }
-   ]
-  },
-  {
-   "id": "f3ee88a281",
-   "title": "IPL 2027 Auction: Overseas names who could generate a buzz",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-13T03:23:19Z",
-   "lastUpdate": "2026-12-13T03:23:19Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQandiSk9xZHBRdXJQZ0JiLXE2NnhsZ2ZTSDNKSFJJTGU5Q293RTFZV0V1T1dMSXN5QU5tVVNPcFdDYi1MNHdydUtGNlVVMFVhd3JMRnBsRXhFUHBSQjhLTmtMYl9iWWp0NmVrS1NicWxtR2g1TVlJeXpiRy1fT09KQ0h3WnVfWWVtZTFQNVJOTmxNZF83X1k1MHZiRUJPRF90d2tqVw?oc=5",
-     "title": "IPL 2027 Auction: Overseas names who could generate a buzz",
-     "time": "2026-12-13T03:23:19Z"
-    }
-   ]
-  },
-  {
-   "id": "8d5afbe4a9",
-   "title": "IPL 2027 Auction: Ten uncapped players to watch out for",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-13T03:13:21Z",
-   "lastUpdate": "2026-12-13T03:13:21Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVUJNQnFobDhmeFlsdFNoajZIQlNFT2lfTFRJVlJtV0tUTk13Q1FNTHAxTnF5dmt3Tzhoa1FkRWxBZHJuUDJTMkM2U3lQejQyNS1jUi1rVUdRbDVBbXVvWWhfWjE3aXpRWGtoelhjdnJaYlBybm1feWFoZUtqWUdlV0hmS1pOa0lpUWFOVE9abldyRUZ5eXhjWmxSeW1lVHE3?oc=5",
-     "title": "IPL 2027 Auction: Ten uncapped players to watch out for",
-     "time": "2026-12-13T03:13:21Z"
-    }
-   ]
-  },
-  {
-   "id": "6648487b43",
-   "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-12T18:08:20Z",
-   "lastUpdate": "2026-12-12T18:08:20Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVmlWZ3hWdmpQbTBwM0ZTSjRjazJTeDNGN21ydGVvcmZXWThhR3VzOEItNk9pMDU5aG5UX0g3TllDS2J3MmlyanNvT294WlNwTTFPNzhLM1pFS2FlSnFydWNpT3lHdUJndEY0?oc=5",
-     "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-     "time": "2026-12-12T18:08:20Z"
     }
    ]
   }
