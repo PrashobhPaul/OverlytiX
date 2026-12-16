@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:22:47Z",
- "checked": "2026-12-16T10:22:47Z",
+ "updated": "2026-12-16T10:26:54Z",
+ "checked": "2026-12-16T10:26:54Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:22:47Z",
+  "lastOk": "2026-12-16T10:26:54Z",
   "errors": []
  },
  "counts": {
-  "sold": 31,
-  "unsold": 37,
-  "spent": 135.65,
-  "overseasSold": 7,
+  "sold": 32,
+  "unsold": 41,
+  "spent": 137.65,
+  "overseasSold": 8,
   "manual": 0
  },
  "sold": [
@@ -423,6 +423,19 @@
    "set": "USP1",
    "lot": 64,
    "seenAt": "2026-12-16T10:09:29Z"
+  },
+  {
+   "player": "Tom Curran",
+   "team": "RCB",
+   "price": 2.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "AL2",
+   "lot": 77,
+   "seenAt": "2026-12-16T10:26:54Z"
   }
  ],
  "unsold": [
@@ -733,6 +746,42 @@
    "lot": 71
   },
   {
+   "player": "James Coles",
+   "base": 0.75,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL2",
+   "lot": 73
+  },
+  {
+   "player": "Keemo Paul",
+   "base": 1.5,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL2",
+   "lot": 74
+  },
+  {
+   "player": "Nikhil Chaudhary",
+   "base": 1.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL2",
+   "lot": 76
+  },
+  {
+   "player": "Wiaan Mulder",
+   "base": 2.0,
+   "overseas": true,
+   "role": "ar",
+   "source": "official",
+   "set": "AL2",
+   "lot": 78
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -789,17 +838,17 @@
   },
   "RCB": {
    "start": 14.15,
-   "spent": 2.5,
-   "left": 11.65,
-   "bought": 4,
-   "squad": 24,
-   "slotsLeft": 1,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "spent": 4.5,
+   "left": 9.65,
+   "bought": 5,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 0,
+   "overseas": 8,
    "official": {
-    "left": 11.65,
-    "squad": 24,
-    "overseas": 7
+    "left": 9.65,
+    "squad": 25,
+    "overseas": 8
    },
    "check": "ok"
   },
@@ -966,10 +1015,10 @@
    "bought": 1
   },
   "RCB": {
-   "left": 11.65,
-   "players": 24,
-   "overseas": 7,
-   "bought": 4
+   "left": 9.65,
+   "players": 25,
+   "overseas": 8,
+   "bought": 5
   },
   "SRH": {
    "left": 12.6,
