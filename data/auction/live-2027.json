@@ -3,21 +3,15 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:32:37Z",
- "checked": "2026-12-16T08:32:37Z",
+ "updated": "2026-12-16T08:33:44Z",
+ "checked": "2026-12-16T08:33:44Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
-  "ok": false,
-  "lastOk": "2026-12-16T08:32:37Z",
-  "errors": [
-   {
-    "feed": "sold",
-    "error": "HTTPError: HTTP Error 500: Internal Server Error",
-    "since": "2026-12-16T08:32:37Z"
-   }
-  ]
+  "ok": true,
+  "lastOk": "2026-12-16T08:33:44Z",
+  "errors": []
  },
  "counts": {
   "sold": 20,
