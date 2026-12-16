@@ -4,13 +4,13 @@
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
  "updated": "2026-12-16T10:45:26Z",
- "checked": "2026-12-16T11:00:46Z",
+ "checked": "2026-12-16T11:16:06Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:00:46Z",
+  "lastOk": "2026-12-16T11:16:06Z",
   "errors": []
  },
  "counts": {
