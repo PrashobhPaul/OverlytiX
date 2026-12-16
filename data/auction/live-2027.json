@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:59:14Z",
- "checked": "2026-12-16T06:59:14Z",
+ "updated": "2026-12-16T07:04:22Z",
+ "checked": "2026-12-16T07:04:22Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:59:14Z",
+  "lastOk": "2026-12-16T07:04:22Z",
   "errors": []
  },
  "counts": {
-  "sold": 5,
+  "sold": 7,
   "unsold": 12,
-  "spent": 25.0,
-  "overseasSold": 4,
+  "spent": 54.0,
+  "overseasSold": 5,
   "manual": 0
  },
  "sold": [
@@ -85,6 +85,32 @@
    "set": "FA1",
    "lot": 22,
    "seenAt": "2026-12-16T06:41:49Z"
+  },
+  {
+   "player": "Matheesha Pathirana",
+   "team": "MI",
+   "price": 28.0,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 25,
+   "seenAt": "2026-12-16T07:03:21Z"
+  },
+  {
+   "player": "Jaydev Unadkat",
+   "team": "DC",
+   "price": 1.0,
+   "base": 1.0,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 24,
+   "seenAt": "2026-12-16T07:04:22Z"
   }
  ],
  "unsold": [
@@ -210,17 +236,17 @@
   },
   "MI": {
    "start": 30.25,
-   "spent": 0,
-   "left": 30.25,
-   "bought": 0,
-   "squad": 16,
-   "slotsLeft": 9,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 28.0,
+   "left": 2.25,
+   "bought": 1,
+   "squad": 17,
+   "slotsLeft": 8,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 30.25,
-    "squad": 16,
-    "overseas": 6
+    "left": 2.25,
+    "squad": 17,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -274,16 +300,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 0,
-   "left": 39.5,
-   "bought": 0,
-   "squad": 16,
-   "slotsLeft": 9,
+   "spent": 1.0,
+   "left": 38.5,
+   "bought": 1,
+   "squad": 17,
+   "slotsLeft": 8,
    "overseasLeft": 4,
    "overseas": 4,
    "official": {
-    "left": 39.5,
-    "squad": 16,
+    "left": 38.5,
+    "squad": 17,
     "overseas": 4
    },
    "check": "ok"
@@ -361,10 +387,10 @@
    "bought": 2
   },
   "DC": {
-   "left": 39.5,
-   "players": 16,
+   "left": 38.5,
+   "players": 17,
    "overseas": 4,
-   "bought": 0
+   "bought": 1
   },
   "GT": {
    "left": 9.05,
@@ -385,10 +411,10 @@
    "bought": 0
   },
   "MI": {
-   "left": 30.25,
-   "players": 16,
-   "overseas": 6,
-   "bought": 0
+   "left": 2.25,
+   "players": 17,
+   "overseas": 7,
+   "bought": 1
   },
   "PBKS": {
    "left": 24.6,
