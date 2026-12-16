@@ -8,6 +8,7 @@ on:
     branches: ["main"]
     paths:
       - "downloads/Overlytix.apk"
+      - ".github/workflows/release.yml"
   workflow_dispatch:
 
 permissions:
@@ -31,7 +32,8 @@ jobs:
           grep -q "versionName='${{ steps.v.outputs.name }}'" badging.txt
           grep -q "versionCode='${{ steps.v.outputs.code }}'" badging.txt
           "$tools/apksigner" verify --print-certs downloads/Overlytix.apk | tee certs.txt
-          grep -qi "4e09bd0e5f79e3cdbe66db33b264f54a8452b8a9bac35e3fc1427446c142ed76" certs.txt
+          # the release key since 1.2.0 (17 Dec 2026); 1.0 to 1.1.3 were signed with 4e09bd0e...ed76, which was lost
+          grep -qi "f4707fd10bcad55c024197c3c82dbb94fab13d227bb366b7ffe13111947dc24f" certs.txt
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
