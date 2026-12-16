@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:35:06Z",
+ "generatedAt": "2026-12-16T18:46:26Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -599,6 +599,27 @@
  "teams": {
   "CSK": [
    {
+    "player": "Ben Stokes",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "N1zWTlyGqrg",
+      "title": "Who should #CSK target at the 2027 #IPLAuction❓",
+      "published": "2026-12-06T00:00:00+00:00",
+      "curated": true
+     },
+     {
+      "channel": "R Ashwin",
+      "kind": "expert",
+      "id": "8RzMw1j-SYY",
+      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
+      "published": "2026-11-30T10:01:15+00:00",
+      "short": false
+     }
+    ]
+   },
+   {
     "player": "Trent Boult",
     "by": [
      {
@@ -620,15 +641,41 @@
     ]
    },
    {
-    "player": "Ben Stokes",
+    "player": "Daryl Mitchell",
     "by": [
      {
-      "channel": "R Ashwin",
+      "channel": "Cricbuzz",
       "kind": "expert",
-      "id": "8RzMw1j-SYY",
-      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-      "published": "2026-11-30T10:01:15+00:00",
-      "short": false
+      "id": "N1zWTlyGqrg",
+      "title": "Who should #CSK target at the 2027 #IPLAuction❓",
+      "published": "2026-12-06T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Deepak Chahar",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "N1zWTlyGqrg",
+      "title": "Who should #CSK target at the 2027 #IPLAuction❓",
+      "published": "2026-12-06T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Matheesha Pathirana",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "N1zWTlyGqrg",
+      "title": "Who should #CSK target at the 2027 #IPLAuction❓",
+      "published": "2026-12-06T00:00:00+00:00",
+      "curated": true
      }
     ]
    }
@@ -699,6 +746,60 @@
     ]
    }
   ],
+  "MI": [
+   {
+    "player": "Aman Khan",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "",
+      "title": "Who should Mumbai Indians target at the 2027 IPL auction? (Cricbuzz Short)",
+      "published": "2026-12-12T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "M Nidheesh",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "",
+      "title": "Who should Mumbai Indians target at the 2027 IPL auction? (Cricbuzz Short)",
+      "published": "2026-12-12T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Satyanarayana Raju",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "",
+      "title": "Who should Mumbai Indians target at the 2027 IPL auction? (Cricbuzz Short)",
+      "published": "2026-12-12T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Tejasvi Dahiya",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "",
+      "title": "Who should Mumbai Indians target at the 2027 IPL auction? (Cricbuzz Short)",
+      "published": "2026-12-12T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   }
+  ],
   "RCB": [
    {
     "player": "Ben Stokes",
@@ -712,9 +813,74 @@
       "short": false
      }
     ]
+   },
+   {
+    "player": "Kartik Chadha",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "zgwvwCuYLCI",
+      "title": "Who should #RCB target at the 2027 #IPLAuction❓",
+      "published": "2026-12-07T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Rachin Ravindra",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "zgwvwCuYLCI",
+      "title": "Who should #RCB target at the 2027 #IPLAuction❓",
+      "published": "2026-12-07T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Tushar Deshpande",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "zgwvwCuYLCI",
+      "title": "Who should #RCB target at the 2027 #IPLAuction❓",
+      "published": "2026-12-07T00:00:00+00:00",
+      "curated": true
+     }
+    ]
    }
   ],
   "SRH": [
+   {
+    "player": "Deepak Chahar",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "xJ9As1NuPrA",
+      "title": "Who should #SRH target at the 2027 #IPLAuction❓",
+      "published": "2026-12-08T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Shai Hope",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "xJ9As1NuPrA",
+      "title": "Who should #SRH target at the 2027 #IPLAuction❓",
+      "published": "2026-12-08T00:00:00+00:00",
+      "curated": true
+     }
+    ]
+   },
    {
     "player": "Shimron Hetmyer",
     "by": [
@@ -725,6 +891,19 @@
       "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
       "published": "2026-12-16T15:30:39+00:00",
       "short": false
+     }
+    ]
+   },
+   {
+    "player": "Wanindu Hasaranga",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "xJ9As1NuPrA",
+      "title": "Who should #SRH target at the 2027 #IPLAuction❓",
+      "published": "2026-12-08T00:00:00+00:00",
+      "curated": true
      }
     ]
    }
