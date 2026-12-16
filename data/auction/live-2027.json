@@ -3,19 +3,19 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T10:09:29Z",
- "checked": "2026-12-16T10:09:29Z",
+ "updated": "2026-12-16T10:22:47Z",
+ "checked": "2026-12-16T10:22:47Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T10:09:29Z",
+  "lastOk": "2026-12-16T10:22:47Z",
   "errors": []
  },
  "counts": {
   "sold": 31,
-  "unsold": 36,
+  "unsold": 37,
   "spent": 135.65,
   "overseasSold": 7,
   "manual": 0
@@ -686,6 +686,15 @@
    "source": "official",
    "set": "UFA1",
    "lot": 63
+  },
+  {
+   "player": "Gurdeep Singh Sodhi",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP1",
+   "lot": 66
   },
   {
    "player": "Kumar Kartikeya",
