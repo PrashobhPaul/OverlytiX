@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:23:21Z",
- "checked": "2026-12-16T06:23:21Z",
+ "updated": "2026-12-16T06:28:29Z",
+ "checked": "2026-12-16T06:28:29Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T06:23:21Z",
+  "lastOk": "2026-12-16T06:28:29Z",
   "errors": []
  },
  "counts": {
-  "sold": 3,
-  "unsold": 9,
-  "spent": 18.0,
-  "overseasSold": 3,
+  "sold": 4,
+  "unsold": 11,
+  "spent": 21.8,
+  "overseasSold": 4,
   "manual": 0
  },
  "sold": [
@@ -59,6 +59,19 @@
    "set": "AL1",
    "lot": 8,
    "seenAt": "2026-12-16T06:21:19Z"
+  },
+  {
+   "player": "Shai Hope",
+   "team": "SRH",
+   "price": 3.8,
+   "base": 2.0,
+   "overseas": true,
+   "role": "wk",
+   "rtm": false,
+   "source": "official",
+   "set": "WK1",
+   "lot": 19,
+   "seenAt": "2026-12-16T06:28:29Z"
   }
  ],
  "unsold": [
@@ -126,6 +139,15 @@
    "lot": 14
   },
   {
+   "player": "Connor Esterhuizen",
+   "base": 0.75,
+   "overseas": true,
+   "role": "wk",
+   "source": "official",
+   "set": "WK1",
+   "lot": 16
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -137,6 +159,13 @@
    "base": 0.75,
    "overseas": false,
    "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Rahmanullah Gurbaz",
+   "base": 2.0,
+   "overseas": true,
+   "role": "wk",
    "source": "official"
   }
  ],
@@ -207,17 +236,17 @@
   },
   "SRH": {
    "start": 40.15,
-   "spent": 2.0,
-   "left": 38.15,
-   "bought": 1,
-   "squad": 19,
-   "slotsLeft": 6,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 5.8,
+   "left": 34.35,
+   "bought": 2,
+   "squad": 20,
+   "slotsLeft": 5,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 38.15,
-    "squad": 19,
-    "overseas": 6
+    "left": 34.35,
+    "squad": 20,
+    "overseas": 7
    },
    "check": "ok"
   },
@@ -358,10 +387,10 @@
    "bought": 0
   },
   "SRH": {
-   "left": 38.15,
-   "players": 19,
-   "overseas": 6,
-   "bought": 1
+   "left": 34.35,
+   "players": 20,
+   "overseas": 7,
+   "bought": 2
   }
  },
  "checks": [
