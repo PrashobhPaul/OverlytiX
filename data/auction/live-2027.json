@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:06:59Z",
- "checked": "2026-12-16T08:06:59Z",
+ "updated": "2026-12-16T08:13:08Z",
+ "checked": "2026-12-16T08:13:08Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T08:06:59Z",
+  "lastOk": "2026-12-16T08:13:08Z",
   "errors": []
  },
  "counts": {
-  "sold": 15,
-  "unsold": 21,
-  "spent": 81.3,
+  "sold": 17,
+  "unsold": 23,
+  "spent": 87.6,
   "overseasSold": 7,
   "manual": 0
  },
@@ -215,6 +215,32 @@
    "set": "UBA1",
    "lot": 37,
    "seenAt": "2026-12-16T08:05:58Z"
+  },
+  {
+   "player": "Nehal Wadhera",
+   "team": "KKR",
+   "price": 6.0,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 44,
+   "seenAt": "2026-12-16T08:11:06Z"
+  },
+  {
+   "player": "Prashant Veer",
+   "team": "CSK",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL1",
+   "lot": 45,
+   "seenAt": "2026-12-16T08:13:08Z"
   }
  ],
  "unsold": [
@@ -381,6 +407,24 @@
    "lot": 39
   },
   {
+   "player": "Krish Bhagat",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UAL1",
+   "lot": 41
+  },
+  {
+   "player": "M Hemanth Reddy",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL1",
+   "lot": 42
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -405,16 +449,16 @@
  "purses": {
   "CSK": {
    "start": 28.05,
-   "spent": 8.9,
-   "left": 19.15,
-   "bought": 4,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 9.2,
+   "left": 18.85,
+   "bought": 5,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 25.15,
-    "squad": 22,
+    "left": 24.85,
+    "squad": 23,
     "overseas": 6
    },
    "check": "diff"
@@ -453,16 +497,16 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 14.0,
-   "left": 27.65,
-   "bought": 1,
-   "squad": 18,
-   "slotsLeft": 7,
+   "spent": 20.0,
+   "left": 21.65,
+   "bought": 2,
+   "squad": 19,
+   "slotsLeft": 6,
    "overseasLeft": 2,
    "overseas": 6,
    "official": {
-    "left": 27.65,
-    "squad": 18,
+    "left": 21.65,
+    "squad": 19,
     "overseas": 6
    },
    "check": "ok"
@@ -566,10 +610,10 @@
  },
  "officialTeams": {
   "CSK": {
-   "left": 25.15,
-   "players": 22,
+   "left": 24.85,
+   "players": 23,
    "overseas": 6,
-   "bought": 4
+   "bought": 5
   },
   "DC": {
    "left": 38.5,
@@ -584,10 +628,10 @@
    "bought": 1
   },
   "KKR": {
-   "left": 27.65,
-   "players": 18,
+   "left": 21.65,
+   "players": 19,
    "overseas": 6,
-   "bought": 1
+   "bought": 2
   },
   "LSG": {
    "left": 40.45,
@@ -630,7 +674,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 19.15, official 25.15), PBKS (ours 9.20, official 16.20), LSG (ours 37.05, official 40.45)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 9.20, official 16.20), LSG (ours 37.05, official 40.45)"
   }
  ]
 }
