@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T13:44:04Z",
+ "generatedAt": "2026-12-16T17:35:04Z",
  "windowDays": 5,
  "counts": {
+  "analysis": 9,
+  "official": 22,
   "reported": 41,
-  "unconfirmed": 9,
-  "official": 16,
-  "analysis": 7
+  "unconfirmed": 8
  },
  "feeds": [
   {
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -46,16 +46,92 @@
  ],
  "stories": [
   {
-   "id": "73e0a6d10c",
-   "title": "James Coles to RR | TATA IPL 2027, Player Auction",
+   "id": "9b71d8c493",
+   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
    "by": "Cricbuzz",
-   "status": "reported",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:11:36Z",
+   "lastUpdate": "2026-12-16T16:11:36Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2tnaXVxV3NYbjNtS3JjeXJzTzRqZmZXUUhkN2NYcFlxbVhFREFUaVJfU1dUaWt4ZFpnNXNqS016YndLVmxQZXk4SElHdVpkdXM5WDFEVjdRMlRJYzcyM3pYdldUc0xNbGVrNHg3QmMySGw0bmFSWkZNVFk5Nkk4SHhEZnRIQlJhVHNxdy1JekwyTGtzZ1IxVkJneWJ3NEdLNWtTN3ByYjB1dw?oc=5",
+     "title": "How Nahid Rana came in late, and earned big in the IPL auction",
+     "time": "2026-12-16T16:11:36Z"
+    }
+   ]
+  },
+  {
+   "id": "9eee80ca3b",
+   "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+   "by": "ESPNcricinfo",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T15:58:13Z",
+   "lastUpdate": "2026-12-16T15:58:13Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+     "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+     "time": "2026-12-16T15:58:13Z"
+    }
+   ]
+  },
+  {
+   "id": "a6ae6c9d1d",
+   "title": "TATA IPL Player Auction 2027: Top Buys",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T15:29:00Z",
+   "lastUpdate": "2026-12-16T15:29:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMk40cktVS2FEZGZpQWRnSnpuQlRMWnZmRjZKSHhhSGw2NmdIUmlOQUYxNHprZTFmYzljRFk3WW9WcnFqY05HTWlseEFPQ3EtVUxBUzBMZzQ1NDBXbU8yT2t4VlZGR0JOQlFlbzQzOVkyUXBrSENZd216UjJiTEhXVw?oc=5",
+     "title": "TATA IPL Player Auction 2027: Top Buys",
+     "time": "2026-12-16T15:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": "82efa03f80",
+   "title": "IPL 2027 Auction: How the teams fared - Part II",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T14:59:39Z",
+   "lastUpdate": "2026-12-16T15:19:42Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmsybmlzaTR1RkFfbVU5N1E2QXJ2NEhmMXhjRHJIYVNlaUU0QlhiTjA2ZGVxNVdlNFVOUDQtU1luNllxbnlOOFZuem95Nm9EWVU0dnMtbjB6bmVyNWxqdnN2SjNzQU5Xb2lZRzlfa2hpbUxZMUo0OWU1NWlCQmp4Vi1JYkgxaUJiNnF6SUE0aFkySWc?oc=5",
+     "title": "IPL 2027 Auction: How the teams fared - Part II",
+     "time": "2026-12-16T15:19:42Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
    "teams": [
     "RR"
    ],
    "firstSeen": "2026-12-16T13:38:13Z",
-   "lastUpdate": "2026-12-16T13:38:13Z",
-   "publishers": 1,
+   "lastUpdate": "2026-12-16T13:58:47Z",
+   "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
@@ -63,6 +139,51 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3ZhTnlUT1c4NDZVMUpzTlRoMG1lTjMycjhoc1c3cUJOM0YyQURudm9LVXhsME81d0l4ckFvd0EwMWdyaUNVSXZYNVBxNHpwSlNRUTB3N1hFVmNqSHUwSDFqUGlRS1FYYlpnVXhmenpzc3RrRFlPU3UzVVRIajJrQU50X0xNWEdqQXg1T2Z5Tlk3LUJkQ3c?oc=5",
      "title": "James Coles to RR | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T13:38:13Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
+    }
+   ]
+  },
+  {
+   "id": "1f222e564d",
+   "title": "For a cause: A unique and special bid for the IPL Opus",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T13:30:00Z",
+   "lastUpdate": "2026-12-16T13:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPejk3d2RrdHdaY1l1Q1NyTWZqUGlHSFNSbTl4VkVoQjIyZlJhUkpPQndoZVRWMmVOY3RPTlg4TDJ3N3pXTml6cUZkYUZVNUdDRGdwbWlqODRPVWZWQ1lOdjNVZXU2c0RJVVQtRHBUb3FjMzVNY3BEeWdvd0pybWZVVFRIeGFLb2ZzTGZ6Wlo4MVkwYVVHQVV3?oc=5",
+     "title": "For a cause: A unique and special bid for the IPL Opus",
+     "time": "2026-12-16T13:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "65bf95b1e2",
+   "title": "How the squads stack up after IPL 2027 auction",
+   "by": "ESPNcricinfo",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T13:30:00Z",
+   "lastUpdate": "2026-12-16T13:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3BFelE3WjJSejhMWmdmTVIxQ3Nuc0ZOWGNkV3hYdUxibktfaVVKWW5NZGFKbm54cW1TVEJabmd2amt6NjhEVUlNb2REUl9pcTFhTDZMLXJoTVZ5Z3dWdXlta0t0Ymg1b1FJaXFFNzg5OVd5amFlUE1zRFRpbFVBbjdOWW1PX1IxcE1OZDh30gGfAUFVX3lxTE9PWjd4N2E0OWxseU1qdDNnZGsyYUVHWUdQdE95eTQ3aWViQUYyQnNQVDFTUWpMankwaGpwLUp6X0ZOQi12cGFSd24wVVUzWGx4dTlkMFJKSVNnZHVmSTFVRkt2Vjd6QTlOa3dkSVQzVks4eFZnd1NwRTJLbm9SbkRYc19mODlGTEhmMDFEaFpWVmhPa2U2TUZ5SWVtYVUyYw?oc=5",
+     "title": "How the squads stack up after IPL 2027 auction",
+     "time": "2026-12-16T13:30:00Z"
     }
    ]
   },
@@ -206,24 +327,34 @@
    ]
   },
   {
+   "id": "605eddf73b",
+   "title": "IPL and WPL are the two biggest cricket leagues in the world: Mr Devajit Saikia",
+   "by": "BCCI",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T12:09:00Z",
+   "lastUpdate": "2026-12-16T12:09:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "BCCI",
+     "site": "bcci.tv",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVZUdXZMTF9OcHFVM3U2NzlUNC1scFctTXN6M3N4MHg5eUNjMXQ4WVFhbnBoRGpsYTB0VHpodVB3OUNnTWRRZkltVWdfYk5QTjBKeXJWMUNzMHZLWUFtVm94cXp6MXFTcko1SE5VNUp5SFNpekRLMm95UDZvYnhaX0FuWU1Ha3ktaGdldGlQczhjUEttVzRsWGFEMDlwbkE0Q05GT1RGX1lsd1ZZTUVOM2h6aWI?oc=5",
+     "title": "IPL and WPL are the two biggest cricket leagues in the world: Mr Devajit Saikia",
+     "time": "2026-12-16T12:09:00Z"
+    }
+   ]
+  },
+  {
    "id": "3313fa441b",
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
    "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-14T22:30:00Z",
+   "teams": [],
+   "firstSeen": "2026-12-16T11:54:16Z",
    "lastUpdate": "2026-12-16T11:54:16Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
-     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
-     "time": "2026-12-16T10:52:30Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -260,7 +391,7 @@
    "teams": [
     "SRH"
    ],
-   "firstSeen": "2026-12-16T10:27:01Z",
+   "firstSeen": "2026-12-16T11:23:15Z",
    "lastUpdate": "2026-12-16T11:23:15Z",
    "publishers": 1,
    "sources": [
@@ -312,6 +443,34 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpkNG9GSWdkZ0p3d3E1cU94RmsyMkxYcEZVT0pXWkdMQU1CS2ZETGlQcm9EY1piRlo3bG5RVFFVWFN5QkJyUXYycFNlT2dfa0NSbXVpV2dtQzE5WGNkRTVwWDZZaWh1eFRZbzNETTBpM3JhVXZuRlBmaHlwQkF5ZVhmYWZ2VHA0VEtwb3dISnFTYWN2QUlkY0NMdDFyUzQwR2N2SEdJTWY?oc=5",
      "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
      "time": "2026-12-16T11:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "3313fa441b",
+   "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T06:40:00Z",
+   "lastUpdate": "2026-12-16T10:52:30Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T06:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
+     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+     "time": "2026-12-16T10:52:30Z"
     }
    ]
   },
@@ -440,6 +599,46 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
+    }
+   ]
+  },
+  {
+   "id": "6064d3e42e",
+   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "57f52c4f4e",
+   "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-16T07:28:00Z",
+   "lastUpdate": "2026-12-16T07:28:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDcxVldyTU9XbmZ0MHB2SjJyRjVEcUl6LVJIMVd4MVktUzgxdkZuN2lsR2hYeE5QdEhWV0RINnJNNDBDRDdWOEh3YVN6R1c0eDNyNGpXbk5IanBvb0JBQVMwYnRaTk1QLWFQaC1YVFNqT0NMVHVGQVJ3c2RCWlJvM1VRVHl0allGdkwwWmNtanV2V29abWc?oc=5",
+     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+     "time": "2026-12-16T07:28:00Z"
     }
    ]
   },
@@ -574,6 +773,25 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
      "title": "IPL 2027 to be played from March 27 to May 30",
      "time": "2026-12-16T06:06:23Z"
+    }
+   ]
+  },
+  {
+   "id": "8bcc114e3e",
+   "title": "A Historic Season: First Look at the Offical Emblem for TATA IPL 2027",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T06:03:00Z",
+   "lastUpdate": "2026-12-16T06:03:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JfclBYeUVxZ1ExUzcya2xfeXBDY2t6MkZILTdUbTBpVHNIX3dLenJnYmFVR3d0V3gyUVZwTC1seV81VmE5THNhLWgycXFPSzZ1LXRhMVlDYTYxd2ZZVGcyNkZlRnNvSTJwY3NIZVlEMUxpeFFXNV95OGhGc3h0bkRYM0c3bXdHYS1OR1NyNkQyUGV4eUt5WVZwWmxYS0xUck96RHBYcGlmQQ?oc=5",
+     "title": "A Historic Season: First Look at the Offical Emblem for TATA IPL 2027",
+     "time": "2026-12-16T06:03:00Z"
     }
    ]
   },
@@ -1456,82 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVmlWZ3hWdmpQbTBwM0ZTSjRjazJTeDNGN21ydGVvcmZXWThhR3VzOEItNk9pMDU5aG5UX0g3TllDS2J3MmlyanNvT294WlNwTTFPNzhLM1pFS2FlSnFydWNpT3lHdUJndEY0?oc=5",
      "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
      "time": "2026-12-12T18:08:20Z"
-    }
-   ]
-  },
-  {
-   "id": "7f50e671bb",
-   "title": "Who will get the highest bid at the 2027 IPL auction?",
-   "by": "ESPNcricinfo",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-12T14:22:05Z",
-   "lastUpdate": "2026-12-12T14:22:05Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "m.cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TQkY3Z0tUaWhxV2NQV01tTjhXdF9NSzhrS0JDQkZ6TzZDS051UWxzSUxKSWQxNXNfTjRBRTVqZnVkWVhCMXZpb0RvM0d1eXNQeFRmU3BHYVVGMFMwV1d4a0h1Q3Q0UGlN?oc=5",
-     "title": "Who will get the highest bid at the 2027 IPL auction?",
-     "time": "2026-12-12T14:22:05Z"
-    }
-   ]
-  },
-  {
-   "id": "e90c09d555",
-   "title": "IPL Auction 2027: What the teams need",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-12T03:33:45Z",
-   "lastUpdate": "2026-12-12T03:33:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWJ1VDQ0cVNMdmoxQTdwajhBVlhTWFZ0OEJaQ2tsTXR2M1ZTQVFLeEZSVDlILWd0OS1ETWx3dzc1b0Mzb3VxLTIyMEF3S0lzTy0yOWZ0NE9RUmVKTFNyM2oyS0RnNTludm5kMVoxSnlDOHRNYnVla2VWR1BoUEVudkh6XzNQVUR6RFByLVhJdUJjaUp4cElUZQ?oc=5",
-     "title": "IPL Auction 2027: What the teams need",
-     "time": "2026-12-12T03:33:45Z"
-    }
-   ]
-  },
-  {
-   "id": "7df4a0812a",
-   "title": "IPL chatter Hebbar, Tiwari, Dahiya could trigger bidding wars",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-11T22:19:51Z",
-   "lastUpdate": "2026-12-11T22:19:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "m.cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0OXlwcnVvN1hyXy1tVXVwYUZXR0pPSGNoNlRZUzdTQVZSN3lkcnlLX3diWWdVRXN5U2JwQTBadXEyQ2VOdnJkXzdSVzdlZkh6Ml92dVN5a29DaUZma1kxNUc1MjNKZmp2?oc=5",
-     "title": "IPL chatter Hebbar, Tiwari, Dahiya could trigger bidding wars",
-     "time": "2026-12-11T22:19:51Z"
-    }
-   ]
-  },
-  {
-   "id": "0dc543e68a",
-   "title": "IPL 2027 auction: Stokes, Hope, Avesh among players set for big bids",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-11T18:03:00Z",
-   "lastUpdate": "2026-12-11T18:03:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3dac3lhNHlCMnp6NFNlLVNaOU8yWEJTZTlKVHVRS3dxaWEyQy1OYTRpNHBjb05PWFJqYmVRcmZwY1UzXzlQUGhBUUFNMmxYVFJUQzZYRDRlX09GZzEwVUh6OEFiNnRxOUZrME9qc1dSQ1V4c29VVlJDSnVqOTFxR1Q3YmNPZld6MUwxS09ndWljTWFOMm90SDlkZ1Q5YklhWWstR3F4TWJFRFZvOGdBSXE1bl85a1paNWfSAcsBQVVfeXFMTldMbkEtR3VwY2owbnBhNmxETXlnMVIxY25Sd0ZCQkRJSzAxSV9oU1lZMjhjaml1c0l6VE5Vd2dWbVVIR2Q4TkNHWG90eGZKczFtREwzMUZ6dlFVTzF3VHVBR196RzVvR3BXZGFoTmhyVVo5VXNMNnZyTU1MX2Zya0NMdy1hRWpyRDJJNXJaNzBEV3ZQOWk4aWIta0MzMlhTeW0zWnpaN3dHSU9wM0tLRzVoY3dTMUZQRklQeUQ1cjJ0NVp2UXdXSXB1NFk?oc=5",
-     "title": "IPL 2027 auction: Stokes, Hope, Avesh among players set for big bids",
-     "time": "2026-12-11T18:03:00Z"
     }
    ]
   }
