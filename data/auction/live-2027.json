@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T12:52:25Z",
- "checked": "2026-12-16T12:52:25Z",
+ "updated": "2026-12-16T12:56:31Z",
+ "checked": "2026-12-16T12:56:31Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T12:52:25Z",
+  "lastOk": "2026-12-16T12:56:31Z",
   "errors": []
  },
  "counts": {
-  "sold": 56,
-  "unsold": 65,
-  "spent": 216.6,
-  "overseasSold": 16,
+  "sold": 60,
+  "unsold": 66,
+  "spent": 218.5,
+  "overseasSold": 17,
   "manual": 0
  },
  "sold": [
@@ -746,6 +746,58 @@
    "set": "UBA2",
    "lot": 93,
    "seenAt": "2026-12-16T12:52:25Z"
+  },
+  {
+   "player": "Vivek Shelar",
+   "team": "DC",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA2",
+   "lot": 119,
+   "seenAt": "2026-12-16T12:53:27Z"
+  },
+  {
+   "player": "Kartik Yadav",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL3",
+   "lot": 153,
+   "seenAt": "2026-12-16T12:55:30Z"
+  },
+  {
+   "player": "Navpreet Singh",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA3",
+   "lot": 169,
+   "seenAt": "2026-12-16T12:56:31Z"
+  },
+  {
+   "player": "Dushmantha Chameera",
+   "team": "LSG",
+   "price": 1.0,
+   "base": 1.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA4",
+   "lot": 188,
+   "seenAt": "2026-12-16T12:56:31Z"
   }
  ],
  "unsold": [
@@ -1101,15 +1153,6 @@
    "lot": 117
   },
   {
-   "player": "Vivek Shelar",
-   "base": 0.3,
-   "overseas": false,
-   "role": "bowl",
-   "source": "official",
-   "set": "UFA2",
-   "lot": 119
-  },
-  {
    "player": "Mohit Rathee",
    "base": 0.3,
    "overseas": false,
@@ -1164,6 +1207,15 @@
    "lot": 141
   },
   {
+   "player": "Anmolpreet Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA3",
+   "lot": 145
+  },
+  {
    "player": "Arjun Rajput",
    "base": 0.3,
    "overseas": false,
@@ -1173,6 +1225,24 @@
    "lot": 150
   },
   {
+   "player": "Ayush Vartak",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL3",
+   "lot": 151
+  },
+  {
+   "player": "Aditya Raval",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK3",
+   "lot": 159
+  },
+  {
    "player": "Billy Stanlake",
    "base": 1.25,
    "overseas": true,
@@ -1180,15 +1250,6 @@
    "source": "official",
    "set": "FA4",
    "lot": 187
-  },
-  {
-   "player": "Dushmantha Chameera",
-   "base": 1.0,
-   "overseas": true,
-   "role": "bowl",
-   "source": "official",
-   "set": "FA4",
-   "lot": 188
   },
   {
    "player": "Kwena Maphaka",
@@ -1334,16 +1395,16 @@
   },
   "MI": {
    "start": 30.25,
-   "spent": 29.5,
-   "left": 0.75,
-   "bought": 6,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 30.1,
+   "left": 0.15,
+   "bought": 8,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 0.75,
-    "squad": 22,
+    "left": 0.15,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -1398,16 +1459,16 @@
   },
   "DC": {
    "start": 39.5,
-   "spent": 36.5,
-   "left": 3.0,
-   "bought": 8,
-   "squad": 24,
-   "slotsLeft": 1,
+   "spent": 36.8,
+   "left": 2.7,
+   "bought": 9,
+   "squad": 25,
+   "slotsLeft": 0,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 3.0,
-    "squad": 24,
+    "left": 2.7,
+    "squad": 25,
     "overseas": 7
    },
    "check": "ok"
@@ -1462,17 +1523,17 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 32.45,
-   "left": 15.0,
-   "bought": 5,
-   "squad": 23,
-   "slotsLeft": 2,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 33.45,
+   "left": 14.0,
+   "bought": 6,
+   "squad": 24,
+   "slotsLeft": 1,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 18.4,
-    "squad": 22,
-    "overseas": 5
+    "left": 17.4,
+    "squad": 23,
+    "overseas": 6
    },
    "check": "diff"
   }
@@ -1485,10 +1546,10 @@
    "bought": 7
   },
   "DC": {
-   "left": 3.0,
-   "players": 24,
+   "left": 2.7,
+   "players": 25,
    "overseas": 7,
-   "bought": 8
+   "bought": 9
   },
   "GT": {
    "left": 5.55,
@@ -1503,16 +1564,16 @@
    "bought": 7
   },
   "LSG": {
-   "left": 18.4,
-   "players": 22,
-   "overseas": 5,
-   "bought": 5
+   "left": 17.4,
+   "players": 23,
+   "overseas": 6,
+   "bought": 6
   },
   "MI": {
-   "left": 0.75,
-   "players": 22,
+   "left": 0.15,
+   "players": 24,
    "overseas": 7,
-   "bought": 6
+   "bought": 8
   },
   "PBKS": {
    "left": 14.75,
@@ -1543,7 +1604,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 15.00, official 18.40)"
+   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 14.00, official 17.40)"
   },
   {
    "check": "purse and slot limits",
