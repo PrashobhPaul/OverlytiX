@@ -1,16 +1,16 @@
 {
  "season": 2027,
  "status": "pre",
- "officialStatus": null,
+ "officialStatus": "upcoming",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-11T00:36:14Z",
- "checked": "2026-12-11T00:36:14Z",
+ "updated": "2026-12-16T04:30:01Z",
+ "checked": "2026-12-16T04:30:01Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
-  "ok": false,
-  "lastOk": null,
+  "ok": true,
+  "lastOk": "2026-12-16T04:30:01Z",
   "errors": []
  },
  "counts": {
@@ -31,7 +31,13 @@
    "squad": 19,
    "slotsLeft": 6,
    "overseasLeft": 2,
-   "overseas": 6
+   "overseas": 6,
+   "official": {
+    "left": 34.05,
+    "squad": 18,
+    "overseas": 5
+   },
+   "check": "diff"
   },
   "MI": {
    "start": 30.25,
@@ -41,7 +47,13 @@
    "squad": 16,
    "slotsLeft": 9,
    "overseasLeft": 2,
-   "overseas": 6
+   "overseas": 6,
+   "official": {
+    "left": 30.25,
+    "squad": 16,
+    "overseas": 6
+   },
+   "check": "ok"
   },
   "RCB": {
    "start": 14.15,
@@ -51,7 +63,13 @@
    "squad": 20,
    "slotsLeft": 5,
    "overseasLeft": 1,
-   "overseas": 7
+   "overseas": 7,
+   "official": {
+    "left": 14.15,
+    "squad": 20,
+    "overseas": 7
+   },
+   "check": "ok"
   },
   "KKR": {
    "start": 41.65,
@@ -61,7 +79,13 @@
    "squad": 17,
    "slotsLeft": 8,
    "overseasLeft": 3,
-   "overseas": 5
+   "overseas": 5,
+   "official": {
+    "left": 41.65,
+    "squad": 17,
+    "overseas": 5
+   },
+   "check": "ok"
   },
   "SRH": {
    "start": 40.15,
@@ -71,7 +95,13 @@
    "squad": 18,
    "slotsLeft": 7,
    "overseasLeft": 3,
-   "overseas": 5
+   "overseas": 5,
+   "official": {
+    "left": 40.15,
+    "squad": 18,
+    "overseas": 5
+   },
+   "check": "ok"
   },
   "DC": {
    "start": 39.5,
@@ -81,7 +111,13 @@
    "squad": 16,
    "slotsLeft": 9,
    "overseasLeft": 4,
-   "overseas": 4
+   "overseas": 4,
+   "official": {
+    "left": 39.5,
+    "squad": 16,
+    "overseas": 4
+   },
+   "check": "ok"
   },
   "PBKS": {
    "start": 17.6,
@@ -91,7 +127,13 @@
    "squad": 19,
    "slotsLeft": 6,
    "overseasLeft": 2,
-   "overseas": 6
+   "overseas": 6,
+   "official": {
+    "left": 24.6,
+    "squad": 18,
+    "overseas": 5
+   },
+   "check": "diff"
   },
   "RR": {
    "start": 27.05,
@@ -101,7 +143,13 @@
    "squad": 19,
    "slotsLeft": 6,
    "overseasLeft": 3,
-   "overseas": 5
+   "overseas": 5,
+   "official": {
+    "left": 27.05,
+    "squad": 19,
+    "overseas": 5
+   },
+   "check": "ok"
   },
   "GT": {
    "start": 9.05,
@@ -111,7 +159,13 @@
    "squad": 22,
    "slotsLeft": 3,
    "overseasLeft": 2,
-   "overseas": 6
+   "overseas": 6,
+   "official": {
+    "left": 9.05,
+    "squad": 22,
+    "overseas": 6
+   },
+   "check": "ok"
   },
   "LSG": {
    "start": 47.45,
@@ -121,9 +175,82 @@
    "squad": 18,
    "slotsLeft": 7,
    "overseasLeft": 3,
-   "overseas": 5
+   "overseas": 5,
+   "official": {
+    "left": 50.85,
+    "squad": 17,
+    "overseas": 4
+   },
+   "check": "diff"
   }
  },
- "officialTeams": null,
- "checks": []
+ "officialTeams": {
+  "CSK": {
+   "left": 34.05,
+   "players": 18,
+   "overseas": 5,
+   "bought": 0
+  },
+  "DC": {
+   "left": 39.5,
+   "players": 16,
+   "overseas": 4,
+   "bought": 0
+  },
+  "GT": {
+   "left": 9.05,
+   "players": 22,
+   "overseas": 6,
+   "bought": 0
+  },
+  "KKR": {
+   "left": 41.65,
+   "players": 17,
+   "overseas": 5,
+   "bought": 0
+  },
+  "LSG": {
+   "left": 50.85,
+   "players": 17,
+   "overseas": 4,
+   "bought": 0
+  },
+  "MI": {
+   "left": 30.25,
+   "players": 16,
+   "overseas": 6,
+   "bought": 0
+  },
+  "PBKS": {
+   "left": 24.6,
+   "players": 18,
+   "overseas": 5,
+   "bought": 0
+  },
+  "RR": {
+   "left": 27.05,
+   "players": 19,
+   "overseas": 5,
+   "bought": 0
+  },
+  "RCB": {
+   "left": 14.15,
+   "players": 20,
+   "overseas": 7,
+   "bought": 0
+  },
+  "SRH": {
+   "left": 40.15,
+   "players": 18,
+   "overseas": 5,
+   "bought": 0
+  }
+ },
+ "checks": [
+  {
+   "check": "purses vs official teams feed",
+   "ok": false,
+   "detail": "differs for CSK (ours 28.05, official 34.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+  }
+ ]
 }
