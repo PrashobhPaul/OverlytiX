@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:19:15Z",
- "checked": "2026-12-16T09:19:15Z",
+ "updated": "2026-12-16T09:24:23Z",
+ "checked": "2026-12-16T09:24:23Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:19:15Z",
+  "lastOk": "2026-12-16T09:24:23Z",
   "errors": []
  },
  "counts": {
-  "sold": 21,
-  "unsold": 24,
-  "spent": 94.7,
+  "sold": 22,
+  "unsold": 25,
+  "spent": 95.5,
   "overseasSold": 7,
   "manual": 0
  },
@@ -293,6 +293,19 @@
    "set": "UWK1",
    "lot": 51,
    "seenAt": "2026-12-16T09:19:15Z"
+  },
+  {
+   "player": "Tejasvi Dahiya",
+   "team": "PBKS",
+   "price": 0.8,
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "rtm": false,
+   "source": "official",
+   "set": "UWK1",
+   "lot": 54,
+   "seenAt": "2026-12-16T09:24:23Z"
   }
  ],
  "unsold": [
@@ -486,6 +499,15 @@
    "lot": 42
   },
   {
+   "player": "Mohammed Azharuddeen",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK1",
+   "lot": 50
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -606,16 +628,16 @@
   },
   "PBKS": {
    "start": 17.6,
-   "spent": 8.4,
-   "left": 9.2,
-   "bought": 2,
-   "squad": 21,
-   "slotsLeft": 4,
+   "spent": 9.2,
+   "left": 8.4,
+   "bought": 3,
+   "squad": 22,
+   "slotsLeft": 3,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 16.2,
-    "squad": 20,
+    "left": 15.4,
+    "squad": 21,
     "overseas": 6
    },
    "check": "diff"
@@ -707,10 +729,10 @@
    "bought": 1
   },
   "PBKS": {
-   "left": 16.2,
-   "players": 20,
+   "left": 15.4,
+   "players": 21,
    "overseas": 6,
-   "bought": 2
+   "bought": 3
   },
   "RR": {
    "left": 24.45,
@@ -735,7 +757,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 9.20, official 16.20), LSG (ours 37.05, official 40.45)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 37.05, official 40.45)"
   }
  ]
 }
