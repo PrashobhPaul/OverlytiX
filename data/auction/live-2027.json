@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:51:59Z",
- "checked": "2026-12-16T11:51:59Z",
+ "updated": "2026-12-16T11:54:03Z",
+ "checked": "2026-12-16T11:54:03Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:51:59Z",
+  "lastOk": "2026-12-16T11:54:03Z",
   "errors": []
  },
  "counts": {
-  "sold": 46,
-  "unsold": 64,
-  "spent": 189.85,
+  "sold": 47,
+  "unsold": 67,
+  "spent": 190.15,
   "overseasSold": 13,
   "manual": 0
  },
@@ -618,6 +618,19 @@
    "set": "UAL5",
    "lot": 232,
    "seenAt": "2026-12-16T11:51:59Z"
+  },
+  {
+   "player": "Divyansh Joshi",
+   "team": "MI",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL7",
+   "lot": 259,
+   "seenAt": "2026-12-16T11:53:02Z"
   }
  ],
  "unsold": [
@@ -1171,10 +1184,26 @@
    "lot": 245
   },
   {
+   "player": "Yash Rathod",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL8",
+   "lot": 274
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
    "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Hasan Mahmud",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bowl",
    "source": "official"
   },
   {
@@ -1189,6 +1218,13 @@
    "base": 2.0,
    "overseas": true,
    "role": "wk",
+   "source": "official"
+  },
+  {
+   "player": "Shamim Hossain",
+   "base": 0.75,
+   "overseas": true,
+   "role": "bat",
    "source": "official"
   }
  ],
@@ -1211,16 +1247,16 @@
   },
   "MI": {
    "start": 30.25,
-   "spent": 28.6,
-   "left": 1.65,
-   "bought": 3,
-   "squad": 19,
-   "slotsLeft": 6,
+   "spent": 28.9,
+   "left": 1.35,
+   "bought": 4,
+   "squad": 20,
+   "slotsLeft": 5,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 1.65,
-    "squad": 19,
+    "left": 1.35,
+    "squad": 20,
     "overseas": 7
    },
    "check": "ok"
@@ -1386,10 +1422,10 @@
    "bought": 5
   },
   "MI": {
-   "left": 1.65,
-   "players": 19,
+   "left": 1.35,
+   "players": 20,
    "overseas": 7,
-   "bought": 3
+   "bought": 4
   },
   "PBKS": {
    "left": 14.75,
