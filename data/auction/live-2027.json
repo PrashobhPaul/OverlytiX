@@ -3,14 +3,14 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:24:23Z",
- "checked": "2026-12-16T09:24:23Z",
+ "updated": "2026-12-16T09:36:40Z",
+ "checked": "2026-12-16T09:36:40Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:24:23Z",
+  "lastOk": "2026-12-16T09:36:40Z",
   "errors": []
  },
  "counts": {
@@ -684,8 +684,8 @@
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 40.45,
-    "squad": 19,
+    "left": 20.7,
+    "squad": 20,
     "overseas": 4
    },
    "check": "diff"
@@ -717,10 +717,10 @@
    "bought": 2
   },
   "LSG": {
-   "left": 40.45,
-   "players": 19,
+   "left": 20.7,
+   "players": 20,
    "overseas": 4,
-   "bought": 2
+   "bought": 3
   },
   "MI": {
    "left": 2.25,
@@ -757,7 +757,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 37.05, official 40.45)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 37.05, official 20.70)"
   }
  ]
 }
