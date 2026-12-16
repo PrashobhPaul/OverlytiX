@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:13:39Z",
- "checked": "2026-12-16T07:13:39Z",
+ "updated": "2026-12-16T07:22:52Z",
+ "checked": "2026-12-16T07:22:52Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:13:39Z",
+  "lastOk": "2026-12-16T07:22:52Z",
   "errors": []
  },
  "counts": {
-  "sold": 9,
+  "sold": 11,
   "unsold": 12,
-  "spent": 60.4,
-  "overseasSold": 6,
+  "spent": 69.6,
+  "overseasSold": 7,
   "manual": 0
  },
  "sold": [
@@ -137,6 +137,32 @@
    "set": "FA1",
    "lot": 21,
    "seenAt": "2026-12-16T07:13:39Z"
+  },
+  {
+   "player": "Trent Boult",
+   "team": "PBKS",
+   "price": 5.2,
+   "base": 2.0,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 26,
+   "seenAt": "2026-12-16T07:19:48Z"
+  },
+  {
+   "player": "Deepak Chahar",
+   "team": "LSG",
+   "price": 4.0,
+   "base": 2.0,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "FA1",
+   "lot": 23,
+   "seenAt": "2026-12-16T07:22:52Z"
   }
  ],
  "unsold": [
@@ -342,17 +368,17 @@
   },
   "PBKS": {
    "start": 17.6,
-   "spent": 3.2,
-   "left": 14.4,
-   "bought": 1,
-   "squad": 20,
-   "slotsLeft": 5,
-   "overseasLeft": 2,
-   "overseas": 6,
+   "spent": 8.4,
+   "left": 9.2,
+   "bought": 2,
+   "squad": 21,
+   "slotsLeft": 4,
+   "overseasLeft": 1,
+   "overseas": 7,
    "official": {
-    "left": 21.4,
-    "squad": 19,
-    "overseas": 5
+    "left": 16.2,
+    "squad": 20,
+    "overseas": 6
    },
    "check": "diff"
   },
@@ -390,16 +416,16 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 0,
-   "left": 47.45,
-   "bought": 0,
-   "squad": 18,
-   "slotsLeft": 7,
+   "spent": 4.0,
+   "left": 43.45,
+   "bought": 1,
+   "squad": 19,
+   "slotsLeft": 6,
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 50.85,
-    "squad": 17,
+    "left": 46.85,
+    "squad": 18,
     "overseas": 4
    },
    "check": "diff"
@@ -431,10 +457,10 @@
    "bought": 1
   },
   "LSG": {
-   "left": 50.85,
-   "players": 17,
+   "left": 46.85,
+   "players": 18,
    "overseas": 4,
-   "bought": 0
+   "bought": 1
   },
   "MI": {
    "left": 2.25,
@@ -443,10 +469,10 @@
    "bought": 1
   },
   "PBKS": {
-   "left": 21.4,
-   "players": 19,
-   "overseas": 5,
-   "bought": 1
+   "left": 16.2,
+   "players": 20,
+   "overseas": 6,
+   "bought": 2
   },
   "RR": {
    "left": 27.05,
@@ -471,7 +497,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 22.85, official 28.85), PBKS (ours 14.40, official 21.40), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 22.85, official 28.85), PBKS (ours 9.20, official 16.20), LSG (ours 43.45, official 46.85)"
   }
  ]
 }
