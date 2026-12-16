@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:52:04Z",
- "checked": "2026-12-16T09:52:04Z",
+ "updated": "2026-12-16T10:04:21Z",
+ "checked": "2026-12-16T10:04:21Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:52:04Z",
+  "lastOk": "2026-12-16T10:04:21Z",
   "errors": []
  },
  "counts": {
-  "sold": 28,
-  "unsold": 32,
-  "spent": 119.45,
+  "sold": 29,
+  "unsold": 33,
+  "spent": 134.7,
   "overseasSold": 7,
   "manual": 0
  },
@@ -384,6 +384,19 @@
    "set": "UFA1",
    "lot": 62,
    "seenAt": "2026-12-16T09:52:04Z"
+  },
+  {
+   "player": "Bailapudi Yeswanth",
+   "team": "SRH",
+   "price": 15.25,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "USP1",
+   "lot": 65,
+   "seenAt": "2026-12-16T10:04:21Z"
   }
  ],
  "unsold": [
@@ -649,6 +662,15 @@
    "lot": 63
   },
   {
+   "player": "Satvik Deswal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "USP1",
+   "lot": 70
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -737,16 +759,16 @@
   },
   "SRH": {
    "start": 40.15,
-   "spent": 12.3,
-   "left": 27.85,
-   "bought": 5,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 27.55,
+   "left": 12.6,
+   "bought": 6,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 27.85,
-    "squad": 23,
+    "left": 12.6,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -888,10 +910,10 @@
    "bought": 3
   },
   "SRH": {
-   "left": 27.85,
-   "players": 23,
+   "left": 12.6,
+   "players": 24,
    "overseas": 7,
-   "bought": 5
+   "bought": 6
   }
  },
  "checks": [
