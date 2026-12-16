@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T07:55:41Z",
- "checked": "2026-12-16T07:55:41Z",
+ "updated": "2026-12-16T08:01:51Z",
+ "checked": "2026-12-16T08:01:51Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T07:55:41Z",
+  "lastOk": "2026-12-16T08:01:51Z",
   "errors": []
  },
  "counts": {
-  "sold": 13,
+  "sold": 14,
   "unsold": 19,
-  "spent": 73.3,
+  "spent": 79.7,
   "overseasSold": 7,
   "manual": 0
  },
@@ -189,6 +189,19 @@
    "set": "UBA1",
    "lot": 34,
    "seenAt": "2026-12-16T07:53:39Z"
+  },
+  {
+   "player": "Uday Saharan",
+   "team": "LSG",
+   "price": 6.4,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA1",
+   "lot": 38,
+   "seenAt": "2026-12-16T08:01:51Z"
   }
  ],
  "unsold": [
@@ -505,16 +518,16 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 4.0,
-   "left": 43.45,
-   "bought": 1,
-   "squad": 19,
-   "slotsLeft": 6,
+   "spent": 10.4,
+   "left": 37.05,
+   "bought": 2,
+   "squad": 20,
+   "slotsLeft": 5,
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 46.85,
-    "squad": 18,
+    "left": 40.45,
+    "squad": 19,
     "overseas": 4
    },
    "check": "diff"
@@ -546,10 +559,10 @@
    "bought": 1
   },
   "LSG": {
-   "left": 46.85,
-   "players": 18,
+   "left": 40.45,
+   "players": 19,
    "overseas": 4,
-   "bought": 1
+   "bought": 2
   },
   "MI": {
    "left": 2.25,
@@ -586,7 +599,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 19.15, official 25.15), PBKS (ours 9.20, official 16.20), LSG (ours 43.45, official 46.85)"
+   "detail": "differs for CSK (ours 19.15, official 25.15), PBKS (ours 9.20, official 16.20), LSG (ours 37.05, official 40.45)"
   }
  ]
 }
