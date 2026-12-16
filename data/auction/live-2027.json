@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T11:26:20Z",
- "checked": "2026-12-16T11:26:20Z",
+ "updated": "2026-12-16T11:28:24Z",
+ "checked": "2026-12-16T11:28:24Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T11:26:20Z",
+  "lastOk": "2026-12-16T11:28:24Z",
   "errors": []
  },
  "counts": {
-  "sold": 37,
-  "unsold": 45,
-  "spent": 177.35,
+  "sold": 38,
+  "unsold": 46,
+  "spent": 177.65,
   "overseasSold": 12,
   "manual": 0
  },
@@ -501,6 +501,19 @@
    "set": "UBA2",
    "lot": 90,
    "seenAt": "2026-12-16T11:26:20Z"
+  },
+  {
+   "player": "Md Kounain Quraishi",
+   "team": "GT",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL2",
+   "lot": 99,
+   "seenAt": "2026-12-16T11:28:24Z"
   }
  ],
  "unsold": [
@@ -883,6 +896,15 @@
    "lot": 87
   },
   {
+   "player": "Emanjot Singh Chahal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "source": "official",
+   "set": "UAL2",
+   "lot": 96
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -1035,16 +1057,16 @@
   },
   "GT": {
    "start": 9.05,
-   "spent": 3.2,
-   "left": 5.85,
-   "bought": 1,
-   "squad": 23,
-   "slotsLeft": 2,
+   "spent": 3.5,
+   "left": 5.55,
+   "bought": 2,
+   "squad": 24,
+   "slotsLeft": 1,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 5.85,
-    "squad": 23,
+    "left": 5.55,
+    "squad": 24,
     "overseas": 7
    },
    "check": "ok"
@@ -1080,10 +1102,10 @@
    "bought": 5
   },
   "GT": {
-   "left": 5.85,
-   "players": 23,
+   "left": 5.55,
+   "players": 24,
    "overseas": 7,
-   "bought": 1
+   "bought": 2
   },
   "KKR": {
    "left": 12.35,
