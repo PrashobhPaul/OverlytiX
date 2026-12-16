@@ -101,6 +101,12 @@ with sync_playwright() as p:
             check(page, "phone tabs: Stats opens from the sheet, sheet closes, More stays lit", "document.getElementById('view-stats').classList.contains('on') && !document.body.classList.contains('more-open') && document.getElementById('tab-more').classList.contains('on')")
             check(page, "phone tabs: Videos entry hidden while there are no videos", "getComputedStyle(document.querySelector('#more-sheet .vd-more')).display==='none'")
             page.click("#tab-home"); page.wait_for_timeout(500)
+            # the button hides while the page scrolls and comes back 0.4 s after; judge where it sits once it is back
+            try:
+                page.wait_for_function("!document.getElementById('chat-fab').classList.contains('hide')", timeout=4000)
+            except Exception:
+                pass
+            page.wait_for_timeout(500)          # its slide back in takes a moment
             check(page, "phone tabs: chat button sits above the bar", "document.getElementById('chat-fab').getBoundingClientRect().bottom <= document.getElementById('tabbar').getBoundingClientRect().top")
             page.screenshot(path=f"{OUT}/phone-home-tabs.png")
         else:
@@ -179,8 +185,9 @@ with sync_playwright() as p:
         check(page, f"{label} back to live auction tab", "document.querySelectorAll('.hb-rrow').length===10")
         # live auction tracker: the committed file (before the auction), then a simulated live feed
         page.click("#hb-auc-tabs [data-t=track]"); page.wait_for_timeout(1500)
-        check(page, f"{label} tracker pre: countdown + 10 teams + what to watch",
-              "!!document.querySelector('#hb-track [data-hb-count]') && document.querySelectorAll('.lt-row').length===10 && document.querySelectorAll('#hb-track .fp-team').length===10")
+        # before the auction: countdown and what to watch; once the committed file says it is over: the result
+        check(page, f"{label} tracker from the committed file: 10 teams, then countdown + what to watch, or the result",
+              "document.querySelectorAll('.lt-row').length===10 && ((!!document.querySelector('#hb-track [data-hb-count]') && document.querySelectorAll('#hb-track .fp-team').length===10) || /Auction complete/.test(document.getElementById('hb-track').innerText))")
         check(page, f"{label} tracker pre: updated stamp", "/Updated .*IST/.test(document.querySelector('.lt-stamp')?.textContent||'')")
         page.screenshot(path=f"{OUT}/{label}-tracker-pre.png", full_page=True)
         sim = json.load(open("tests/fixtures/live-2027-sim.json"))
