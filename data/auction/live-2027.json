@@ -3,31 +3,40 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T06:02:29Z",
- "checked": "2026-12-16T06:02:29Z",
+ "updated": "2026-12-16T06:07:57Z",
+ "checked": "2026-12-16T06:07:57Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
-  "ok": false,
-  "lastOk": "2026-12-16T06:02:29Z",
-  "errors": [
-   {
-    "feed": "unsold",
-    "error": "TimeoutError: The read operation timed out",
-    "since": "2026-12-16T06:02:29Z"
-   }
-  ]
+  "ok": true,
+  "lastOk": "2026-12-16T06:07:57Z",
+  "errors": []
  },
  "counts": {
   "sold": 0,
-  "unsold": 0,
+  "unsold": 2,
   "spent": 0,
   "overseasSold": 0,
   "manual": 0
  },
  "sold": [],
- "unsold": [],
+ "unsold": [
+  {
+   "player": "Devon Conway",
+   "base": 2.0,
+   "overseas": true,
+   "role": "bat",
+   "source": "official"
+  },
+  {
+   "player": "Mayank Agarwal",
+   "base": 0.75,
+   "overseas": false,
+   "role": "bat",
+   "source": "official"
+  }
+ ],
  "purses": {
   "CSK": {
    "start": 28.05,
@@ -103,11 +112,11 @@
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 40.15,
-    "squad": 18,
-    "overseas": 5
+    "left": 38.15,
+    "squad": 19,
+    "overseas": 6
    },
-   "check": "ok"
+   "check": "diff"
   },
   "DC": {
    "start": 39.5,
@@ -246,17 +255,17 @@
    "bought": 0
   },
   "SRH": {
-   "left": 40.15,
-   "players": 18,
-   "overseas": 5,
-   "bought": 0
+   "left": 38.15,
+   "players": 19,
+   "overseas": 6,
+   "bought": 1
   }
  },
  "checks": [
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 28.05, official 34.05), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
+   "detail": "differs for CSK (ours 28.05, official 34.05), SRH (ours 40.15, official 38.15), PBKS (ours 17.60, official 24.60), LSG (ours 47.45, official 50.85)"
   }
  ]
 }
