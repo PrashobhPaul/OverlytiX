@@ -67,5 +67,6 @@ jobs:
             echo "No data changes."
           else
             git commit -m "data: rebuild history from Cricsheet"
-            git push
+            for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done   # main moves often (news every 30 min)
+            exit 1
           fi
