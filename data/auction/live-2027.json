@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:01:51Z",
- "checked": "2026-12-16T08:01:51Z",
+ "updated": "2026-12-16T08:06:59Z",
+ "checked": "2026-12-16T08:06:59Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T08:01:51Z",
+  "lastOk": "2026-12-16T08:06:59Z",
   "errors": []
  },
  "counts": {
-  "sold": 14,
-  "unsold": 19,
-  "spent": 79.7,
+  "sold": 15,
+  "unsold": 21,
+  "spent": 81.3,
   "overseasSold": 7,
   "manual": 0
  },
@@ -202,6 +202,19 @@
    "set": "UBA1",
    "lot": 38,
    "seenAt": "2026-12-16T08:01:51Z"
+  },
+  {
+   "player": "Shahrukh Khan",
+   "team": "RCB",
+   "price": 1.6,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UBA1",
+   "lot": 37,
+   "seenAt": "2026-12-16T08:05:58Z"
   }
  ],
  "unsold": [
@@ -323,6 +336,24 @@
    "lot": 31
   },
   {
+   "player": "Himmat Singh",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA1",
+   "lot": 32
+  },
+  {
+   "player": "Mahipal Lomror",
+   "base": 0.4,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA1",
+   "lot": 33
+  },
+  {
    "player": "Pukhraj Mann",
    "base": 0.3,
    "overseas": false,
@@ -406,16 +437,16 @@
   },
   "RCB": {
    "start": 14.15,
-   "spent": 0,
-   "left": 14.15,
-   "bought": 0,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 1.6,
+   "left": 12.55,
+   "bought": 1,
+   "squad": 21,
+   "slotsLeft": 4,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 14.15,
-    "squad": 20,
+    "left": 12.55,
+    "squad": 21,
     "overseas": 7
    },
    "check": "ok"
@@ -583,10 +614,10 @@
    "bought": 0
   },
   "RCB": {
-   "left": 14.15,
-   "players": 20,
+   "left": 12.55,
+   "players": 21,
    "overseas": 7,
-   "bought": 0
+   "bought": 1
   },
   "SRH": {
    "left": 34.35,
