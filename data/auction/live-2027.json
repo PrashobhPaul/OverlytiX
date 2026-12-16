@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:37:43Z",
- "checked": "2026-12-16T09:37:43Z",
+ "updated": "2026-12-16T09:46:56Z",
+ "checked": "2026-12-16T09:46:56Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:37:43Z",
+  "lastOk": "2026-12-16T09:46:56Z",
   "errors": []
  },
  "counts": {
-  "sold": 23,
-  "unsold": 26,
-  "spent": 115.25,
+  "sold": 26,
+  "unsold": 28,
+  "spent": 118.85,
   "overseasSold": 7,
   "manual": 0
  },
@@ -319,6 +319,45 @@
    "set": "UWK1",
    "lot": 53,
    "seenAt": "2026-12-16T09:37:43Z"
+  },
+  {
+   "player": "Abishek Porel",
+   "team": "SRH",
+   "price": 3.0,
+   "base": 0.4,
+   "overseas": false,
+   "role": "wk",
+   "rtm": false,
+   "source": "official",
+   "set": "UWK1",
+   "lot": 48,
+   "seenAt": "2026-12-16T09:42:51Z"
+  },
+  {
+   "player": "Abhilash Shetty",
+   "team": "SRH",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA1",
+   "lot": 56,
+   "seenAt": "2026-12-16T09:45:55Z"
+  },
+  {
+   "player": "Pratyush Kumar",
+   "team": "RCB",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA1",
+   "lot": 61,
+   "seenAt": "2026-12-16T09:46:56Z"
   }
  ],
  "unsold": [
@@ -530,6 +569,24 @@
    "lot": 50
   },
   {
+   "player": "SDNV Prasad",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK1",
+   "lot": 52
+  },
+  {
+   "player": "Yash Dalal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "wk",
+   "source": "official",
+   "set": "UWK1",
+   "lot": 55
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -586,16 +643,16 @@
   },
   "RCB": {
    "start": 14.15,
-   "spent": 1.9,
-   "left": 12.25,
-   "bought": 2,
-   "squad": 22,
-   "slotsLeft": 3,
+   "spent": 2.2,
+   "left": 11.95,
+   "bought": 3,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 12.25,
-    "squad": 22,
+    "left": 11.95,
+    "squad": 23,
     "overseas": 7
    },
    "check": "ok"
@@ -618,16 +675,16 @@
   },
   "SRH": {
    "start": 40.15,
-   "spent": 9.0,
-   "left": 31.15,
-   "bought": 3,
-   "squad": 21,
-   "slotsLeft": 4,
+   "spent": 12.3,
+   "left": 27.85,
+   "bought": 5,
+   "squad": 23,
+   "slotsLeft": 2,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 31.15,
-    "squad": 21,
+    "left": 27.85,
+    "squad": 23,
     "overseas": 7
    },
    "check": "ok"
@@ -763,16 +820,16 @@
    "bought": 1
   },
   "RCB": {
-   "left": 12.25,
-   "players": 22,
-   "overseas": 7,
-   "bought": 2
-  },
-  "SRH": {
-   "left": 31.15,
-   "players": 21,
+   "left": 11.95,
+   "players": 23,
    "overseas": 7,
    "bought": 3
+  },
+  "SRH": {
+   "left": 27.85,
+   "players": 23,
+   "overseas": 7,
+   "bought": 5
   }
  },
  "checks": [
