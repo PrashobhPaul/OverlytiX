@@ -3,21 +3,21 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T12:56:31Z",
- "checked": "2026-12-16T12:56:31Z",
+ "updated": "2026-12-16T13:01:38Z",
+ "checked": "2026-12-16T13:01:38Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T12:56:31Z",
+  "lastOk": "2026-12-16T13:01:38Z",
   "errors": []
  },
  "counts": {
-  "sold": 60,
-  "unsold": 66,
-  "spent": 218.5,
-  "overseasSold": 17,
+  "sold": 63,
+  "unsold": 67,
+  "spent": 219.4,
+  "overseasSold": 18,
   "manual": 0
  },
  "sold": [
@@ -798,6 +798,45 @@
    "set": "FA4",
    "lot": 188,
    "seenAt": "2026-12-16T12:56:31Z"
+  },
+  {
+   "player": "JJ Basson",
+   "team": "RR",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": true,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA4",
+   "lot": 212,
+   "seenAt": "2026-12-16T12:59:36Z"
+  },
+  {
+   "player": "Yash Rathod",
+   "team": "GT",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL8",
+   "lot": 274,
+   "seenAt": "2026-12-16T13:01:38Z"
+  },
+  {
+   "player": "Rohan Rana",
+   "team": "LSG",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "ar",
+   "rtm": false,
+   "source": "official",
+   "set": "UAL9",
+   "lot": 280,
+   "seenAt": "2026-12-16T13:01:38Z"
   }
  ],
  "unsold": [
@@ -1288,6 +1327,24 @@
    "lot": 220
   },
   {
+   "player": "Anmol Sharma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA5",
+   "lot": 222
+  },
+  {
+   "player": "S Sooraj Varma",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "source": "official",
+   "set": "UBA6",
+   "lot": 241
+  },
+  {
    "player": "Aman Khan",
    "base": 0.3,
    "overseas": false,
@@ -1295,15 +1352,6 @@
    "source": "official",
    "set": "UAL6",
    "lot": 245
-  },
-  {
-   "player": "Yash Rathod",
-   "base": 0.3,
-   "overseas": false,
-   "role": "ar",
-   "source": "official",
-   "set": "UAL8",
-   "lot": 274
   },
   {
    "player": "Devon Conway",
@@ -1491,48 +1539,48 @@
   },
   "RR": {
    "start": 27.05,
-   "spent": 25.4,
-   "left": 1.65,
-   "bought": 5,
-   "squad": 24,
-   "slotsLeft": 1,
-   "overseasLeft": 1,
-   "overseas": 7,
+   "spent": 25.7,
+   "left": 1.35,
+   "bought": 6,
+   "squad": 25,
+   "slotsLeft": 0,
+   "overseasLeft": 0,
+   "overseas": 8,
    "official": {
-    "left": 1.65,
-    "squad": 24,
-    "overseas": 7
+    "left": 1.35,
+    "squad": 25,
+    "overseas": 8
    },
    "check": "ok"
   },
   "GT": {
    "start": 9.05,
-   "spent": 3.5,
-   "left": 5.55,
-   "bought": 2,
-   "squad": 24,
-   "slotsLeft": 1,
+   "spent": 3.8,
+   "left": 5.25,
+   "bought": 3,
+   "squad": 25,
+   "slotsLeft": 0,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 5.55,
-    "squad": 24,
+    "left": 5.25,
+    "squad": 25,
     "overseas": 7
    },
    "check": "ok"
   },
   "LSG": {
    "start": 47.45,
-   "spent": 33.45,
-   "left": 14.0,
-   "bought": 6,
-   "squad": 24,
-   "slotsLeft": 1,
+   "spent": 33.75,
+   "left": 13.7,
+   "bought": 7,
+   "squad": 25,
+   "slotsLeft": 0,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 17.4,
-    "squad": 23,
+    "left": 17.1,
+    "squad": 24,
     "overseas": 6
    },
    "check": "diff"
@@ -1552,10 +1600,10 @@
    "bought": 9
   },
   "GT": {
-   "left": 5.55,
-   "players": 24,
+   "left": 5.25,
+   "players": 25,
    "overseas": 7,
-   "bought": 2
+   "bought": 3
   },
   "KKR": {
    "left": 11.0,
@@ -1564,10 +1612,10 @@
    "bought": 7
   },
   "LSG": {
-   "left": 17.4,
-   "players": 23,
+   "left": 17.1,
+   "players": 24,
    "overseas": 6,
-   "bought": 6
+   "bought": 7
   },
   "MI": {
    "left": 0.15,
@@ -1582,10 +1630,10 @@
    "bought": 4
   },
   "RR": {
-   "left": 1.65,
-   "players": 24,
-   "overseas": 7,
-   "bought": 5
+   "left": 1.35,
+   "players": 25,
+   "overseas": 8,
+   "bought": 6
   },
   "RCB": {
    "left": 9.65,
@@ -1604,7 +1652,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 14.00, official 17.40)"
+   "detail": "differs for CSK (ours 13.35, official 19.35), PBKS (ours 7.75, official 14.75), LSG (ours 13.70, official 17.10)"
   },
   {
    "check": "purse and slot limits",
