@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T08:33:44Z",
- "checked": "2026-12-16T09:04:38Z",
+ "updated": "2026-12-16T09:19:15Z",
+ "checked": "2026-12-16T09:19:15Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:04:38Z",
+  "lastOk": "2026-12-16T09:19:15Z",
   "errors": []
  },
  "counts": {
-  "sold": 20,
+  "sold": 21,
   "unsold": 24,
-  "spent": 91.5,
+  "spent": 94.7,
   "overseasSold": 7,
   "manual": 0
  },
@@ -280,6 +280,19 @@
    "set": "UAL1",
    "lot": 43,
    "seenAt": "2026-12-16T08:20:20Z"
+  },
+  {
+   "player": "Ravi Singh",
+   "team": "SRH",
+   "price": 3.2,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bat",
+   "rtm": false,
+   "source": "official",
+   "set": "UWK1",
+   "lot": 51,
+   "seenAt": "2026-12-16T09:19:15Z"
   }
  ],
  "unsold": [
@@ -561,16 +574,16 @@
   },
   "SRH": {
    "start": 40.15,
-   "spent": 5.8,
-   "left": 34.35,
-   "bought": 2,
-   "squad": 20,
-   "slotsLeft": 5,
+   "spent": 9.0,
+   "left": 31.15,
+   "bought": 3,
+   "squad": 21,
+   "slotsLeft": 4,
    "overseasLeft": 1,
    "overseas": 7,
    "official": {
-    "left": 34.35,
-    "squad": 20,
+    "left": 31.15,
+    "squad": 21,
     "overseas": 7
    },
    "check": "ok"
@@ -712,10 +725,10 @@
    "bought": 2
   },
   "SRH": {
-   "left": 34.35,
-   "players": 20,
+   "left": 31.15,
+   "players": 21,
    "overseas": 7,
-   "bought": 2
+   "bought": 3
   }
  },
  "checks": [
