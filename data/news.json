@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-15T13:19:10Z",
+ "generatedAt": "2026-12-16T02:36:05Z",
  "windowDays": 5,
  "counts": {
-  "reported": 20,
-  "unconfirmed": 5,
-  "official": 4,
-  "analysis": 6
+  "analysis": 8,
+  "unconfirmed": 6,
+  "reported": 23,
+  "official": 4
  },
  "feeds": [
   {
@@ -45,6 +45,120 @@
   }
  ],
  "stories": [
+  {
+   "id": "57a6e541fd",
+   "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T02:32:33Z",
+   "lastUpdate": "2026-12-16T02:32:33Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05WMUd5amk4R0xOY0otNzFaS0U2RzJUZkt1SVRuYTB4TkJPSjJldGdBWlo0UDIyOG5vTEVMZ0Faa3Ezb2RfaW83ZlhibmNKM0h0dHZaY0lzeUxTenoxMGhDc2QyVXlQVU5hekltbFlmWlFibFdnLUNVay0xbHc0cFlLam5Hd1lSamtrcU40YmRTcWhEaDZkQU1LRGxJTEN2MjE1eUYtNl9MUXM1?oc=5",
+     "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
+     "time": "2026-12-16T02:32:33Z"
+    }
+   ]
+  },
+  {
+   "id": "37110bd650",
+   "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-15T21:00:12Z",
+   "lastUpdate": "2026-12-15T21:00:12Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
+     "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+     "time": "2026-12-15T21:00:12Z"
+    }
+   ]
+  },
+  {
+   "id": "e5b8d4ba4e",
+   "title": "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T18:56:47Z",
+   "lastUpdate": "2026-12-15T18:56:47Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzZxSkxIYzZpOWZsUGJtREEtT0Mxd2g1NHBLVUpsdlJpMkhaWDAyblRWWWN6OWMzbjduZE0xZGpSQm1PWWhyMTdfNkt2eHU5LWVLU2ZwWUNHc2x5d0dKRUZMVi1lRWE5S0cwRWtUZEh6Vld0NlkwOEN1b1Y1eEhvZ2dfajIzNVg2cGNTWFVRY3FPUHFOckFid1NHMTZiZ25JUjFya2FQazA0YWtHZTduejdLR2xLc1ZiWXfSAcsBQVVfeXFMUHJSLTJHdVZhLWtWQXQwLUFVdll4LUpBemY2dC1yYWZGTmhILTgyZS1lTnpQYlUyeVJ6MTBBcWFIdUxva2hQb2tCLVhpUmRPUFowenBVT1hSU2ZOd0s3VHZKMmx4MzNwek9pZUd2LUM4R1hRNmNGM0tBVjBtRE9VaU9JbEs5RVVHZ2ZNdjJiT29SSllzMHRtMWpCdzU2VWwyY25SWUJaR2ZBT3hwQmV5SXZkM2YxenNHTWRYU2JKZ01mMG81ZkhTT0ZLN0U?oc=5",
+     "title": "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
+     "time": "2026-12-15T18:56:47Z"
+    }
+   ]
+  },
+  {
+   "id": "6d7ec12384",
+   "title": "IPL 2027 Auction: Live updates, player & squad lists",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T14:33:31Z",
+   "lastUpdate": "2026-12-15T14:33:31Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hYlhJR1h1YXJFV0piTjRJSy1DeXdYU0xOLV9Bc0tJTkZaWUtoVmc5QXBVZE0zT1ZCVlNoVEs1b1QxbHFaU0tLWWpiVTdnSzd3QnpWODNoMWQwb0VwTERDbUxCZkJSbDI2Z1l4WmdSZ2RHYlV1dm5FLUpn?oc=5",
+     "title": "IPL 2027 Auction: Live updates, player & squad lists",
+     "time": "2026-12-15T14:33:31Z"
+    }
+   ]
+  },
+  {
+   "id": "33321b27bf",
+   "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T14:21:00Z",
+   "lastUpdate": "2026-12-15T14:21:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmRZOEVnRGRvTDJUWklNRy1rUVZzZGt3WlpQNTRZZFliVW9oUnNIaF9PSDBTWEZCWVFJV2x1V2NaQWN2NjVsMnBrQTFEZDJpVnJzbDZVeEZoNkFVVWMtNGdoYTBXVVUwNFoxTVRla3pqM1V4NG1UUng0WkpoLU1tR2hIbUxzVGZWOXhWNzJCRU15TFlTOHUwdi1CSERiSGEyZGNXRzN1ZG8xT1B1U3dMdHA3b3RiR29NOGJYLVhPTmRTWUp3QkE2MFBFa3ltLTDSAeABQVVfeXFMT1U5V2w0X3pXeWRmbWMtVGl0OFRRQ1h0Sk4zdHdrV0hOZ0pDbmpnNWxISGRIcHZvS1ZKS1hMbjZic0dnOU9SSnR2ME9QNEpBQUpTVm1jZk1mY3RjdU8wVXBhelNKQW83ZHo5UW5uRlM0LWp2Q1FwQjhPTkhwRkdDOW95VFoyOE9UREctYU5PeTZURXZGbGVrWG5BdkMzakN4UGRSX1U2MF9RU0VCaDdkd3BYc01vRUgtRjUxMzhUdmFUbVlvWWFoNlNMLVFOMDBFVkp2aW9kNzRjQ2dRdHdvZlA?oc=5",
+     "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
+     "time": "2026-12-15T14:21:00Z"
+    }
+   ]
+  },
+  {
+   "id": "0505722366",
+   "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-15T13:26:54Z",
+   "lastUpdate": "2026-12-15T13:26:54Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1rYmprZU00NjljeGstbTNvVE5yNEE3MFZMbjI5S3hqRjFqV2hGQ2J4RXlwR0RDTURienB6RXg3VUlNSGk0cGVITjExTEN0cS02RzE4bnpMdkFfVHBmVmdUZHpHUDFONkdCN0NlYUNqZzlab1Nlanh3Sl9ZWmlBZmlqTUtvbzBBXzItbnl0V2tSaW9QSWtoejZUenJMcGR6U09FeUswY19Kd2s3QlNRb3ZjUlBseUlnOW51QUdPQ0lJV25lTkxyWVF6TzV0dUFD?oc=5",
+     "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
+     "time": "2026-12-15T13:26:54Z"
+    }
+   ]
+  },
   {
    "id": "27f69591a0",
    "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
@@ -152,6 +266,32 @@
    ]
   },
   {
+   "id": "3313fa441b",
+   "title": "IPL 2027 auction - Who'll be the most expensive buy? Which big name with go unsold?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-14T22:30:00Z",
+   "lastUpdate": "2026-12-15T08:00:00Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnN2aWhCMS04WjRid0lRUjZZMEtNWlJraVhqaEl2ekFJSXhRRFZnUE10eWt0LWU0bTI4dGw0ZkxNZ1M1ZXFPSE1CQU9YRkk4N3NhLU9TWXBDcm5ZdEZjcVRtbGVJWVZQbVd2REsxdDhHT2NDUUwtMUl0clFYU2xzRmV3Q1RZYThBZTF1QUhhaFdmM1hWSk9EVUNLTUp6M3BXN1R0M3lOajhMbHFEbUtZdlltVjl4dWJa?oc=5",
+     "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
+     "time": "2026-12-14T22:30:00Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMF9PLUZwQjBIOTB1WVdCWlN4RTlGY09jbVVSS3BiTGNRYmlMajhDYXYyWkI3ZmtsZEpiNnl2UW1pS1RJWXd3U2d0TWk2ZDRyRktkRUFOeFNWejlFVVVPR1JaU2xWN2dVTUZhVFVZUkRKbXRtX1NnZW5yd3liczJlR3NVUmZvTDNJaHVneU5kbnBqTEo2WjFzTGc1ZURRbWxpeDB4WnRhdUM4aHhJaWhMck9EaFpKYUxLX1ZfNUk4MHBBM2pqaUE?oc=5",
+     "title": "IPL 2027 auction - Who'll be the most expensive buy? Which big name with go unsold?",
+     "time": "2026-12-15T08:00:00Z"
+    }
+   ]
+  },
+  {
    "id": "97da6fecec",
    "title": "TATA IPL Auction 2027 in Goa...Loading!",
    "by": "IPL",
@@ -207,25 +347,6 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
      "time": "2026-12-14T22:31:16Z"
-    }
-   ]
-  },
-  {
-   "id": "3313fa441b",
-   "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-14T00:14:55Z",
-   "lastUpdate": "2026-12-14T22:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnN2aWhCMS04WjRid0lRUjZZMEtNWlJraVhqaEl2ekFJSXhRRFZnUE10eWt0LWU0bTI4dGw0ZkxNZ1M1ZXFPSE1CQU9YRkk4N3NhLU9TWXBDcm5ZdEZjcVRtbGVJWVZQbVd2REsxdDhHT2NDUUwtMUl0clFYU2xzRmV3Q1RZYThBZTF1QUhhaFdmM1hWSk9EVUNLTUp6M3BXN1R0M3lOajhMbHFEbUtZdlltVjl4dWJa?oc=5",
-     "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
-     "time": "2026-12-14T22:30:00Z"
     }
    ]
   },
@@ -479,7 +600,7 @@
   },
   {
    "id": "4152ab944b",
-   "title": "IPL 2027 - Australia's Mitchell Marsh retires from IPL to play in PSL",
+   "title": "Mitchell Marsh retires from IPL to play PSL",
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
@@ -497,8 +618,8 @@
     {
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQQ?oc=5",
-     "title": "IPL 2027 - Australia's Mitchell Marsh retires from IPL to play in PSL",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc=5",
+     "title": "Mitchell Marsh retires from IPL to play PSL",
      "time": "2026-12-13T11:51:09Z"
     }
    ]
@@ -543,21 +664,14 @@
   },
   {
    "id": "8d5afbe4a9",
-   "title": "Uncapped players to watch out for at the IPL 2027 auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
+   "title": "IPL 2027 Auction: Ten uncapped players to watch out for",
+   "by": "Cricbuzz",
+   "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-10T14:08:00Z",
+   "firstSeen": "2026-12-13T03:13:21Z",
    "lastUpdate": "2026-12-13T03:13:21Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espn.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSVlnSVJiZEpYSDVLM29lS2NGOFNadGhjWUF5NFBfbDluYWo5ZWl6YXBIalVHS0NzSUpmRjRzWmwwWlQ4UDZFdWpGSWZhTGloemladnQwRy1pLXM1c1MyNm05Vm5VdW9WQXBoMFprazRQNGpvMVUyZlY5ZGU2TmVDTW84R0tvT296VmI3aTF5Mkh5cElzVlhV?oc=5",
-     "title": "Uncapped players to watch out for at the IPL 2027 auction",
-     "time": "2026-12-10T14:08:00Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
