@@ -3,20 +3,20 @@
  "status": "live",
  "officialStatus": "live",
  "start": "2026-12-16T11:00:00+05:30",
- "updated": "2026-12-16T09:46:56Z",
- "checked": "2026-12-16T09:46:56Z",
+ "updated": "2026-12-16T09:52:04Z",
+ "checked": "2026-12-16T09:52:04Z",
  "source": {
   "label": "iplt20.com auction feeds (the JSON behind the official auction page)",
   "page": "https://www.iplt20.com/auction/2027",
   "feeds": "https://www.iplt20.com/api/bff/auction/2027/{sold,unsold,teams}",
   "ok": true,
-  "lastOk": "2026-12-16T09:46:56Z",
+  "lastOk": "2026-12-16T09:52:04Z",
   "errors": []
  },
  "counts": {
-  "sold": 26,
-  "unsold": 28,
-  "spent": 118.85,
+  "sold": 28,
+  "unsold": 32,
+  "spent": 119.45,
   "overseasSold": 7,
   "manual": 0
  },
@@ -358,6 +358,32 @@
    "set": "UFA1",
    "lot": 61,
    "seenAt": "2026-12-16T09:46:56Z"
+  },
+  {
+   "player": "Onkar Tarmale",
+   "team": "KKR",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA1",
+   "lot": 60,
+   "seenAt": "2026-12-16T09:50:01Z"
+  },
+  {
+   "player": "Raj Limbani",
+   "team": "LSG",
+   "price": 0.3,
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "rtm": false,
+   "source": "official",
+   "set": "UFA1",
+   "lot": 62,
+   "seenAt": "2026-12-16T09:52:04Z"
   }
  ],
  "unsold": [
@@ -587,6 +613,42 @@
    "lot": 55
   },
   {
+   "player": "Mohammed Izhar",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA1",
+   "lot": 57
+  },
+  {
+   "player": "Money Grewal",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA1",
+   "lot": 58
+  },
+  {
+   "player": "Naman Tiwari",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA1",
+   "lot": 59
+  },
+  {
+   "player": "Satyanarayana Raju",
+   "base": 0.3,
+   "overseas": false,
+   "role": "bowl",
+   "source": "official",
+   "set": "UFA1",
+   "lot": 63
+  },
+  {
    "player": "Devon Conway",
    "base": 2.0,
    "overseas": true,
@@ -659,16 +721,16 @@
   },
   "KKR": {
    "start": 41.65,
-   "spent": 20.0,
-   "left": 21.65,
-   "bought": 2,
-   "squad": 19,
-   "slotsLeft": 6,
+   "spent": 20.3,
+   "left": 21.35,
+   "bought": 3,
+   "squad": 20,
+   "slotsLeft": 5,
    "overseasLeft": 2,
    "overseas": 6,
    "official": {
-    "left": 21.65,
-    "squad": 19,
+    "left": 21.35,
+    "squad": 20,
     "overseas": 6
    },
    "check": "ok"
@@ -755,16 +817,16 @@
   },
   "LSG": {
    "start": 47.45,
-   "spent": 30.15,
-   "left": 17.3,
-   "bought": 3,
-   "squad": 21,
-   "slotsLeft": 4,
+   "spent": 30.45,
+   "left": 17.0,
+   "bought": 4,
+   "squad": 22,
+   "slotsLeft": 3,
    "overseasLeft": 3,
    "overseas": 5,
    "official": {
-    "left": 20.7,
-    "squad": 20,
+    "left": 20.4,
+    "squad": 21,
     "overseas": 4
    },
    "check": "diff"
@@ -790,16 +852,16 @@
    "bought": 1
   },
   "KKR": {
-   "left": 21.65,
-   "players": 19,
+   "left": 21.35,
+   "players": 20,
    "overseas": 6,
-   "bought": 2
+   "bought": 3
   },
   "LSG": {
-   "left": 20.7,
-   "players": 20,
+   "left": 20.4,
+   "players": 21,
    "overseas": 4,
-   "bought": 3
+   "bought": 4
   },
   "MI": {
    "left": 2.25,
@@ -836,7 +898,7 @@
   {
    "check": "purses vs official teams feed",
    "ok": false,
-   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 17.30, official 20.70)"
+   "detail": "differs for CSK (ours 18.85, official 24.85), PBKS (ours 8.40, official 15.40), LSG (ours 17.00, official 20.40)"
   }
  ]
 }
