@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T03:31:58Z",
+ "generatedAt": "2026-12-17T09:37:50Z",
  "windowDays": 5,
  "counts": {
-  "official": 26,
-  "unconfirmed": 10,
-  "analysis": 9,
-  "reported": 35
+  "official": 25,
+  "reported": 37,
+  "unconfirmed": 9,
+  "analysis": 9
  },
  "feeds": [
   {
@@ -46,12 +46,119 @@
  ],
  "stories": [
   {
-   "id": "a6ae6c9d1d",
-   "title": "TATA IPL Player Auction 2027: Top Buys",
+   "id": "97da6fecec",
+   "title": "TATA IPL Auction 2027 in Goa...Loading!",
    "by": "IPL",
    "status": "official",
    "teams": [],
-   "firstSeen": "2026-12-16T15:29:00Z",
+   "firstSeen": "2026-12-15T04:30:00Z",
+   "lastUpdate": "2026-12-17T08:30:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEtqQTJCbmlEYWtPMGNoaU9GcF9wbjZoOFVKbmxGMm51Wlc2VXNiYWRrS08tZHRkX0tCc0xDTjBtcFBnQnNpMTNVeHpOM1JqbzRWYWpSNHV2bE1ILWgxQWhYQ3hyMzRzUWFTb2xaamx4UUJJMHBDa3p3NUtqM0VSbmJFRy0wNW9Hemh3YndyQmxqQThlTXZJR1BrU3Rwdm9na1pJSTl5a1BORktaOGkxTl96Wl9tYnljMWZFS09LWGJDUHprSmc?oc=5",
+     "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
+     "time": "2026-12-17T08:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a42c607705",
+   "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-17T07:29:00Z",
+   "lastUpdate": "2026-12-17T07:29:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espn.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmd3ZlA1d3JlSUZXYUFia2RQd0hLVFQ5X1FCblBuVGZNYTFwU284Ynk1OXRON0VNdlZYZDhZcE1hTmx6TU03Tmc4NmY0SHVSRmtqeERUY2ctVmpKZ210bGF2WFpYdFVObm1YdzZrQzBxYW1pRVJXOEctZkhLVlVGVGM3aU9FNVhabDQ3aHVuRm1WMVp2ZFUyVThaSUVoVlFhelpYeUJuY1BOdGNxeUVtV1E2NktsRGhwYVNEdUNlX1prWjY3Tml1RVhiMmFOMk9vZGUyRG5BV0tiZms?oc=5",
+     "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
+     "time": "2026-12-17T07:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": "679cfd0614",
+   "title": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-17T07:06:51Z",
+   "lastUpdate": "2026-12-17T07:06:51Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2k5NE83aktoaVNuQmlmdUhNTTZwQW5EcGxUQ0wtcENQX0NMTXI2WWszOHZVSzU2QkJrVHFoX2dnT3RKek5yVzU5RzNIdkJqcU1SSWpZTVZITGlEWmI0MzlwOFktUlB2clAyc0UwdHN1S1U3alI1M0hteXhLUnZMRnktTm5udVgxN0RkanE1MEFWRUMxcENhOW56NThONnpKZ2gzZGtfTzQxQzFtQ2tOdFE4bGg?oc=5",
+     "title": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane",
+     "time": "2026-12-17T07:06:51Z"
+    }
+   ]
+  },
+  {
+   "id": "c9ac5834c6",
+   "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-17T04:37:00Z",
+   "lastUpdate": "2026-12-17T04:37:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmY0Tll3dzc0R2RGTTZMRHhsZ1lRU3NFaUsweVhFNVZQQ3M1WGlWWVhJM1pkVnNmNWRNZWVTd19RRlU1TGxwRFJUNU1FYjVaNzduaDE2S3BDMFlhX2llSDA3ZEtMclJ3VlRoMWp6aHZYWXI1aXUwa1Z2RUJWLXJzMk5xQlgxbkhLSWJSRWhNcWQ1OHdIeWZyNFVZRk1EMGFMQl95eEpXMlVrS0tINHRiUEE0ZGJvdHVIdVl0U0xsSdIB0AFBVV95cUxPMkExNG91b3F1NktjcVh6ZmZHbTVYUkdVMWFFSzZXVndRbk1pNkp2alpsNlJpVloxdENUT0RkUmNURnRjdUo1Q3pLdXFjSHZXNnE4eG5vSzBPaWNzcEtYOEpIQm0zaEhBSS1xU09WV3NJZFNLOEstSnVEZkN2R255RGFXX2J6NTR0dkNqVjdFQTM3a3l2TEtSSnZjc2pYMDE2YkVkbU9KUGRqLXh1SU5kYW5oQVlIQ1Q2bDRMMDhXYXZZWjRYb0xJeFpVM1BUcC1O?oc=5",
+     "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
+     "time": "2026-12-17T04:37:00Z"
+    }
+   ]
+  },
+  {
+   "id": "7bd272aabc",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG",
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T00:20:56Z",
+   "lastUpdate": "2026-12-16T20:00:35Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T11:54:16Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjF3SjFOYmUwUk0tNnJ6dy1admhOTkVDSXFMSnNkNjZiQUJ0RVNxVUsyNDRnWFpxSnk2Z2ozTmU0dnVCaWJyQlp0TTdsY1pwS3VVcEFnaUJpbS1ZdmpvOUVvR3hFWExTMU5fcVlOc2lHTG5DbDZFdXFpMk5fODFyeU4zNnlvNUpXVC1Zdk1xWVFYOWk3cWkxUmhleE5zREV5Z1VfcDVEYm5QMDYt?oc=5",
+     "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
+     "time": "2026-12-16T20:00:35Z"
+    }
+   ]
+  },
+  {
+   "id": "a6ae6c9d1d",
+   "title": "Top Uncapped Buys in TATA IPL Auction 2027",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T17:16:00Z",
    "lastUpdate": "2026-12-16T17:16:00Z",
    "publishers": 1,
    "sources": [
@@ -510,35 +617,6 @@
    ]
   },
   {
-   "id": "297099476e",
-   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "LSG",
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T00:20:56Z",
-   "lastUpdate": "2026-12-16T11:54:16Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
-     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-     "time": "2026-12-16T10:52:09Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T11:54:16Z"
-    }
-   ]
-  },
-  {
    "id": "2cb9e24626",
    "title": "Teams | TATA IPL Auction",
    "by": "IPL",
@@ -601,13 +679,13 @@
   },
   {
    "id": "671ff871ca",
-   "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
+   "title": "Historic! Pathirana fetches BIGGEST EVER TATA IPL BID at INR 28 Cr",
    "by": "IPL",
    "status": "official",
    "teams": [
     "DC"
    ],
-   "firstSeen": "2026-12-16T11:00:00Z",
+   "firstSeen": "2026-12-16T07:15:00Z",
    "lastUpdate": "2026-12-16T11:00:00Z",
    "publishers": 1,
    "sources": [
@@ -875,32 +953,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
-    }
-   ]
-  },
-  {
-   "id": "7bd272aabc",
-   "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T06:46:36Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
-     "title": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
-     "time": "2026-12-16T06:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
-     "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-     "time": "2026-12-16T06:46:36Z"
     }
    ]
   },
@@ -1585,25 +1637,6 @@
    ]
   },
   {
-   "id": "97da6fecec",
-   "title": "TATA IPL Auction 2027 in Goa...Loading!",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-15T04:30:00Z",
-   "lastUpdate": "2026-12-15T04:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RT3JLWkpjN0sxbDMwRGJFejJsNlZta1hpQU96cW41ZDdsendCNzdKTXlXemlGZGZhLUxmLXo3eGJvcExpSFY0aVdtUkdLQVJvbm9xRE56bzdfX0pnS0pEc01sWEMzMG5SMXFHb0J5cHRId09GV1U3T3hKUGFTMHc?oc=5",
-     "title": "TATA IPL Auction 2027 in Goa...Loading!",
-     "time": "2026-12-15T04:30:00Z"
-    }
-   ]
-  },
-  {
    "id": "109991c185",
    "title": "Why Mumbai Indians went back to Rohit Sharma?",
    "by": "Cricbuzz",
@@ -1640,46 +1673,6 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
      "time": "2026-12-14T22:31:16Z"
-    }
-   ]
-  },
-  {
-   "id": "e7d22cdbbe",
-   "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-14T17:05:59Z",
-   "lastUpdate": "2026-12-14T17:05:59Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHhmTVgtTFFyNmR4RWd1TkN2R0FMcHRNT2NzM1FyLVZrTkNuR1BUQ002TTFHSjBMTkMwZGVhSU1nYzZyb0F5OVlJQW1FV25QNXJqaTRpVDdMN0h6NHJ2ZXBPUlB0YlhOWWdjWkRuUkFGNWxPZGxaVUF3N05pNzRlQzJrekhhS3lnYmVLcDloU0JES0E1blZqMzJEME5iTDJkRVBqMXdnN2JUMEhzOXhEZVlRQlI?oc=5",
-     "title": "IPL 2027 player auction: Overseas withdrawals likely to dominate BCCI-franchise meeting in Goa",
-     "time": "2026-12-14T17:05:59Z"
-    }
-   ]
-  },
-  {
-   "id": "8f45f6220f",
-   "title": "2️⃣0️⃣ players retained. 5️⃣ slots to fill. One big question. 👀 | IPL 2027 Auction | RCB 12th Man TV",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-14T15:52:11Z",
-   "lastUpdate": "2026-12-14T15:52:11Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjM0a1d4R0hjbWpWNUdHc1pKZ2FHQU8wX3pERkFTcTI1dHNHTzV3Y0Utdnc5RzVpU1RvRW8wRzdiQmhabHVhcWJrMjdkOWU3YTJfSXV4cWwwbXNTd2lMNDI2bDN0NzkzMGx0TkRxUFpkbG1nVGxCZUxoNXZIZWZuaEhBSFViUmVkVE1QY3FxZTJvLUp1REhqeWI5VjBoNkJVeGRvVy1vMzhlZU1WV0FBOWVMTF96bTltWGVZLTZMVG1kNkVFck91NVhvSGg?oc=5",
-     "title": "2️⃣0️⃣ players retained. 5️⃣ slots to fill. One big question. 👀 | IPL 2027 Auction | RCB 12th Man TV",
-     "time": "2026-12-14T15:52:11Z"
     }
    ]
   }
