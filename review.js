@@ -35,7 +35,7 @@
   var Q1 = { Yes: ['ok', 'Fixed'], Mostly: ['ok', 'Mostly fixed'], Partly: ['mid', 'Partly fixed'], No: ['bad', 'Not fixed'] };
   var Q2 = { 'Matched our plan': ['ok', 'Matched our plan'], 'Partly our plan': ['mid', 'Partly our plan'], 'Own route': ['neu', 'Own route'], 'Took worse options': ['bad', 'Took worse options'] };
   var Q3 = { Yes: ['bad', 'Yes'], Maybe: ['mid', 'Maybe'], No: ['ok', 'No'] };
-  var STATUS = { proof: ['✓', 'Fixed'], potential: ['◐', 'On potential'], leaky: ['!', 'Leaks runs'], open: ['✕', 'Still open'] };
+  var STATUS = { proof: ['✓', 'Fixed'], form: ['✓', 'Fixed on form'], potential: ['◐', 'On potential'], leaky: ['!', 'Leaks runs'], open: ['✕', 'Still open'] };
   var LOST = { miss: 'Should have pushed', could: 'Could have pushed', chose: 'Spent elsewhere', priced: 'Out of reach' };
   var PH = [['bat_pp', 'Powerplay batting'], ['bat_mid', 'Middle-overs batting'], ['bat_death', 'Death batting'],
     ['bowl_pp', 'Powerplay bowling'], ['bowl_mid', 'Middle-overs bowling'], ['bowl_death', 'Death bowling']];
@@ -158,7 +158,7 @@
     var h = '<div class="rv-detail" aria-live="polite">';
     h += '<div class="rv-dtop">' + logo(c) + '<div><h4>' + esc(t.name) + '</h4><div class="rv-sub">' + esc(t.headline) + '</div></div>' +
       '<div class="rv-g ' + gcls(t.grade) + '">' + esc(t.grade) + '</div></div>';
-    h += views(t);
+    h += views(t) + captain(t);
     h += '<div class="rv-parts">' + PARTS.map(function (p) {
       var v = t.parts[p[0]];
       return '<div class="rv-part"><span>' + p[1] + ' <b>' + Math.round(v) + '/' + p[2] + '</b></span><div class="rv-bar"><i style="width:' + (100 * v / p[2]).toFixed(0) + '%"></i></div></div>';
@@ -229,6 +229,8 @@
       if (b.saved) tags.push('<span class="rv-tag back">Bought back · ' + cr(b.saved) + ' cheaper</span>');
       if (!b.iplGames && b.price >= 1) tags.push('<span class="rv-tag risk">No IPL games in 2025–26</span>');
       if (b.bids >= 5) tags.push('<span class="rv-tag war">Bidding war · ' + (b.war || b.bids) + ' bids</span>');
+      if (b.out && b.out.econ != null) tags.push('<span class="rv-tag ' + (b.out.plus >= 2 ? 'leak' : b.out.plus <= 1 ? 'tight' : '') + '">Outside IPL · ' + b.out.wkts + ' wkts · economy ' + b.out.econ.toFixed(2) + ' vs ' + b.out.par.toFixed(2) + '</span>');
+      else if (b.out && b.out.sr != null) tags.push('<span class="rv-tag ' + (b.out.sr >= 1.1 * b.out.parSr ? 'tight' : '') + '">Outside IPL · ' + b.out.runs + ' runs · strike rate ' + Math.round(b.out.sr) + ' vs ' + Math.round(b.out.parSr) + '</span>');
       if (b.runs && b.runs.plus >= 2) tags.push('<span class="rv-tag leak">Leaks runs · economy ' + b.runs.econ.toFixed(2) + ' vs ' + b.runs.par.toFixed(2) + '</span>');
       else if (b.runs && b.runs.plus <= -1) tags.push('<span class="rv-tag tight">Tight · economy ' + b.runs.econ.toFixed(2) + ' vs ' + b.runs.par.toFixed(2) + '</span>');
       var bits = [b.role + (b.kind && /Bowler|All-rounder/.test(b.role) ? ' (' + b.kind + ')' : ''), b.overseas ? (b.country || 'Overseas') : 'India'];
@@ -259,13 +261,25 @@
     return h + '</div>';
   }
 
+  function captain(t) {
+    var C = t.captain;
+    if (!C) return '';
+    var rows = C.seasons.filter(function (s) { return s.inns; }).map(function (s) {
+      var good = s.sr != null && s.sr >= s.leagueSr;
+      return '<div class="rv-say"><div><b>' + s.season + '</b><small>' + s.inns + ' innings</small><em class="' + (good ? 'ok' : 'bad') + '">' + (s.sr != null ? Math.round(s.sr) : '–') + '</em></div><p>' +
+        s.runs + ' runs at a strike rate of ' + (s.sr != null ? s.sr.toFixed(1) : '–') + ' against a league rate of ' + s.leagueSr.toFixed(1) +
+        (s.econ != null ? '; ' + s.wkts + ' wickets in ' + s.overs + ' overs at economy ' + s.econ.toFixed(2) + ' (league ' + s.leagueEcon.toFixed(2) + ')' : '') + '.</p></div>';
+    }).join('');
+    return '<div class="rv-block rv-views rv-capt"><div class="rv-bh"><h5>The captain plays every game</h5><span class="rv-v neu">' + esc(C.name) + '</span></div>' + rows + '</div>';
+  }
+
   function views(t) {
     var V = t.views;
     if (!V) return '';
     var ours = t.score / 10, diff = V.avg != null ? ours - V.avg : null;
     var h = '<div class="rv-block rv-views"><div class="rv-bh"><h5>What experts and fans said</h5>' + (V.avg != null ? '<span class="rv-v neu">Experts ' + V.avg + '/10 · us ' + ours.toFixed(1) + '/10</span>' : '') + '</div>';
     h += V.experts.map(function (e) {
-      return '<div class="rv-say"><div><b>' + esc(e.who) + '</b><small>' + (e.when === 'before' ? 'before the auction' : 'after the auction') + '</small>' +
+      return '<div class="rv-say"><div><b>' + esc(e.who) + '</b><small>' + (e.when === 'before' ? 'before the auction' : 'after the auction') + (e.note ? ' · ' + esc(e.note) : '') + '</small>' +
         (e.rating != null ? '<em>' + e.rating + '/10</em>' : '') + '</div><p>' + esc(e.said) + '</p></div>';
     }).join('');
     if (V.fans) h += '<div class="rv-say fan"><div><b>Fans</b></div><p>' + esc(V.fans) + '</p></div>';

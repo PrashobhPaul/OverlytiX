@@ -46,7 +46,8 @@ JOB = {"bat_pp": "a powerplay batter", "bat_mid": "a middle-order batter", "bat_
 ROLE = {"bat": "Batter", "bowl": "Bowler", "ar": "All-rounder", "wk": "Keeper-batter"}
 KIND = {"Nahid Rana": "pace"}           # not on the 3 Dec final list (a late entry), so no set code: a fast bowler
 CAPPED = {"Nahid Rana"}                 # the same late entry: a Bangladesh Test and ODI fast bowler
-COVER = {"proof": 1.0, "potential": 0.5, "leaky": 0.2, "open": 0.0}
+COVER = {"proof": 1.0, "form": 0.8, "potential": 0.5, "leaky": 0.2, "open": 0.0}
+MIN_OUT = 90         # balls in a phase outside the IPL (15 overs) before that record can cover a job ("form")
 SOUND = 1.0          # runs per 4 overs above par a bowler may give and still count as proof
 LEAK = 2.0           # at or above this he "leaks runs"
 MIN_PHASE = 60       # balls in a phase in 2025-26 before his record there is used
@@ -108,6 +109,8 @@ class Par:
     def __init__(self, W):
         import csv
         self.W = W
+        p = os.path.join(ROOT, "data", "auction", f"scout-other-{SEASON}.json")
+        self.out = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"players": {}, "comps": {}}
         self.rpb = {}
         for y in ("2025", "2026"):
             t = {"pp": [0, 0], "mid": [0, 0], "death": [0, 0]}
@@ -117,6 +120,33 @@ class Par:
                 t[ph][0] += 6
                 t[ph][1] += int(r["runs"])
             self.rpb[y] = {ph: v[1] / v[0] for ph, v in t.items() if v[0]}
+
+    def other(self, name, phase=None, side="bowl"):
+        """His 2025-26 T20 record outside the IPL (T20Is, SMAT, overseas leagues), each competition against its own
+        average. Bowling: {balls, runs, wkts, econ, par, plus}; batting: {balls, runs, sr, parSr}. None if no record."""
+        p = self.out["players"].get(name)
+        if not p:
+            return None
+        b = r = w = exp = 0
+        comps = []
+        for code, v in p["comps"].items():
+            par = self.out["comps"][code]["bowlPar" if side == "bowl" else "batPar"]
+            used = False
+            for ph, row in v.get(side, {}).items():
+                if phase and ph != phase:
+                    continue
+                if side == "bowl":
+                    b += row[0]; r += row[1]; w += row[2]; exp += row[0] * par[ph]; used = used or row[0] > 0
+                else:
+                    r += row[0]; b += row[1]; exp += row[1] * par[ph]; used = used or row[1] > 0
+            if used:
+                comps.append(self.out["comps"][code]["name"])
+        if not b:
+            return None
+        if side == "bowl":
+            return {"balls": b, "runs": r, "wkts": w, "econ": round(6 * r / b, 2), "par": round(6 * exp / b, 2),
+                    "plus": round(24 * (r - exp) / b, 1), "comps": comps, "where": phase or "all"}
+        return {"balls": b, "runs": r, "sr": round(100 * r / b, 1), "parSr": round(100 * exp / b, 1), "comps": comps, "where": phase or "all"}
 
     def stat(self, name, phase=None, team=None):
         """{balls, runs, wkts, econ, par, plus} for 2025-26; plus = runs per 4 overs above par. None if no record."""
@@ -146,6 +176,22 @@ class Par:
 
 
 PH_WORD = {"pp": "the powerplay", "mid": "the middle overs", "death": "the death", "all": "all phases"}
+BAT_NEEDS = ("bat_pp", "bat_mid", "bat_death")
+BAT_PROOF = 1.10     # outside the IPL, a batter is proof for a job at 10% or more above the competitions' scoring rate
+
+
+def comps_text(c):
+    c = list(dict.fromkeys(c))
+    return c[0] if len(c) == 1 else ", ".join(c[:-1]) + " and " + c[-1]
+
+
+def other_note(st):
+    if "econ" in st:
+        more = "more" if st["plus"] > 0 else "fewer"
+        return (f"outside the IPL in 2025-26 ({comps_text(st['comps'])}) economy {st['econ']:.2f} in {PH_WORD[st['where']]} against an average of "
+                f"{st['par']:.2f}, {abs(st['plus']):.1f} runs per 4 overs {more} than average, {st['wkts']} wickets in {st['balls'] // 6} overs")
+    return (f"outside the IPL in 2025-26 ({comps_text(st['comps'])}) strike rate {st['sr']:.0f} in {PH_WORD[st['where']]} against an average of "
+            f"{st['parSr']:.0f}, {st['runs']} runs off {st['balls']} balls")
 
 
 def runs_note(st):
@@ -244,7 +290,21 @@ class Review:
             else:
                 rec = self.record(n)
                 why = "he has no IPL games in 2025-26" if not rec["m"] or rec["last"] else "he did little of this job in 2025-26"
-                found.append(("potential", 99, n, why))
+                ph = need.split("_")[1] if "_" in need else None
+                o = None
+                if need in BOWL_NEEDS:
+                    o = self.par.other(n, ph, "bowl")
+                    if o and o["balls"] >= MIN_OUT:
+                        st = "form" if o["plus"] <= SOUND else "leaky" if o["plus"] >= LEAK else "potential"
+                        found.append((st, 70, n, ("" if st == "form" else "he leaks runs: " if st == "leaky" else why + "; ") + other_note(o)))
+                        continue
+                elif need in BAT_NEEDS:
+                    o = self.par.other(n, ph, "bat")
+                    if o and o["balls"] >= MIN_OUT:
+                        st = "form" if o["sr"] >= BAT_PROOF * o["parSr"] else "potential"
+                        found.append((st, 70, n, ("" if st == "form" else why + "; ") + other_note(o)))
+                        continue
+                found.append(("potential", 99, n, why + ("; " + other_note(o) + " (too little to judge)" if o else "")))
         if need == "lead" and not found and lead and lead.get("inside"):
             names = [o["name"] for o in lead["inside"]][:2]
             note = (" (named by the team as its options)" if lead["inside"][0].get("named")
@@ -317,22 +377,39 @@ class Review:
                          "buyBack": self.released_by(n) == code, "bids": mine["bids"] if mine else None,
                          "war": self.total_bids.get(n), "age": fl.get("age"), "country": fl.get("country"),
                          "costliest": b["price"] == max(x["price"] for x in self.sold)})
+            ob, ot = self.par.other(n, None, "bowl"), self.par.other(n, None, "bat")
+            if ob and ob["balls"] >= MIN_PHASE and (W.role.get(n) or b.get("role")) in ("bowl", "ar"):
+                rows[-1]["out"] = {"econ": ob["econ"], "par": ob["par"], "plus": ob["plus"], "wkts": ob["wkts"], "overs": ob["balls"] // 6, "comps": list(dict.fromkeys(ob["comps"]))}
+            elif ot and ot["balls"] >= MIN_PHASE:
+                rows[-1]["out"] = {"sr": ot["sr"], "parSr": ot["parSr"], "runs": ot["runs"], "balls": ot["balls"], "comps": list(dict.fromkeys(ot["comps"]))}
             if W.role.get(n) in ("bowl", "ar") or (b.get("role") in ("bowl", "ar")):
                 st = self.par.stat(n, None, None)
                 if st and st["balls"] >= 2 * MIN_PHASE:
                     rows[-1]["runs"] = {"econ": st["econ"], "par": st["par"], "plus": st["plus"], "balls": st["balls"], "wkts": st["wkts"]}
 
-        # ---- after: each need
+        # ---- after: each need. A proven bowler who came in a trade before the auction answers the need too.
+        traded_in = [r["name"] for r in t["retained"] if r.get("traded")]
+
+        def by_trade(key, c):
+            if key not in BOWL_NEEDS or c["status"] == "proof":
+                return c
+            for n in traded_in:
+                if not self.fits(n, key):
+                    continue
+                job = self.par.for_job(n, key)
+                if job and job["plus"] <= SOUND:
+                    return {"status": "proof", "by": [n] + c["by"][:2], "detail": "fixed before the auction by the trade for " + n + ": " + runs_note(job), "trade": True}
+            return c
         after = []
         for nd in needs:
-            c = self.cover(code, nd["key"], buys, A["lead"])
+            c = by_trade(nd["key"], self.cover(code, nd["key"], buys, A["lead"]))
             hit = next((p for p in nd["plan"] if p["went"] and isinstance(p["went"], dict) and p["went"]["team"] == code), None)
             after.append({"key": nd["key"], "label": nd["label"], "status": c["status"], "by": c["by"], "detail": c["detail"],
                           "planHit": hit["tier"] if hit else None})
-        also_after = [dict(self.cover(code, h["key"], buys, A["lead"]), key=h["key"], label=S.NEED_TEXT[h["key"]]) for h in other]
+        also_after = [dict(by_trade(h["key"], self.cover(code, h["key"], buys, A["lead"])), key=h["key"], label=S.NEED_TEXT[h["key"]]) for h in other]
 
         # ---- bidding wars: what the team could pay when the player was sold, and what it had left at the end
-        open_keys = {a["key"] for a in after if a["status"] != "proof"}
+        open_keys = {a["key"] for a in after if a["status"] not in ("proof", "form")}
         when = {x["player"]: x.get("seenAt") or "" for x in self.sold}
         lost = []
         for r in bids:
@@ -359,7 +436,7 @@ class Review:
         # ---- proven bowlers they never bid on, while their bowling weak spot stayed short of proof
         status = {a["key"]: a["status"] for a in after}
         status.update({a["key"]: a["status"] for a in also_after})
-        bowl_open = [k for k in main_keys + [h["key"] for h in other] if k in BOWL_NEEDS and status.get(k) != "proof"]
+        bowl_open = [k for k in main_keys + [h["key"] for h in other] if k in BOWL_NEEDS and status.get(k) not in ("proof", "form")]
         bid_on = {r["player"] for r in bids}
         ignored = {}
         for k in bowl_open:
@@ -388,8 +465,17 @@ class Review:
         tgt = []
         for a, nd in zip(after, needs):
             tgt.append(1.0 if a["planHit"] == "A" else 0.75 if a["planHit"] else 0.4 if a["status"] != "open" else 0.0)
-        p_targets = 20 * (sum(tgt) / len(tgt) if tgt else 0)
-        unproven = sum(b["price"] * (1.0 if not b["capped"] else 0.5) for b in rows if not b["iplGames"] and b["price"] >= 1)
+        ours = sum(tgt) / len(tgt) if tgt else 0.5
+        chases = [r for r in bids if r["bids"] >= 3]               # the players they really went after
+        lost_v = {x["name"]: x["verdict"] for x in lost}
+        theirs = (sum(1.0 if r["won"] else 0.6 if lost_v.get(r["player"]) == "priced" else 0.3 if lost_v.get(r["player"]) == "chose" else 0.0
+                      for r in chases) / len(chases)) if chases else 0.5
+        p_targets = 10 * ours + 10 * theirs                         # our plan for their weak spots, and the players they chased themselves
+        def bet(b):
+            o = b.get("out")
+            good = o and ((o.get("plus") is not None and o["plus"] <= SOUND) or (o.get("sr") is not None and o["sr"] >= BAT_PROOF * o["parSr"]))
+            return 0.2 if good else 0.6 if o else (1.0 if not b["capped"] else 0.5)
+        unproven = sum(b["price"] * bet(b) for b in rows if not b["iplGames"] and b["price"] >= 1)
         leak_spend = sum(b["price"] for b in rows if (b.get("runs") or {}).get("plus", 0) >= LEAK)
         risk = (unproven + leak_spend) / spent if spent else 0
         idle = left / start if start else 0
@@ -402,7 +488,7 @@ class Review:
         parts = {"needs": round(p_needs, 1), "targets": round(p_targets, 1), "money": round(p_money, 1), "bidding": round(p_bid, 1)}
 
         # ---- the three answers, in words
-        fixed = sum(1 for a in after if a["status"] == "proof")
+        fixed = sum(1 for a in after if a["status"] in ("proof", "form"))
         part = sum(1 for a in after if a["status"] == "potential")
         n = len(after)
         q1v = "Yes" if fixed == n else "Mostly" if fixed + part == n and fixed else "Partly" if fixed + part else "No"
@@ -414,6 +500,8 @@ class Review:
                    else f" ({ordinal(nd['rank'])} of 10 in 2026)" if nd.get("rank") else "")
             if a["status"] == "proof":
                 q1.append(f"{a['label']}{was}: covered by {a['by'][0]}, {a['detail']}.")
+            elif a["status"] == "form":
+                q1.append(f"{a['label']}{was}: covered on form by {a['by'][0]}, {a['detail']}. No IPL proof yet, so it counts a little less.")
             elif a["status"] == "potential" and a["key"] == "lead":
                 q1.append(f"{a['label']}: {a['detail']}.")
             elif a["status"] == "leaky":
@@ -423,7 +511,7 @@ class Review:
             else:
                 q1.append(f"{a['label']}{was}: still open, {a['detail']}.")
         for a in also_after:
-            if a["status"] == "proof":
+            if a["status"] in ("proof", "form"):
                 q1.append(f"Also fixed: {a['label'].lower()}, by {a['by'][0]}, {a['detail']}.")
             elif a["status"] == "leaky":
                 q1.append(f"Also weak, {a['label'].lower()}: {a['by'][0]} was bought, but {a['detail']}.")
@@ -453,7 +541,16 @@ class Review:
         big = rows[0] if rows else None
         if big and not big["iplGames"] and big["price"] >= 5:
             what = "an international with no IPL games in 2025-26" if big["capped"] else "uncapped, with no IPL games yet in 2025-26"
-            q2.append(f"Biggest buy: {big['name']} for {cr(big['price'])}, {what}. A bet on what their scouts have seen rather than on IPL numbers.")
+            o = big.get("out")
+            if o and "econ" in o:
+                tail = (f" Outside the IPL in 2025-26 ({comps_text(o['comps'])}) he took {o['wkts']} wickets in {o['overs']} overs at economy {o['econ']:.2f} "
+                        f"against an average of {o['par']:.2f}" + (", so the bet has numbers behind it." if o["plus"] <= SOUND else ", so it is a bet on what their scouts have seen."))
+            elif o:
+                tail = (f" Outside the IPL in 2025-26 ({comps_text(o['comps'])}) he scored {o['runs']} runs at a strike rate of {o['sr']:.0f} against an average of {o['parSr']:.0f}"
+                        + (", so the bet has numbers behind it." if o["sr"] >= BAT_PROOF * o["parSr"] else ", so it is a bet on what their scouts have seen."))
+            else:
+                tail = " We found no T20 record for him in 2025-26 in the T20Is, SMAT or overseas leagues we hold, so it is a bet on what their scouts have seen."
+            q2.append(f"Biggest buy: {big['name']} for {cr(big['price'])}, {what}.{tail}")
         for b in leaky_buys:
             r_ = b["runs"]
             q2.append(f"{b['name']} for {cr(b['price'])}: economy {r_['econ']:.2f} in 2025-26 against an average of {r_['par']:.2f} for the overs he bowled, "
@@ -498,7 +595,7 @@ class Review:
             if a["planHit"] == "A":
                 p = next(p for p in nd["plan"] if p["tier"] == "A")
                 good.append(f"Plan A {p['name']} for {cr(p['went']['price'])}")
-            elif a["status"] == "proof" and a["key"] != "lead":
+            elif a["status"] in ("proof", "form") and a["key"] != "lead" and any(b["name"] == a["by"][0] for b in rows):
                 b = next(b for b in rows if b["name"] == a["by"][0])
                 good.append(f"{b['name']} for {a['label'].lower()} at {cr(b['price'])}")
         for b in rows:
@@ -514,7 +611,16 @@ class Review:
         if top and top["price"] >= 15 and top["iplGames"]:
             good.insert(0, f"{cr(top['price'])} on {top['name']}" + (", the costliest buy of the auction" if top.get("costliest") else ""))
         miss = next((x for x in lost if x["verdict"] == "miss"), None)
-        bet = next((b for b in rows if not b["iplGames"] and b["price"] >= 10), None)
+        def strong_out(b):
+            o = b.get("out")
+            return bool(o) and ((o.get("plus") is not None and o["plus"] <= SOUND and o["overs"] >= 15)
+                                or (o.get("sr") is not None and o["sr"] >= BAT_PROOF * o["parSr"] and o["balls"] >= MIN_OUT))
+        bet = next((b for b in rows if not b["iplGames"] and b["price"] >= 10 and not strong_out(b)), None)
+        backed = next((b for b in rows if not b["iplGames"] and b["price"] >= 10 and strong_out(b)), None)
+        if backed:
+            o = backed["out"]
+            good.append(f"{cr(backed['price'])} on {backed['name']}, backed by " +
+                        (f"{o['wkts']} wickets at economy {o['econ']:.2f} outside the IPL" if "econ" in o else f"a strike rate of {o['sr']:.0f} outside the IPL"))
         opened = [a["label"].lower() for a in after if a["status"] == "open" and a["key"] != "lead"]
         if leaky and ignored:
             worry.append(f"{' and '.join(b['name'] for b in leaky[:2])} {'leak' if len(leaky) > 1 else 'leaks'} runs, and they never bid on {ignored[0]['name']}")
@@ -585,11 +691,39 @@ class Review:
             "left": sorted(({"team": c, "left": t["money"]["left"], "start": t["money"]["start"]} for c, t in teams.items()), key=lambda e: -e["left"]),
         }
 
+    def captain(self, code):
+        """The 2027 captain and his last two IPL seasons: a captain plays every game, so his own form matters."""
+        import csv
+        c = (self.W.a.get("captains") or {}).get(code) or {}
+        name = c.get("name")
+        if not name:
+            return None
+        out = {"name": name, "status": c.get("status"), "seasons": []}
+        for y in ("2025", "2026"):
+            bat = [0, 0, 0]; lg = [0, 0]; bw = [0, 0, 0]; lb = [0, 0]
+            for r in csv.DictReader(open(os.path.join(ROOT, "data", "seasons", y, "Batting.csv"), encoding="utf-8")):
+                lg[0] += int(r["runs"]); lg[1] += int(r["balls"])
+                if r["player"] == name:
+                    bat[0] += int(r["runs"]); bat[1] += int(r["balls"]); bat[2] += 1
+            for r in csv.DictReader(open(os.path.join(ROOT, "data", "seasons", y, "Bowling.csv"), encoding="utf-8")):
+                o = float(r["overs"]); b = int(o) * 6 + round((o - int(o)) * 10)
+                lb[0] += b; lb[1] += int(r["runs"])
+                if r["player"] == name:
+                    bw[0] += b; bw[1] += int(r["runs"]); bw[2] += int(r["wickets"])
+            e = {"season": int(y), "inns": bat[2], "runs": bat[0], "sr": round(100 * bat[0] / bat[1], 1) if bat[1] else None,
+                 "leagueSr": round(100 * lg[0] / lg[1], 1)}
+            if bw[0] >= 60:
+                e.update({"overs": bw[0] // 6, "wkts": bw[2], "econ": round(6 * bw[1] / bw[0], 2), "leagueEcon": round(6 * lb[1] / lb[0], 2)})
+            out["seasons"].append(e)
+        return out
+
     def build(self):
         problems = check_bids(self.bids, self.sold)
         if problems:
             raise SystemExit("bidding record does not reconcile with the official feed:\n  " + "\n  ".join(problems))
         teams = {c: self.team(c) for c in ORDER}
+        for c in ORDER:
+            teams[c]["captain"] = self.captain(c)
         for c, t in teams.items():                             # the money must equal the official feed's
             o = t["money"]["officialLeft"]
             if o is not None and abs(o - t["money"]["left"]) > 0.011:
@@ -614,9 +748,9 @@ class Review:
                             "wars": [{"name": n, "bids": b, "team": self.by_player[n]["team"], "price": self.by_player[n]["price"]} for n, b in wars]},
                 "table": table, "teams": teams, "overview": overview,
                 "viewsNote": views.get("note"), "viewsSources": views.get("sources", []),
-                "method": {"needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). Every phase where the team was in the bottom half in 2026 counts as a weak spot too. A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record. A bowler counts as proof only if he gave no more than one run per 4 overs above the league average for that phase in 2025-26; one who gave two or more above it leaks runs and barely counts.",
-                           "grade": "Out of 100: needs covered (40), plan targets bought (20), money used well (20: big money on players with no IPL record and an unspent purse with needs still open cost points) (money spent on bowlers who leak runs counts against it too) and bidding (20: a lost player who fitted an open need and was affordable costs 5; a proven bowler a run per 4 overs better than average who went elsewhere for less than the team had, while the team never bid on him and its bowling need stayed open, costs 4). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
-                           "limits": "Uncapped players with no IPL games cannot be judged on IPL numbers, so a need they fill counts as covered on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."},
+                "method": {"needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). Every phase where the team was in the bottom half in 2026 counts as a weak spot too. A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record. A bowler counts as proof only if he gave no more than one run per 4 overs above the league average for that phase in 2025-26; one who gave two or more above it leaks runs and barely counts. A player with little or no IPL record is judged on his 2025-26 T20 internationals, Syed Mushtaq Ali Trophy and overseas league numbers, each against that competition's own average: 15 or more overs (or 90 balls) in the phase, at or under par for a bowler and 10% above the scoring rate for a batter, covers the job on form, which counts four-fifths of IPL proof. A bowler who came in a trade before the auction and is at par or better in that phase answers the need too.",
+                           "grade": "Out of 100: needs covered (40), targets (20: half for buying our plan's Plan A, B or C, half for winning the players they chased themselves, three bids or more), money used well (20: big money on players with no IPL record and no strong outside record and an unspent purse with needs still open cost points) (money spent on bowlers who leak runs counts against it too) and bidding (20: a lost player who fitted an open need and was affordable costs 5; a proven bowler a run per 4 overs better than average who went elsewhere for less than the team had, while the team never bid on him and its bowling need stayed open, costs 4). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
+                           "limits": "State T20 leagues (TNPL, MPL and others) are not in our ball-by-ball source, and a few players could not be matched by name, so some uncapped buys still count only on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."},
                 "sources": {"sales": self.live["source"]["label"], "bids": self.bids["source"], "plans": "Overlytix auction-table plans (16 Dec 2026, before the auction)"}}
 
 

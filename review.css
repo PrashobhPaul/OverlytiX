@@ -241,3 +241,6 @@
 .rv-by{grid-column:3/5;display:flex;gap:4px;justify-content:flex-end;flex-wrap:wrap}
 .rv-by .hb-logo{width:22px;height:22px}
 @media(max-width:560px){.rv-facts{grid-template-columns:1fr}.rv-bw{grid-template-columns:26px minmax(0,1fr) 64px 40px}}
+.rv-dot.form{background:rgba(63,185,110,.12);color:#8fe3b0}
+.rv-need .st.form{color:#8fe3b0}
+.rv-capt .rv-say em.ok{color:#6fd79a}.rv-capt .rv-say em.bad{color:#ff8a7e}

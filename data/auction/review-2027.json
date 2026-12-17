@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "generatedAt": "2026-12-17T07:27:50Z",
+ "generatedAt": "2026-12-17T10:07:41Z",
  "event": {
   "date": "2026-12-16",
   "venue": "ITC Grand Goa",
@@ -73,15 +73,15 @@
   ]
  },
  "table": [
-  "PBKS",
   "SRH",
+  "PBKS",
   "MI",
-  "RCB",
-  "CSK",
-  "KKR",
   "DC",
   "GT",
   "RR",
+  "RCB",
+  "CSK",
+  "KKR",
   "LSG"
  ],
  "teams": {
@@ -89,11 +89,11 @@
    "code": "CSK",
    "name": "Chennai Super Kings",
    "grade": "C+",
-   "score": 55,
+   "score": 57,
    "parts": {
     "needs": 26.0,
-    "targets": 14.0,
-    "money": 5.4,
+    "targets": 14.2,
+    "money": 7.3,
     "bidding": 10
    },
    "headline": "Plan A Nitish Rana for ₹50 L, Prashant Veer back for ₹30 L (₹14.2 Cr last time), but Avesh Khan and Tushar Deshpande leak runs, and they never bid on Deepak Chahar.",
@@ -252,7 +252,17 @@
      "war": 41,
      "age": 23,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 12.07,
+      "par": 8.97,
+      "plus": 12.4,
+      "wkts": 8,
+      "overs": 14,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Avesh Khan",
@@ -275,6 +285,16 @@
      "age": 30,
      "country": "India",
      "costliest": false,
+     "out": {
+      "econ": 9.65,
+      "par": 9.42,
+      "plus": 0.9,
+      "wkts": 9,
+      "overs": 24,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     },
      "runs": {
       "econ": 10.56,
       "par": 9.78,
@@ -304,6 +324,16 @@
      "age": 31,
      "country": "India",
      "costliest": false,
+     "out": {
+      "econ": 10.59,
+      "par": 9.31,
+      "plus": 5.1,
+      "wkts": 11,
+      "overs": 31,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     },
      "runs": {
       "econ": 11.18,
       "par": 9.78,
@@ -332,7 +362,19 @@
      "war": 11,
      "age": 28,
      "country": "New Zealand",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.1,
+      "par": 9.01,
+      "plus": 0.4,
+      "wkts": 16,
+      "overs": 57,
+      "comps": [
+       "T20 internationals",
+       "T20 Blast",
+       "Super Smash"
+      ]
+     }
     },
     {
      "name": "Nitish Rana",
@@ -355,7 +397,16 @@
      "war": 1,
      "age": 33,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 154.5,
+      "parSr": 138.4,
+      "runs": 170,
+      "balls": 110,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Prashant Veer",
@@ -378,6 +429,16 @@
      "age": 21,
      "country": "India",
      "costliest": false,
+     "out": {
+      "econ": 7.93,
+      "par": 8.54,
+      "plus": -2.4,
+      "wkts": 6,
+      "overs": 20,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     },
      "saved": 13.9,
      "was": {
       "price": 14.2,
@@ -440,7 +501,7 @@
       "Nathan Smith",
       "Nitish Rana"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 50 in the death against an average of 154, 6 runs off 12 balls (too little to judge)",
      "key": "bat_death",
      "label": "A finisher"
     },
@@ -593,7 +654,7 @@
       "Middle-overs runs: got Plan A, Nitish Rana, for ₹50 L.",
       "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Avesh Khan and Tushar Deshpande instead.",
       "Released Prashant Veer and bought him back for ₹30 L: ₹13.9 Cr less than his IPL 2026 price of ₹14.2 Cr.",
-      "Biggest buy: Samant Jakhar for ₹5.2 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers.",
+      "Biggest buy: Samant Jakhar for ₹5.2 Cr, uncapped, with no IPL games yet in 2025-26. Outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) he took 8 wickets in 14 overs at economy 12.07 against an average of 8.97, so it is a bet on what their scouts have seen.",
       "Avesh Khan for ₹3.2 Cr: economy 10.56 in 2025-26 against an average of 9.78 for the overs he bowled, 3.1 runs per 4 overs more than average.",
       "Tushar Deshpande for ₹3.2 Cr: economy 11.18 in 2025-26 against an average of 9.78 for the overs he bowled, 5.6 runs per 4 overs more than average."
      ]
@@ -610,6 +671,26 @@
      ]
     }
    ],
+   "captain": {
+    "name": "Ruturaj Gaikwad",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 5,
+      "runs": 122,
+      "sr": 150.6,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 14,
+      "runs": 337,
+      "sr": 123.4,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -617,6 +698,13 @@
       "when": "after",
       "rating": 8,
       "said": "Samant Jakhar fixes the finishing gap and Avesh Khan and Tushar Deshpande add Indian pace depth, but there is still no reliable death bowler and no wrist-spin back-up for Noor Ahmad."
+     },
+     {
+      "who": "Cricbuzz app",
+      "when": "after",
+      "rating": null,
+      "said": "Says CSK met their brief of batting flexibility and an Indian seamer but by a messy route; the big misses were Dan Lawrence after 18 bids and Matheesha Pathirana, who would have given them top-class death bowling; the overseas mix is workable rather than dominant.",
+      "note": "the app's own automatically written summary"
      },
      {
       "who": "CricInformer",
@@ -644,15 +732,15 @@
   "MI": {
    "code": "MI",
    "name": "Mumbai Indians",
-   "grade": "B",
-   "score": 66,
+   "grade": "A",
+   "score": 78,
    "parts": {
-    "needs": 21.6,
-    "targets": 8.0,
+    "needs": 27.2,
+    "targets": 10.5,
     "money": 20.0,
-    "bidding": 16
+    "bidding": 20
    },
-   "headline": "₹28 Cr on Matheesha Pathirana, the costliest buy of the auction, but never bid on Jaydev Unadkat, who went to DC for ₹1 Cr.",
+   "headline": "₹28 Cr on Matheesha Pathirana, the costliest buy of the auction.",
    "before": {
     "purse": 30.25,
     "slots": 9,
@@ -805,6 +893,18 @@
      "age": 24,
      "country": "Sri Lanka",
      "costliest": true,
+     "out": {
+      "econ": 9.33,
+      "par": 8.72,
+      "plus": 2.4,
+      "wkts": 18,
+      "overs": 55,
+      "comps": [
+       "T20 internationals",
+       "SA20",
+       "ILT20"
+      ]
+     },
      "runs": {
       "econ": 10.03,
       "par": 9.92,
@@ -875,7 +975,16 @@
      "war": 1,
      "age": 25,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 141.5,
+      "parSr": 142.3,
+      "runs": 116,
+      "balls": 82,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Krish Bhagat",
@@ -896,7 +1005,17 @@
      "war": 1,
      "age": 22,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 11.34,
+      "par": 8.96,
+      "plus": 9.6,
+      "wkts": 9,
+      "overs": 19,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "SDNV Prasad",
@@ -918,7 +1037,16 @@
      "war": 1,
      "age": 23,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 148.1,
+      "parSr": 143.1,
+      "runs": 231,
+      "balls": 156,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Kartik Yadav",
@@ -941,7 +1069,17 @@
      "war": 1,
      "age": 20,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.81,
+      "par": 9.19,
+      "plus": -1.5,
+      "wkts": 8,
+      "overs": 26,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Navpreet Singh",
@@ -970,13 +1108,13 @@
     {
      "key": "bowl_pp",
      "label": "New-ball pace",
-     "status": "potential",
+     "status": "proof",
      "by": [
-      "Matheesha Pathirana",
+      "Arshdeep Singh",
       "Kartik Yadav",
-      "Navpreet Singh"
+      "Matheesha Pathirana"
      ],
-     "detail": "he did little of this job in 2025-26",
+     "detail": "fixed before the auction by the trade for Arshdeep Singh: economy 8.88 in the powerplay in 2025-26 against an average of 9.82, 3.8 runs per 4 overs fewer than average",
      "planHit": null
     },
     {
@@ -998,7 +1136,7 @@
      "by": [
       "Jhathavedh Subramanyan"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 6.00 in the middle overs against an average of 8.35, 9.4 runs per 4 overs fewer than average, 1 wickets in 4 overs (too little to judge)",
      "planHit": null
     }
    ],
@@ -1063,23 +1201,7 @@
      "war": 8
     }
    ],
-   "ignored": [
-    {
-     "name": "Jaydev Unadkat",
-     "team": "DC",
-     "price": 1.0,
-     "need": "bowl_pp",
-     "label": "New-ball pace",
-     "purseThen": 2.25,
-     "runs": {
-      "econ": 9.37,
-      "par": 9.78,
-      "plus": -1.6,
-      "where": "pp",
-      "balls": 114
-     }
-    }
-   ],
+   "ignored": [],
    "wonWars": [
     {
      "name": "Matheesha Pathirana",
@@ -1091,11 +1213,11 @@
    "answers": [
     {
      "q": "Did they fix their weaknesses?",
-     "v": "Partly",
+     "v": "Mostly",
      "lines": [
-      "New-ball pace (9th of 10 in 2026, then 21% of those overs walked out): Matheesha Pathirana can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
+      "New-ball pace (9th of 10 in 2026, then 21% of those overs walked out): covered by Arshdeep Singh, fixed before the auction by the trade for Arshdeep Singh: economy 8.88 in the powerplay in 2025-26 against an average of 9.82, 3.8 runs per 4 overs fewer than average.",
       "A finisher (9th of 10 in 2026, then 20% of those runs walked out): Rahul Kumar can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
-      "Middle-overs spin (5th of 10 in 2026, then 38% of those overs walked out): Jhathavedh Subramanyan can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Middle-overs spin (5th of 10 in 2026, then 38% of those overs walked out): Jhathavedh Subramanyan can do the job, but he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 6.00 in the middle overs against an average of 8.35, 9.4 runs per 4 overs fewer than average, 1 wickets in 4 overs (too little to judge); we rate it covered on potential, not proof.",
       "Also fixed: death bowling, by Matheesha Pathirana, 3rd of 5 in the auction pool for this job on 2025-26 IPL numbers; economy 10.62 in the death in 2025-26 against an average of 10.60, 0.1 runs per 4 overs more than average."
      ]
     },
@@ -1103,20 +1225,39 @@
      "q": "Did they go after the right players?",
      "v": "Own route",
      "lines": [
-      "New-ball pace: Plan A Jaydev Unadkat went to DC for ₹1 Cr; they did not bid; they took Matheesha Pathirana and Kartik Yadav instead.",
+      "New-ball pace: Plan A Jaydev Unadkat went to DC for ₹1 Cr; they did not bid; they took Arshdeep Singh and Kartik Yadav instead.",
       "A finisher: Plan A Shimron Hetmyer went to SRH for ₹2 Cr; they did not bid; they took Rahul Kumar and Divyansh Joshi instead.",
       "Middle-overs spin: Plan A Maheesh Theekshana went unsold; they did not bid; they took Jhathavedh Subramanyan instead."
      ]
     },
     {
      "q": "Could they have gone harder?",
-     "v": "Yes",
+     "v": "Maybe",
      "lines": [
-      "Kartik Chadha: they stopped at ₹60 L; PBKS paid ₹65 L. One more bid (₹70 L) would have used 31% of the ₹2.25 Cr they had then; they spent on players later in the day instead.",
-      "Never bid on Jaydev Unadkat: DC got him for ₹1 Cr when they had ₹2.25 Cr. For new-ball pace he gave economy 9.37 in the powerplay in 2025-26 against an average of 9.78 (1.6 runs per 4 overs fewer than average), and that weak spot is still not covered with proof."
+      "Kartik Chadha: they stopped at ₹60 L; PBKS paid ₹65 L. One more bid (₹70 L) would have used 31% of the ₹2.25 Cr they had then; they spent on players later in the day instead."
      ]
     }
    ],
+   "captain": {
+    "name": "Rohit Sharma",
+    "status": "named",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 15,
+      "runs": 418,
+      "sr": 149.3,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 9,
+      "runs": 283,
+      "sr": 157.2,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -1124,6 +1265,13 @@
       "when": "after",
       "rating": 9,
       "said": "Most needs met; the worries are Pathirana's injury record and thin back-up for overseas pace and Indian all-rounders."
+     },
+     {
+      "who": "Cricbuzz app",
+      "when": "after",
+      "rating": null,
+      "said": "Says MI deepened an already strong core: Pathirana fits the need for a middle-and-death seamer, the Arshdeep Singh trade had already sorted the new ball, and the bidding was disciplined; spin cover behind Santner is the thin part.",
+      "note": "the app's own automatically written summary"
      }
     ],
     "avg": 9.0
@@ -1133,10 +1281,10 @@
    "code": "RCB",
    "name": "Royal Challengers Bengaluru",
    "grade": "C+",
-   "score": 58,
+   "score": 61,
    "parts": {
     "needs": 20.0,
-    "targets": 8.0,
+    "targets": 11.3,
     "money": 14.0,
     "bidding": 16
    },
@@ -1266,7 +1414,20 @@
      "war": 1,
      "age": 32,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.64,
+      "par": 8.74,
+      "plus": -0.4,
+      "wkts": 50,
+      "overs": 174,
+      "comps": [
+       "Big Bash League",
+       "Pakistan Super League",
+       "ILT20",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Shahrukh Khan",
@@ -1287,7 +1448,16 @@
      "war": 21,
      "age": 31,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 129.7,
+      "parSr": 144.9,
+      "runs": 118,
+      "balls": 91,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Manvanth Kumar",
@@ -1327,7 +1497,17 @@
      "war": 1,
      "age": 19,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.4,
+      "par": 8.79,
+      "plus": 2.4,
+      "wkts": 3,
+      "overs": 10,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Badal Rawat",
@@ -1346,7 +1526,17 @@
      "war": 1,
      "age": 18,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.07,
+      "par": 8.61,
+      "plus": -6.1,
+      "wkts": 9,
+      "overs": 27,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
@@ -1365,10 +1555,10 @@
      "label": "Death bowling",
      "status": "potential",
      "by": [
-      "Tom Curran",
-      "Pratyush Kumar"
+      "Pratyush Kumar",
+      "Tom Curran"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 13.33 in the death against an average of 9.82, 14.0 runs per 4 overs more than average, 1 wickets in 3 overs (too little to judge)",
      "planHit": null
     }
    ],
@@ -1457,7 +1647,7 @@
      "v": "Partly",
      "lines": [
       "Powerplay runs (4th of 10 in 2026): Shahrukh Khan can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
-      "Death bowling (4th of 10 in 2026): Tom Curran can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof."
+      "Death bowling (4th of 10 in 2026): Pratyush Kumar can do the job, but he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 13.33 in the death against an average of 9.82, 14.0 runs per 4 overs more than average, 1 wickets in 3 overs (too little to judge); we rate it covered on potential, not proof."
      ]
     },
     {
@@ -1465,7 +1655,7 @@
      "v": "Own route",
      "lines": [
       "Powerplay runs: Plan A Pathum Nissanka went unsold; they did not bid; they took Shahrukh Khan instead.",
-      "Death bowling: Plan A Avesh Khan went to CSK for ₹3.2 Cr; they did not bid; they took Tom Curran and Pratyush Kumar instead."
+      "Death bowling: Plan A Avesh Khan went to CSK for ₹3.2 Cr; they did not bid; they took Pratyush Kumar and Tom Curran instead."
      ]
     },
     {
@@ -1479,6 +1669,26 @@
      ]
     }
    ],
+   "captain": {
+    "name": "Rajat Patidar",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 14,
+      "runs": 312,
+      "sr": 143.8,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 14,
+      "runs": 501,
+      "sr": 192.7,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -1495,11 +1705,11 @@
    "code": "KKR",
    "name": "Kolkata Knight Riders",
    "grade": "C",
-   "score": 54,
+   "score": 53,
    "parts": {
     "needs": 23.0,
-    "targets": 10.3,
-    "money": 18.6,
+    "targets": 8.2,
+    "money": 19.4,
     "bidding": 2
    },
    "headline": "Nehal Wadhera for middle-overs runs at ₹6 Cr, but never bid on Jaydev Unadkat, who went to DC for ₹1 Cr.",
@@ -1681,7 +1891,20 @@
      "war": 36,
      "age": 29,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.44,
+      "par": 8.16,
+      "plus": -2.9,
+      "wkts": 16,
+      "overs": 62,
+      "comps": [
+       "Big Bash League",
+       "SA20",
+       "ILT20",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Nehal Wadhera",
@@ -1745,7 +1968,19 @@
      "war": 1,
      "age": 27,
      "country": "West Indies",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.25,
+      "par": 8.89,
+      "plus": 1.4,
+      "wkts": 44,
+      "overs": 103,
+      "comps": [
+       "T20 internationals",
+       "Caribbean Premier League",
+       "ILT20"
+      ]
+     }
     },
     {
      "name": "Onkar Tarmale",
@@ -1788,7 +2023,17 @@
      "war": 1,
      "age": 29,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 11.77,
+      "par": 8.79,
+      "plus": 11.9,
+      "wkts": 4,
+      "overs": 13,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Sairaj Patil",
@@ -1809,7 +2054,17 @@
      "war": 1,
      "age": 30,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 10.05,
+      "par": 9.02,
+      "plus": 4.1,
+      "wkts": 12,
+      "overs": 19,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
@@ -1830,7 +2085,7 @@
      "by": [
       "Rahul Tripathi"
      ],
-     "detail": "he did little of this job in 2025-26",
+     "detail": "he did little of this job in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 100 in the powerplay against an average of 145, 4 runs off 4 balls (too little to judge)",
      "planHit": null
     },
     {
@@ -1839,8 +2094,8 @@
      "status": "proof",
      "by": [
       "Nehal Wadhera",
-      "Ben Stokes",
-      "Dan Lawrence"
+      "Dan Lawrence",
+      "Ben Stokes"
      ],
      "detail": "3rd of 5 in the auction pool for this job on 2025-26 IPL numbers",
      "planHit": "B"
@@ -1860,8 +2115,8 @@
      "status": "potential",
      "by": [
       "Ben Stokes",
-      "Shamar Joseph",
-      "Onkar Tarmale"
+      "Onkar Tarmale",
+      "Yudhvir Singh"
      ],
      "detail": "he has no IPL games in 2025-26",
      "key": "bowl_pp",
@@ -2099,7 +2354,7 @@
      "v": "Mostly",
      "lines": [
       "A captain: no captain bought; the squad already has Rinku Singh (vice-captain in 2026).",
-      "Powerplay runs (9th of 10 in 2026, then 29% of those runs walked out): Rahul Tripathi can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof.",
+      "Powerplay runs (9th of 10 in 2026, then 29% of those runs walked out): Rahul Tripathi can do the job, but he did little of this job in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 100 in the powerplay against an average of 145, 4 runs off 4 balls (too little to judge); we rate it covered on potential, not proof.",
       "Middle-overs runs (8th of 10 in 2026): covered by Nehal Wadhera, 3rd of 5 in the auction pool for this job on 2025-26 IPL numbers."
      ]
     },
@@ -2126,6 +2381,7 @@
      ]
     }
    ],
+   "captain": null,
    "views": {
     "experts": [
      {
@@ -2141,15 +2397,15 @@
   "SRH": {
    "code": "SRH",
    "name": "Sunrisers Hyderabad",
-   "grade": "B",
-   "score": 67,
+   "grade": "A+",
+   "score": 94,
    "parts": {
-    "needs": 28.2,
-    "targets": 11.5,
-    "money": 14.8,
-    "bidding": 12
+    "needs": 38.8,
+    "targets": 15.8,
+    "money": 19.0,
+    "bidding": 20
    },
-   "headline": "Abishek Porel for powerplay runs at ₹3 Cr, but never bid on Deepak Chahar, who went to LSG for ₹4 Cr.",
+   "headline": "Abishek Porel for powerplay runs at ₹3 Cr, ₹15.25 Cr on Bailapudi Yeswanth, backed by 12 wickets at economy 6.36 outside the IPL.",
    "before": {
     "purse": 40.15,
     "slots": 7,
@@ -2295,7 +2551,17 @@
      "war": 86,
      "age": 22,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 6.36,
+      "par": 8.51,
+      "plus": -8.6,
+      "wkts": 12,
+      "overs": 44,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Shai Hope",
@@ -2316,7 +2582,21 @@
      "war": 10,
      "age": 33,
      "country": "West Indies",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 130.3,
+      "parSr": 131.2,
+      "runs": 2704,
+      "balls": 2075,
+      "comps": [
+       "T20 internationals",
+       "Big Bash League",
+       "Pakistan Super League",
+       "SA20",
+       "Caribbean Premier League",
+       "ILT20"
+      ]
+     }
     },
     {
      "name": "Ravi Singh",
@@ -2337,7 +2617,16 @@
      "war": 31,
      "age": 25,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 194.9,
+      "parSr": 139.5,
+      "runs": 308,
+      "balls": 158,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Abishek Porel",
@@ -2358,7 +2647,16 @@
      "war": 28,
      "age": 24,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 160.5,
+      "parSr": 140.5,
+      "runs": 252,
+      "balls": 157,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Shimron Hetmyer",
@@ -2379,7 +2677,20 @@
      "war": 1,
      "age": 30,
      "country": "West Indies",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 171.2,
+      "parSr": 136.7,
+      "runs": 2296,
+      "balls": 1341,
+      "comps": [
+       "T20 internationals",
+       "Caribbean Premier League",
+       "ILT20",
+       "Bangladesh Premier League",
+       "Major League Cricket"
+      ]
+     }
     },
     {
      "name": "Rachin Ravindra",
@@ -2401,7 +2712,19 @@
      "war": 1,
      "age": 27,
      "country": "New Zealand",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.23,
+      "par": 8.88,
+      "plus": -2.6,
+      "wkts": 31,
+      "overs": 56,
+      "comps": [
+       "T20 internationals",
+       "Super Smash",
+       "Major League Cricket"
+      ]
+     }
     },
     {
      "name": "Abhilash Shetty",
@@ -2422,18 +2745,29 @@
      "war": 1,
      "age": 28,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.73,
+      "par": 9.33,
+      "plus": -6.4,
+      "wkts": 6,
+      "overs": 16,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
     {
      "key": "bowl_pp",
      "label": "New-ball pace",
-     "status": "potential",
+     "status": "proof",
      "by": [
+      "Khaleel Ahmed",
       "Abhilash Shetty"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "fixed before the auction by the trade for Khaleel Ahmed: economy 8.58 in the powerplay in 2025-26 against an average of 9.72, 4.6 runs per 4 overs fewer than average",
      "planHit": null
     },
     {
@@ -2442,8 +2776,8 @@
      "status": "proof",
      "by": [
       "Abishek Porel",
-      "Rachin Ravindra",
-      "Shai Hope"
+      "Shimron Hetmyer",
+      "Rachin Ravindra"
      ],
      "detail": "2nd of 4 in the auction pool for this job on 2025-26 IPL numbers",
      "planHit": "B"
@@ -2451,12 +2785,12 @@
    ],
    "alsoAfter": [
     {
-     "status": "potential",
+     "status": "form",
      "by": [
       "Bailapudi Yeswanth",
       "Rachin Ravindra"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 6.35 in the middle overs against an average of 8.35, 8.0 runs per 4 overs fewer than average, 12 wickets in 37 overs",
      "key": "bowl_mid",
      "label": "Middle-overs spin"
     }
@@ -2471,38 +2805,7 @@
     "officialLeft": 10.6
    },
    "lost": [],
-   "ignored": [
-    {
-     "name": "Deepak Chahar",
-     "team": "LSG",
-     "price": 4.0,
-     "need": "bowl_pp",
-     "label": "New-ball pace",
-     "purseThen": 34.35,
-     "runs": {
-      "econ": 8.82,
-      "par": 9.76,
-      "plus": -3.8,
-      "where": "pp",
-      "balls": 300
-     }
-    },
-    {
-     "name": "Jaydev Unadkat",
-     "team": "DC",
-     "price": 1.0,
-     "need": "bowl_pp",
-     "label": "New-ball pace",
-     "purseThen": 34.35,
-     "runs": {
-      "econ": 9.37,
-      "par": 9.78,
-      "plus": -1.6,
-      "where": "pp",
-      "balls": 114
-     }
-    }
-   ],
+   "ignored": [],
    "wonWars": [
     {
      "name": "Bailapudi Yeswanth",
@@ -2532,32 +2835,59 @@
    "answers": [
     {
      "q": "Did they fix their weaknesses?",
-     "v": "Mostly",
+     "v": "Yes",
      "lines": [
-      "New-ball pace (10th of 10 in 2026): Abhilash Shetty can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
-      "Powerplay runs (2nd of 10 in 2026, then 37% of those runs walked out): covered by Abishek Porel, 2nd of 4 in the auction pool for this job on 2025-26 IPL numbers."
+      "New-ball pace (10th of 10 in 2026): covered by Khaleel Ahmed, fixed before the auction by the trade for Khaleel Ahmed: economy 8.58 in the powerplay in 2025-26 against an average of 9.72, 4.6 runs per 4 overs fewer than average.",
+      "Powerplay runs (2nd of 10 in 2026, then 37% of those runs walked out): covered by Abishek Porel, 2nd of 4 in the auction pool for this job on 2025-26 IPL numbers.",
+      "Also fixed: middle-overs spin, by Bailapudi Yeswanth, outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 6.35 in the middle overs against an average of 8.35, 8.0 runs per 4 overs fewer than average, 12 wickets in 37 overs."
      ]
     },
     {
      "q": "Did they go after the right players?",
      "v": "Partly our plan",
      "lines": [
-      "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Abhilash Shetty instead.",
+      "New-ball pace: Plan A Deepak Chahar went to LSG for ₹4 Cr; they did not bid; they took Khaleel Ahmed and Abhilash Shetty instead.",
       "Powerplay runs: got Plan B, Abishek Porel, for ₹3 Cr.",
-      "Biggest buy: Bailapudi Yeswanth for ₹15.25 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+      "Biggest buy: Bailapudi Yeswanth for ₹15.25 Cr, uncapped, with no IPL games yet in 2025-26. Outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) he took 12 wickets in 44 overs at economy 6.36 against an average of 8.51, so the bet has numbers behind it."
      ]
     },
     {
      "q": "Could they have gone harder?",
-     "v": "Yes",
+     "v": "No",
      "lines": [
-      "Never bid on Deepak Chahar: LSG got him for ₹4 Cr when they had ₹34.35 Cr. For new-ball pace he gave economy 8.82 in the powerplay in 2025-26 against an average of 9.76 (3.8 runs per 4 overs fewer than average), and that weak spot is still not covered with proof.",
-      "Never bid on Jaydev Unadkat: DC got him for ₹1 Cr when they had ₹34.35 Cr. For new-ball pace he gave economy 9.37 in the powerplay in 2025-26 against an average of 9.78 (1.6 runs per 4 overs fewer than average), and that weak spot is still not covered with proof.",
       "They lost no bidding war: every player they bid on, they bought.",
       "They finished with ₹10.6 Cr unspent."
      ]
     }
    ],
+   "captain": {
+    "name": "Pat Cummins",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 9,
+      "runs": 97,
+      "sr": 167.2,
+      "leagueSr": 152.4,
+      "overs": 49,
+      "wkts": 16,
+      "econ": 9.06,
+      "leagueEcon": 9.5
+     },
+     {
+      "season": 2026,
+      "inns": 3,
+      "runs": 30,
+      "sr": 157.9,
+      "leagueSr": 156.3,
+      "overs": 32,
+      "wkts": 8,
+      "econ": 9.59,
+      "leagueEcon": 9.77
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -2573,15 +2903,15 @@
   "DC": {
    "code": "DC",
    "name": "Delhi Capitals",
-   "grade": "C",
-   "score": 53,
+   "grade": "B",
+   "score": 68,
    "parts": {
-    "needs": 13.7,
-    "targets": 5.3,
-    "money": 14.5,
+    "needs": 20.9,
+    "targets": 8.8,
+    "money": 18.1,
     "bidding": 20
    },
-   "headline": "₹24 Cr on Sonny Baker, who has no IPL games in 2025-26; middle-overs spin still open.",
+   "headline": "Paul Walter for powerplay runs at ₹5.2 Cr, Sonny Baker for death bowling at ₹24 Cr, but middle-overs spin still open.",
    "before": {
     "purse": 39.5,
     "slots": 9,
@@ -2747,7 +3077,18 @@
      "war": 97,
      "age": 24,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.6,
+      "par": 9.17,
+      "plus": -6.3,
+      "wkts": 37,
+      "overs": 73,
+      "comps": [
+       "T20 internationals",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Paul Walter",
@@ -2769,7 +3110,18 @@
      "war": 37,
      "age": 32,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 152.7,
+      "parSr": 133.0,
+      "runs": 1145,
+      "balls": 750,
+      "comps": [
+       "Big Bash League",
+       "ILT20",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Mahli Beardman",
@@ -2791,7 +3143,18 @@
      "war": 13,
      "age": 21,
      "country": "Australia",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.0,
+      "par": 8.73,
+      "plus": -2.9,
+      "wkts": 18,
+      "overs": 45,
+      "comps": [
+       "T20 internationals",
+       "Big Bash League"
+      ]
+     }
     },
     {
      "name": "Jaydev Unadkat",
@@ -2814,6 +3177,16 @@
      "age": 35,
      "country": "India",
      "costliest": false,
+     "out": {
+      "econ": 6.77,
+      "par": 9.24,
+      "plus": -9.9,
+      "wkts": 10,
+      "overs": 26,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     },
      "runs": {
       "econ": 8.59,
       "par": 9.73,
@@ -2841,7 +3214,17 @@
      "war": 15,
      "age": 26,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.3,
+      "par": 9.25,
+      "plus": 0.2,
+      "wkts": 17,
+      "overs": 37,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Ashwin Hebbar",
@@ -2863,7 +3246,16 @@
      "war": 1,
      "age": 31,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 176.3,
+      "parSr": 140.2,
+      "runs": 305,
+      "balls": 173,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Aryaman Singh",
@@ -2884,7 +3276,17 @@
      "war": 1,
      "age": 24,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 6.58,
+      "par": 9.06,
+      "plus": -9.9,
+      "wkts": 9,
+      "overs": 25,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Sahil Parakh",
@@ -2906,7 +3308,16 @@
      "war": 1,
      "age": 19,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 203.2,
+      "parSr": 140.7,
+      "runs": 254,
+      "balls": 125,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Vivek Shelar",
@@ -2928,20 +3339,30 @@
      "war": 1,
      "age": 27,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.89,
+      "par": 9.26,
+      "plus": -1.5,
+      "wkts": 12,
+      "overs": 19,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
     {
      "key": "bat_pp",
      "label": "Powerplay runs",
-     "status": "potential",
+     "status": "form",
      "by": [
       "Paul Walter",
       "Ashwin Hebbar",
       "Sahil Parakh"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "outside the IPL in 2025-26 (ILT20 and T20 Blast) strike rate 167 in the powerplay against an average of 134, 724 runs off 433 balls",
      "planHit": null
     },
     {
@@ -2955,25 +3376,25 @@
     {
      "key": "bowl_death",
      "label": "Death bowling",
-     "status": "potential",
+     "status": "form",
      "by": [
       "Sonny Baker",
       "Mahli Beardman",
       "Jaydev Unadkat"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "outside the IPL in 2025-26 (T20 internationals and T20 Blast) economy 7.69 in the death against an average of 9.98, 9.2 runs per 4 overs fewer than average, 16 wickets in 21 overs",
      "planHit": null
     }
    ],
    "alsoAfter": [
     {
-     "status": "potential",
+     "status": "form",
      "by": [
+      "Ashwin Hebbar",
       "Paul Walter",
-      "Sukhdeep Singh Bajwa",
-      "Ashwin Hebbar"
+      "Sukhdeep Singh Bajwa"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 167 in the middle overs against an average of 134, 200 runs off 120 balls",
      "key": "bat_mid",
      "label": "Middle-overs runs"
     },
@@ -3010,9 +3431,7 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
+     "fitsOpen": [],
      "verdict": "chose",
      "spentOn": [
       {
@@ -3037,9 +3456,7 @@
      "fits": [
       "bat_pp"
      ],
-     "fitsOpen": [
-      "bat_pp"
-     ],
+     "fitsOpen": [],
      "verdict": "chose",
      "spentOn": [
       {
@@ -3064,9 +3481,7 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
+     "fitsOpen": [],
      "verdict": "chose",
      "spentOn": [
       {
@@ -3091,9 +3506,7 @@
      "fits": [
       "bat_pp"
      ],
-     "fitsOpen": [
-      "bat_pp"
-     ],
+     "fitsOpen": [],
      "verdict": "chose",
      "spentOn": [
       {
@@ -3118,9 +3531,7 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
+     "fitsOpen": [],
      "verdict": "chose",
      "spentOn": [
       {
@@ -3167,9 +3578,10 @@
      "q": "Did they fix their weaknesses?",
      "v": "Partly",
      "lines": [
-      "Powerplay runs (10th of 10 in 2026, then 51% of those runs walked out): Paul Walter can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Powerplay runs (10th of 10 in 2026, then 51% of those runs walked out): covered on form by Paul Walter, outside the IPL in 2025-26 (ILT20 and T20 Blast) strike rate 167 in the powerplay against an average of 134, 724 runs off 433 balls. No IPL proof yet, so it counts a little less.",
       "Middle-overs spin (10th of 10 in 2026, then 48% of those overs walked out): still open, no buy for a middle-overs spinner.",
-      "Death bowling (2nd of 10 in 2026, then 45% of those overs walked out): Sonny Baker can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
+      "Death bowling (2nd of 10 in 2026, then 45% of those overs walked out): covered on form by Sonny Baker, outside the IPL in 2025-26 (T20 internationals and T20 Blast) economy 7.69 in the death against an average of 9.98, 9.2 runs per 4 overs fewer than average, 16 wickets in 21 overs. No IPL proof yet, so it counts a little less.",
+      "Also fixed: middle-overs runs, by Ashwin Hebbar, outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 167 in the middle overs against an average of 134, 200 runs off 120 balls.",
       "Also fixed: new-ball pace, by Jaydev Unadkat, 2nd of 9 in the auction pool for this job on 2025-26 IPL numbers; economy 9.37 in the powerplay in 2025-26 against an average of 9.78, 1.6 runs per 4 overs fewer than average."
      ]
     },
@@ -3180,7 +3592,7 @@
       "Powerplay runs: Plan A Rachin Ravindra went to SRH for ₹2 Cr; they did not bid; they took Paul Walter and Ashwin Hebbar instead.",
       "Middle-overs spin: Plan A Maheesh Theekshana went unsold; they did not bid.",
       "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they bid 8 times, up to ₹5 Cr; they took Sonny Baker and Mahli Beardman instead.",
-      "Biggest buy: Sonny Baker for ₹24 Cr, an international with no IPL games in 2025-26. A bet on what their scouts have seen rather than on IPL numbers."
+      "Biggest buy: Sonny Baker for ₹24 Cr, an international with no IPL games in 2025-26. Outside the IPL in 2025-26 (T20 internationals and T20 Blast) he took 37 wickets in 73 overs at economy 7.60 against an average of 9.17, so the bet has numbers behind it."
      ]
     },
     {
@@ -3195,6 +3607,26 @@
      ]
     }
    ],
+   "captain": {
+    "name": "KL Rahul",
+    "status": "reported",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 13,
+      "runs": 539,
+      "sr": 149.7,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 14,
+      "runs": 593,
+      "sr": 174.4,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -3202,6 +3634,13 @@
       "when": "after",
       "rating": 8,
       "said": "Key gaps addressed, but still no proven Indian death bowler or wrist-spinner."
+     },
+     {
+      "who": "Cricbuzz app",
+      "when": "after",
+      "rating": null,
+      "said": "Calls it a real rebuild that came close to the pre-auction brief: the opening problem addressed, batting depth added and the attack given shape by Sonny Baker, Mahli Beardman and Jaydev Unadkat; losing Pathirana after 11 bids was the defining miss, and batting depth behind Rahul, Stubbs and Pant is still thin.",
+      "note": "the app's own automatically written summary"
      }
     ],
     "avg": 8.0
@@ -3211,11 +3650,11 @@
    "code": "PBKS",
    "name": "Punjab Kings",
    "grade": "A+",
-   "score": 87,
+   "score": 85,
    "parts": {
     "needs": 38.3,
-    "targets": 14.0,
-    "money": 16.6,
+    "targets": 12.2,
+    "money": 16.8,
     "bidding": 18
    },
    "headline": "Plan A Trent Boult for ₹5.2 Cr, but ₹11.95 Cr left unspent.",
@@ -3369,6 +3808,17 @@
      "age": 37,
      "country": "New Zealand",
      "costliest": false,
+     "out": {
+      "econ": 8.27,
+      "par": 8.76,
+      "plus": -1.9,
+      "wkts": 42,
+      "overs": 158,
+      "comps": [
+       "SA20",
+       "Major League Cricket"
+      ]
+     },
      "runs": {
       "econ": 9.55,
       "par": 9.8,
@@ -3419,7 +3869,20 @@
      "war": 1,
      "age": 39,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.4,
+      "par": 9.02,
+      "plus": -2.5,
+      "wkts": 63,
+      "overs": 159,
+      "comps": [
+       "Pakistan Super League",
+       "SA20",
+       "ILT20",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Nikhil Chaudhary",
@@ -3438,7 +3901,20 @@
      "war": 1,
      "age": 30,
      "country": "Australia",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.25,
+      "par": 8.63,
+      "plus": -1.5,
+      "wkts": 17,
+      "overs": 71,
+      "comps": [
+       "T20 internationals",
+       "Big Bash League",
+       "Caribbean Premier League",
+       "Major League Cricket"
+      ]
+     }
     },
     {
      "name": "Tejasvi Dahiya",
@@ -3457,7 +3933,16 @@
      "war": 11,
      "age": 24,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 202.4,
+      "parSr": 140.5,
+      "runs": 342,
+      "balls": 169,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Kartik Chadha",
@@ -3478,7 +3963,17 @@
      "war": 8,
      "age": 23,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.73,
+      "par": 8.48,
+      "plus": 5.0,
+      "wkts": 4,
+      "overs": 11,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Aman Khan",
@@ -3500,7 +3995,17 @@
      "war": 1,
      "age": 30,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 9.12,
+      "par": 8.96,
+      "plus": 0.6,
+      "wkts": 5,
+      "overs": 17,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
@@ -3510,8 +4015,8 @@
      "status": "proof",
      "by": [
       "Trent Boult",
-      "Akash Deep",
-      "Richard Gleeson"
+      "Richard Gleeson",
+      "Akash Deep"
      ],
      "detail": "1st of 5 in the auction pool for this job on 2025-26 IPL numbers; economy 9.33 in the death in 2025-26 against an average of 10.56, 4.9 runs per 4 overs fewer than average",
      "planHit": "A"
@@ -3535,7 +4040,7 @@
      "by": [
       "Kartik Chadha"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) economy 10.10 in the middle overs against an average of 8.35, 7.0 runs per 4 overs more than average, 4 wickets in 10 overs (too little to judge)",
      "key": "bowl_mid",
      "label": "Middle-overs spin"
     }
@@ -3724,6 +4229,26 @@
      ]
     }
    ],
+   "captain": {
+    "name": "Shreyas Iyer",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 17,
+      "runs": 604,
+      "sr": 175.1,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 13,
+      "runs": 498,
+      "sr": 168.8,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -3739,15 +4264,15 @@
   "RR": {
    "code": "RR",
    "name": "Rajasthan Royals",
-   "grade": "D",
-   "score": 40,
+   "grade": "B",
+   "score": 63,
    "parts": {
-    "needs": 11.2,
-    "targets": 4.0,
-    "money": 17.6,
-    "bidding": 7
+    "needs": 19.0,
+    "targets": 8.0,
+    "money": 18.1,
+    "bidding": 18
    },
-   "headline": "₹15 Cr on Nahid Rana, but never bid on Deepak Chahar, who went to LSG for ₹4 Cr.",
+   "headline": "₹15 Cr on Nahid Rana, James Coles for a finisher at ₹7.2 Cr, but middle-overs spin still open.",
    "before": {
     "purse": 27.05,
     "slots": 6,
@@ -3869,7 +4394,19 @@
      "war": 42,
      "age": 22,
      "country": "England",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.89,
+      "par": 8.59,
+      "plus": 1.2,
+      "wkts": 20,
+      "overs": 89,
+      "comps": [
+       "T20 internationals",
+       "SA20",
+       "T20 Blast"
+      ]
+     }
     },
     {
      "name": "Vikalp Tiwari",
@@ -3890,7 +4427,16 @@
      "war": 28,
      "age": 17,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 191.1,
+      "parSr": 140.5,
+      "runs": 237,
+      "balls": 124,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Pukhraj Mann",
@@ -3911,7 +4457,16 @@
      "war": 1,
      "age": 25,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 157.9,
+      "parSr": 137.1,
+      "runs": 210,
+      "balls": 133,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Kodimela Himateja",
@@ -3932,7 +4487,16 @@
      "war": 1,
      "age": 25,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 159.1,
+      "parSr": 137.7,
+      "runs": 315,
+      "balls": 198,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "JJ Basson",
@@ -3968,24 +4532,26 @@
     {
      "key": "bat_death",
      "label": "A finisher",
-     "status": "potential",
+     "status": "form",
      "by": [
       "James Coles",
       "Vikalp Tiwari",
       "Pukhraj Mann"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "outside the IPL in 2025-26 (SA20 and T20 Blast) strike rate 179 in the death against an average of 157, 181 runs off 101 balls",
      "planHit": null
     }
    ],
    "alsoAfter": [
     {
-     "status": "potential",
+     "status": "proof",
      "by": [
+      "Mohammed Shami",
       "Nahid Rana",
       "JJ Basson"
      ],
-     "detail": "he did little of this job in 2025-26",
+     "detail": "fixed before the auction by the trade for Mohammed Shami: economy 8.77 in the powerplay in 2025-26 against an average of 9.88, 4.4 runs per 4 overs fewer than average",
+     "trade": true,
      "key": "bowl_pp",
      "label": "New-ball pace"
     }
@@ -4011,10 +4577,8 @@
      "fits": [
       "bat_death"
      ],
-     "fitsOpen": [
-      "bat_death"
-     ],
-     "verdict": "miss",
+     "fitsOpen": [],
+     "verdict": "could",
      "spentOn": [
       {
        "name": "Nahid Rana",
@@ -4074,38 +4638,7 @@
      "war": 7
     }
    ],
-   "ignored": [
-    {
-     "name": "Deepak Chahar",
-     "team": "LSG",
-     "price": 4.0,
-     "need": "bowl_pp",
-     "label": "New-ball pace",
-     "purseThen": 27.05,
-     "runs": {
-      "econ": 8.82,
-      "par": 9.76,
-      "plus": -3.8,
-      "where": "pp",
-      "balls": 300
-     }
-    },
-    {
-     "name": "Jaydev Unadkat",
-     "team": "DC",
-     "price": 1.0,
-     "need": "bowl_pp",
-     "label": "New-ball pace",
-     "purseThen": 27.05,
-     "runs": {
-      "econ": 9.37,
-      "par": 9.78,
-      "plus": -1.6,
-      "where": "pp",
-      "balls": 114
-     }
-    }
-   ],
+   "ignored": [],
    "wonWars": [
     {
      "name": "Nahid Rana",
@@ -4132,7 +4665,8 @@
      "v": "Partly",
      "lines": [
       "Middle-overs spin (8th of 10 in 2026): still open, no buy for a middle-overs spinner.",
-      "A finisher (7th of 10 in 2026): James Coles can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof."
+      "A finisher (7th of 10 in 2026): covered on form by James Coles, outside the IPL in 2025-26 (SA20 and T20 Blast) strike rate 179 in the death against an average of 157, 181 runs off 101 balls. No IPL proof yet, so it counts a little less.",
+      "Also fixed: new-ball pace, by Mohammed Shami, fixed before the auction by the trade for Mohammed Shami: economy 8.77 in the powerplay in 2025-26 against an average of 9.88, 4.4 runs per 4 overs fewer than average."
      ]
     },
     {
@@ -4145,16 +4679,38 @@
     },
     {
      "q": "Could they have gone harder?",
-     "v": "Yes",
+     "v": "Maybe",
      "lines": [
-      "Tejasvi Dahiya: they stopped at ₹75 L and PBKS took him for ₹80 L. They finished with ₹1.35 Cr unspent, so one more bid (₹85 L) was there, and the job he does is not covered with proof.",
+      "Tejasvi Dahiya: they stopped at ₹75 L (PBKS paid ₹80 L). One more bid was affordable, but the job was already covered.",
       "Sonny Baker: they stopped at ₹23.75 Cr; DC paid ₹24 Cr. One more bid (₹24.25 Cr) would have used 99% of the ₹24.45 Cr they had then; they spent on Nahid Rana (₹15 Cr) and James Coles (₹7.2 Cr) instead.",
-      "Anrich Nortje: they stopped at ₹3 Cr; GT paid ₹3.2 Cr. One more bid (₹3.4 Cr) would have used 13% of the ₹27.05 Cr they had then; they spent on Nahid Rana (₹15 Cr) and James Coles (₹7.2 Cr) instead.",
-      "Never bid on Deepak Chahar: LSG got him for ₹4 Cr when they had ₹27.05 Cr. For new-ball pace he gave economy 8.82 in the powerplay in 2025-26 against an average of 9.76 (3.8 runs per 4 overs fewer than average), and that weak spot is still not covered with proof.",
-      "Never bid on Jaydev Unadkat: DC got him for ₹1 Cr when they had ₹27.05 Cr. For new-ball pace he gave economy 9.37 in the powerplay in 2025-26 against an average of 9.78 (1.6 runs per 4 overs fewer than average), and that weak spot is still not covered with proof."
+      "Anrich Nortje: they stopped at ₹3 Cr; GT paid ₹3.2 Cr. One more bid (₹3.4 Cr) would have used 13% of the ₹27.05 Cr they had then; they spent on Nahid Rana (₹15 Cr) and James Coles (₹7.2 Cr) instead."
      ]
     }
    ],
+   "captain": {
+    "name": "Riyan Parag",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 14,
+      "runs": 393,
+      "sr": 166.5,
+      "leagueSr": 152.4,
+      "overs": 20,
+      "wkts": 3,
+      "econ": 8.5,
+      "leagueEcon": 9.5
+     },
+     {
+      "season": 2026,
+      "inns": 14,
+      "runs": 309,
+      "sr": 157.7,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -4170,15 +4726,15 @@
   "GT": {
    "code": "GT",
    "name": "Gujarat Titans",
-   "grade": "C",
-   "score": 51,
+   "grade": "B",
+   "score": 66,
    "parts": {
-    "needs": 18.1,
-    "targets": 8.0,
+    "needs": 24.4,
+    "targets": 9.6,
     "money": 14.0,
-    "bidding": 11
+    "bidding": 18
    },
-   "headline": "Never bid on Trent Boult, who went to PBKS for ₹5.2 Cr; let Akash Deep go at ₹3 Cr with ₹5.25 Cr unspent.",
+   "headline": "Chased Nahid Rana to ₹5.2 Cr before RR won him, but ₹5.25 Cr left unspent.",
    "before": {
     "purse": 9.05,
     "slots": 3,
@@ -4304,7 +4860,18 @@
      "war": 7,
      "age": 33,
      "country": "South Africa",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.83,
+      "par": 8.57,
+      "plus": -2.9,
+      "wkts": 19,
+      "overs": 54,
+      "comps": [
+       "T20 internationals",
+       "SA20"
+      ]
+     }
     },
     {
      "name": "Md Kounain Quraishi",
@@ -4360,17 +4927,18 @@
       "Md Kounain Quraishi",
       "Yash Rathod"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 160 in the death against an average of 154, 32 runs off 20 balls (too little to judge)",
      "planHit": null
     },
     {
      "key": "bowl_death",
      "label": "Death bowling",
-     "status": "potential",
+     "status": "proof",
      "by": [
+      "Harshal Patel",
       "Anrich Nortje"
      ],
-     "detail": "he did little of this job in 2025-26",
+     "detail": "fixed before the auction by the trade for Harshal Patel: economy 10.34 in the death in 2025-26 against an average of 10.57, 0.9 runs per 4 overs fewer than average",
      "planHit": null
     }
    ],
@@ -4388,7 +4956,7 @@
       "Md Kounain Quraishi",
       "Yash Rathod"
      ],
-     "detail": "he has no IPL games in 2025-26",
+     "detail": "he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 143 in the middle overs against an average of 134, 40 runs off 28 balls (too little to judge)",
      "key": "bat_mid",
      "label": "Middle-overs runs"
     }
@@ -4414,10 +4982,8 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
-     "verdict": "miss",
+     "fitsOpen": [],
+     "verdict": "could",
      "spentOn": [
       {
        "name": "Anrich Nortje",
@@ -4437,9 +5003,7 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
+     "fitsOpen": [],
      "verdict": "priced",
      "spentOn": [],
      "war": 61
@@ -4481,31 +5045,15 @@
      "war": 45
     }
    ],
-   "ignored": [
-    {
-     "name": "Trent Boult",
-     "team": "PBKS",
-     "price": 5.2,
-     "need": "bowl_death",
-     "label": "Death bowling",
-     "purseThen": 5.85,
-     "runs": {
-      "econ": 9.33,
-      "par": 10.56,
-      "plus": -4.9,
-      "where": "death",
-      "balls": 119
-     }
-    }
-   ],
+   "ignored": [],
    "wonWars": [],
    "answers": [
     {
      "q": "Did they fix their weaknesses?",
-     "v": "Partly",
+     "v": "Mostly",
      "lines": [
-      "A finisher (10th of 10 in 2026): Md Kounain Quraishi can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
-      "Death bowling (8th of 10 in 2026): Anrich Nortje can do the job, but he did little of this job in 2025-26; we rate it covered on potential, not proof."
+      "A finisher (10th of 10 in 2026): Md Kounain Quraishi can do the job, but he has no IPL games in 2025-26; outside the IPL in 2025-26 (Syed Mushtaq Ali Trophy) strike rate 160 in the death against an average of 154, 32 runs off 20 balls (too little to judge); we rate it covered on potential, not proof.",
+      "Death bowling (8th of 10 in 2026): covered by Harshal Patel, fixed before the auction by the trade for Harshal Patel: economy 10.34 in the death in 2025-26 against an average of 10.57, 0.9 runs per 4 overs fewer than average."
      ]
     },
     {
@@ -4513,22 +5061,41 @@
      "v": "Own route",
      "lines": [
       "A finisher: Plan A Mahipal Lomror went unsold; they did not bid; they took Md Kounain Quraishi and Yash Rathod instead.",
-      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Anrich Nortje instead."
+      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Harshal Patel and Anrich Nortje instead."
      ]
     },
     {
      "q": "Could they have gone harder?",
-     "v": "Yes",
+     "v": "Maybe",
      "lines": [
-      "Akash Deep: they stopped at ₹3 Cr and PBKS took him for ₹3.2 Cr. They finished with ₹5.25 Cr unspent, so one more bid (₹3.4 Cr) was there, and the job he does is not covered with proof.",
+      "Akash Deep: they stopped at ₹3 Cr (PBKS paid ₹3.2 Cr). One more bid was affordable, but the job was already covered.",
       "Nahid Rana: RR paid ₹15 Cr; one more bid (₹15.25 Cr) was beyond the ₹5.55 Cr they had at that moment.",
       "Uday Saharan: LSG paid ₹6.4 Cr; one more bid (₹6.6 Cr) was beyond the ₹5.85 Cr they had at that moment.",
       "Nehal Wadhera: KKR paid ₹6 Cr; one more bid (₹6.2 Cr) was beyond the ₹5.85 Cr they had at that moment.",
-      "Never bid on Trent Boult: PBKS got him for ₹5.2 Cr when they had ₹5.85 Cr. For death bowling he gave economy 9.33 in the death in 2025-26 against an average of 10.56 (4.9 runs per 4 overs fewer than average), and that weak spot is still not covered with proof.",
       "They finished with ₹5.25 Cr unspent and 1 place empty."
      ]
     }
    ],
+   "captain": {
+    "name": "Shubman Gill",
+    "status": "continuing",
+    "seasons": [
+     {
+      "season": 2025,
+      "inns": 15,
+      "runs": 650,
+      "sr": 155.9,
+      "leagueSr": 152.4
+     },
+     {
+      "season": 2026,
+      "inns": 16,
+      "runs": 732,
+      "sr": 163.0,
+      "leagueSr": 156.3
+     }
+    ]
+   },
    "views": {
     "experts": [
      {
@@ -4545,14 +5112,14 @@
    "code": "LSG",
    "name": "Lucknow Super Giants",
    "grade": "D",
-   "score": 34,
+   "score": 42,
    "parts": {
-    "needs": 20.0,
-    "targets": 8.0,
-    "money": 5.7,
-    "bidding": 0.0
+    "needs": 24.1,
+    "targets": 7.7,
+    "money": 7.2,
+    "bidding": 3
    },
-   "headline": "Spencer Johnson leaks runs, and they never bid on Trent Boult; ₹19.75 Cr on Siddharth Joon, who has no IPL games in 2025-26.",
+   "headline": "Dushmantha Chameera for death bowling at ₹1 Cr, but Spencer Johnson leaks runs.",
    "before": {
     "purse": 50.85,
     "slots": 8,
@@ -4794,7 +5361,16 @@
      "war": 47,
      "age": 22,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "sr": 171.1,
+      "parSr": 142.2,
+      "runs": 231,
+      "balls": 135,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Deepak Chahar",
@@ -4817,6 +5393,16 @@
      "age": 34,
      "country": "India",
      "costliest": false,
+     "out": {
+      "econ": 7.04,
+      "par": 9.32,
+      "plus": -9.1,
+      "wkts": 12,
+      "overs": 27,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     },
      "runs": {
       "econ": 9.64,
       "par": 9.78,
@@ -4846,6 +5432,17 @@
      "age": 31,
      "country": "Australia",
      "costliest": false,
+     "out": {
+      "econ": 8.67,
+      "par": 8.81,
+      "plus": -0.6,
+      "wkts": 17,
+      "overs": 39,
+      "comps": [
+       "T20 internationals",
+       "Big Bash League"
+      ]
+     },
      "runs": {
       "econ": 10.97,
       "par": 9.82,
@@ -4874,7 +5471,19 @@
      "war": 1,
      "age": 35,
      "country": "Sri Lanka",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.58,
+      "par": 9.07,
+      "plus": -2.0,
+      "wkts": 73,
+      "overs": 175,
+      "comps": [
+       "T20 internationals",
+       "ILT20",
+       "Lanka Premier League"
+      ]
+     }
     },
     {
      "name": "Raj Limbani",
@@ -4896,7 +5505,17 @@
      "war": 1,
      "age": 22,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 7.97,
+      "par": 9.02,
+      "plus": -4.2,
+      "wkts": 14,
+      "overs": 39,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     },
     {
      "name": "Rohan Rana",
@@ -4940,7 +5559,17 @@
      "war": 1,
      "age": 22,
      "country": "India",
-     "costliest": false
+     "costliest": false,
+     "out": {
+      "econ": 8.18,
+      "par": 8.73,
+      "plus": -2.2,
+      "wkts": 6,
+      "overs": 13,
+      "comps": [
+       "Syed Mushtaq Ali Trophy"
+      ]
+     }
     }
    ],
    "after": [
@@ -4970,13 +5599,13 @@
     {
      "key": "bowl_death",
      "label": "Death bowling",
-     "status": "potential",
+     "status": "form",
      "by": [
+      "Dushmantha Chameera",
       "Deepak Chahar",
-      "Spencer Johnson",
-      "Dushmantha Chameera"
+      "Spencer Johnson"
      ],
-     "detail": "he ranks 5th of 5 in the auction pool for this job on 2025-26 IPL numbers",
+     "detail": "outside the IPL in 2025-26 (T20 internationals, ILT20 and Lanka Premier League) economy 9.12 in the death against an average of 10.06, 3.8 runs per 4 overs fewer than average, 34 wickets in 66 overs",
      "planHit": null
     },
     {
@@ -5015,9 +5644,12 @@
      "label": "New-ball pace"
     },
     {
-     "status": "open",
-     "by": [],
-     "detail": "no buy for a middle-overs spinner",
+     "status": "proof",
+     "by": [
+      "Kuldeep Yadav"
+     ],
+     "detail": "fixed before the auction by the trade for Kuldeep Yadav: economy 8.49 in the middle overs in 2025-26 against an average of 9.12, 2.5 runs per 4 overs fewer than average",
+     "trade": true,
      "key": "bowl_mid",
      "label": "Middle-overs spin"
     },
@@ -5041,24 +5673,6 @@
     "officialLeft": 16.8
    },
    "lost": [
-    {
-     "name": "Nahid Rana",
-     "bids": 30,
-     "last": 14.75,
-     "winner": "RR",
-     "price": 15.0,
-     "oneMore": 15.25,
-     "purseThen": 18.4,
-     "fits": [
-      "bowl_death"
-     ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
-     "verdict": "miss",
-     "spentOn": [],
-     "war": 61
-    },
     {
      "name": "James Coles",
      "bids": 21,
@@ -5125,6 +5739,22 @@
      "war": 28
     },
     {
+     "name": "Nahid Rana",
+     "bids": 30,
+     "last": 14.75,
+     "winner": "RR",
+     "price": 15.0,
+     "oneMore": 15.25,
+     "purseThen": 18.4,
+     "fits": [
+      "bowl_death"
+     ],
+     "fitsOpen": [],
+     "verdict": "could",
+     "spentOn": [],
+     "war": 61
+    },
+    {
      "name": "Sonny Baker",
      "bids": 40,
      "last": 19.75,
@@ -5135,9 +5765,7 @@
      "fits": [
       "bowl_death"
      ],
-     "fitsOpen": [
-      "bowl_death"
-     ],
+     "fitsOpen": [],
      "verdict": "priced",
      "spentOn": [
       {
@@ -5148,23 +5776,7 @@
      "war": 97
     }
    ],
-   "ignored": [
-    {
-     "name": "Trent Boult",
-     "team": "PBKS",
-     "price": 5.2,
-     "need": "bowl_death",
-     "label": "Death bowling",
-     "purseThen": 50.85,
-     "runs": {
-      "econ": 9.33,
-      "par": 10.56,
-      "plus": -4.9,
-      "where": "death",
-      "balls": 119
-     }
-    }
-   ],
+   "ignored": [],
    "wonWars": [
     {
      "name": "Siddharth Joon",
@@ -5182,24 +5794,25 @@
    "answers": [
     {
      "q": "Did they fix their weaknesses?",
-     "v": "Partly",
+     "v": "Mostly",
      "lines": [
       "A captain: no captain bought; the squad already has Aiden Markram and Nicholas Pooran (named by the team as its options).",
       "Middle-overs runs (10th of 10 in 2026, then 43% of those runs walked out): Siddharth Joon can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
-      "Death bowling (9th of 10 in 2026, then 38% of those overs walked out): Deepak Chahar can do the job, but he ranks 5th of 5 in the auction pool for this job on 2025-26 IPL numbers; we rate it covered on potential, not proof.",
+      "Death bowling (9th of 10 in 2026, then 38% of those overs walked out): covered on form by Dushmantha Chameera, outside the IPL in 2025-26 (T20 internationals, ILT20 and Lanka Premier League) economy 9.12 in the death against an average of 10.06, 3.8 runs per 4 overs fewer than average, 34 wickets in 66 overs. No IPL proof yet, so it counts a little less.",
       "Powerplay runs (5th of 10 in 2026, then 45% of those runs walked out): Siddharth Joon can do the job, but he has no IPL games in 2025-26; we rate it covered on potential, not proof.",
-      "Also fixed: new-ball pace, by Deepak Chahar, 1st of 9 in the auction pool for this job on 2025-26 IPL numbers; economy 8.82 in the powerplay in 2025-26 against an average of 9.76, 3.8 runs per 4 overs fewer than average."
+      "Also fixed: new-ball pace, by Deepak Chahar, 1st of 9 in the auction pool for this job on 2025-26 IPL numbers; economy 8.82 in the powerplay in 2025-26 against an average of 9.76, 3.8 runs per 4 overs fewer than average.",
+      "Also fixed: middle-overs spin, by Kuldeep Yadav, fixed before the auction by the trade for Kuldeep Yadav: economy 8.49 in the middle overs in 2025-26 against an average of 9.12, 2.5 runs per 4 overs fewer than average."
      ]
     },
     {
      "q": "Did they go after the right players?",
-     "v": "Took worse options",
+     "v": "Own route",
      "lines": [
       "A captain: Plan A Nitish Rana went to CSK for ₹50 L; they did not bid.",
       "Middle-overs runs: Plan A Shimron Hetmyer went to SRH for ₹2 Cr; they did not bid; they took Siddharth Joon and Uday Saharan instead.",
-      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Deepak Chahar and Spencer Johnson instead.",
+      "Death bowling: Plan A Trent Boult went to PBKS for ₹5.2 Cr; they did not bid; they took Dushmantha Chameera and Deepak Chahar instead.",
       "Powerplay runs: Plan A Pathum Nissanka went unsold; they did not bid; they took Siddharth Joon and Uday Saharan instead.",
-      "Biggest buy: Siddharth Joon for ₹19.75 Cr, uncapped, with no IPL games yet in 2025-26. A bet on what their scouts have seen rather than on IPL numbers.",
+      "Biggest buy: Siddharth Joon for ₹19.75 Cr, uncapped, with no IPL games yet in 2025-26. We found no T20 record for him in 2025-26 in the T20Is, SMAT or overseas leagues we hold, so it is a bet on what their scouts have seen.",
       "Spencer Johnson for ₹2 Cr: economy 10.97 in 2025-26 against an average of 9.82 for the overs he bowled, 4.6 runs per 4 overs more than average."
      ]
     },
@@ -5207,16 +5820,16 @@
      "q": "Could they have gone harder?",
      "v": "Yes",
      "lines": [
-      "Nahid Rana: they stopped at ₹14.75 Cr and RR took him for ₹15 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹15.25 Cr) was there, and the job he does is not covered with proof.",
       "James Coles: they stopped at ₹7 Cr and RR took him for ₹7.2 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹7.4 Cr) was there, and the job he does is not covered with proof.",
       "Paul Walter: they stopped at ₹5 Cr and DC took him for ₹5.2 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹5.4 Cr) was there, and the job he does is not covered with proof.",
       "Vikalp Tiwari: they stopped at ₹2 Cr and RR took him for ₹2.6 Cr. They finished with ₹16.8 Cr unspent, so one more bid (₹2.8 Cr) was there, and the job he does is not covered with proof.",
+      "Nahid Rana: they stopped at ₹14.75 Cr (RR paid ₹15 Cr). One more bid was affordable, but the job was already covered.",
       "Sonny Baker: DC paid ₹24 Cr; one more bid (₹24.25 Cr) was beyond the ₹20.4 Cr they had at that moment.",
-      "Never bid on Trent Boult: PBKS got him for ₹5.2 Cr when they had ₹50.85 Cr. For death bowling he gave economy 9.33 in the death in 2025-26 against an average of 10.56 (4.9 runs per 4 overs fewer than average), and that weak spot is still not covered with proof.",
       "They finished with ₹16.8 Cr unspent."
      ]
     }
    ],
+   "captain": null,
    "views": {
     "experts": [
      {
@@ -5368,10 +5981,7 @@
     "plus": -1.6,
     "by": [
      "CSK",
-     "MI",
-     "KKR",
-     "SRH",
-     "RR"
+     "KKR"
     ]
    },
    {
@@ -5380,9 +5990,7 @@
     "price": 5.2,
     "plus": -4.9,
     "by": [
-     "RCB",
-     "GT",
-     "LSG"
+     "RCB"
     ]
    },
    {
@@ -5391,9 +5999,7 @@
     "price": 4.0,
     "plus": -3.8,
     "by": [
-     "CSK",
-     "SRH",
-     "RR"
+     "CSK"
     ]
    }
   ],
@@ -5490,15 +6096,16 @@
  "viewsNote": "Expert and fan views, put in our own words. Ratings are the outlets' own, out of 10. Our grade comes only from the numbers; where the two disagree, both are shown.",
  "viewsSources": [
   "CREX, IPL 2027 auction ratings for all ten teams (16 Dec 2026)",
+  "Cricbuzz app, team auction summaries for CSK, DC and MI (17 Dec 2026; marked by Cricbuzz as automatically written)",
   "CricInformer, CSK auction review (17 Dec 2026)",
   "Sportskeeda, S Badrinath on his YouTube channel Cric it with Badri (Dec 2026, before the auction)",
   "Sportskeeda, R Ashwin on CSK's likely buys (Dec 2026, before the auction)",
   "Khel Now, fan reaction to the Khaleel Ahmed trade (Nov 2026)"
  ],
  "method": {
-  "needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). Every phase where the team was in the bottom half in 2026 counts as a weak spot too. A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record. A bowler counts as proof only if he gave no more than one run per 4 overs above the league average for that phase in 2025-26; one who gave two or more above it leaks runs and barely counts.",
-  "grade": "Out of 100: needs covered (40), plan targets bought (20), money used well (20: big money on players with no IPL record and an unspent purse with needs still open cost points) (money spent on bowlers who leak runs counts against it too) and bidding (20: a lost player who fitted an open need and was affordable costs 5; a proven bowler a run per 4 overs better than average who went elsewhere for less than the team had, while the team never bid on him and its bowling need stayed open, costs 4). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
-  "limits": "Uncapped players with no IPL games cannot be judged on IPL numbers, so a need they fill counts as covered on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."
+  "needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). Every phase where the team was in the bottom half in 2026 counts as a weak spot too. A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record. A bowler counts as proof only if he gave no more than one run per 4 overs above the league average for that phase in 2025-26; one who gave two or more above it leaks runs and barely counts. A player with little or no IPL record is judged on his 2025-26 T20 internationals, Syed Mushtaq Ali Trophy and overseas league numbers, each against that competition's own average: 15 or more overs (or 90 balls) in the phase, at or under par for a bowler and 10% above the scoring rate for a batter, covers the job on form, which counts four-fifths of IPL proof. A bowler who came in a trade before the auction and is at par or better in that phase answers the need too.",
+  "grade": "Out of 100: needs covered (40), targets (20: half for buying our plan's Plan A, B or C, half for winning the players they chased themselves, three bids or more), money used well (20: big money on players with no IPL record and no strong outside record and an unspent purse with needs still open cost points) (money spent on bowlers who leak runs counts against it too) and bidding (20: a lost player who fitted an open need and was affordable costs 5; a proven bowler a run per 4 overs better than average who went elsewhere for less than the team had, while the team never bid on him and its bowling need stayed open, costs 4). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
+  "limits": "State T20 leagues (TNPL, MPL and others) are not in our ball-by-ball source, and a few players could not be matched by name, so some uncapped buys still count only on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."
  },
  "sources": {
   "sales": "iplt20.com auction feeds (the JSON behind the official auction page)",

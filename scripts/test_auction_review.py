@@ -70,8 +70,9 @@ class Review(unittest.TestCase):
         lost = lambda c, n: next(x for x in self.out["teams"][c]["lost"] if x["name"] == n)
         # CSK had the money for one more bid on Pathirana when he was sold, not at the end
         self.assertEqual(lost("CSK", "Matheesha Pathirana")["verdict"], "chose")
-        # LSG stopped one bid short of RR on Nahid Rana and finished with 16.8 unspent
-        self.assertEqual(lost("LSG", "Nahid Rana")["verdict"], "miss")
+        # LSG stopped one bid short of RR on Nahid Rana and finished with 16.8 unspent; since 17 Dec their death
+        # bowling counts as covered (Chameera's form outside the IPL), so it is "could", no longer a "miss"
+        self.assertEqual(lost("LSG", "Nahid Rana")["verdict"], "could")
         # RCB had 14.15 when Stokes went for 14; the next bid, 14.25, was beyond them
         self.assertEqual(lost("RCB", "Ben Stokes")["verdict"], "priced")
 
@@ -138,6 +139,28 @@ class Review(unittest.TestCase):
         self.assertAlmostEqual(sum(r["cr"] for r in O["roles"]), O["spent"], places=2)
         self.assertEqual(sum(r["n"] for r in O["roles"]), len(self.live["sold"]))
         self.assertEqual([b["plus"] for b in O["bowlers"]], sorted(b["plus"] for b in O["bowlers"]))
+
+    def test_outside_ipl_numbers_are_matched_and_measured_fairly(self):
+        O = J("data/auction/scout-other-2027.json")
+        self.assertEqual(O["players"]["Sonny Baker"]["cricsheet"], "S Baker")
+        self.assertIn("t20i", O["players"]["Sonny Baker"]["comps"])
+        for code, c in O["comps"].items():
+            for ph, v in c["bowlPar"].items():
+                self.assertTrue(1.0 < v < 2.0, (code, ph, v))          # runs per ball: a T20 average, not a typo
+        for t in self.out["teams"].values():
+            for a in t["after"] + t["alsoAfter"]:
+                if a["status"] == "form":
+                    self.assertIn("outside the IPL", a["detail"])
+
+    def test_a_proven_bowler_traded_in_answers_the_need(self):
+        mi = next(a for a in self.out["teams"]["MI"]["after"] if a["key"] == "bowl_pp")
+        self.assertEqual((mi["status"], mi["by"][0]), ("proof", "Arshdeep Singh"))
+
+    def test_captains_form_comes_from_the_scorecards(self):
+        c = self.out["teams"]["CSK"]["captain"]
+        self.assertEqual(c["name"], "Ruturaj Gaikwad")
+        s26 = next(s for s in c["seasons"] if s["season"] == 2026)
+        self.assertLess(s26["sr"], s26["leagueSr"])
 
 
 if __name__ == "__main__":
