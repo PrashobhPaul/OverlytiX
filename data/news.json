@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T20:03:19Z",
+ "generatedAt": "2026-12-17T20:44:26Z",
  "windowDays": 5,
  "counts": {
   "reported": 31,
-  "official": 28,
-  "unconfirmed": 15,
+  "official": 29,
+  "unconfirmed": 14,
   "analysis": 6
  },
  "feeds": [
@@ -272,10 +272,10 @@
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [
-    "MI",
-    "LSG"
+    "LSG",
+    "MI"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-16T00:20:56Z",
    "lastUpdate": "2026-12-16T20:00:35Z",
    "publishers": 2,
    "sources": [
@@ -1053,6 +1053,25 @@
    ]
   },
   {
+   "id": "066c43f5bf",
+   "title": "TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MUlubnVwTVpTTmR5Q1ZzLUpiekNYbEdzT0VLeTdBSDZwVjdkSHdGeE5JWmVuc3hiMEJickRiWVNoZDhsYV8yQnFzdw?oc=5",
+     "title": "TATA IPL Auction",
+     "time": "2026-12-16T08:00:00Z"
+    }
+   ]
+  },
+  {
    "id": "57f52c4f4e",
    "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
    "by": "IPL",
@@ -1657,25 +1676,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
      "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
      "time": "2026-12-15T21:00:12Z"
-    }
-   ]
-  },
-  {
-   "id": "f429efdc6f",
-   "title": "IPL vs PSL: Who are the players to have switched leagues?",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-15T18:52:29Z",
-   "lastUpdate": "2026-12-15T18:52:29Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
-     "title": "IPL vs PSL: Who are the players to have switched leagues?",
-     "time": "2026-12-15T18:52:29Z"
     }
    ]
   }
