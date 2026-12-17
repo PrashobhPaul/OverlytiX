@@ -1,9 +1,35 @@
 {
- "generatedAt": "2026-12-17T14:54:08Z",
+ "generatedAt": "2026-12-17T15:55:55Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "2aqjhBVSqIc",
+   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-17T15:31:04+00:00",
+   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
+   "teams": [],
+   "players": [
+    "Siddharth Joon"
+   ],
+   "kind": "fan",
+   "short": true
+  },
+  {
+   "id": "rteKDXFNtlk",
+   "title": "GT Auction Review #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T15:30:12+00:00",
+   "url": "https://www.youtube.com/watch?v=rteKDXFNtlk",
+   "teams": [
+    "GT"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "9tQibTMXDiA",
    "title": "LSG Auction Review #IPL2027",
