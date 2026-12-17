@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-16T23:34:23Z",
+ "generatedAt": "2026-12-17T03:32:12Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "TqKr3eOw6qY",
+   "title": "#RCB IPL 2027 Auction Review",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T02:30:23+00:00",
+   "url": "https://www.youtube.com/watch?v=TqKr3eOw6qY",
+   "teams": [
+    "RCB"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "U0MePr9IygM",
    "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
