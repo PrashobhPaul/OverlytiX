@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:37:50Z",
+ "generatedAt": "2026-12-17T10:26:34Z",
  "windowDays": 5,
  "counts": {
   "official": 25,
@@ -47,11 +47,11 @@
  "stories": [
   {
    "id": "97da6fecec",
-   "title": "TATA IPL Auction 2027 in Goa...Loading!",
+   "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
    "by": "IPL",
    "status": "official",
    "teams": [],
-   "firstSeen": "2026-12-15T04:30:00Z",
+   "firstSeen": "2026-12-17T08:30:00Z",
    "lastUpdate": "2026-12-17T08:30:00Z",
    "publishers": 1,
    "sources": [
@@ -124,7 +124,7 @@
    ]
   },
   {
-   "id": "7bd272aabc",
+   "id": "3313fa441b",
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
    "status": "reported",
@@ -695,34 +695,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpkNG9GSWdkZ0p3d3E1cU94RmsyMkxYcEZVT0pXWkdMQU1CS2ZETGlQcm9EY1piRlo3bG5RVFFVWFN5QkJyUXYycFNlT2dfa0NSbXVpV2dtQzE5WGNkRTVwWDZZaWh1eFRZbzNETTBpM3JhVXZuRlBmaHlwQkF5ZVhmYWZ2VHA0VEtwb3dISnFTYWN2QUlkY0NMdDFyUzQwR2N2SEdJTWY?oc=5",
      "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
      "time": "2026-12-16T11:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "3313fa441b",
-   "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T05:24:43Z",
-   "lastUpdate": "2026-12-16T10:52:30Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
-     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-     "time": "2026-12-16T06:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
-     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
-     "time": "2026-12-16T10:52:30Z"
     }
    ]
   },
@@ -1673,6 +1645,25 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
      "time": "2026-12-14T22:31:16Z"
+    }
+   ]
+  },
+  {
+   "id": "fe951ea4d5",
+   "title": "Mitchell Marsh retires from IPL to play PSL",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T15:11:28Z",
+   "lastUpdate": "2026-12-14T15:11:28Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
+     "title": "Mitchell Marsh retires from IPL to play PSL",
+     "time": "2026-12-14T15:11:28Z"
     }
    ]
   }
