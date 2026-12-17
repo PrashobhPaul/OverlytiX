@@ -1,9 +1,35 @@
 {
- "generatedAt": "2026-12-17T10:26:37Z",
+ "generatedAt": "2026-12-17T12:29:50Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "5IYTkvFH4sA",
+   "title": "PBKS Auction Review #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T12:00:33+00:00",
+   "url": "https://www.youtube.com/watch?v=5IYTkvFH4sA",
+   "teams": [
+    "PBKS"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "wQ_hkDJ3zng",
+   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
+   "channel": "R Ashwin",
+   "published": "2026-12-17T11:59:46+00:00",
+   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
+   "teams": [
+    "SRH"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "-AuKA7IPk9g",
    "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
@@ -583,19 +609,6 @@
    "url": "https://www.youtube.com/watch?v=BBP20fEa8MY",
    "teams": [
     "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "80WuSDmnOrg",
-   "title": "SRH Pre-Auction Huddle | Episode Drops Tomorrow #ashwin #cricket #mockauction",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T03:56:12+00:00",
-   "url": "https://www.youtube.com/watch?v=80WuSDmnOrg",
-   "teams": [
-    "SRH"
    ],
    "players": [],
    "kind": "expert",
