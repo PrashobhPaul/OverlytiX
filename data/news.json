@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T14:02:23Z",
+ "generatedAt": "2026-12-17T14:33:16Z",
  "windowDays": 5,
  "counts": {
-  "reported": 36,
-  "official": 27,
+  "reported": 35,
+  "official": 28,
   "unconfirmed": 10,
   "analysis": 7
  },
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "91f477971d",
+   "title": "IPL 2027 news Liam Livingstone confirms IPL retirement",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-16T04:10:12Z",
+   "lastUpdate": "2026-12-17T14:13:01Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0g5SFBJYnlTWk42Y1ppZGVCTWpWQjJkeVNHcUV0a2RWYnN2amd2eXdTVGRrN1d4c08ycWFBaHNQVnUtSTIwYUVjdVFqcHJhc29KWDRVYWlsUVl0ZHFzamh6NW1jbFV6WExIN1ZfTmZzQjlTNnJmS1BURmNzNndxN1JYMkMxMkNwWmQ4dEd3?oc=5",
+     "title": "IPL 2027 news Liam Livingstone confirms IPL retirement",
+     "time": "2026-12-17T14:13:01Z"
+    }
+   ]
+  },
   {
    "id": "2262e0c33a",
    "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
@@ -202,6 +223,25 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
      "title": "Sold | TATA IPL Auction",
      "time": "2026-12-17T05:40:34Z"
+    }
+   ]
+  },
+  {
+   "id": "978c83fa39",
+   "title": "Unsold | TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-17T05:38:41Z",
+   "lastUpdate": "2026-12-17T05:38:41Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kT2I2cFNoSS12bk0wRHpBcFF3N0pTYnZOaFF3OXd6Ym9Od01weHR1c2llWERRODgyMmlSNWdOTmNWTnVOSWd3MjVQMlNPczJBdVZzaQ?oc=5",
+     "title": "Unsold | TATA IPL Auction",
+     "time": "2026-12-17T05:38:41Z"
     }
    ]
   },
@@ -923,14 +963,14 @@
   },
   {
    "id": "0934b60d87",
-   "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
+   "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
     "MI"
    ],
    "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T08:22:50Z",
+   "lastUpdate": "2026-12-16T08:36:47Z",
    "publishers": 2,
    "sources": [
     {
@@ -943,9 +983,9 @@
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QalZVaEFHR0Zmdkg2MTZyV3FHVGRqaU9Ea1Rnb3g3bU1NT2dyNGJ5b1ZHUVI4WjA2VU9Dc1lmdC1fbE1NNUpRUlNaSmFPX0VjX0hPdmpWeVhXUkhxc2xMWldWcm15d1JJM0tyX1BaSWhXZw?oc=5",
-     "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
-     "time": "2026-12-16T08:22:50Z"
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
+     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T08:36:47Z"
     }
    ]
   },
@@ -1075,6 +1115,25 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
+    }
+   ]
+  },
+  {
+   "id": "7bd272aabc",
+   "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T06:46:36Z",
+   "lastUpdate": "2026-12-16T06:46:36Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
+     "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
+     "time": "2026-12-16T06:46:36Z"
     }
    ]
   },
@@ -1415,27 +1474,6 @@
    ]
   },
   {
-   "id": "91f477971d",
-   "title": "Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T04:10:12Z",
-   "lastUpdate": "2026-12-16T04:10:12Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVhOeVpUOGdzVmwxeG1mbVc3WmFMUjdJajU5azZ0a29nem5nUklhenBvZGlqUHJzWUtnR1FoazdJMk1sZ0V2SWJMUEJvN1VDMXFndHN6NWVIUDJoZTVLNXpRMzlDTmw1Qkp6OVlINzZSajRQdUZWeEhMSnRCLTV3SEZ6SkVWVnZr?oc=5",
-     "title": "Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction",
-     "time": "2026-12-16T04:10:12Z"
-    }
-   ]
-  },
-  {
    "id": "57a6e541fd",
    "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
    "by": "Cricbuzz",
@@ -1638,48 +1676,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1rYmprZU00NjljeGstbTNvVE5yNEE3MFZMbjI5S3hqRjFqV2hGQ2J4RXlwR0RDTURienB6RXg3VUlNSGk0cGVITjExTEN0cS02RzE4bnpMdkFfVHBmVmdUZHpHUDFONkdCN0NlYUNqZzlab1Nlanh3Sl9ZWmlBZmlqTUtvbzBBXzItbnl0V2tSaW9QSWtoejZUenJMcGR6U09FeUswY19Kd2s3QlNRb3ZjUlBseUlnOW51QUdPQ0lJV25lTkxyWVF6TzV0dUFD?oc=5",
      "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
      "time": "2026-12-15T13:26:54Z"
-    }
-   ]
-  },
-  {
-   "id": "27f69591a0",
-   "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "PBKS"
-   ],
-   "firstSeen": "2026-12-15T12:56:15Z",
-   "lastUpdate": "2026-12-15T12:56:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1hVY0N6NmR6M1drZ2YwZGszSHBVcjViR21vS19sSzNSQXlieUFCUmVEWDU1b2FGalpGZ0t2SWNPUlBnaGc5TGtiai1yeFpJNzlPNFZCNlI5STh5VVMyeHJncXowVG4wcVlzMUtlcENGZk5DMFNEbjdScEZDS3ExWWNnSDYwVzhYUDV6bU5xbXNhQmoxNjJjNUZVb1d5VjRuZHhrR2NSaW42UTY0R1E?oc=5",
-     "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
-     "time": "2026-12-15T12:56:15Z"
-    }
-   ]
-  },
-  {
-   "id": "784d33c0e4",
-   "title": "Highlights: Abu Dhabi Knight Riders vs Dubai Capitals | ILT20 2026",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-15T12:46:35Z",
-   "lastUpdate": "2026-12-15T12:46:35Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHZwaHIyUTFzUy03dDFjS1FjR0wzTHN4Z3FUcWRsVjRUOVdnMHpwVHdBS0I0emdhS2tobEx5WjF1SnJ5cW1WeFJ4YXF5Y1htaHk5cXVJald6NHl6RElnQnFKYldXdWRybDBOcVlrVkVZQ1ZQalV0ZU1uVXFXMHpZZHlYdkY5alRLSHNYWlJHQVZ1bkFyRkZ6ZzZ0TWRVUlV0V3Ita3JhSXdNOHdWcXRv?oc=5",
-     "title": "Highlights: Abu Dhabi Knight Riders vs Dubai Capitals | ILT20 2026",
-     "time": "2026-12-15T12:46:35Z"
     }
    ]
   }
