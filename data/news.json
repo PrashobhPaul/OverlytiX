@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T21:46:04Z",
+ "generatedAt": "2026-12-17T22:16:45Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 31,
   "official": 30,
-  "unconfirmed": 14,
+  "unconfirmed": 13,
   "analysis": 6
  },
  "feeds": [
@@ -287,24 +287,16 @@
   },
   {
    "id": "0934b60d87",
-   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
+   "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
    "teams": [
-    "MI",
     "LSG"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-16T20:00:35Z",
    "lastUpdate": "2026-12-16T20:00:35Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T11:54:16Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
@@ -807,6 +799,35 @@
    ]
   },
   {
+   "id": "0934b60d87",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG",
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T00:20:56Z",
+   "lastUpdate": "2026-12-16T11:54:16Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
+     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+     "time": "2026-12-16T10:52:30Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T11:54:16Z"
+    }
+   ]
+  },
+  {
    "id": "2cb9e24626",
    "title": "Teams | TATA IPL Auction",
    "by": "IPL",
@@ -904,6 +925,25 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUJRZUhiR1ZYOGYyT0w2aGk3c3hoZm5GR1dqRE5nTnhFVGpPb0ZfeEQtd04yY2doUnQ4OWVyVzlWRl9sT3BDN2JfcDNEZGVIMUxZQ3JqR2szeTFPMkFZNnBxSXN6Z2RwWTdCSXR5Q0Q1VkJQTkItaHJISTZSUDJBbDFtWERrMEVDeGl6TkJKMldnNmVjdkhUbTZUYzZEWVo2NGJSb21CdmJpazJsanRGOU9nR3g2QThjQUNJclNXTXp0bkxVa3B6bGl1UWVleXBJbW04RDFR0gHnAUFVX3lxTE1pR1lxU3loU0FxVnNjOHplX0RvMGJha2JxZF93Q0lEN2RETHRHYndUQ3hhcEF5ZURvemhIdVNySlJhWmtjV0VpYUFDM3doZldRU0d5ZU5NYUNsa3Fxa0FDbF9WTzZlZ0NVUV9CRFZQUU0xRm5CQ25PMFo1bW1mSk8yQkJBVmRob0swT18zTWpqTXU2R2QwcnBhczQxd3dVUzg1ZGRGTG9JLUtjX05INWg1ZVNHdWhJZUt1bHMtdWd4NmFjYjN0ekdobklCSEhKQWppWkRQQzl4Yi1KZG14UUJQb215UEpYNA?oc=5",
      "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
      "time": "2026-12-16T10:31:08Z"
+    }
+   ]
+  },
+  {
+   "id": "297099476e",
+   "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T10:19:38Z",
+   "lastUpdate": "2026-12-16T10:19:38Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREdzNFVLMUp2WnVIcUtNZUpsMEgwaTNwZk04SUc2Zy1TdWdWbWljdkFid192bFdKWHdXcnhnMWtsU3BjMXhidGZCaERvRl9QdlZ0YUVrcDJ2MFZBSjN4S3dZMlhPSldNNHpfT20yd3ZXN2pmVUZGRGlLX3g0V216X2lWVkNFcE5Bd0tXcDBVMEE3ZjFzb3hKclZBODNTS3ZPcDFVamgyaEtsN3puMjZYVWdWZXc2aU5YUzhXeEFVT3VwS1BiS3piMg?oc=5",
+     "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
+     "time": "2026-12-16T10:19:38Z"
     }
    ]
   },
@@ -1634,46 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
      "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
      "time": "2026-12-16T01:02:06Z"
-    }
-   ]
-  },
-  {
-   "id": "1e4b5cf6bb",
-   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-16T00:18:25Z",
-   "lastUpdate": "2026-12-16T00:18:25Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWxpREFiYXlPeDgzOU5ibHVsbWhoWGdEa2dJWnByTVQ1RFBGdXZIVGlaTmdhYjlYUXFGbGg4UDZFeEhhbFJfdXR5NHloRDZ5WFk0MkNmZWU0SzZwS2xQcjZFZWFxeFdhYTVCZ3hZc0U3anVoOFdDSmsyYzBTSWdQbFd0VHdoUFNLYjduaF9GMGZsTjRuRDFkSWN5bHhTZ0N3Mm4yekRRQWR6MGR6?oc=5",
-     "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-     "time": "2026-12-16T00:18:25Z"
-    }
-   ]
-  },
-  {
-   "id": "37110bd650",
-   "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-15T21:00:12Z",
-   "lastUpdate": "2026-12-15T21:00:12Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
-     "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
-     "time": "2026-12-15T21:00:12Z"
     }
    ]
   }
