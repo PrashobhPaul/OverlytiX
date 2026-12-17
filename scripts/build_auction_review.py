@@ -10,9 +10,16 @@ For each team it answers three questions, from data and fixed rules only (no lan
      2025-26 numbers for it covers it "with proof"; one who does the job but ranks lower, or has no recent IPL record,
      covers it "on potential"; no buy for the job leaves it "open".
   2. Did they go after the right players? Plan A, B or C bought; where the plans went, and whether the team bid.
+     Bowlers are also judged on runs (17 Dec 2026): a bowler counts as proof only if, in 2025-26, he gave no more than
+     one run per four overs above the league's average for the overs he bowled (par, phase by phase, from the season
+     ball-by-ball files). One who gave two or more runs per four overs above par "leaks runs" and covers the job only
+     at a fifth of its weight. A weak spot is every phase where the team was in the bottom half in 2026 (6th to 10th),
+     plus what the auction-table plan named (captaincy, keepers, what walked out).
   3. Could they have gone harder? Every bidding war it lost (data/auction/bids-2027.json), the winning price, and
      whether the purse it finished with would have paid one more bid. A lost player who fits a need that is still
-     not covered with proof, and was affordable, is a miss.
+     not covered with proof, and was affordable, is a miss. A proven bowler at least a run per four overs better than par who went to another team
+     for less than the team had at that moment, while the team never bid on him and its bowling weak spot stayed
+     uncovered with proof, is "never bid on": the clearest sign of choosing the wrong players.
 
 Prices, squads and purses come from the official iplt20.com feed (data/auction/live-2027.json); the bidding record is
 accepted only if every winning row matches that feed. The grade (out of 100) is four parts a reader can check:
@@ -39,7 +46,11 @@ JOB = {"bat_pp": "a powerplay batter", "bat_mid": "a middle-order batter", "bat_
 ROLE = {"bat": "Batter", "bowl": "Bowler", "ar": "All-rounder", "wk": "Keeper-batter"}
 KIND = {"Nahid Rana": "pace"}           # not on the 3 Dec final list (a late entry), so no set code: a fast bowler
 CAPPED = {"Nahid Rana"}                 # the same late entry: a Bangladesh Test and ODI fast bowler
-COVER = {"proof": 1.0, "potential": 0.5, "open": 0.0}
+COVER = {"proof": 1.0, "potential": 0.5, "leaky": 0.2, "open": 0.0}
+SOUND = 1.0          # runs per 4 overs above par a bowler may give and still count as proof
+LEAK = 2.0           # at or above this he "leaks runs"
+MIN_PHASE = 60       # balls in a phase in 2025-26 before his record there is used
+BOWL_NEEDS = ("bowl_pp", "bowl_mid", "bowl_death")
 GRADES = [(85, "A+"), (78, "A"), (70, "B+"), (62, "B"), (55, "C+"), (48, "C"), (0, "D")]
 
 
@@ -90,6 +101,60 @@ def check_bids(bids, sold):
     return problems
 
 
+class Par:
+    """League runs per ball by phase in 2025 and 2026 (data/seasons/<year>/Overs.csv), and each auction player's
+    bowling against it (data/auction/scout-2027.json gives his balls, runs and wickets by phase and season)."""
+
+    def __init__(self, W):
+        import csv
+        self.W = W
+        self.rpb = {}
+        for y in ("2025", "2026"):
+            t = {"pp": [0, 0], "mid": [0, 0], "death": [0, 0]}
+            for r in csv.DictReader(open(os.path.join(ROOT, "data", "seasons", y, "Overs.csv"), encoding="utf-8")):
+                o = int(r["over"])
+                ph = "pp" if o <= 6 else "mid" if o <= 15 else "death"
+                t[ph][0] += 6
+                t[ph][1] += int(r["runs"])
+            self.rpb[y] = {ph: v[1] / v[0] for ph, v in t.items() if v[0]}
+
+    def stat(self, name, phase=None, team=None):
+        """{balls, runs, wkts, econ, par, plus} for 2025-26; plus = runs per 4 overs above par. None if no record."""
+        k = self.W.key(name, team)
+        P = self.W.scout["players"].get(k) if k else None
+        if not P:
+            return None
+        b = r = w = exp = 0
+        for y in ("2025", "2026"):
+            e = P.get(y)
+            if not isinstance(e, dict):
+                continue
+            for ph, (bb, rr, ww) in e.get("bowl", {}).items():
+                if phase and ph != phase:
+                    continue
+                b += bb; r += rr; w += ww; exp += bb * self.rpb[y][ph]
+        if not b:
+            return None
+        return {"balls": b, "runs": r, "wkts": w, "econ": round(6 * r / b, 2), "par": round(6 * exp / b, 2),
+                "plus": round(24 * (r - exp) / b, 1)}
+
+    def for_job(self, name, need, team=None):
+        """His record in that phase, if he bowled at least 10 overs there in 2025-26; else None (no proof for the job)."""
+        ph = need.split("_")[1]
+        s = self.stat(name, ph, team)
+        return dict(s, where=ph) if s and s["balls"] >= MIN_PHASE else None
+
+
+PH_WORD = {"pp": "the powerplay", "mid": "the middle overs", "death": "the death", "all": "all phases"}
+
+
+def runs_note(st):
+    """'economy 12.06 in the death against a par of 10.52, 5.6 runs per 4 overs more than average'"""
+    more = "more" if st["plus"] > 0 else "fewer"
+    return (f"economy {st['econ']:.2f} in {PH_WORD[st['where']]} in 2025-26 against an average of {st['par']:.2f}, "
+            f"{abs(st['plus']):.1f} runs per 4 overs {more} than average")
+
+
 class Review:
     def __init__(self):
         self.W = S.World()
@@ -100,6 +165,7 @@ class Review:
         self.unsold = {u["player"] if isinstance(u, dict) else u for u in self.live.get("unsold", [])}
         for s in self.sold:                                    # buys the final list does not hold (a late entry) still need a role
             self.W.role.setdefault(s["player"], s.get("role") or "bat")
+        self.par = Par(self.W)
         self.plans = {c: S.plan(c, self.W) for c in ORDER}
         self.cands = {}
         self.total_bids = {}
@@ -162,11 +228,19 @@ class Review:
             if not self.fits(n, need):
                 continue
             r = self.rank_for(code, need, n)
-            if r:
+            job = self.par.for_job(n, need) if need in BOWL_NEEDS else None
+            if job and job["plus"] >= LEAK:
+                found.append(("leaky", 50, n, "he leaks runs: " + runs_note(job)))
+            elif r:
                 rank, of, d = r
-                st = "proof" if rank <= max(3, math.ceil(of / 3)) else "potential"
+                st = "proof" if rank <= max(3, math.ceil(of / 3)) and (not job or job["plus"] <= SOUND) else "potential"
                 where = f"{ordinal(rank)} of {of} in the auction pool for this job on 2025-26 IPL numbers"
+                if job:
+                    where += "; " + runs_note(job)
                 found.append((st, rank, n, where if st == "proof" else "he ranks " + where))
+            elif job:
+                st = "proof" if job["plus"] <= SOUND else "potential"
+                found.append((st, 60, n, runs_note(job)))
             else:
                 rec = self.record(n)
                 why = "he has no IPL games in 2025-26" if not rec["m"] or rec["last"] else "he did little of this job in 2025-26"
@@ -210,7 +284,8 @@ class Review:
             needs.append({"key": h["key"], "label": S.NEED_TEXT[h["key"]], "real": bool(h.get("real", S.is_hole(h))),
                           "rank": h.get("rank"), "walked": round(h.get("net", 0), 3) if "net" in h else None,
                           "score": h["score"], "plan": plan})
-        other = [h for h in A["holes"] if S.is_hole(h) and h["key"] not in main_keys]
+        other = [h for h in A["holes"] if h["key"] not in main_keys
+                 and (S.is_hole(h) or (h["key"] in PHASE6 and (h.get("rank") or 0) >= 6))]   # bottom half in 2026 counts too
         ranks = {k: A["ranks"][k]["rank"] for k in PHASE6}
         exits = []
         for d in A["deps"]:
@@ -242,6 +317,10 @@ class Review:
                          "buyBack": self.released_by(n) == code, "bids": mine["bids"] if mine else None,
                          "war": self.total_bids.get(n), "age": fl.get("age"), "country": fl.get("country"),
                          "costliest": b["price"] == max(x["price"] for x in self.sold)})
+            if W.role.get(n) in ("bowl", "ar") or (b.get("role") in ("bowl", "ar")):
+                st = self.par.stat(n, None, None)
+                if st and st["balls"] >= 2 * MIN_PHASE:
+                    rows[-1]["runs"] = {"econ": st["econ"], "par": st["par"], "plus": st["plus"], "balls": st["balls"], "wkts": st["wkts"]}
 
         # ---- after: each need
         after = []
@@ -276,6 +355,29 @@ class Review:
                          "spentOn": [{"name": b["player"], "price": b["price"]} for b in sorted(later, key=lambda b: -b["price"])[:2]],
                          "war": self.total_bids.get(r["player"])})
         lost.sort(key=lambda x: (["miss", "could", "chose", "priced"].index(x["verdict"]), -x["price"]))
+
+        # ---- proven bowlers they never bid on, while their bowling weak spot stayed short of proof
+        status = {a["key"]: a["status"] for a in after}
+        status.update({a["key"]: a["status"] for a in also_after})
+        bowl_open = [k for k in main_keys + [h["key"] for h in other] if k in BOWL_NEEDS and status.get(k) != "proof"]
+        bid_on = {r["player"] for r in bids}
+        ignored = {}
+        for k in bowl_open:
+            for x in self.sold:
+                n = x["player"]
+                if x["team"] == code or n in bid_on or not self.fits(n, k):
+                    continue
+                job = self.par.for_job(n, k)
+                if not job or job["plus"] > -1.0:              # clearly better than average: a run per 4 overs or more
+                    continue
+                then = round(start - sum(b["price"] for b in buys if when.get(b["player"], "") < when.get(n, "")), 2)
+                if x["price"] > then:
+                    continue
+                if n not in ignored or job["plus"] < ignored[n]["runs"]["plus"]:
+                    ignored[n] = {"name": n, "team": x["team"], "price": x["price"], "need": k, "label": S.NEED_TEXT[k],
+                                  "purseThen": then, "runs": {"econ": job["econ"], "par": job["par"], "plus": job["plus"],
+                                                              "where": job["where"], "balls": job["balls"]}}
+        ignored = sorted(ignored.values(), key=lambda x: x["runs"]["plus"])[:3]
         won_wars = [x for x in rows if (x["bids"] or 0) >= 5]
 
         # ---- grade
@@ -288,13 +390,14 @@ class Review:
             tgt.append(1.0 if a["planHit"] == "A" else 0.75 if a["planHit"] else 0.4 if a["status"] != "open" else 0.0)
         p_targets = 20 * (sum(tgt) / len(tgt) if tgt else 0)
         unproven = sum(b["price"] * (1.0 if not b["capped"] else 0.5) for b in rows if not b["iplGames"] and b["price"] >= 1)
-        risk = unproven / spent if spent else 0
+        leak_spend = sum(b["price"] for b in rows if (b.get("runs") or {}).get("plus", 0) >= LEAK)
+        risk = (unproven + leak_spend) / spent if spent else 0
         idle = left / start if start else 0
         idle_pen = 0.3 if idle > 0.3 and open_keys else 0.15 if idle > 0.3 else 0
         p_money = 20 * max(0.0, 1 - 0.5 * risk - idle_pen)
         misses = sum(1 for x in lost if x["verdict"] == "miss")
         coulds = sum(1 for x in lost if x["verdict"] == "could" and x["fits"])
-        p_bid = max(0.0, 20 - 5 * misses - 2 * coulds)
+        p_bid = max(0.0, 20 - 5 * misses - 2 * coulds - 4 * len(ignored))
         score = round(p_needs + p_targets + p_money + p_bid)
         parts = {"needs": round(p_needs, 1), "targets": round(p_targets, 1), "money": round(p_money, 1), "bidding": round(p_bid, 1)}
 
@@ -313,6 +416,8 @@ class Review:
                 q1.append(f"{a['label']}{was}: covered by {a['by'][0]}, {a['detail']}.")
             elif a["status"] == "potential" and a["key"] == "lead":
                 q1.append(f"{a['label']}: {a['detail']}.")
+            elif a["status"] == "leaky":
+                q1.append(f"{a['label']}{was}: not fixed. {a['by'][0]} was bought for it, but {a['detail']}.")
             elif a["status"] == "potential":
                 q1.append(f"{a['label']}{was}: {a['by'][0]} can do the job, but {a['detail']}; we rate it covered on potential, not proof.")
             else:
@@ -320,8 +425,12 @@ class Review:
         for a in also_after:
             if a["status"] == "proof":
                 q1.append(f"Also fixed: {a['label'].lower()}, by {a['by'][0]}, {a['detail']}.")
+            elif a["status"] == "leaky":
+                q1.append(f"Also weak, {a['label'].lower()}: {a['by'][0]} was bought, but {a['detail']}.")
         hits = [a["planHit"] for a in after if a["planHit"]]
-        q2v = "Matched our plan" if hits and len(hits) == n else "Partly our plan" if hits else "Own route"
+        leaky_buys = [b for b in rows if (b.get("runs") or {}).get("plus", 0) >= LEAK]
+        q2v = ("Took worse options" if ignored and leaky_buys else
+               "Matched our plan" if hits and len(hits) == n else "Partly our plan" if hits else "Own route")
         q2 = []
         for nd, a in zip(needs, after):
             A_ = nd["plan"][0] if nd["plan"] else None
@@ -345,7 +454,11 @@ class Review:
         if big and not big["iplGames"] and big["price"] >= 5:
             what = "an international with no IPL games in 2025-26" if big["capped"] else "uncapped, with no IPL games yet in 2025-26"
             q2.append(f"Biggest buy: {big['name']} for {cr(big['price'])}, {what}. A bet on what their scouts have seen rather than on IPL numbers.")
-        q3v = "Yes" if misses else "Maybe" if any(x["verdict"] in ("could", "chose") for x in lost) else "No"
+        for b in leaky_buys:
+            r_ = b["runs"]
+            q2.append(f"{b['name']} for {cr(b['price'])}: economy {r_['econ']:.2f} in 2025-26 against an average of {r_['par']:.2f} for the overs he bowled, "
+                      f"{r_['plus']:.1f} runs per 4 overs more than average.")
+        q3v = "Yes" if misses or ignored else "Maybe" if any(x["verdict"] in ("could", "chose") for x in lost) else "No"
         q3 = []
         for x in lost[:5]:
             if x["verdict"] == "miss":
@@ -358,22 +471,27 @@ class Review:
                 q3.append(f"{x['name']}: they stopped at {cr(x['last'])}; {x['winner']} paid {cr(x['price'])}. One more bid ({cr(x['oneMore'])}) would have used {pct}% of the {cr(x['purseThen'])} they had then; they spent on {on} instead.")
             else:
                 q3.append(f"{x['name']}: {x['winner']} paid {cr(x['price'])}; one more bid ({cr(x['oneMore'])}) was beyond the {cr(x['purseThen'])} they had at that moment.")
+        for x in ignored:
+            r_ = x["runs"]
+            q3.append(f"Never bid on {x['name']}: {x['team']} got him for {cr(x['price'])} when they had {cr(x['purseThen'])}. "
+                      f"For {x['label'].lower()} he gave economy {r_['econ']:.2f} in {PH_WORD[r_['where']]} in 2025-26 against an average of {r_['par']:.2f}"
+                      f" ({abs(r_['plus']):.1f} runs per 4 overs fewer than average), and that weak spot is still not covered with proof.")
         if not lost:
             q3.append("They lost no bidding war: every player they bid on, they bought.")
         if left >= 3:
             empty = 25 - squad
             q3.append(f"They finished with {cr(left)} unspent" + (f" and {empty} place{'s' if empty != 1 else ''} empty." if empty > 0 else "."))
-        head = self.headline(code, after, rows, left, lost, q1v, start, needs)
+        head = self.headline(code, after, rows, left, lost, q1v, start, needs, ignored, leaky_buys)
         return {"code": code, "name": NAMES[code], "grade": grade(score), "score": score, "parts": parts, "headline": head,
                 "before": before, "buys": rows, "after": after, "alsoAfter": also_after,
                 "money": {"start": start, "spent": spent, "left": left, "squad": squad, "overseas": overseas,
                           "placesLeft": 25 - squad, "officialLeft": off.get("left")},
-                "lost": lost, "wonWars": [{"name": x["name"], "bids": x["bids"], "price": x["price"], "war": x["war"]} for x in won_wars],
+                "lost": lost, "ignored": ignored, "wonWars": [{"name": x["name"], "bids": x["bids"], "price": x["price"], "war": x["war"]} for x in won_wars],
                 "answers": [{"q": "Did they fix their weaknesses?", "v": q1v, "lines": q1},
                             {"q": "Did they go after the right players?", "v": q2v, "lines": q2},
                             {"q": "Could they have gone harder?", "v": q3v, "lines": q3}]}
 
-    def headline(self, code, after, rows, left, lost, q1v, start=0, needs=()):
+    def headline(self, code, after, rows, left, lost, q1v, start=0, needs=(), ignored=(), leaky=()):
         """One sentence: the best thing the team did and the biggest worry, from the facts above."""
         good, worry = [], []
         for a, nd in zip(after, needs):
@@ -398,6 +516,12 @@ class Review:
         miss = next((x for x in lost if x["verdict"] == "miss"), None)
         bet = next((b for b in rows if not b["iplGames"] and b["price"] >= 10), None)
         opened = [a["label"].lower() for a in after if a["status"] == "open" and a["key"] != "lead"]
+        if leaky and ignored:
+            worry.append(f"{' and '.join(b['name'] for b in leaky[:2])} {'leak' if len(leaky) > 1 else 'leaks'} runs, and they never bid on {ignored[0]['name']}")
+        elif leaky:
+            worry.append(f"{' and '.join(b['name'] for b in leaky[:2])} {'leak' if len(leaky) > 1 else 'leaks'} runs")
+        elif ignored:
+            worry.append(f"never bid on {ignored[0]['name']}, who went to {ignored[0]['team']} for {cr(ignored[0]['price'])}")
         if bet:
             worry.append(f"{cr(bet['price'])} on {bet['name']}, who has no IPL games in 2025-26")
         if miss:
@@ -419,6 +543,48 @@ class Review:
             text = f"{q1v} on the needs."
         return text[0].upper() + text[1:]
 
+    def overview(self, teams):
+        """The whole auction in numbers: where the money went, the uncapped premium, every bowler bought with a
+        2025-26 record against par, and the purses left."""
+        W, sold = self.W, self.sold
+        spent = round(sum(x["price"] for x in sold), 2)
+        role = {}
+        for x in sold:
+            r = ROLE.get(W.role.get(x["player"]) or x.get("role"), "Batter")
+            e = role.setdefault(r, {"role": r, "n": 0, "cr": 0.0})
+            e["n"] += 1; e["cr"] = round(e["cr"] + x["price"], 2)
+        def capped(n):
+            return W.final.get(n, {}).get("status") == "Capped" or bool(self.record(n)["m"]) or n in CAPPED
+        unc = [x for x in sold if not capped(x["player"])]
+        ovs = [x for x in sold if x.get("overseas")]
+        bowl = []
+        for x in sold:
+            if (W.role.get(x["player"]) or x.get("role")) not in ("bowl", "ar"):
+                continue
+            st = self.par.stat(x["player"])
+            if st and st["balls"] >= 2 * MIN_PHASE:
+                bowl.append({"name": x["player"], "team": x["team"], "price": x["price"], "econ": st["econ"], "par": st["par"],
+                             "plus": st["plus"], "wkts": st["wkts"], "overs": round(st["balls"] / 6, 1)})
+        bowl.sort(key=lambda b: b["plus"])
+        ignored = {}
+        for c, t in teams.items():
+            for g in t.get("ignored", []):
+                e = ignored.setdefault(g["name"], {"name": g["name"], "team": g["team"], "price": g["price"], "plus": g["runs"]["plus"], "by": []})
+                e["by"].append(c)
+        mult = sorted((x for x in sold if x.get("base")), key=lambda x: -x["price"] / x["base"])[:5]
+        return {
+            "spent": spent,
+            "roles": sorted(role.values(), key=lambda e: -e["cr"]),
+            "overseas": {"n": len(ovs), "cr": round(sum(x["price"] for x in ovs), 2)},
+            "uncapped": {"n": len(unc), "cr": round(sum(x["price"] for x in unc), 2),
+                         "top": [{"name": x["player"], "team": x["team"], "price": x["price"], "base": x["base"]}
+                                 for x in sorted(unc, key=lambda x: -x["price"])[:4]]},
+            "bowlers": bowl,
+            "ignored": sorted(ignored.values(), key=lambda e: (-len(e["by"]), e["plus"])),
+            "multiples": [{"name": x["player"], "team": x["team"], "price": x["price"], "base": x["base"], "x": round(x["price"] / x["base"], 1)} for x in mult],
+            "left": sorted(({"team": c, "left": t["money"]["left"], "start": t["money"]["start"]} for c, t in teams.items()), key=lambda e: -e["left"]),
+        }
+
     def build(self):
         problems = check_bids(self.bids, self.sold)
         if problems:
@@ -431,15 +597,25 @@ class Review:
         top = sorted(self.sold, key=lambda s: -s["price"])[:5]
         wars = sorted(self.total_bids.items(), key=lambda kv: -kv[1])[:5]
         table = sorted(ORDER, key=lambda c: (-teams[c]["score"], ORDER.index(c)))
+        overview = self.overview(teams)
+        views = J(f"data/auction/views-{SEASON}.json") if os.path.exists(os.path.join(ROOT, "data", "auction", f"views-{SEASON}.json")) else {}
+        for c, t in teams.items():
+            v = (views.get("teams") or {}).get(c)
+            if v:
+                t["views"] = v
+                rated = [e["rating"] for e in v.get("experts", []) if e.get("rating") is not None]
+                if rated:
+                    t["views"]["avg"] = round(sum(rated) / len(rated), 1)
         return {"season": int(SEASON), "generatedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
                 "event": self.W.a["event"],
                 "summary": {"sold": len(self.sold), "unsold": len(self.unsold), "spent": round(sum(s["price"] for s in self.sold), 2),
                             "overseas": sum(1 for s in self.sold if s.get("overseas")),
                             "top": [{"name": s["player"], "team": s["team"], "price": s["price"]} for s in top],
                             "wars": [{"name": n, "bids": b, "team": self.by_player[n]["team"], "price": self.by_player[n]["price"]} for n, b in wars]},
-                "table": table, "teams": teams,
-                "method": {"needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record.",
-                           "grade": "Out of 100: needs covered (40), plan targets bought (20), money used well (20: big money on players with no IPL record and an unspent purse with needs still open cost points) and bidding (20: a lost player who fitted an open need and was affordable costs 6). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
+                "table": table, "teams": teams, "overview": overview,
+                "viewsNote": views.get("note"), "viewsSources": views.get("sources", []),
+                "method": {"needs": "Each team's needs before the auction come from its 2026 numbers by phase and what walked out since (the auction-table plan). Every phase where the team was in the bottom half in 2026 counts as a weak spot too. A need is covered with proof when a buy does that job and ranks in the top third of the auction pool on 2025-26 IPL numbers; on potential when he ranks lower or has no recent IPL record. A bowler counts as proof only if he gave no more than one run per 4 overs above the league average for that phase in 2025-26; one who gave two or more above it leaks runs and barely counts.",
+                           "grade": "Out of 100: needs covered (40), plan targets bought (20), money used well (20: big money on players with no IPL record and an unspent purse with needs still open cost points) (money spent on bowlers who leak runs counts against it too) and bidding (20: a lost player who fitted an open need and was affordable costs 5; a proven bowler a run per 4 overs better than average who went elsewhere for less than the team had, while the team never bid on him and its bowling need stayed open, costs 4). A+ 85, A 78, B+ 70, B 62, C+ 55, C 48.",
                            "limits": "Uncapped players with no IPL games cannot be judged on IPL numbers, so a need they fill counts as covered on potential. The bidding record comes from the auction room's feed; the official site publishes only the winner and the price."},
                 "sources": {"sales": self.live["source"]["label"], "bids": self.bids["source"], "plans": "Overlytix auction-table plans (16 Dec 2026, before the auction)"}}
 

@@ -1,0 +1,31 @@
+{
+ "_how": "What others said about each team's IPL 2027 auction, in Overlytix's own words (no quotes copied, no links). 'when' is before or after the auction. 'rating' is out of 10 when the outlet gave one. Added by hand from published pieces; checked 17 Dec 2026.",
+ "note": "Expert and fan views, put in our own words. Ratings are the outlets' own, out of 10. Our grade comes only from the numbers; where the two disagree, both are shown.",
+ "sources": [
+  "CREX, IPL 2027 auction ratings for all ten teams (16 Dec 2026)",
+  "CricInformer, CSK auction review (17 Dec 2026)",
+  "Sportskeeda, S Badrinath on his YouTube channel Cric it with Badri (Dec 2026, before the auction)",
+  "Sportskeeda, R Ashwin on CSK's likely buys (Dec 2026, before the auction)",
+  "Khel Now, fan reaction to the Khaleel Ahmed trade (Nov 2026)"
+ ],
+ "teams": {
+  "CSK": {
+   "experts": [
+    {"who": "CREX", "when": "after", "rating": 8, "said": "Samant Jakhar fixes the finishing gap and Avesh Khan and Tushar Deshpande add Indian pace depth, but there is still no reliable death bowler and no wrist-spin back-up for Noor Ahmad."},
+    {"who": "CricInformer", "when": "after", "rating": null, "said": "Negative. ₹19.35 Cr went unspent yet the pace attack, weakened by trading Khaleel Ahmed and Nathan Ellis, was not fixed; Avesh and Tushar went at over 10 an over in 2025-26 and neither looks ready to lead it."},
+    {"who": "S Badrinath (ex-CSK)", "when": "before", "rating": null, "said": "Wanted Avesh Khan first and Tushar Deshpande as the smart second option, and told CSK to stay away from Deepak Chahar."},
+    {"who": "R Ashwin", "when": "before", "rating": null, "said": "Expected death bowling to come first, through Matheesha Pathirana and Tushar Deshpande."}
+   ],
+   "fans": "Fans were already upset in November when CSK traded Khaleel Ahmed, who had bowled well for them for two seasons, to Sunrisers Hyderabad."
+  },
+  "MI": {"experts": [{"who": "CREX", "when": "after", "rating": 9, "said": "Most needs met; the worries are Pathirana's injury record and thin back-up for overseas pace and Indian all-rounders."}]},
+  "RCB": {"experts": [{"who": "CREX", "when": "after", "rating": 8, "said": "A balanced squad with lower-order and spin depth, though no attacking leg-spinner."}]},
+  "KKR": {"experts": [{"who": "CREX", "when": "after", "rating": 7, "said": "Ben Stokes is a quality addition, but the top order and wrist-spin back-up still have gaps."}]},
+  "SRH": {"experts": [{"who": "CREX", "when": "after", "rating": 9, "said": "Well-rounded buys and trades; the main doubt is the top order against good pace."}]},
+  "DC": {"experts": [{"who": "CREX", "when": "after", "rating": 8, "said": "Key gaps addressed, but still no proven Indian death bowler or wrist-spinner."}]},
+  "PBKS": {"experts": [{"who": "CREX", "when": "after", "rating": 8.5, "said": "Almost every base covered; a finisher and another death bowler were the only things missing."}]},
+  "RR": {"experts": [{"who": "CREX", "when": "after", "rating": 8.5, "said": "Quality all-rounders and more pace, but no proven finisher."}]},
+  "GT": {"experts": [{"who": "CREX", "when": "after", "rating": 7.5, "said": "Batting and pace gaps addressed, but no proven death-overs specialist."}]},
+  "LSG": {"experts": [{"who": "CREX", "when": "after", "rating": 8, "said": "Exciting batting and pace buys, but no proven death bowler or attacking wrist-spinner."}]}
+ }
+}

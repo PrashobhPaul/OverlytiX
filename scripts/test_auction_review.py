@@ -88,6 +88,57 @@ class Review(unittest.TestCase):
             self.assertNotIn(bad, json.dumps([t["answers"] for t in self.out["teams"].values()], ensure_ascii=False))
         self.assertIn("₹", text)
 
+    def test_runs_against_par_agree_with_the_scorecards(self):
+        """Overall economy from the scout splits equals the season bowling cards (a second way of counting)."""
+        import csv
+        def balls(o):
+            o = float(o); w = int(o); return w * 6 + round((o - w) * 10)
+        for name in ("Avesh Khan", "Tushar Deshpande", "Deepak Chahar", "Trent Boult"):
+            b = r = 0
+            for y in ("2025", "2026"):
+                for row in csv.DictReader(open(os.path.join(ROOT, "data", "seasons", y, "Bowling.csv"), encoding="utf-8")):
+                    if row["player"] == name:
+                        b += balls(row["overs"]); r += int(row["runs"])
+            st = self.R.par.stat(name)
+            self.assertEqual((st["balls"], st["runs"]), (b, r), name)
+
+    def test_bowlers_who_leak_runs_are_not_proof(self):
+        csk = self.out["teams"]["CSK"]
+        pp = next(a for a in csk["after"] if a["key"] == "bowl_pp")
+        self.assertEqual(pp["status"], "leaky")
+        leaks = {b["name"] for b in csk["buys"] if (b.get("runs") or {}).get("plus", 0) >= R.LEAK}
+        self.assertEqual(leaks, {"Avesh Khan", "Tushar Deshpande"})
+        for t in self.out["teams"].values():
+            for a in t["after"] + t["alsoAfter"]:
+                if a["status"] == "proof" and a["key"] in R.BOWL_NEEDS:
+                    job = self.R.par.for_job(a["by"][0], a["key"])
+                    self.assertTrue(job is None or job["plus"] <= R.SOUND, (t["code"], a))
+
+    def test_never_bid_on_is_affordable_unbid_and_clearly_better(self):
+        bids = J("data/auction/bids-2027.json")["teams"]
+        for c, t in self.out["teams"].items():
+            mine = {r["player"] for r in bids.get(c, [])}
+            for g in t["ignored"]:
+                self.assertNotIn(g["name"], mine)
+                self.assertLessEqual(g["price"], g["purseThen"])
+                self.assertLessEqual(g["runs"]["plus"], -1.0)
+                self.assertNotEqual(g["team"], c)
+        self.assertIn("Deepak Chahar", [g["name"] for g in self.out["teams"]["CSK"]["ignored"]])
+
+    def test_every_team_has_sourced_views(self):
+        for c, t in self.out["teams"].items():
+            self.assertTrue(t.get("views") and t["views"]["experts"], c)
+            for e in t["views"]["experts"]:
+                self.assertIn(e["when"], ("before", "after"))
+                self.assertNotRegex(e["said"], r"https?://")
+        self.assertTrue(self.out["viewsSources"])
+
+    def test_overview_adds_up(self):
+        O = self.out["overview"]
+        self.assertAlmostEqual(sum(r["cr"] for r in O["roles"]), O["spent"], places=2)
+        self.assertEqual(sum(r["n"] for r in O["roles"]), len(self.live["sold"]))
+        self.assertEqual([b["plus"] for b in O["bowlers"]], sorted(b["plus"] for b in O["bowlers"]))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)

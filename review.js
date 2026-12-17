@@ -33,14 +33,16 @@
   }
 
   var Q1 = { Yes: ['ok', 'Fixed'], Mostly: ['ok', 'Mostly fixed'], Partly: ['mid', 'Partly fixed'], No: ['bad', 'Not fixed'] };
-  var Q2 = { 'Matched our plan': ['ok', 'Matched our plan'], 'Partly our plan': ['mid', 'Partly our plan'], 'Own route': ['neu', 'Own route'] };
+  var Q2 = { 'Matched our plan': ['ok', 'Matched our plan'], 'Partly our plan': ['mid', 'Partly our plan'], 'Own route': ['neu', 'Own route'], 'Took worse options': ['bad', 'Took worse options'] };
   var Q3 = { Yes: ['bad', 'Yes'], Maybe: ['mid', 'Maybe'], No: ['ok', 'No'] };
-  var STATUS = { proof: ['✓', 'Fixed'], potential: ['◐', 'On potential'], open: ['✕', 'Still open'] };
+  var STATUS = { proof: ['✓', 'Fixed'], potential: ['◐', 'On potential'], leaky: ['!', 'Leaks runs'], open: ['✕', 'Still open'] };
   var LOST = { miss: 'Should have pushed', could: 'Could have pushed', chose: 'Spent elsewhere', priced: 'Out of reach' };
   var PH = [['bat_pp', 'Powerplay batting'], ['bat_mid', 'Middle-overs batting'], ['bat_death', 'Death batting'],
     ['bowl_pp', 'Powerplay bowling'], ['bowl_mid', 'Middle-overs bowling'], ['bowl_death', 'Death bowling']];
   var PARTS = [['needs', 'Needs', 40], ['targets', 'Targets', 20], ['money', 'Money', 20], ['bidding', 'Bidding', 20]];
 
+  function sign(x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1); }
+  function xr(t) { return t.views && t.views.avg != null ? '<span class="rv-xr" title="Average expert rating">Experts ' + t.views.avg + '/10</span>' : ''; }
   function ord(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
   function pill(label, map, v) {
     var m = map[v] || ['neu', v];
@@ -89,11 +91,12 @@
           '<div class="rv-ctop"><span class="rv-rank">' + (i + 1) + '</span>' + logo(c) +
           '<div class="rv-cname"><b>' + esc(t.name) + '</b><span>' + cr(t.money.spent) + ' on ' + t.buys.length + ' players · ' + cr(t.money.left) + ' left</span></div>' +
           '<div class="rv-g ' + gcls(t.grade) + '">' + esc(t.grade) + '<small>' + t.score + '/100</small></div></div>' +
-          '<div class="rv-head">' + esc(t.headline) + '</div>' +
+          '<div class="rv-head">' + esc(t.headline) + '</div>' + xr(t) +
           '<div class="rv-pills">' + pill('Weak spots', Q1, t.answers[0].v) + pill('Targets', Q2, t.answers[1].v) + pill('Could push harder', Q3, t.answers[2].v) + '</div>' +
           '</div><div class="rv-slot" id="rv-slot-' + c + '"></div>';
       }).join('') + '</div></div>';
 
+    h += overview(D);
     h += '<div class="rv-sec"><h3>The auction in numbers</h3><div class="rv-two">' +
       '<div class="hb-card"><div class="rv-sub" style="margin-bottom:6px">Costliest buys</div>' + S.top.map(function (p, i) {
         return '<div class="rv-li"><span class="hb-rk' + (i ? '' : ' r1') + '">' + (i + 1) + '</span>' + logo(p.team) + '<b>' + esc(p.name) + '</b><span class="n">' + cr(p.price) + '</span></div>';
@@ -104,10 +107,48 @@
       }).join('') + '</div></div></div>';
 
     h += '<div class="rv-sec"><h3>How we graded</h3><div class="hb-card rv-how">' +
+      (D.viewsNote ? '<p><b>Experts and fans.</b> ' + esc(D.viewsNote) + '</p>' : '') +
       '<p><b>Weak spots.</b> ' + esc(D.method.needs) + '</p>' +
       '<p><b>The grade.</b> ' + esc(D.method.grade) + '</p>' +
       '<p><b>Limits.</b> ' + esc(D.method.limits) + '</p></div>' +
-      '<div class="rv-src">Prices, squads and purses: ' + esc(D.sources.sales) + '. Bids: ' + esc(D.sources.bids) + '. Plans: ' + esc(D.sources.plans) + '.</div></div>';
+      '<div class="rv-src">Prices, squads and purses: ' + esc(D.sources.sales) + '. Bids: ' + esc(D.sources.bids) + '. Plans: ' + esc(D.sources.plans) + '.' +
+      ((D.viewsSources || []).length ? ' Views: ' + esc(D.viewsSources.join('; ')) + '.' : '') + '</div></div>';
+    return h + '</div>';
+  }
+
+  // ─────────────────────────────────────────── the whole auction
+  function overview(D) {
+    var O = D.overview;
+    if (!O) return '';
+    var h = '<div class="rv-sec"><h3>The whole auction</h3><div class="rv-sub">Where the money went, and how the bowlers bought had really bowled.</div>';
+    // money by role
+    h += '<div class="hb-card rv-ov"><div class="rv-sub" style="margin-bottom:8px">Money by role · ' + cr(O.spent) + '</div><div class="rv-stack" role="img" aria-label="Spend by role">' +
+      O.roles.map(function (r, i) { return '<i class="c' + i + '" style="width:' + (100 * r.cr / O.spent).toFixed(1) + '%"></i>'; }).join('') + '</div>' +
+      '<div class="rv-legend">' + O.roles.map(function (r, i) {
+        return '<span><i class="c' + i + '"></i>' + esc(r.role) + 's <b>' + cr(r.cr) + '</b> · ' + r.n + ' players · ' + Math.round(100 * r.cr / O.spent) + '%</span>';
+      }).join('') + '</div>' +
+      '<div class="rv-facts"><div><b>' + Math.round(100 * O.overseas.cr / O.spent) + '%</b><span>of the money went on ' + O.overseas.n + ' overseas players</span></div>' +
+      '<div><b>' + cr(O.uncapped.cr) + '</b><span>on ' + O.uncapped.n + ' uncapped players, led by ' + esc(O.uncapped.top[0].name) + ' (' + esc(O.uncapped.top[0].team) + ', ' + cr(O.uncapped.top[0].price) + ' from a ' + cr(O.uncapped.top[0].base) + ' base)</span></div>' +
+      '<div><b>' + O.multiples[0].x + '×</b><span>the biggest jump over base price: ' + esc(O.multiples[0].name) + '</span></div></div></div>';
+    // bowlers against par
+    var max = Math.max.apply(null, O.bowlers.map(function (b) { return Math.abs(b.plus); })) || 1;
+    h += '<div class="hb-card rv-ov"><div class="rv-sub" style="margin-bottom:4px">Every bowler bought with 10 or more IPL overs in 2025–26</div>' +
+      '<div class="rv-sub" style="margin-bottom:8px;font-size:12px">Runs per 4 overs against the league average for the overs he bowled. Left of the line is tighter than average; right of it gives more.</div>' +
+      O.bowlers.map(function (b) {
+        var w = (50 * Math.abs(b.plus) / max).toFixed(1), cls = b.plus >= 2 ? 'bad' : b.plus <= -1 ? 'ok' : 'mid';
+        return '<div class="rv-bw">' + logo(b.team) + '<div class="nm"><b>' + esc(b.name) + '</b><span>' + cr(b.price) + ' · economy ' + b.econ.toFixed(2) + ' (average ' + b.par.toFixed(2) + ') · ' + b.wkts + ' wkts in ' + b.overs + ' ov</span></div>' +
+          '<div class="rv-pm"><i class="' + cls + '" style="' + (b.plus < 0 ? 'right:50%' : 'left:50%') + ';width:' + w + '%"></i></div><span class="v ' + cls + '">' + sign(b.plus) + '</span></div>';
+      }).join('') + '</div>';
+    if (O.ignored.length) {
+      h += '<div class="hb-card rv-ov"><div class="rv-sub" style="margin-bottom:8px">Proven bowlers some teams never bid on, though their bowling need stayed open and they had the money</div>' +
+        O.ignored.map(function (g) {
+          return '<div class="rv-bw">' + logo(g.team) + '<div class="nm"><b>' + esc(g.name) + '</b><span>went to ' + esc(g.team) + ' for ' + cr(g.price) + ' · ' + sign(g.plus) + ' runs per 4 overs in his phase</span></div>' +
+            '<div class="rv-by">' + g.by.map(function (c) { return logo(c); }).join('') + '</div></div>';
+        }).join('') + '</div>';
+    }
+    h += '<div class="hb-card rv-ov"><div class="rv-sub" style="margin-bottom:8px">Money left at the end</div>' + O.left.map(function (e) {
+      return '<div class="rv-bw">' + logo(e.team) + '<div class="nm"><b>' + cr(e.left) + '</b><span>of ' + cr(e.start) + '</span></div><div class="rv-pm one"><i class="mid" style="left:0;width:' + (100 * e.left / e.start).toFixed(1) + '%"></i></div><span class="v">' + Math.round(100 * e.left / e.start) + '%</span></div>';
+    }).join('') + '</div>';
     return h + '</div>';
   }
 
@@ -117,6 +158,7 @@
     var h = '<div class="rv-detail" aria-live="polite">';
     h += '<div class="rv-dtop">' + logo(c) + '<div><h4>' + esc(t.name) + '</h4><div class="rv-sub">' + esc(t.headline) + '</div></div>' +
       '<div class="rv-g ' + gcls(t.grade) + '">' + esc(t.grade) + '</div></div>';
+    h += views(t);
     h += '<div class="rv-parts">' + PARTS.map(function (p) {
       var v = t.parts[p[0]];
       return '<div class="rv-part"><span>' + p[1] + ' <b>' + Math.round(v) + '/' + p[2] + '</b></span><div class="rv-bar"><i style="width:' + (100 * v / p[2]).toFixed(0) + '%"></i></div></div>';
@@ -152,6 +194,7 @@
       var before = nd.rank ? ord(nd.rank) + ' of 10 in 2026' + (nd.walked >= 0.15 ? ', then ' + Math.round(100 * nd.walked) + '% of it walked out' : '') : (x.key === 'lead' ? 'No captain named' : '');
       var line = x.status === 'open' ? 'Nothing bought for it: ' + x.detail + '.' :
         x.key === 'lead' ? x.detail.charAt(0).toUpperCase() + x.detail.slice(1) + '.' :
+        x.status === 'leaky' ? x.by[0] + ' was bought for it, but ' + x.detail + '.' :
         x.by[0] + (x.status === 'proof' ? ' covers it: ' : ' can do it, but ') + x.detail + '.';
       h += '<div class="rv-need"><span class="rv-dot ' + x.status + '" aria-hidden="true">' + st[0] + '</span><div><b>' + esc(x.label) + '</b><span class="st ' + x.status + '">' + st[1] + '</span>' +
         (before ? '<p>Before: ' + esc(before) + '.</p>' : '') + '<p>' + esc(line) + '</p></div></div>';
@@ -159,7 +202,7 @@
     t.alsoAfter.forEach(function (x) {
       var st = STATUS[x.status];
       h += '<div class="rv-need"><span class="rv-dot ' + x.status + '" aria-hidden="true">' + st[0] + '</span><div><b>' + esc(x.label) + '</b><span class="st ' + x.status + '">' + st[1] + '</span>' +
-        '<p>Also weak before the auction. ' + esc(x.status === 'open' ? 'Nothing bought for it.' : (x.by[0] + ': ' + x.detail + '.')) + '</p></div></div>';
+        '<p>Also weak before the auction (bottom half in 2026). ' + esc(x.status === 'open' ? 'Nothing bought for it.' : (x.by[0] + ': ' + x.detail + '.')) + '</p></div></div>';
     });
     h += '</div>';
 
@@ -174,7 +217,7 @@
         return '<div class="rv-tier' + (ours ? ' ours' : tried ? ' tried' : '') + '"><em>PLAN ' + p.tier + '</em><strong>' + esc(p.name) + '</strong><span>' + where + '</span><i>' + esc(note) + '</i></div>';
       }).join('') + '</div></div>';
     });
-    var extra = a[1].lines.filter(function (l) { return /^(Released|Biggest buy)/.test(l); });
+    var extra = a[1].lines.filter(function (l) { return /^(Released|Biggest buy)/.test(l) || /runs per 4 overs more than average/.test(l); });
     if (extra.length) h += '<ul class="rv-lines">' + extra.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>';
     h += '</div>';
 
@@ -186,6 +229,8 @@
       if (b.saved) tags.push('<span class="rv-tag back">Bought back · ' + cr(b.saved) + ' cheaper</span>');
       if (!b.iplGames && b.price >= 1) tags.push('<span class="rv-tag risk">No IPL games in 2025–26</span>');
       if (b.bids >= 5) tags.push('<span class="rv-tag war">Bidding war · ' + (b.war || b.bids) + ' bids</span>');
+      if (b.runs && b.runs.plus >= 2) tags.push('<span class="rv-tag leak">Leaks runs · economy ' + b.runs.econ.toFixed(2) + ' vs ' + b.runs.par.toFixed(2) + '</span>');
+      else if (b.runs && b.runs.plus <= -1) tags.push('<span class="rv-tag tight">Tight · economy ' + b.runs.econ.toFixed(2) + ' vs ' + b.runs.par.toFixed(2) + '</span>');
       var bits = [b.role + (b.kind && /Bowler|All-rounder/.test(b.role) ? ' (' + b.kind + ')' : ''), b.overseas ? (b.country || 'Overseas') : 'India'];
       if (b.iplGames) bits.push(b.iplGames + ' IPL games in 2025–26');
       return '<div class="rv-buy"><div><b>' + esc(b.name) + '</b><div class="meta">' + esc(bits.join(' · ')) + '</div></div>' +
@@ -202,9 +247,31 @@
         '<div class="rv-race">' + logo(c) + '<span class="us">' + cr(x.last) + '</span><span class="gap"></span>' + logo(x.winner) + '<span class="us">' + cr(x.price) + '</span><span>· ' + x.bids + ' bids</span></div>' +
         (i < 5 && lines[i] ? '<p>' + esc(cap(lines[i].replace(/^[^:]+: /, ''))) + '</p>' : '') + '</div>';
     });
+    (t.ignored || []).forEach(function (g) {
+      var line = lines.filter(function (l) { return l.indexOf('Never bid on ' + g.name + ':') === 0; })[0] || '';
+      h += '<div class="rv-lost"><div class="rv-lrow"><b>' + esc(g.name) + '</b><span class="rv-lv miss">Never bid on</span></div>' +
+        '<div class="rv-race">' + logo(c) + '<span class="us">no bid</span><span class="gap"></span>' + logo(g.team) + '<span class="us">' + cr(g.price) + '</span><span>· had ' + cr(g.purseThen) + '</span></div>' +
+        (line ? '<p>' + esc(line.replace(/^Never bid on [^:]+: /, '')) + '</p>' : '') + '</div>';
+    });
     var tail = lines.filter(function (l) { return /^They finished with/.test(l); });
     if (tail.length) h += '<ul class="rv-lines">' + tail.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>';
     h += '</div>';
+    return h + '</div>';
+  }
+
+  function views(t) {
+    var V = t.views;
+    if (!V) return '';
+    var ours = t.score / 10, diff = V.avg != null ? ours - V.avg : null;
+    var h = '<div class="rv-block rv-views"><div class="rv-bh"><h5>What experts and fans said</h5>' + (V.avg != null ? '<span class="rv-v neu">Experts ' + V.avg + '/10 · us ' + ours.toFixed(1) + '/10</span>' : '') + '</div>';
+    h += V.experts.map(function (e) {
+      return '<div class="rv-say"><div><b>' + esc(e.who) + '</b><small>' + (e.when === 'before' ? 'before the auction' : 'after the auction') + '</small>' +
+        (e.rating != null ? '<em>' + e.rating + '/10</em>' : '') + '</div><p>' + esc(e.said) + '</p></div>';
+    }).join('');
+    if (V.fans) h += '<div class="rv-say fan"><div><b>Fans</b></div><p>' + esc(V.fans) + '</p></div>';
+    if (diff != null && Math.abs(diff) >= 1.5)
+      h += '<div class="rv-note">' + (diff < 0 ? 'We rate them lower than the experts. Our grade counts runs given away by the bowlers bought and proven bowlers they never bid on; the ratings above do not show those numbers.'
+        : 'We rate them higher than the experts, on the numbers below.') + '</div>';
     return h + '</div>';
   }
 
