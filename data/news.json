@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T19:00:42Z",
+ "generatedAt": "2026-12-17T19:31:57Z",
  "windowDays": 5,
  "counts": {
-  "reported": 33,
+  "reported": 32,
   "official": 27,
-  "unconfirmed": 14,
+  "unconfirmed": 15,
   "analysis": 6
  },
  "feeds": [
@@ -1600,6 +1600,27 @@
    ]
   },
   {
+   "id": "1e4b5cf6bb",
+   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "DC"
+   ],
+   "firstSeen": "2026-12-16T00:18:25Z",
+   "lastUpdate": "2026-12-16T00:18:25Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWxpREFiYXlPeDgzOU5ibHVsbWhoWGdEa2dJWnByTVQ1RFBGdXZIVGlaTmdhYjlYUXFGbGg4UDZFeEhhbFJfdXR5NHloRDZ5WFk0MkNmZWU0SzZwS2xQcjZFZWFxeFdhYTVCZ3hZc0U3anVoOFdDSmsyYzBTSWdQbFd0VHdoUFNLYjduaF9GMGZsTjRuRDFkSWN5bHhTZ0N3Mm4yekRRQWR6MGR6?oc=5",
+     "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+     "time": "2026-12-16T00:18:25Z"
+    }
+   ]
+  },
+  {
    "id": "37110bd650",
    "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
    "by": "ESPNcricinfo",
@@ -1653,25 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hYlhJR1h1YXJFV0piTjRJSy1DeXdYU0xOLV9Bc0tJTkZaWUtoVmc5QXBVZE0zT1ZCVlNoVEs1b1QxbHFaU0tLWWpiVTdnSzd3QnpWODNoMWQwb0VwTERDbUxCZkJSbDI2Z1l4WmdSZ2RHYlV1dm5FLUpn?oc=5",
      "title": "IPL 2027 Auction: Live updates, player & squad lists",
      "time": "2026-12-15T14:33:31Z"
-    }
-   ]
-  },
-  {
-   "id": "33321b27bf",
-   "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T14:21:00Z",
-   "lastUpdate": "2026-12-15T14:21:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmRZOEVnRGRvTDJUWklNRy1rUVZzZGt3WlpQNTRZZFliVW9oUnNIaF9PSDBTWEZCWVFJV2x1V2NaQWN2NjVsMnBrQTFEZDJpVnJzbDZVeEZoNkFVVWMtNGdoYTBXVVUwNFoxTVRla3pqM1V4NG1UUng0WkpoLU1tR2hIbUxzVGZWOXhWNzJCRU15TFlTOHUwdi1CSERiSGEyZGNXRzN1ZG8xT1B1U3dMdHA3b3RiR29NOGJYLVhPTmRTWUp3QkE2MFBFa3ltLTDSAeABQVVfeXFMT1U5V2w0X3pXeWRmbWMtVGl0OFRRQ1h0Sk4zdHdrV0hOZ0pDbmpnNWxISGRIcHZvS1ZKS1hMbjZic0dnOU9SSnR2ME9QNEpBQUpTVm1jZk1mY3RjdU8wVXBhelNKQW83ZHo5UW5uRlM0LWp2Q1FwQjhPTkhwRkdDOW95VFoyOE9UREctYU5PeTZURXZGbGVrWG5BdkMzakN4UGRSX1U2MF9RU0VCaDdkd3BYc01vRUgtRjUxMzhUdmFUbVlvWWFoNlNMLVFOMDBFVkp2aW9kNzRjQ2dRdHdvZlA?oc=5",
-     "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
-     "time": "2026-12-15T14:21:00Z"
     }
    ]
   }
