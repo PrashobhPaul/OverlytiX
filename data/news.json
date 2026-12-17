@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T16:28:07Z",
+ "generatedAt": "2026-12-17T18:29:39Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
+  "reported": 34,
   "official": 28,
-  "unconfirmed": 11,
+  "unconfirmed": 12,
   "analysis": 6
  },
  "feeds": [
@@ -1516,6 +1516,27 @@
    ]
   },
   {
+   "id": "236253d350",
+   "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "SRH"
+   ],
+   "firstSeen": "2026-12-16T01:02:06Z",
+   "lastUpdate": "2026-12-16T01:02:06Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
+     "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
+     "time": "2026-12-16T01:02:06Z"
+    }
+   ]
+  },
+  {
    "id": "9ea3063b04",
    "title": "Cricbuzz Live: KKR lands stokes to 14 cr | IPL auction 2027",
    "by": "Cricbuzz",
@@ -1657,25 +1678,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1rYmprZU00NjljeGstbTNvVE5yNEE3MFZMbjI5S3hqRjFqV2hGQ2J4RXlwR0RDTURienB6RXg3VUlNSGk0cGVITjExTEN0cS02RzE4bnpMdkFfVHBmVmdUZHpHUDFONkdCN0NlYUNqZzlab1Nlanh3Sl9ZWmlBZmlqTUtvbzBBXzItbnl0V2tSaW9QSWtoejZUenJMcGR6U09FeUswY19Kd2s3QlNRb3ZjUlBseUlnOW51QUdPQ0lJV25lTkxyWVF6TzV0dUFD?oc=5",
      "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
      "time": "2026-12-15T13:26:54Z"
-    }
-   ]
-  },
-  {
-   "id": "65f04aadd2",
-   "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T10:11:12Z",
-   "lastUpdate": "2026-12-15T11:18:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
-     "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
-     "time": "2026-12-15T11:18:15Z"
     }
    ]
   }
