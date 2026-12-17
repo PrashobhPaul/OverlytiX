@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-17T13:31:40Z",
+ "generatedAt": "2026-12-17T14:02:23Z",
  "windowDays": 5,
  "counts": {
-  "reported": 37,
-  "official": 26,
+  "reported": 36,
+  "official": 27,
   "unconfirmed": 10,
   "analysis": 7
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
@@ -30,13 +30,13 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -187,6 +187,25 @@
    ]
   },
   {
+   "id": "27a9f7c05f",
+   "title": "Sold | TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-17T05:40:34Z",
+   "lastUpdate": "2026-12-17T05:40:34Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
+     "title": "Sold | TATA IPL Auction",
+     "time": "2026-12-17T05:40:34Z"
+    }
+   ]
+  },
+  {
    "id": "c9ac5834c6",
    "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
    "by": "ESPNcricinfo",
@@ -208,17 +227,25 @@
    ]
   },
   {
-   "id": "3313fa441b",
-   "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
+   "id": "46cd82d7e7",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
    "teams": [
-    "LSG"
+    "LSG",
+    "MI"
    ],
-   "firstSeen": "2026-12-16T20:00:35Z",
+   "firstSeen": "2026-12-16T00:20:56Z",
    "lastUpdate": "2026-12-16T20:00:35Z",
-   "publishers": 1,
+   "publishers": 2,
    "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T11:54:16Z"
+    },
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
@@ -576,11 +603,11 @@
   },
   {
    "id": "ad8b6d971b",
-   "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
+   "title": "Cricbuzz Live: IPL 2027 Auction Special",
    "by": "Cricbuzz",
    "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-16T13:04:18Z",
+   "firstSeen": "2026-12-16T06:15:05Z",
    "lastUpdate": "2026-12-16T13:04:18Z",
    "publishers": 1,
    "sources": [
@@ -693,25 +720,6 @@
    ]
   },
   {
-   "id": "3313fa441b",
-   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T11:54:16Z",
-   "lastUpdate": "2026-12-16T11:54:16Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T11:54:16Z"
-    }
-   ]
-  },
-  {
    "id": "2cb9e24626",
    "title": "Teams | TATA IPL Auction",
    "by": "IPL",
@@ -738,7 +746,7 @@
    "teams": [
     "SRH"
    ],
-   "firstSeen": "2026-12-16T11:23:15Z",
+   "firstSeen": "2026-12-16T10:27:01Z",
    "lastUpdate": "2026-12-16T11:23:15Z",
    "publishers": 1,
    "sources": [
@@ -774,13 +782,13 @@
   },
   {
    "id": "671ff871ca",
-   "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
+   "title": "Historic! Pathirana fetches BIGGEST EVER TATA IPL BID at INR 28 Cr",
    "by": "IPL",
    "status": "official",
    "teams": [
     "DC"
    ],
-   "firstSeen": "2026-12-16T11:00:00Z",
+   "firstSeen": "2026-12-16T07:15:00Z",
    "lastUpdate": "2026-12-16T11:00:00Z",
    "publishers": 1,
    "sources": [
@@ -914,6 +922,34 @@
    ]
   },
   {
+   "id": "0934b60d87",
+   "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T06:40:00Z",
+   "lastUpdate": "2026-12-16T08:22:50Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T06:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QalZVaEFHR0Zmdkg2MTZyV3FHVGRqaU9Ea1Rnb3g3bU1NT2dyNGJ5b1ZHUVI4WjA2VU9Dc1lmdC1fbE1NNUpRUlNaSmFPX0VjX0hPdmpWeVhXUkhxc2xMWldWcm15d1JJM0tyX1BaSWhXZw?oc=5",
+     "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
+     "time": "2026-12-16T08:22:50Z"
+    }
+   ]
+  },
+  {
    "id": "2b2ed463d5",
    "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -1039,47 +1075,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
-    }
-   ]
-  },
-  {
-   "id": "46cd82d7e7",
-   "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI",
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T05:30:40Z",
-   "lastUpdate": "2026-12-16T06:46:36Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
-     "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-     "time": "2026-12-16T06:46:36Z"
-    }
-   ]
-  },
-  {
-   "id": "0934b60d87",
-   "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T06:40:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
-     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-     "time": "2026-12-16T06:40:00Z"
     }
    ]
   },
@@ -1538,6 +1533,25 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
      "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
      "time": "2026-12-15T21:00:12Z"
+    }
+   ]
+  },
+  {
+   "id": "f429efdc6f",
+   "title": "IPL vs PSL: Who are the players to have switched leagues?",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-15T18:52:29Z",
+   "lastUpdate": "2026-12-15T18:52:29Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
+     "title": "IPL vs PSL: Who are the players to have switched leagues?",
+     "time": "2026-12-15T18:52:29Z"
     }
    ]
   },
