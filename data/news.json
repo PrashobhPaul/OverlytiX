@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T18:29:39Z",
+ "generatedAt": "2026-12-17T19:00:42Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
-  "official": 28,
-  "unconfirmed": 12,
+  "reported": 33,
+  "official": 27,
+  "unconfirmed": 14,
   "analysis": 6
  },
  "feeds": [
@@ -1455,6 +1455,27 @@
    ]
   },
   {
+   "id": "62a715ab44",
+   "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-16T04:02:46Z",
+   "lastUpdate": "2026-12-16T04:02:46Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTJnM0F2cXg0eUJDU3B0SXRWOEFhZFQ2ZmpEa1htSWlTLXVTcXdXcF9TMjNmNmlRZG01eU5zZURYZUtOaXQzSFIzTEVCX2lFbzNjeUNtUGVueGFOQWVqb0MxQjVhSVJtN1p4dEQyQlBpRHN5clN5UWNxWkdQX2RCaWoyQUpVa1pscm4zSUpzTUk4a0hfZnFrS2x0aDFFVUptNzFWck9Cc0xKZw?oc=5",
+     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+     "time": "2026-12-16T04:02:46Z"
+    }
+   ]
+  },
+  {
    "id": "57a6e541fd",
    "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
    "by": "Cricbuzz",
@@ -1512,6 +1533,27 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRCM21VVUdCb3ptSkQ1eUk2NkM1U2NfR085TGtJRUVhb2IzWkhBR2JDR0ItZEZKcklRRlNoU3lkNGxJMkNvNk1CX3JrUmF0Rl9aUFRFY2RBN09MVlpQLThoblZzTVY2c2xvWVVsdkNaci1LMTFFaUJ3cmxaN3JuNFowMW96TmZtZDg1S3d1LWVyR3B6aV85U2dvQUJ2bWtKTER3NlJPNXFxQzRfQUNYcnBidHFzbUpMMVJIY3h3?oc=5",
      "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
      "time": "2026-12-16T01:06:28Z"
+    }
+   ]
+  },
+  {
+   "id": "ba07097e70",
+   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "GT"
+   ],
+   "firstSeen": "2026-12-16T01:02:42Z",
+   "lastUpdate": "2026-12-16T01:02:42Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVMwTERZUVBUc1pHY0Z0Zks0cmxGcXlUTHNyOV9RcFBMNzRSS2piS3RfUFlnZDRibk85dHFWelVISUdfdl9hZTZVZnJPajNCMUZ2bmMxazl4dFBrRkExTlNhcS1MbnVSN0RKZlR2WlZwT2ZUajNDUmNiX3JTb1EyenkwcEZ5bmphVDZXUUtmYzhMckRtcGRCQXZ6R3pqRnF3cDhvWnpuNkZKbzQ0bUE?oc=5",
+     "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+     "time": "2026-12-16T01:02:42Z"
     }
    ]
   },
@@ -1630,54 +1672,6 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmRZOEVnRGRvTDJUWklNRy1rUVZzZGt3WlpQNTRZZFliVW9oUnNIaF9PSDBTWEZCWVFJV2x1V2NaQWN2NjVsMnBrQTFEZDJpVnJzbDZVeEZoNkFVVWMtNGdoYTBXVVUwNFoxTVRla3pqM1V4NG1UUng0WkpoLU1tR2hIbUxzVGZWOXhWNzJCRU15TFlTOHUwdi1CSERiSGEyZGNXRzN1ZG8xT1B1U3dMdHA3b3RiR29NOGJYLVhPTmRTWUp3QkE2MFBFa3ltLTDSAeABQVVfeXFMT1U5V2w0X3pXeWRmbWMtVGl0OFRRQ1h0Sk4zdHdrV0hOZ0pDbmpnNWxISGRIcHZvS1ZKS1hMbjZic0dnOU9SSnR2ME9QNEpBQUpTVm1jZk1mY3RjdU8wVXBhelNKQW83ZHo5UW5uRlM0LWp2Q1FwQjhPTkhwRkdDOW95VFoyOE9UREctYU5PeTZURXZGbGVrWG5BdkMzakN4UGRSX1U2MF9RU0VCaDdkd3BYc01vRUgtRjUxMzhUdmFUbVlvWWFoNlNMLVFOMDBFVkp2aW9kNzRjQ2dRdHdvZlA?oc=5",
      "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
      "time": "2026-12-15T14:21:00Z"
-    }
-   ]
-  },
-  {
-   "id": "fbf45eea4b",
-   "title": "Gear up, Paltan! MI's IPL 2027 Auction battle plan: purse, slots, everything you need to know",
-   "by": "Mumbai Indians | Official website",
-   "status": "official",
-   "teams": [
-    "MI",
-    "RCB"
-   ],
-   "firstSeen": "2026-12-15T08:29:41Z",
-   "lastUpdate": "2026-12-15T14:15:58Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Mumbai Indians | Official website",
-     "site": "mumbaiindians.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS1JbkxuS0dVeV93N3lHSEs3dGJTbHZSYi1aX0l5N0J4T2p5WHBKRHFBZTEzVWpPRW02TmRpY2RoeWhxbDF5S3ZTYkN2bW1TbmY4YmVMRlc5clZOMVJsdDFfQlJ6em5mWWhyUHFYMmxubUJSRFF4VTNWZWlYMzY2MU10TTNkZ1pLR0RGU2xkSFdiSWk0NTB6bGpEZHNCYS1qQzU5bmJwbmR1QQ?oc=5",
-     "title": "Gear up, Paltan! MI's IPL 2027 Auction battle plan: purse, slots, everything you need to know",
-     "time": "2026-12-15T08:29:41Z"
-    },
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUR3ckRmNHBzUmZLQVl2Y3JwdkVadjFXZ09aLVNGQ3d3TVd6OWY3OHEwNzYyZDdoWk0xbl84NGQwT2M2MkQ3dFRsVlRHcmdWYTBDM0NEZlpDZWFPblE0ZjRjUDlWWjBhcUVXc1Z0Umt2emVhWlZGVlN4bnNaNnRHQV9VazdVeTk5VGxfMHhCOXdBRDJ1Yi1nSWIzbDVCeV9wcUw2aldKWjlVQ0V1TElqNE93cUd0MTRjWmEzTHgxQTdpSlhMVUk4ZkJ6UFo?oc=5",
-     "title": "₹14.15 crore, five slots: All of RCB’s numbers you need to know ahead of the IPL 2027 Auction",
-     "time": "2026-12-15T14:15:58Z"
-    }
-   ]
-  },
-  {
-   "id": "0505722366",
-   "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T13:26:54Z",
-   "lastUpdate": "2026-12-15T13:26:54Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1rYmprZU00NjljeGstbTNvVE5yNEE3MFZMbjI5S3hqRjFqV2hGQ2J4RXlwR0RDTURienB6RXg3VUlNSGk0cGVITjExTEN0cS02RzE4bnpMdkFfVHBmVmdUZHpHUDFONkdCN0NlYUNqZzlab1Nlanh3Sl9ZWmlBZmlqTUtvbzBBXzItbnl0V2tSaW9QSWtoejZUenJMcGR6U09FeUswY19Kd2s3QlNRb3ZjUlBseUlnOW51QUdPQ0lJV25lTkxyWVF6TzV0dUFD?oc=5",
-     "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
-     "time": "2026-12-15T13:26:54Z"
     }
    ]
   }
