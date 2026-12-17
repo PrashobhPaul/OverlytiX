@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-17T13:31:42Z",
+ "generatedAt": "2026-12-17T14:02:26Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "qccWzqXbpiw",
+   "title": "DC Auction Review #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T14:00:14+00:00",
+   "url": "https://www.youtube.com/watch?v=qccWzqXbpiw",
+   "teams": [
+    "DC"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "7iq2FyDHHv0",
    "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
