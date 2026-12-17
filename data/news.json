@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T23:34:23Z",
+ "generatedAt": "2026-12-17T02:44:59Z",
  "windowDays": 5,
  "counts": {
   "unconfirmed": 10,
   "analysis": 8,
-  "official": 25,
-  "reported": 37
+  "official": 26,
+  "reported": 36
  },
  "feeds": [
   {
@@ -15,8 +15,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -85,30 +85,14 @@
   },
   {
    "id": "6064d3e42e",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T08:00:00Z",
+   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:11:36Z",
    "lastUpdate": "2026-12-16T16:11:36Z",
-   "publishers": 3,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
-     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-     "time": "2026-12-16T08:00:00Z"
-    },
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -134,6 +118,27 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
      "title": "How Sonny Baker became the IPL's highest-paid Englishman",
      "time": "2026-12-16T15:58:13Z"
+    }
+   ]
+  },
+  {
+   "id": "737ddbe633",
+   "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
+   "by": "Home of Gujarat Titans",
+   "status": "official",
+   "teams": [
+    "GT"
+   ],
+   "firstSeen": "2026-12-16T15:45:59Z",
+   "lastUpdate": "2026-12-16T15:45:59Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Home of Gujarat Titans",
+     "site": "gujarattitansipl.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnhFMXFsVkR6YlNWSi14Sl9RUmFXWGQzQnJxWlcyblVUYVVLSE9XeEN0QnlHX05mYUU2d01JODkxN2V3M25oZXhpSF9aTGxXLWJ2S01YYmJjOXpsUXo3YjUzMGhlTXVDWFlKcUNuTTlXRlotOE9ZdG1mNjh3a2d6NkkycjN5QnFJTUpmNXljdXBSaTQ?oc=5",
+     "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
+     "time": "2026-12-16T15:45:59Z"
     }
    ]
   },
@@ -197,6 +202,27 @@
    ]
   },
   {
+   "id": "c0c9f6faf3",
+   "title": "TATA IPL Player Auction 2027 - Mumbai Indians",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T14:51:00Z",
+   "lastUpdate": "2026-12-16T14:51:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21pQk13anoxRDB4RGQxa08xZllJclRYY1FOUTlmSmZmU3BRQkx5VjIyMlowUWxnRUg5Q2lIUkhrV1RWT0pPRUVZNWd5Q3FzVGlYbV82Uno1OGVONGVlbGRzZVhXZ2UxUzJCRFFfeUZGUUtnYmhtQ0F6bzlNS1Fkd3B3RmVrTnhN?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Mumbai Indians",
+     "time": "2026-12-16T14:51:00Z"
+    }
+   ]
+  },
+  {
    "id": "a01e7bc689",
    "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
    "by": "IPL",
@@ -214,6 +240,34 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlFQc21Fci16Q0VEemo3dE16VTdUZk1xSXJDZ09sUlpjUUtQTFh4UXRqRERGb3FldFVfY05pdXZvOXZGOEJLaFl3cEdMMUtXb1p6dlZjVy1OVV9Ec01vMGpvT3k3elZ2S205dFQ4S0NhaHJtMFBfS1BVa0lVOHB6VUFPRm12clR5Y290WDUybTVIbThqWDBzSVln?oc=5",
      "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
      "time": "2026-12-16T14:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T09:33:45Z",
+   "lastUpdate": "2026-12-16T13:58:47Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T09:33:45Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
     }
    ]
   },
@@ -273,6 +327,27 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3BFelE3WjJSejhMWmdmTVIxQ3Nuc0ZOWGNkV3hYdUxibktfaVVKWW5NZGFKbm54cW1TVEJabmd2amt6NjhEVUlNb2REUl9pcTFhTDZMLXJoTVZ5Z3dWdXlta0t0Ymg1b1FJaXFFNzg5OVd5amFlUE1zRFRpbFVBbjdOWW1PX1IxcE1OZDh30gGfAUFVX3lxTE9PWjd4N2E0OWxseU1qdDNnZGsyYUVHWUdQdE95eTQ3aWViQUYyQnNQVDFTUWpMankwaGpwLUp6X0ZOQi12cGFSd24wVVUzWGx4dTlkMFJKSVNnZHVmSTFVRkt2Vjd6QTlOa3dkSVQzVks4eFZnd1NwRTJLbm9SbkRYc19mODlGTEhmMDFEaFpWVmhPa2U2TUZ5SWVtYVUyYw?oc=5",
      "title": "How the squads stack up after IPL 2027 auction",
      "time": "2026-12-16T13:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ab25dc59c9",
+   "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T13:28:00Z",
+   "lastUpdate": "2026-12-16T13:28:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnZvYS1CQ1dsdTdCZnc0cG9qTU1QckkycHRXdWowaTlmMWRXN1Z4dXVkU2NFcURRV2JKMktKZU56VVE3cVd2LUdtN0xMVlBKNnBOS0Y0eDVXSlZJQzhZelE2bzI4a1VDRmV2QzlrODlHVFlWMEh3bnk3WGpvTmJ0WW5rWldKSGJVUldSTVZVYlN4Mll1ODNMRE5Jd3N6bHFaNXQ3LXFUUjh3RUM3T0FsZlA5X1FYeDhjSXIzbEFhd9IB0AFBVV95cUxNRHJZQmQyR1BIdVhGLWQ1VUlCSzdHY095TFRseVhNZFY5bkV3ZE96d24xd0UzN3NRZ0Q4Rmk3dktzNmd3dThzUDBHVWJZbDF0cUthamxkVzRzRU80VThWVmZsZTMxaFp4R05QYWg4UHFSSXRUcm8teE1Zbkphb3A5YUg5WEFYcno0UnBZZlFVTy02TVMwZlBDVGl1bVdYejNLWktCaDQ3aXUwb2hrQ01ZMlJTN1dmT09tWGVPM0g0cmJDRVBrTmM5Q3hWbmd4a3JJ?oc=5",
+     "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
+     "time": "2026-12-16T13:28:00Z"
     }
    ]
   },
@@ -614,27 +689,6 @@
    ]
   },
   {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T09:33:45Z",
-   "lastUpdate": "2026-12-16T09:33:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T09:33:45Z"
-    }
-   ]
-  },
-  {
    "id": "554742e966",
    "title": "Why are LSG not bidding big yet? Rayudu has a theory",
    "by": "Cricbuzz",
@@ -713,6 +767,25 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
+    }
+   ]
+  },
+  {
+   "id": "6064d3e42e",
+   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
     }
    ]
   },
@@ -1607,98 +1680,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
      "title": "Mitchell Marsh retires from IPL to play PSL",
      "time": "2026-12-14T15:11:28Z"
-    }
-   ]
-  },
-  {
-   "id": "8efb904bfe",
-   "title": "IPL 2027 auction: the what, when, where and how",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T14:30:00Z",
-   "lastUpdate": "2026-12-14T14:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzdfcXB2SEl6TFBlbUhJZFQ5Ui1xNzVrbklFUDlOSVpUS1RZRkFuVzBCT2tGQnd2N2VSMDU4d1hNeGZQcmJuOFpmNU9NVVRubE1qdEhhOTdBWHNZUGx5Rm5XVFBjQWtNMnVMOFJjS09nZ3dpcFlVUlNMSi0zaUZCSzhxTWRMc2dfYWVVTllNYVBPZ9IBowFBVV95cUxPSlBEMVIzdTVVeFdoS0pZMVR3V3ZLaW5TVnhjMmVSSzBlel81UmZVQjE0SnhWZ0kydEpFWktyZDVKRlRiRUpTRnBiM3Buc1BmZXlNSEF0Vjc3ZU1IZW9TcnFwU0RreXp2cEo5Y3RFazBQRzBseG9EekFUakJaRHMxQVYxVERvQzlwbE15b2wwN0hpb2dTVDZKQnNOcy1EM09XMGo4?oc=5",
-     "title": "IPL 2027 auction: the what, when, where and how",
-     "time": "2026-12-14T14:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "8553faabcf",
-   "title": "Explainer: How PSL has found a way to poach players from IPL",
-   "by": "ESPNcricinfo",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-14T14:20:00Z",
-   "lastUpdate": "2026-12-14T14:20:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYk5kU2pHdDVnMjNvS0xLblN0b0V4M0M5cG9Ia1FyWk55dWFhRDJXS25aNkdqb1AtWm56eFpuTksxejNES1ZCZ3JBMVl0VzRxOUI4UU1saEh5THVOd0NjYlVtZ3FDMHRxNHBSblRkYmhpN0FKa3oySjVPR3FBVnVKQk9MaDJMTURScThRZU1sQjV1UdIBowFBVV95cUxQdW4wOEJjRG1BOUwyRVF1QWI4TFZpalpybjdFNExWQ3JES0ZQY2s0N1ZLZWtxSjlKd0NOLVlRMUhkWHgxU0JRUnI4ZVVWVmtWc3JPVTVvaFpRV0tJMVptWFgxeWc1UHdEYWRxb0k4bTl2ZS1qMGZCU2E5NE9GUUNPcTBOajk5R0g5STRjWHpkTnRQSlU0d2NNd2VmcDNSaENxa1Bj?oc=5",
-     "title": "Explainer: How PSL has found a way to poach players from IPL",
-     "time": "2026-12-14T14:20:00Z"
-    }
-   ]
-  },
-  {
-   "id": "2d4adbd8dd",
-   "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T13:58:04Z",
-   "lastUpdate": "2026-12-14T13:58:04Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOTdQM0NPRG9fbnhYOXZLX29QV0ZScVJQRnlLaHNFWFBLbGJTZEZVc04yajNHUDlRRjhxS2NXeWx4WHRYWi0xblpGOWtfRGF3cVZ3dUl6aW1YSHBtc3V0OHBqaVpFc0VVSk9tVVBzOTh0X2J2ZTc1cGtvMExEXzdQYVgxSFNtZjh0OVB5U2g0VUdXM2Vxa2NSUGpPY2ZfWG1KQ09MNFZfN0tXN0Rvd1B3VGR0bWVCUjhxbk5VV3lB0gHPAUFVX3lxTE5CdVNOVlExLXZqXzQ3QUVwcjVvc1pfenBTX0wxdm5kWThrUHFDbDdldXhTV1NsVFJobWhrU2dUd1lOZnN6Z2Y5eTFOLUxvMDEzQmhabjdTSXY1Yk1CelUwUVdSNHZjZDVxcE9mdEVCMEphcXRqUkkzTC1QRUpscWNwVmFPSjlsWGZRVGcxSkRDX19kdDZSUVNzR0JkamdHdlZiYWJCd3o5N1k5cV84M0JiNWl2ZGt2OGJlNW8zcVhGYkJhX2ZZRGdlVGQ3UUJmaw?oc=5",
-     "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
-     "time": "2026-12-14T13:58:04Z"
-    }
-   ]
-  },
-  {
-   "id": "dd1f7c6761",
-   "title": "Delhi Capitals appoint KL Rahul as Captain ahead of IPL 2027",
-   "by": "Delhi Capitals",
-   "status": "official",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-14T09:55:41Z",
-   "lastUpdate": "2026-12-14T13:56:55Z",
-   "publishers": 3,
-   "sources": [
-    {
-     "name": "Delhi Capitals",
-     "site": "delhicapitals.in",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmU1cmkzOXJKekxOdEJlUVpFajlDYnBoMlF1UUdNemFKVTliR0FudWpyRzY2NGFnclg5NnN2N0Y2ZGVncUZPTy11N0g3YmRNcktpNXRTTG8wbGlFcEs2NkV5ajlGOXptcEdKWEZYekdYaDlON3ptS2lJZERURHN3ZlRpd1kxYnk4Y1l0XzdPMWduNzQ5Yk94V3VR?oc=5",
-     "title": "Delhi Capitals appoint KL Rahul as Captain ahead of IPL 2027",
-     "time": "2026-12-14T09:55:41Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObWc1MUg1aTIycEdUNXlDbmFDQ2M0Q0pETzNnZjFIQVljMlpJR2ZfX191U1M5THNqZy0zLVJKY3lnLVNPZkdqemMzbEdFN3VaWUFtSFhQcDFzRmVfQm1CTUZIZWpLN0o4RXBCMGpVb0hoVzZLeW5URGtWaFNmbjl5TVQ1UV9GNVNzT1F1RF9DRVhENlhwSmfSAacBQVVfeXFMT0hCU2NKZWFlMENObzlLRTdDQmtZc1BNZVBHMHZOU1dHME9KaW1aX0x6N0VfM0ZlTkhMc24yVVU2ekVzS1I4ZWpZV3lROVgzYl9SX2tjazRPYnd0MUdwVGJBOVRRLVg2cW9qZzgzM1R4UGxMd2VYVEd4cU95c0otekMwc1EzZnFuX25Dbm5hYzVaWUk0Z0Y5WVVDUTJFeDNXb3dya2Q1SUk?oc=5",
-     "title": "DC appoint KL Rahul as captain for IPL 2027",
-     "time": "2026-12-14T13:00:57Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHpKdVVyanBHOTctZGcyNjlMdmVORTFnQTJ3VlZRWXZlRmYzZkY2bklwbDZSODFKVWRLbFd5akVjaWtwS0owRjZaVVo4TkdSRHJHa1RzQlF6cHFSLWNZUmgtb250UWxud0pnM2E4M3BHVldraklMNVNIZzBMZWY2dnFFUUwzc1NqZjRQbUpVbjJiNWUzV2thcEd3ZVQyb3ZMWkVZSmdpT3RNVGN4ZGpCYWNwYnA5TWxC?oc=5",
-     "title": "Delhi Capitals appoint KL Rahul as captain ahead of IPL 2027",
-     "time": "2026-12-14T13:56:55Z"
     }
    ]
   }
