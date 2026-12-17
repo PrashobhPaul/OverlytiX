@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T11:59:05Z",
+ "generatedAt": "2026-12-17T12:30:14Z",
  "windowDays": 5,
  "counts": {
-  "reported": 37,
-  "official": 26,
+  "reported": 36,
+  "official": 27,
   "unconfirmed": 10,
   "analysis": 7
  },
@@ -35,8 +35,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "2262e0c33a",
+   "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "GT"
+   ],
+   "firstSeen": "2026-12-17T12:05:56Z",
+   "lastUpdate": "2026-12-17T12:05:56Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnFBYTdwMDN2QnZHR2JycWlUa1VBYTZLOEVrRzQ5cjRrNml2RHpKSEVXWURmV1BLMDE2aW9GYWhiNnpGVDZYdGRuMWNocXVnektua0VBeDhiMjBmbk1zdkhYSmNKQ0RwRC1hS0lYMS04VUNOWU5rc2FOMkNlQllsWHdyZG10a2hHUzBhUDRpWjVicThTV1BjY2l2eWFZekV5d3NhSkRGQ2c1ODFpUDRFOFJLaTVTMFZuY0k0TFFabjNYX1pJQ0thVFM5YmM0cUZ3YlZKS2VzeHQtT0Vk?oc=5",
+     "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
+     "time": "2026-12-17T12:05:56Z"
+    }
+   ]
+  },
   {
    "id": "2fef272bc6",
    "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
@@ -103,6 +124,27 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEtqQTJCbmlEYWtPMGNoaU9GcF9wbjZoOFVKbmxGMm51Wlc2VXNiYWRrS08tZHRkX0tCc0xDTjBtcFBnQnNpMTNVeHpOM1JqbzRWYWpSNHV2bE1ILWgxQWhYQ3hyMzRzUWFTb2xaamx4UUJJMHBDa3p3NUtqM0VSbmJFRy0wNW9Hemh3YndyQmxqQThlTXZJR1BrU3Rwdm9na1pJSTl5a1BORktaOGkxTl96Wl9tYnljMWZFS09LWGJDUHprSmc?oc=5",
      "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
      "time": "2026-12-17T08:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "576f569cb5",
+   "title": "SRH Head Coach Daniel Vettori welcomes Orange Army's new signings",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "SRH"
+   ],
+   "firstSeen": "2026-12-17T08:15:00Z",
+   "lastUpdate": "2026-12-17T08:15:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkM5OTh4Mi1EclZHSE1BT2VjMnB4UmVpTlNjZVlVb01kbW9mM3FFZktrV2lUTFhHb2VIV21RckE5clU5VDBVMmdORGJ5cW5QdUNOMm9WX1U5am8xZTRnMWhDZ1R6WjhOOWJYSnI4SjJoUWpHZ0VfT3pfOXRjUDAxclZiQzBCM3RvOEx2NVpJTVhKSjNIbkpIYVZUN2ZZWDdsTnN3dg?oc=5",
+     "title": "SRH Head Coach Daniel Vettori welcomes Orange Army's new signings",
+     "time": "2026-12-17T08:15:00Z"
     }
    ]
   },
@@ -1628,44 +1670,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
      "title": "Sold | TATA IPL Auction",
      "time": "2026-12-15T10:35:20Z"
-    }
-   ]
-  },
-  {
-   "id": "da76d50f1d",
-   "title": "See what fans think in the IPL 2027 auction fan polls",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T09:56:53Z",
-   "lastUpdate": "2026-12-15T09:56:53Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
-     "title": "See what fans think in the IPL 2027 auction fan polls",
-     "time": "2026-12-15T09:56:53Z"
-    }
-   ]
-  },
-  {
-   "id": "123d459157",
-   "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T07:06:57Z",
-   "lastUpdate": "2026-12-15T07:06:57Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
-     "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-     "time": "2026-12-15T07:06:57Z"
     }
    ]
   }
