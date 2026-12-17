@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:33:16Z",
+ "generatedAt": "2026-12-17T15:04:20Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
@@ -53,7 +53,7 @@
    "teams": [
     "CSK"
    ],
-   "firstSeen": "2026-12-16T04:10:12Z",
+   "firstSeen": "2026-12-16T10:18:56Z",
    "lastUpdate": "2026-12-17T14:13:01Z",
    "publishers": 1,
    "sources": [
@@ -267,7 +267,7 @@
    ]
   },
   {
-   "id": "46cd82d7e7",
+   "id": "0934b60d87",
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
    "status": "reported",
@@ -962,34 +962,6 @@
    ]
   },
   {
-   "id": "0934b60d87",
-   "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T06:40:00Z",
-   "lastUpdate": "2026-12-16T08:36:47Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
-     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-     "time": "2026-12-16T06:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
-     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:36:47Z"
-    }
-   ]
-  },
-  {
    "id": "2b2ed463d5",
    "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -1676,6 +1648,25 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW1rYmprZU00NjljeGstbTNvVE5yNEE3MFZMbjI5S3hqRjFqV2hGQ2J4RXlwR0RDTURienB6RXg3VUlNSGk0cGVITjExTEN0cS02RzE4bnpMdkFfVHBmVmdUZHpHUDFONkdCN0NlYUNqZzlab1Nlanh3Sl9ZWmlBZmlqTUtvbzBBXzItbnl0V2tSaW9QSWtoejZUenJMcGR6U09FeUswY19Kd2s3QlNRb3ZjUlBseUlnOW51QUdPQ0lJV25lTkxyWVF6TzV0dUFD?oc=5",
      "title": "India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru",
      "time": "2026-12-15T13:26:54Z"
+    }
+   ]
+  },
+  {
+   "id": "65f04aadd2",
+   "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-14T10:11:12Z",
+   "lastUpdate": "2026-12-15T11:18:15Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
+     "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+     "time": "2026-12-15T11:18:15Z"
     }
    ]
   }
