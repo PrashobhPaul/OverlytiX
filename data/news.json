@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T11:28:17Z",
+ "generatedAt": "2026-12-17T11:59:05Z",
  "windowDays": 5,
  "counts": {
+  "reported": 37,
   "official": 26,
-  "reported": 35,
   "unconfirmed": 10,
-  "analysis": 9
+  "analysis": 7
  },
  "feeds": [
   {
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "2fef272bc6",
+   "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-17T11:39:51Z",
+   "lastUpdate": "2026-12-17T11:39:51Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEpQUzc2TWRGRklXdXpZMDdxRWdPM0dkSkxXSld3RmFXN19faFgtd1J3d21LUXlVeFJza0Y2aHhtaGJRYUhFMXhOc2lkdExPQWk0d2haV1MzT0xVVFdXdVFMcnQyMHo2emRXQzNfMzNyS0JwMjh5YjloM0Q0dWpnT3NwX2tpdXJ1bVZEMHZBZ0l0TUE0YzZGUg?oc=5",
+     "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
+     "time": "2026-12-17T11:39:51Z"
+    }
+   ]
+  },
   {
    "id": "d01609456a",
    "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
@@ -1630,42 +1651,21 @@
    ]
   },
   {
-   "id": "8553faabcf",
-   "title": "Explainer: How PSL has found a way to poach players from IPL",
+   "id": "123d459157",
+   "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
    "by": "ESPNcricinfo",
-   "status": "analysis",
+   "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-15T06:54:37Z",
-   "lastUpdate": "2026-12-15T06:54:37Z",
+   "firstSeen": "2026-12-15T07:06:57Z",
+   "lastUpdate": "2026-12-15T07:06:57Z",
    "publishers": 1,
    "sources": [
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
-     "title": "Explainer: How PSL has found a way to poach players from IPL",
-     "time": "2026-12-15T06:54:37Z"
-    }
-   ]
-  },
-  {
-   "id": "109991c185",
-   "title": "Why Mumbai Indians went back to Rohit Sharma?",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-15T00:11:27Z",
-   "lastUpdate": "2026-12-15T00:11:27Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWx0RjM0a3ZfbG9pYkZyZndwU1BMUnBfalJUU0VLdTJUa2dNOElaUnVlcWlQdHBiT0VXZDVWT0U0OU8zaElpRktVaERhRjRaNjlGWlNyakpMX3FJYVYtdlIyeENMSjBvX0JsSnNTbUhIeW9yaS1VTWV5Y1kxdkI3TWZSX1p1WFNhVjUxUS0zTkdINTE5b3c?oc=5",
-     "title": "Why Mumbai Indians went back to Rohit Sharma?",
-     "time": "2026-12-15T00:11:27Z"
+     "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
+     "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
+     "time": "2026-12-15T07:06:57Z"
     }
    ]
   }
