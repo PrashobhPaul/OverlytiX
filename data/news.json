@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T19:31:57Z",
+ "generatedAt": "2026-12-17T20:03:19Z",
  "windowDays": 5,
  "counts": {
-  "reported": 32,
-  "official": 27,
+  "reported": 31,
+  "official": 28,
   "unconfirmed": 15,
   "analysis": 6
  },
@@ -272,10 +272,10 @@
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [
-    "LSG",
-    "MI"
+    "MI",
+    "LSG"
    ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "firstSeen": "2026-12-16T01:05:08Z",
    "lastUpdate": "2026-12-16T20:00:35Z",
    "publishers": 2,
    "sources": [
@@ -504,6 +504,27 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21pQk13anoxRDB4RGQxa08xZllJclRYY1FOUTlmSmZmU3BRQkx5VjIyMlowUWxnRUg5Q2lIUkhrV1RWT0pPRUVZNWd5Q3FzVGlYbV82Uno1OGVONGVlbGRzZVhXZ2UxUzJCRFFfeUZGUUtnYmhtQ0F6bzlNS1Fkd3B3RmVrTnhN?oc=5",
      "title": "TATA IPL Player Auction 2027 - Mumbai Indians",
      "time": "2026-12-16T14:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": "a62ff4e086",
+   "title": "TATA IPL Player Auction 2027 - Lucknow Super Giants",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-16T14:43:00Z",
+   "lastUpdate": "2026-12-16T14:43:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb0VvUHFNeExlclBqcnM4dmZPUlNOb3ZuTjRaaVZLMVEzaHVqR1JKZFU5eTh1T2U4bGhfeWNLY1FpY1ZCZU13aGdXdE0tTFdpTGZkSXJ6UDJLOGEyd3dUTld2ZS1sS04wMnp5bktIYkh1dlFYcXlqdlRkakkxQzBBeV9LM1Q4OUdFbWVZb0hDcmhXZw?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Lucknow Super Giants",
+     "time": "2026-12-16T14:43:00Z"
     }
    ]
   },
@@ -1655,25 +1676,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
      "title": "IPL vs PSL: Who are the players to have switched leagues?",
      "time": "2026-12-15T18:52:29Z"
-    }
-   ]
-  },
-  {
-   "id": "6d7ec12384",
-   "title": "IPL 2027 Auction: Live updates, player & squad lists",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-15T14:33:31Z",
-   "lastUpdate": "2026-12-15T14:33:31Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hYlhJR1h1YXJFV0piTjRJSy1DeXdYU0xOLV9Bc0tJTkZaWUtoVmc5QXBVZE0zT1ZCVlNoVEs1b1QxbHFaU0tLWWpiVTdnSzd3QnpWODNoMWQwb0VwTERDbUxCZkJSbDI2Z1l4WmdSZ2RHYlV1dm5FLUpn?oc=5",
-     "title": "IPL 2027 Auction: Live updates, player & squad lists",
-     "time": "2026-12-15T14:33:31Z"
     }
    ]
   }
