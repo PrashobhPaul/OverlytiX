@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-17T13:00:45Z",
+ "generatedAt": "2026-12-17T13:31:42Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "7iq2FyDHHv0",
+   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
+   "channel": "R Ashwin",
+   "published": "2026-12-17T13:08:43+00:00",
+   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
+   "teams": [],
+   "players": [
+    "Matheesha Pathirana"
+   ],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "HzsAkWgYJis",
    "title": "RR Auction Review #IPL2027",
@@ -321,21 +334,6 @@
    "short": true
   },
   {
-   "id": "wLwMdDuUy5g",
-   "title": "Stokes sold for 14 cr! KKR’s new Captain? Cricbuzz Live reacts",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T07:15:43+00:00",
-   "url": "https://www.youtube.com/watch?v=wLwMdDuUy5g",
-   "teams": [
-    "KKR"
-   ],
-   "players": [
-    "Ben Stokes"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "dslsaZP7WRI",
    "title": "Why Rohit as captain is good for MI? 👀 #MI #IPL2027 #IPL2027Auction",
    "channel": "Cricbuzz",
@@ -615,19 +613,6 @@
    "short": true
   },
   {
-   "id": "BBP20fEa8MY",
-   "title": "PBKS Pre-Auction Huddle | Episode Drops Tomorrow #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T05:31:22+00:00",
-   "url": "https://www.youtube.com/watch?v=BBP20fEa8MY",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "6P7_oO-jG6g",
    "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
    "channel": "Ashwath Bobo",
@@ -840,14 +825,6 @@
       "id": "gEsAz9VLCyk",
       "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
       "published": "2026-12-16T15:10:15+00:00",
-      "short": false
-     },
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "wLwMdDuUy5g",
-      "title": "Stokes sold for 14 cr! KKR’s new Captain? Cricbuzz Live reacts",
-      "published": "2026-12-16T07:15:43+00:00",
       "short": false
      }
     ]
