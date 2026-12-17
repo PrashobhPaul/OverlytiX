@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T10:57:22Z",
+ "generatedAt": "2026-12-17T11:28:17Z",
  "windowDays": 5,
  "counts": {
-  "official": 25,
-  "reported": 36,
+  "official": 26,
+  "reported": 35,
   "unconfirmed": 10,
   "analysis": 9
  },
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "d01609456a",
+   "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-17T08:48:02Z",
+   "lastUpdate": "2026-12-17T08:48:02Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGZkZTlZVlpCSWxEcllmbHRYQnNkc0FkRkg3dnFhZGJwV29fRDVOcVpwSmV4dWZsTzM3SVZkVDlJY3JYWkpwdTVlQmpEVDJlOTdHSXVnazRtOTBleGw2OVdUV0VrVXp0TXduczF6SWlid21FWm01bEs3TVJUWUE5VnRUV3lrX3lyeS1ObUNGbWdXNHEyYURqNzBmdkNkb3FCR3Btclh4TEhXSlgzZF9RNkRra3BLdFNsYm5KTDFLWWFFZ2xpXzU1S3VR?oc=5",
+     "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
+     "time": "2026-12-17T08:48:02Z"
+    }
+   ]
+  },
   {
    "id": "97da6fecec",
    "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
@@ -1645,25 +1666,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWx0RjM0a3ZfbG9pYkZyZndwU1BMUnBfalJUU0VLdTJUa2dNOElaUnVlcWlQdHBiT0VXZDVWT0U0OU8zaElpRktVaERhRjRaNjlGWlNyakpMX3FJYVYtdlIyeENMSjBvX0JsSnNTbUhIeW9yaS1VTWV5Y1kxdkI3TWZSX1p1WFNhVjUxUS0zTkdINTE5b3c?oc=5",
      "title": "Why Mumbai Indians went back to Rohit Sharma?",
      "time": "2026-12-15T00:11:27Z"
-    }
-   ]
-  },
-  {
-   "id": "123d459157",
-   "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T22:31:16Z",
-   "lastUpdate": "2026-12-14T22:31:16Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
-     "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-     "time": "2026-12-14T22:31:16Z"
     }
    ]
   }
