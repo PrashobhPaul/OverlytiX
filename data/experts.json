@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-17T14:02:26Z",
+ "generatedAt": "2026-12-17T14:54:08Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "9tQibTMXDiA",
+   "title": "LSG Auction Review #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T14:30:35+00:00",
+   "url": "https://www.youtube.com/watch?v=9tQibTMXDiA",
+   "teams": [
+    "LSG"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "qccWzqXbpiw",
    "title": "DC Auction Review #IPL2027",
@@ -1025,7 +1038,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 31
+   "uploads": 30
   },
   {
    "channel": "R Ashwin",
