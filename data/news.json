@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T10:26:34Z",
+ "generatedAt": "2026-12-17T10:57:22Z",
  "windowDays": 5,
  "counts": {
   "official": 25,
-  "reported": 37,
-  "unconfirmed": 9,
+  "reported": 36,
+  "unconfirmed": 10,
   "analysis": 9
  },
  "feeds": [
@@ -714,6 +714,25 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUJRZUhiR1ZYOGYyT0w2aGk3c3hoZm5GR1dqRE5nTnhFVGpPb0ZfeEQtd04yY2doUnQ4OWVyVzlWRl9sT3BDN2JfcDNEZGVIMUxZQ3JqR2szeTFPMkFZNnBxSXN6Z2RwWTdCSXR5Q0Q1VkJQTkItaHJISTZSUDJBbDFtWERrMEVDeGl6TkJKMldnNmVjdkhUbTZUYzZEWVo2NGJSb21CdmJpazJsanRGOU9nR3g2QThjQUNJclNXTXp0bkxVa3B6bGl1UWVleXBJbW04RDFR0gHnAUFVX3lxTE1pR1lxU3loU0FxVnNjOHplX0RvMGJha2JxZF93Q0lEN2RETHRHYndUQ3hhcEF5ZURvemhIdVNySlJhWmtjV0VpYUFDM3doZldRU0d5ZU5NYUNsa3Fxa0FDbF9WTzZlZ0NVUV9CRFZQUU0xRm5CQ25PMFo1bW1mSk8yQkJBVmRob0swT18zTWpqTXU2R2QwcnBhczQxd3dVUzg1ZGRGTG9JLUtjX05INWg1ZVNHdWhJZUt1bHMtdWd4NmFjYjN0ekdobklCSEhKQWppWkRQQzl4Yi1KZG14UUJQb215UEpYNA?oc=5",
      "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
      "time": "2026-12-16T10:31:08Z"
+    }
+   ]
+  },
+  {
+   "id": "c60e677895",
+   "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-16T10:18:02Z",
+   "lastUpdate": "2026-12-16T10:18:02Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUNCbzNkWDNCVlZHMmNKZ0RPSW5IQ25HVkM2VUZKLU1DX3VtQ0tMaDVUNUpGeGYwOXhVQnhFM2l4bDRXV3BVd1YzQmx6ZDlVZjFoSDYyNTBJeXV6dWhZRzJPSzN3WWIwWFFNaEJYQUtEMEF0NVpIaFdIcElfal9qcFQwUGQ0MGNhVkxRVDlkcjVNTVlfd181b1hhTXRwMzBnekRKQVBLWXE5RVNCWWlrUEx0azY?oc=5",
+     "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
+     "time": "2026-12-16T10:18:02Z"
     }
    ]
   },
@@ -1645,25 +1664,6 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDdfYlVfbG5YQWFQbkktRWdsSlExQnV5N0Y4M0dLdUlOR2E4VHdOdjVaeW5aY21PUlp0dnRqMVlhb3VuMUN0Snd0dE9CbWR6eWFJV1FrTlE5TEx2dFU2UmRLckF3MTJpX1czVGxZSW5obks5VHFaNTRTN2xFUno1TmFjYW15RGhGR0pQT2gtYUtUZ9IBowFBVV95cUxPXzJJVm16aTR3YkhLUm1EdUZ5TV8wOVE0ekJoZjRBTG1tQTRiNU1iaEZ4T3k2MXlpMkhXaDNoRzFucDJNdEhqN1hUcHUwOXdlaFlZblBKVjJFZ2E1SUc1eHc2VkV4Ynk4b3FwNzFvZ3FxMnp5ODVhVnVmNUd1M19zNnNhaWpjZnQ0RkRmdUxhckEwS19maHp3M1VpTW5sRktja1dr?oc=5",
      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
      "time": "2026-12-14T22:31:16Z"
-    }
-   ]
-  },
-  {
-   "id": "fe951ea4d5",
-   "title": "Mitchell Marsh retires from IPL to play PSL",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T15:11:28Z",
-   "lastUpdate": "2026-12-14T15:11:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
-     "title": "Mitchell Marsh retires from IPL to play PSL",
-     "time": "2026-12-14T15:11:28Z"
     }
    ]
   }
