@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T02:44:59Z",
+ "generatedAt": "2026-12-17T03:31:58Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 10,
-  "analysis": 8,
   "official": 26,
-  "reported": 36
+  "unconfirmed": 10,
+  "analysis": 9,
+  "reported": 35
  },
  "feeds": [
   {
@@ -15,8 +15,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-moves",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "a6ae6c9d1d",
+   "title": "TATA IPL Player Auction 2027: Top Buys",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-16T15:29:00Z",
+   "lastUpdate": "2026-12-16T17:16:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenc4ajRscmNkMVlJN0xRUTVZbHpfTGZybWRRYTQxcGJCZHB5OHhVMGdaMVlwd2R4czBVUXhYbTNYV2VrSTBXR0lqWnFCSFJUaUR1c3dBUk8wd21hOGw4MDk1RlQtcXpPY2JEX0p0LVV3em13YWp3enZKNDhuMWNJU0lwVFZpQlVV?oc=5",
+     "title": "Top Uncapped Buys in TATA IPL Auction 2027",
+     "time": "2026-12-16T17:16:00Z"
+    }
+   ]
+  },
   {
    "id": "8cdbd66477",
    "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
@@ -139,25 +158,6 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnhFMXFsVkR6YlNWSi14Sl9RUmFXWGQzQnJxWlcyblVUYVVLSE9XeEN0QnlHX05mYUU2d01JODkxN2V3M25oZXhpSF9aTGxXLWJ2S01YYmJjOXpsUXo3YjUzMGhlTXVDWFlKcUNuTTlXRlotOE9ZdG1mNjh3a2d6NkkycjN5QnFJTUpmNXljdXBSaTQ?oc=5",
      "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
      "time": "2026-12-16T15:45:59Z"
-    }
-   ]
-  },
-  {
-   "id": "a6ae6c9d1d",
-   "title": "TATA IPL Player Auction 2027: Top Buys",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T15:29:00Z",
-   "lastUpdate": "2026-12-16T15:29:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMk40cktVS2FEZGZpQWRnSnpuQlRMWnZmRjZKSHhhSGw2NmdIUmlOQUYxNHprZTFmYzljRFk3WW9WcnFqY05HTWlseEFPQ3EtVUxBUzBMZzQ1NDBXbU8yT2t4VlZGR0JOQlFlbzQzOVkyUXBrSENZd216UjJiTEhXVw?oc=5",
-     "title": "TATA IPL Player Auction 2027: Top Buys",
-     "time": "2026-12-16T15:29:00Z"
     }
    ]
   },
@@ -313,7 +313,7 @@
   },
   {
    "id": "65bf95b1e2",
-   "title": "How the squads stack up after IPL 2027 auction",
+   "title": "How the squads stack up after the IPL 2027 auction",
    "by": "ESPNcricinfo",
    "status": "analysis",
    "teams": [],
@@ -324,8 +324,8 @@
     {
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3BFelE3WjJSejhMWmdmTVIxQ3Nuc0ZOWGNkV3hYdUxibktfaVVKWW5NZGFKbm54cW1TVEJabmd2amt6NjhEVUlNb2REUl9pcTFhTDZMLXJoTVZ5Z3dWdXlta0t0Ymg1b1FJaXFFNzg5OVd5amFlUE1zRFRpbFVBbjdOWW1PX1IxcE1OZDh30gGfAUFVX3lxTE9PWjd4N2E0OWxseU1qdDNnZGsyYUVHWUdQdE95eTQ3aWViQUYyQnNQVDFTUWpMankwaGpwLUp6X0ZOQi12cGFSd24wVVUzWGx4dTlkMFJKSVNnZHVmSTFVRkt2Vjd6QTlOa3dkSVQzVks4eFZnd1NwRTJLbm9SbkRYc19mODlGTEhmMDFEaFpWVmhPa2U2TUZ5SWVtYVUyYw?oc=5",
-     "title": "How the squads stack up after IPL 2027 auction",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2Y5d1hKVEMtTWI3eGpGSmVPMUdFMnJNQTVfWmxDVUdkNTNtbEV4VFA5Mm9GUWhrRnp6bWh0MWdaNFZ4c2R4LUdvQjFQOXRJTExKaXlmWGlCNUc1SE9PU01zZWdzUFhkdk50Q0xwMXA3R05RQUVMblpQS3EtcFZ1NXlHUjV3akl5YTF1RndXQW9vMmvSAaQBQVVfeXFMUGZoREFYa0FHTEFFVEJVUmR6cXBJSGJ6YkdWOUh2SjIyZm9xSTdPZEFPNXNYdzliUUtYcmVXV085d2ZGN3d2aUlCLUxFMDZ6LTRrb1BJNjZ0N0NUMGM4T0JZcGpXTFkzdXZtY1N0ZEVDR2JlRTRXU1VOQlJBdTZhallGZE1IeFNWdWlTWVVsVUtadGd0Z2s3c1pvNEdqWkVDeVF5bGk?oc=5",
+     "title": "How the squads stack up after the IPL 2027 auction",
      "time": "2026-12-16T13:30:00Z"
     }
    ]
@@ -601,13 +601,13 @@
   },
   {
    "id": "671ff871ca",
-   "title": "Historic! Pathirana fetches BIGGEST EVER TATA IPL BID at INR 28 Cr",
+   "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
    "by": "IPL",
    "status": "official",
    "teams": [
     "DC"
    ],
-   "firstSeen": "2026-12-16T07:15:00Z",
+   "firstSeen": "2026-12-16T11:00:00Z",
    "lastUpdate": "2026-12-16T11:00:00Z",
    "publishers": 1,
    "sources": [
@@ -1566,6 +1566,25 @@
    ]
   },
   {
+   "id": "8553faabcf",
+   "title": "Explainer: How PSL has found a way to poach players from IPL",
+   "by": "ESPNcricinfo",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-15T06:54:37Z",
+   "lastUpdate": "2026-12-15T06:54:37Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
+     "title": "Explainer: How PSL has found a way to poach players from IPL",
+     "time": "2026-12-15T06:54:37Z"
+    }
+   ]
+  },
+  {
    "id": "97da6fecec",
    "title": "TATA IPL Auction 2027 in Goa...Loading!",
    "by": "IPL",
@@ -1661,25 +1680,6 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjM0a1d4R0hjbWpWNUdHc1pKZ2FHQU8wX3pERkFTcTI1dHNHTzV3Y0Utdnc5RzVpU1RvRW8wRzdiQmhabHVhcWJrMjdkOWU3YTJfSXV4cWwwbXNTd2lMNDI2bDN0NzkzMGx0TkRxUFpkbG1nVGxCZUxoNXZIZWZuaEhBSFViUmVkVE1QY3FxZTJvLUp1REhqeWI5VjBoNkJVeGRvVy1vMzhlZU1WV0FBOWVMTF96bTltWGVZLTZMVG1kNkVFck91NVhvSGg?oc=5",
      "title": "2️⃣0️⃣ players retained. 5️⃣ slots to fill. One big question. 👀 | IPL 2027 Auction | RCB 12th Man TV",
      "time": "2026-12-14T15:52:11Z"
-    }
-   ]
-  },
-  {
-   "id": "fe951ea4d5",
-   "title": "Mitchell Marsh retires from IPL to play PSL",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-14T15:11:28Z",
-   "lastUpdate": "2026-12-14T15:11:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
-     "title": "Mitchell Marsh retires from IPL to play PSL",
-     "time": "2026-12-14T15:11:28Z"
     }
    ]
   }
