@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:55:55Z",
+ "generatedAt": "2026-12-18T02:45:30Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -356,19 +356,6 @@
     "CSK"
    ],
    "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "rPKptszA0t4",
-   "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T08:23:40+00:00",
-   "url": "https://www.youtube.com/watch?v=rPKptszA0t4",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
    "kind": "expert",
    "short": false
   },
