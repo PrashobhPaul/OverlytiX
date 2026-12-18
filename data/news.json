@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:02:25Z",
+ "generatedAt": "2026-12-18T12:31:04Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
@@ -15,8 +15,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
@@ -335,19 +335,18 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
-    "LSG",
     "MI"
    ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "firstSeen": "2026-12-16T01:05:08Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
    "publishers": 2,
    "sources": [
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T11:54:16Z"
+     "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T15:10:28Z"
     },
     {
      "name": "Cricbuzz",
