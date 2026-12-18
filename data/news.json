@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T13:04:28Z",
+ "generatedAt": "2026-12-18T14:06:30Z",
  "windowDays": 5,
  "counts": {
+  "unconfirmed": 9,
   "reported": 35,
   "official": 30,
-  "unconfirmed": 8,
-  "analysis": 7
+  "analysis": 6
  },
  "feeds": [
   {
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "9962e314dc",
+   "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-18T13:57:06Z",
+   "lastUpdate": "2026-12-18T13:57:06Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRnc09qWDFrZE9JdDllV3p5UlgwLWEzb2ZCZ21RdmdnaFl5cThtZW5CS1IwRGJDcGhpVFVNVy1nYnpDYkp4cUE3aGRIT0xySmd5dkxIRDdZZmJ2RDhhb0c5dXF0WjZPSTJRbHF5VmlXMWdXLThYSUUyeTJ0ZlFTU3g0bUhKNGNuREZRV0Q3Z3JZTjV6cGRxWWxMY3cxWkh3eFVycjR6RDBCczV3VTNSWllkdDZQeG13SzhZY1Nn0gHPAUFVX3lxTE5BaFdqNnVXLVZKekhaX2xQZW5BaDEtUnJNN3hia0xGcTZPM1dHS0NsM2dqdlVPekhtYkhXXzA3cWVKMk1pTVZNNzJQNDhZbV82VHBHUGhJWlZwVkJJbzRNa2NQSXlqYm52T3VNSE5taDI5aTZya2tkSkFaUzN1TXVOUGR5TGZmdl90UGhuRS1GeTNrMnpnSERKNkRuVXpzSnZjOG5Ib3FtVDUwSllia0xrVFRDSTl2dTZnU3VTS1BWbHUxZEJ2elBQQjRwNVVFOA?oc=5",
+     "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+     "time": "2026-12-18T13:57:06Z"
+    }
+   ]
+  },
   {
    "id": "9dfe06fe77",
    "title": "Pollard retires from Mumbai Indians franchises as a player",
@@ -172,10 +191,8 @@
    "title": "IPL 2027 news Liam Livingstone confirms IPL retirement",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T10:18:56Z",
+   "teams": [],
+   "firstSeen": "2026-12-17T14:13:01Z",
    "lastUpdate": "2026-12-17T14:13:01Z",
    "publishers": 1,
    "sources": [
@@ -1133,6 +1150,27 @@
    ]
   },
   {
+   "id": "7bd272aabc",
+   "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T06:46:36Z",
+   "lastUpdate": "2026-12-16T08:36:47Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
+     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T08:36:47Z"
+    }
+   ]
+  },
+  {
    "id": "2b2ed463d5",
    "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -1277,25 +1315,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
-    }
-   ]
-  },
-  {
-   "id": "7bd272aabc",
-   "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:46:36Z",
-   "lastUpdate": "2026-12-16T06:46:36Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
-     "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
-     "time": "2026-12-16T06:46:36Z"
     }
    ]
   },
@@ -1653,25 +1672,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTJnM0F2cXg0eUJDU3B0SXRWOEFhZFQ2ZmpEa1htSWlTLXVTcXdXcF9TMjNmNmlRZG01eU5zZURYZUtOaXQzSFIzTEVCX2lFbzNjeUNtUGVueGFOQWVqb0MxQjVhSVJtN1p4dEQyQlBpRHN5clN5UWNxWkdQX2RCaWoyQUpVa1pscm4zSUpzTUk4a0hfZnFrS2x0aDFFVUptNzFWck9Cc0xKZw?oc=5",
      "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
      "time": "2026-12-16T04:02:46Z"
-    }
-   ]
-  },
-  {
-   "id": "57a6e541fd",
-   "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T02:32:33Z",
-   "lastUpdate": "2026-12-16T02:32:33Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05WMUd5amk4R0xOY0otNzFaS0U2RzJUZkt1SVRuYTB4TkJPSjJldGdBWlo0UDIyOG5vTEVMZ0Faa3Ezb2RfaW83ZlhibmNKM0h0dHZaY0lzeUxTenoxMGhDc2QyVXlQVU5hekltbFlmWlFibFdnLUNVay0xbHc0cFlLam5Hd1lSamtrcU40YmRTcWhEaDZkQU1LRGxJTEN2MjE1eUYtNl9MUXM1?oc=5",
-     "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
-     "time": "2026-12-16T02:32:33Z"
     }
    ]
   }
