@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T07:55:00Z",
+ "generatedAt": "2026-12-18T10:29:25Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
+  "reported": 35,
   "official": 30,
-  "unconfirmed": 9,
+  "unconfirmed": 8,
   "analysis": 7
  },
  "feeds": [
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "9dfe06fe77",
+   "title": "Pollard retires from Mumbai Indians franchises as a player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-18T10:01:13Z",
+   "lastUpdate": "2026-12-18T10:01:13Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
+     "title": "Pollard retires from Mumbai Indians franchises as a player",
+     "time": "2026-12-18T10:01:13Z"
+    }
+   ]
+  },
   {
    "id": "00e79cae1e",
    "title": "Joon's windfall, Veer's fall and the debate over IPL's auction model",
@@ -314,9 +335,10 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
+    "LSG",
     "MI"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-16T00:20:56Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
    "publishers": 2,
    "sources": [
@@ -1651,27 +1673,6 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05WMUd5amk4R0xOY0otNzFaS0U2RzJUZkt1SVRuYTB4TkJPSjJldGdBWlo0UDIyOG5vTEVMZ0Faa3Ezb2RfaW83ZlhibmNKM0h0dHZaY0lzeUxTenoxMGhDc2QyVXlQVU5hekltbFlmWlFibFdnLUNVay0xbHc0cFlLam5Hd1lSamtrcU40YmRTcWhEaDZkQU1LRGxJTEN2MjE1eUYtNl9MUXM1?oc=5",
      "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
      "time": "2026-12-16T02:32:33Z"
-    }
-   ]
-  },
-  {
-   "id": "99c0d156db",
-   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T01:18:22Z",
-   "lastUpdate": "2026-12-16T01:18:22Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEFleWN3ekM1aDdVVGZSUU1NR0VQRy03VEdYX243LXFTeGt6SXhmWHowX2Fzdm9LOWtnYTlMUW5SakFkWFFGeERQQXdMdWp5cHpPM2dwMHYwY19jX3dXcHEySDhycXFCQk80QWFVY2wyU01mOUxOdDktUEY3dVktNE1Cd291V3l1WUFsb0dOYWJhLXdBenZYVmU4MmFhZmRmbG93?oc=5",
-     "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-     "time": "2026-12-16T01:18:22Z"
     }
    ]
   }
