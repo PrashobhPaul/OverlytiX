@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T05:50:55Z",
+ "generatedAt": "2026-12-18T06:22:05Z",
  "windowDays": 5,
  "counts": {
-  "reported": 32,
+  "reported": 35,
   "official": 30,
-  "unconfirmed": 11,
+  "unconfirmed": 8,
   "analysis": 7
  },
  "feeds": [
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "a7492bb282",
+   "title": "IPL: BCCI approval obtained for RCB takeover",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-18T06:13:28Z",
+   "lastUpdate": "2026-12-18T06:13:28Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNYNGNBTmpfbEtHeHhkMFAzZXBsSXVJc0pOUDlrMHF0WTF5OHVmaGR1OEpXX1YzX1ZqOXpFWEQ4UUxuV2J3SFhnOUxnVGhpQlptRWxlWjhVdE0zcUtDOWFWS0JNRVpIa01SVkVfeHJIUVNyOW91WWRmbzU1bVU5RDBhdDNwRTJ1c00xbg?oc=5",
+     "title": "IPL: BCCI approval obtained for RCB takeover",
+     "time": "2026-12-18T06:13:28Z"
+    }
+   ]
+  },
   {
    "id": "901e5a4a17",
    "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
@@ -227,25 +248,17 @@
    ]
   },
   {
-   "id": "297099476e",
+   "id": "c60e677895",
    "title": "Cricbuzz Live: MI go big for Pathirana at ₹28 cr | IPL Auction 2027",
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
-    "LSG",
     "MI"
    ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "firstSeen": "2026-12-16T10:18:02Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T11:54:16Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -495,7 +508,7 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-16T14:59:39Z",
+   "firstSeen": "2026-12-16T15:19:42Z",
    "lastUpdate": "2026-12-16T15:19:42Z",
    "publishers": 1,
    "sources": [
@@ -878,6 +891,25 @@
    ]
   },
   {
+   "id": "297099476e",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T11:54:16Z",
+   "lastUpdate": "2026-12-16T11:54:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T11:54:16Z"
+    }
+   ]
+  },
+  {
    "id": "2cb9e24626",
    "title": "Teams | TATA IPL Auction",
    "by": "IPL",
@@ -973,25 +1005,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREdzNFVLMUp2WnVIcUtNZUpsMEgwaTNwZk04SUc2Zy1TdWdWbWljdkFid192bFdKWHdXcnhnMWtsU3BjMXhidGZCaERvRl9QdlZ0YUVrcDJ2MFZBSjN4S3dZMlhPSldNNHpfT20yd3ZXN2pmVUZGRGlLX3g0V216X2lWVkNFcE5Bd0tXcDBVMEE3ZjFzb3hKclZBODNTS3ZPcDFVamgyaEtsN3puMjZYVWdWZXc2aU5YUzhXeEFVT3VwS1BiS3piMg?oc=5",
      "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
      "time": "2026-12-16T10:19:38Z"
-    }
-   ]
-  },
-  {
-   "id": "c60e677895",
-   "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T10:18:02Z",
-   "lastUpdate": "2026-12-16T10:18:02Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUNCbzNkWDNCVlZHMmNKZ0RPSW5IQ25HVkM2VUZKLU1DX3VtQ0tMaDVUNUpGeGYwOXhVQnhFM2l4bDRXV3BVd1YzQmx6ZDlVZjFoSDYyNTBJeXV6dWhZRzJPSzN3WWIwWFFNaEJYQUtEMEF0NVpIaFdIcElfal9qcFQwUGQ0MGNhVkxRVDlkcjVNTVlfd181b1hhTXRwMzBnekRKQVBLWXE5RVNCWWlrUEx0azY?oc=5",
-     "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
-     "time": "2026-12-16T10:18:02Z"
     }
    ]
   },
@@ -1241,6 +1254,25 @@
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOallfeTFmc2RoeVY4SXRvekttWi0xblJhZWFOclFwdEdwUDJaTl9jMVkwS09VcVkyU2tsQTI5U0lxbjloRkN2NnBLUVczbHl0UlFkVHlrTG5tODR2YzJXdlBmeEoxbTdTaWI3amVCS290MHhkNTVvQU1uYm1IUlpsQzFjcTZKcW1sWnZWQkxVMEZwMGpYblF0cFFjX094cFNlaEJtQmxMU1pUQVpKSWk4WkoxVWRXWWY0NVNDMUl1NVBmX2RRbHQwaGtrNWRMR0s1eTJfOHFvZExvZmlVeXNTSGZjR2lUNkd0UkhZTHVB?oc=5",
      "title": "Matheesha Pathirana, Siddharth Joon smash IPL auction records",
      "time": "2026-12-16T06:46:36Z"
+    }
+   ]
+  },
+  {
+   "id": "0934b60d87",
+   "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T06:40:00Z",
+   "lastUpdate": "2026-12-16T06:40:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T06:40:00Z"
     }
    ]
   },
@@ -1617,48 +1649,6 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN05WMUd5amk4R0xOY0otNzFaS0U2RzJUZkt1SVRuYTB4TkJPSjJldGdBWlo0UDIyOG5vTEVMZ0Faa3Ezb2RfaW83ZlhibmNKM0h0dHZaY0lzeUxTenoxMGhDc2QyVXlQVU5hekltbFlmWlFibFdnLUNVay0xbHc0cFlLam5Hd1lSamtrcU40YmRTcWhEaDZkQU1LRGxJTEN2MjE1eUYtNl9MUXM1?oc=5",
      "title": "IPL 2027 Auction: 18 new names added to register; 4 players removed",
      "time": "2026-12-16T02:32:33Z"
-    }
-   ]
-  },
-  {
-   "id": "99c0d156db",
-   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T01:18:22Z",
-   "lastUpdate": "2026-12-16T01:18:22Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEFleWN3ekM1aDdVVGZSUU1NR0VQRy03VEdYX243LXFTeGt6SXhmWHowX2Fzdm9LOWtnYTlMUW5SakFkWFFGeERQQXdMdWp5cHpPM2dwMHYwY19jX3dXcHEySDhycXFCQk80QWFVY2wyU01mOUxOdDktUEY3dVktNE1Cd291V3l1WUFsb0dOYWJhLXdBenZYVmU4MmFhZmRmbG93?oc=5",
-     "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-     "time": "2026-12-16T01:18:22Z"
-    }
-   ]
-  },
-  {
-   "id": "1cb619ff53",
-   "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T01:06:28Z",
-   "lastUpdate": "2026-12-16T01:06:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRCM21VVUdCb3ptSkQ1eUk2NkM1U2NfR085TGtJRUVhb2IzWkhBR2JDR0ItZEZKcklRRlNoU3lkNGxJMkNvNk1CX3JrUmF0Rl9aUFRFY2RBN09MVlpQLThoblZzTVY2c2xvWVVsdkNaci1LMTFFaUJ3cmxaN3JuNFowMW96TmZtZDg1S3d1LWVyR3B6aV85U2dvQUJ2bWtKTER3NlJPNXFxQzRfQUNYcnBidHFzbUpMMVJIY3h3?oc=5",
-     "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-     "time": "2026-12-16T01:06:28Z"
     }
    ]
   }
