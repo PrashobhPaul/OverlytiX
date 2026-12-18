@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:24:01Z",
+ "generatedAt": "2026-12-18T07:55:00Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
@@ -87,16 +87,23 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
+   "title": "Youngest player at this auction: RR's INR 2.6 Cr bid for 17-year-old Vikalp Tiwari",
+   "by": "IPL",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-16T09:33:45Z",
+   "firstSeen": "2026-12-16T08:41:00Z",
    "lastUpdate": "2026-12-18T05:40:00Z",
-   "publishers": 3,
+   "publishers": 4,
    "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0pwbDJjcy1RbHkxc2xDSGxIV2x0VnJhWW1hSUlxaUM2bWRpNUljdGlDdFNZamw2QkliZld5bWtWeGV3ZnpyODJPa2lDWGl1Tmw0ZkFnZE0teGRBc19NR1FTWmk3ZXdSelN2aS0zc2thQkRxOGZsUGNrOXJsX3I1Zms0Nm0waE5DZDFEeFdCdllIdDN3d3JNM2FrS0NsSnphQjdvVmtvSklsRXV1elRYNjFsa1JLQlFj?oc=5",
+     "title": "Youngest player at this auction: RR's INR 2.6 Cr bid for 17-year-old Vikalp Tiwari",
+     "time": "2026-12-16T08:41:00Z"
+    },
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
@@ -307,10 +314,9 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
-    "LSG",
     "MI"
    ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "firstSeen": "2026-12-16T01:05:08Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
    "publishers": 2,
    "sources": [
