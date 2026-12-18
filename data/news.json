@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:25:52Z",
+ "generatedAt": "2026-12-18T18:56:42Z",
  "windowDays": 5,
  "counts": {
   "reported": 37,
@@ -657,6 +657,27 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnhFMXFsVkR6YlNWSi14Sl9RUmFXWGQzQnJxWlcyblVUYVVLSE9XeEN0QnlHX05mYUU2d01JODkxN2V3M25oZXhpSF9aTGxXLWJ2S01YYmJjOXpsUXo3YjUzMGhlTXVDWFlKcUNuTTlXRlotOE9ZdG1mNjh3a2d6NkkycjN5QnFJTUpmNXljdXBSaTQ?oc=5",
      "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
      "time": "2026-12-16T15:45:59Z"
+    }
+   ]
+  },
+  {
+   "id": "7980ef50eb",
+   "title": "MI LIVE BLOG: IPL Auction 2027",
+   "by": "Mumbai Indians | Official website",
+   "status": "official",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T15:41:46Z",
+   "lastUpdate": "2026-12-16T15:41:46Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Mumbai Indians | Official website",
+     "site": "mumbaiindians.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
+     "title": "MI LIVE BLOG: IPL Auction 2027",
+     "time": "2026-12-16T15:41:46Z"
     }
    ]
   },
@@ -1653,25 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
      "title": "LIVE: TATA IPL 2027 | Player Auction",
      "time": "2026-12-16T05:22:52Z"
-    }
-   ]
-  },
-  {
-   "id": "34e2952a98",
-   "title": "Updated TATA IPL 2027 - Auction List 16th.xlsx",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:15:02Z",
-   "lastUpdate": "2026-12-16T05:15:02Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeEF0RWRCc1dCWktwN2pvNktYMmVpWkpROGdOVDFXc18wWWFjZEw0Vlc1MHhMNnU4U3F0aVlINVRhMnF3bnRQSWVqQURGUXQtQmd2S1o0RF8wLTVnQWJfUDZJSVpRekJIaS1KTDdJRDhvdzQ1R19JTFBTZnRmNmM1VVhBQUo2S3I4ZVhUOEVxdC1yOV9qcVdMOEd5bG13MEJONXZqdm95TnhYV3NkM1RUWFNOdTlvSFdhS3hENWtSNzFPS1hMa05lNmF1clN5bzlkYWEtYUZvQzBlWi01YVJV?oc=5",
-     "title": "Updated TATA IPL 2027 - Auction List 16th.xlsx",
-     "time": "2026-12-16T05:15:02Z"
     }
    ]
   }
