@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:08:52Z",
+ "generatedAt": "2026-12-18T17:44:14Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
@@ -225,6 +225,27 @@
    ]
   },
   {
+   "id": "693c9d8f53",
+   "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "PBKS"
+   ],
+   "firstSeen": "2026-12-17T13:25:41Z",
+   "lastUpdate": "2026-12-17T13:25:41Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODk2bTJvcmM4SWZ1ZER3XzNlV24wNkZzYUJxUmNOWTh2cGdBYW5oaWhGSnNrcGc1b2lRS08wYmlibno3UlRFNGtCbG83VU85UU5ObkR1MTl4SHp0aXpUY2VQYTZDQVB1dVZGUmE5dEhtLTgxQVJPbzZhM1FuWm1HS3dNLTZjbjc5Zmd4SFNQR05pVmhER3VyMDk1Z3RudkVJQkdxTFZR?oc=5",
+     "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
+     "time": "2026-12-17T13:25:41Z"
+    }
+   ]
+  },
+  {
    "id": "2262e0c33a",
    "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
    "by": "Cricbuzz",
@@ -373,17 +394,10 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-17T05:41:23Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
-     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-     "time": "2026-12-16T15:10:28Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -664,6 +678,34 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnhOY0E2aXBVUEQ1RDU2VGI0T21oV05RaWZnWWI1TEg5LTRlYjlNclo0V1dLTU9RSUlobkdtQXRQT0QzMjRNVDBWdkgtQjlCd21hU1hzeVNDNFR6d2gtbHVjWDJVUXJCZFBnMGRqcU9UQS1ueGg3R2lNOU5nQ1VlWWFwOWUta2t4aUJtY1BvZ1VoVF93Z21IdjAxdTA5QlZRTG1XY1ZvbGNmNUczLWc?oc=5",
      "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
      "time": "2026-12-16T15:18:24Z"
+    }
+   ]
+  },
+  {
+   "id": "0934b60d87",
+   "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T01:05:08Z",
+   "lastUpdate": "2026-12-16T15:10:28Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTIwcktfcVVBdGhZZTBTUVA3eGpJazBRQ3ZGazZlMnBUYkhRVzhVUWRiWXVHb0t2SnhFLVNiWVF5TnJkcndPZXJLaWJhSTFPUURwSzFueGVvN3pCN1FnY21BVFhhMzlaOGIwcjdRYkUzNkZlUzdpcjVESjF0c0t0VUNMZlZ4MVdoOXc1aDI4UFRvZzNET0MzS1Y3MTRlRms?oc=5",
+     "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
+     "time": "2026-12-16T05:24:43Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T15:10:28Z"
     }
    ]
   },
@@ -1632,44 +1674,6 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
      "title": "MI LIVE BLOG: IPL Auction 2027",
      "time": "2026-12-16T05:13:41Z"
-    }
-   ]
-  },
-  {
-   "id": "5b2c4c4714",
-   "title": "LIVE: TATA IPL Auction 2027",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:05:27Z",
-   "lastUpdate": "2026-12-16T05:05:27Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iMVNKTUV2SWkyZFJtbEhMMDlkX2lHLUtVLXZ2MlNwdkJZRzN2SGZBa05reG1GeTdfUndFQW1YejlPUUlfdlg0a2wtclc0SmE5VmdQcDBXXzVmTlpTSGtJbGdRVUU5aXdTNXlrUnpTUk5fam9EU0VYc3lUNmJYUQ?oc=5",
-     "title": "LIVE: TATA IPL Auction 2027",
-     "time": "2026-12-16T05:05:27Z"
-    }
-   ]
-  },
-  {
-   "id": "bbcbd71220",
-   "title": "To win the IPL, Mumbai need Suryakumar to step up: Ambati Rayudu",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T04:41:05Z",
-   "lastUpdate": "2026-12-16T04:41:05Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTBpRTZYRFJhZmx1NHBva0pQYVZSZXM1ZnVkOXhuVmJqY1JqRmo4MVptbWNvZEdRWFJaSHlRT2QxdG5UYlNIZG5XNEE2a0xlWGhja0dZMzlCVGdlM3ltakpsQmpsWE9wUHlOSDg2UDQtTUFGN01jOEoyQ0JBUm9ZRi15X0FBc29MNDVRY1FlS2l0Z2ozWEF0NE5WY2pfQ0QtRWF0TlZqNXFfTmc?oc=5",
-     "title": "To win the IPL, Mumbai need Suryakumar to step up: Ambati Rayudu",
-     "time": "2026-12-16T04:41:05Z"
     }
    ]
   }
