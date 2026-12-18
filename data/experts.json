@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:44:58Z",
+ "generatedAt": "2026-12-18T12:23:05Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -686,19 +686,6 @@
     "Ben Stokes",
     "Trent Boult"
    ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "_HYBZm6tK1I",
-   "title": "Mumbai Cha Raja Rohit Returns as MI Captain | Siraj's Exclusion | Is Cricket Falling Behind in R&D?",
-   "channel": "R Ashwin",
-   "published": "2026-11-27T12:16:20+00:00",
-   "url": "https://www.youtube.com/watch?v=_HYBZm6tK1I",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
    "kind": "expert",
    "short": false
   }
