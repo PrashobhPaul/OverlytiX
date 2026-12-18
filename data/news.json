@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:29:25Z",
+ "generatedAt": "2026-12-18T11:31:41Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
@@ -40,8 +40,8 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
@@ -335,10 +335,9 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
-    "LSG",
     "MI"
    ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "firstSeen": "2026-12-16T01:05:08Z",
    "lastUpdate": "2026-12-17T05:41:23Z",
    "publishers": 2,
    "sources": [
