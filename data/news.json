@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T02:35:06Z",
+ "generatedAt": "2026-12-18T03:06:03Z",
  "windowDays": 5,
  "counts": {
-  "reported": 31,
+  "reported": 33,
   "official": 30,
-  "unconfirmed": 13,
-  "analysis": 6
+  "unconfirmed": 10,
+  "analysis": 7
  },
  "feeds": [
   {
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "901e5a4a17",
+   "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-18T02:44:49Z",
+   "lastUpdate": "2026-12-18T02:44:49Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "africa.espn.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVRTcVRwa2RKNHFjb2RxVmx0OFhIM05VTkQzZDZQbzVuS1JGdFg0YUJSdXU1Y2FicVN2RWxyNjc4WDl5WG5xekJuNlNOUnFkUnRZbms1NjRSVDdQdTluemR2WmYwcmdWdVJRMzNma1RxRlE3TVItV0ZpVURFZXVUMXlEWlNzYjQyTGdrMjRUQ0NjcU5EXy1YdWxiS2pCdWhFSHdFbTNPd0hoTEdtOVVnM3lXVjdVektVNVV3?oc=5",
+     "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
+     "time": "2026-12-18T02:44:49Z"
+    }
+   ]
+  },
   {
    "id": "91f477971d",
    "title": "IPL 2027 news Liam Livingstone confirms IPL retirement",
@@ -365,30 +384,14 @@
   },
   {
    "id": "6064d3e42e",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T08:00:00Z",
+   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:11:36Z",
    "lastUpdate": "2026-12-16T16:11:36Z",
-   "publishers": 3,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
-     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-     "time": "2026-12-16T08:00:00Z"
-    },
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -463,7 +466,7 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-16T14:59:39Z",
+   "firstSeen": "2026-12-16T15:19:42Z",
    "lastUpdate": "2026-12-16T15:19:42Z",
    "publishers": 1,
    "sources": [
@@ -557,6 +560,34 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlFQc21Fci16Q0VEemo3dE16VTdUZk1xSXJDZ09sUlpjUUtQTFh4UXRqRERGb3FldFVfY05pdXZvOXZGOEJLaFl3cEdMMUtXb1p6dlZjVy1OVV9Ec01vMGpvT3k3elZ2S205dFQ4S0NhaHJtMFBfS1BVa0lVOHB6VUFPRm12clR5Y290WDUybTVIbThqWDBzSVln?oc=5",
      "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
      "time": "2026-12-16T14:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T09:33:45Z",
+   "lastUpdate": "2026-12-16T13:58:47Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T09:33:45Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
     }
    ]
   },
@@ -803,21 +834,11 @@
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
    "status": "reported",
-   "teams": [
-    "LSG",
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T00:20:56Z",
+   "teams": [],
+   "firstSeen": "2026-12-16T11:54:16Z",
    "lastUpdate": "2026-12-16T11:54:16Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
-     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
-     "time": "2026-12-16T10:52:30Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -854,7 +875,7 @@
    "teams": [
     "SRH"
    ],
-   "firstSeen": "2026-12-16T10:27:01Z",
+   "firstSeen": "2026-12-16T11:23:15Z",
    "lastUpdate": "2026-12-16T11:23:15Z",
    "publishers": 1,
    "sources": [
@@ -906,6 +927,34 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpkNG9GSWdkZ0p3d3E1cU94RmsyMkxYcEZVT0pXWkdMQU1CS2ZETGlQcm9EY1piRlo3bG5RVFFVWFN5QkJyUXYycFNlT2dfa0NSbXVpV2dtQzE5WGNkRTVwWDZZaWh1eFRZbzNETTBpM3JhVXZuRlBmaHlwQkF5ZVhmYWZ2VHA0VEtwb3dISnFTYWN2QUlkY0NMdDFyUzQwR2N2SEdJTWY?oc=5",
      "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
      "time": "2026-12-16T11:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "297099476e",
+   "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-16T06:40:00Z",
+   "lastUpdate": "2026-12-16T10:52:30Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGhiYTVFcWFIdFBuZmhJQmRkck1ZUXBmZU5KbzZUTU1yVFBMVFprZ3pkcjFKMDRDU3V5RU93bzJpLXZadmVOQm9wdE5fd3BIY1EyamFhUm54MXdBLVpWTW9ubS1zRnZkUU40elFnNWlxaHJBdXZJdloyOTVYQjNkT2VKWTlXU2xZSU8zYzBXZHVGaWZlMFHSAacBQVVfeXFMTTJ0dWs5Yk94cjBuUTQ2dGotSVBjMUUycFJjWkF1WDMteGQ0QWprbno3bGRmdDEyNV9EV1pMSHF0eHB1cGpKVi1tTHJmUHlhSUZpSk11Y2JneTBlQlFjOFMtUGtLUzliSkZEVTF2TnBRWGxWb1lkT2xZbHFaTEpjdmZUYVBCLS0tY29YMXppZk1HVGd1enBESEItNk56Ml9Wb21lM0xGams?oc=5",
+     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+     "time": "2026-12-16T06:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
+     "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+     "time": "2026-12-16T10:52:30Z"
     }
    ]
   },
@@ -988,27 +1037,6 @@
    ]
   },
   {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T09:33:45Z",
-   "lastUpdate": "2026-12-16T09:33:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T09:33:45Z"
-    }
-   ]
-  },
-  {
    "id": "554742e966",
    "title": "Why are LSG not bidding big yet? Rayudu has a theory",
    "by": "Cricbuzz",
@@ -1087,6 +1115,25 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
+    }
+   ]
+  },
+  {
+   "id": "6064d3e42e",
+   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
     }
    ]
   },
@@ -1611,69 +1658,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEFleWN3ekM1aDdVVGZSUU1NR0VQRy03VEdYX243LXFTeGt6SXhmWHowX2Fzdm9LOWtnYTlMUW5SakFkWFFGeERQQXdMdWp5cHpPM2dwMHYwY19jX3dXcHEySDhycXFCQk80QWFVY2wyU01mOUxOdDktUEY3dVktNE1Cd291V3l1WUFsb0dOYWJhLXdBenZYVmU4MmFhZmRmbG93?oc=5",
      "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
      "time": "2026-12-16T01:18:22Z"
-    }
-   ]
-  },
-  {
-   "id": "1cb619ff53",
-   "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T01:06:28Z",
-   "lastUpdate": "2026-12-16T01:06:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRCM21VVUdCb3ptSkQ1eUk2NkM1U2NfR085TGtJRUVhb2IzWkhBR2JDR0ItZEZKcklRRlNoU3lkNGxJMkNvNk1CX3JrUmF0Rl9aUFRFY2RBN09MVlpQLThoblZzTVY2c2xvWVVsdkNaci1LMTFFaUJ3cmxaN3JuNFowMW96TmZtZDg1S3d1LWVyR3B6aV85U2dvQUJ2bWtKTER3NlJPNXFxQzRfQUNYcnBidHFzbUpMMVJIY3h3?oc=5",
-     "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-     "time": "2026-12-16T01:06:28Z"
-    }
-   ]
-  },
-  {
-   "id": "ba07097e70",
-   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-16T01:02:42Z",
-   "lastUpdate": "2026-12-16T01:02:42Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVMwTERZUVBUc1pHY0Z0Zks0cmxGcXlUTHNyOV9RcFBMNzRSS2piS3RfUFlnZDRibk85dHFWelVISUdfdl9hZTZVZnJPajNCMUZ2bmMxazl4dFBrRkExTlNhcS1MbnVSN0RKZlR2WlZwT2ZUajNDUmNiX3JTb1EyenkwcEZ5bmphVDZXUUtmYzhMckRtcGRCQXZ6R3pqRnF3cDhvWnpuNkZKbzQ0bUE?oc=5",
-     "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-     "time": "2026-12-16T01:02:42Z"
-    }
-   ]
-  },
-  {
-   "id": "236253d350",
-   "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "SRH"
-   ],
-   "firstSeen": "2026-12-16T01:02:06Z",
-   "lastUpdate": "2026-12-16T01:02:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
-     "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-     "time": "2026-12-16T01:02:06Z"
     }
    ]
   }
