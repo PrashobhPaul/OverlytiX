@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-18T14:06:30Z",
+ "generatedAt": "2026-12-18T15:08:52Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 9,
-  "reported": 35,
+  "reported": 36,
+  "unconfirmed": 8,
   "official": 30,
   "analysis": 6
  },
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "24ca238048",
+   "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-18T14:59:55Z",
+   "lastUpdate": "2026-12-18T14:59:55Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
+     "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+     "time": "2026-12-18T14:59:55Z"
+    }
+   ]
+  },
   {
    "id": "9962e314dc",
    "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
@@ -1651,27 +1670,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTBpRTZYRFJhZmx1NHBva0pQYVZSZXM1ZnVkOXhuVmJqY1JqRmo4MVptbWNvZEdRWFJaSHlRT2QxdG5UYlNIZG5XNEE2a0xlWGhja0dZMzlCVGdlM3ltakpsQmpsWE9wUHlOSDg2UDQtTUFGN01jOEoyQ0JBUm9ZRi15X0FBc29MNDVRY1FlS2l0Z2ozWEF0NE5WY2pfQ0QtRWF0TlZqNXFfTmc?oc=5",
      "title": "To win the IPL, Mumbai need Suryakumar to step up: Ambati Rayudu",
      "time": "2026-12-16T04:41:05Z"
-    }
-   ]
-  },
-  {
-   "id": "62a715ab44",
-   "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-16T04:02:46Z",
-   "lastUpdate": "2026-12-16T04:02:46Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTJnM0F2cXg0eUJDU3B0SXRWOEFhZFQ2ZmpEa1htSWlTLXVTcXdXcF9TMjNmNmlRZG01eU5zZURYZUtOaXQzSFIzTEVCX2lFbzNjeUNtUGVueGFOQWVqb0MxQjVhSVJtN1p4dEQyQlBpRHN5clN5UWNxWkdQX2RCaWoyQUpVa1pscm4zSUpzTUk4a0hfZnFrS2x0aDFFVUptNzFWck9Cc0xKZw?oc=5",
-     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-     "time": "2026-12-16T04:02:46Z"
     }
    ]
   }
