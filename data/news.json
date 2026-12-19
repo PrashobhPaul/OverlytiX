@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:09:36Z",
+ "generatedAt": "2026-12-19T23:26:44Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "feed": "google-official",
@@ -45,6 +45,34 @@
   }
  ],
  "stories": [
+  {
+   "id": "6064d3e42e",
+   "title": "Nahid Rana to RR | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-19T21:01:48Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEFmUmRiM1JoeWo2RDZ2dGxzZzRNeVFHOTBTYUF5WldaRmtzVkNFWHNiTmtkVG0tcmo2Qnd2QjFvalZkZC1BM3NKQVNkc2twLUhBYTV0UUlmMzJiQVd3MGZFNjQzakNTdHByaGNDWHo0aVZMc0h4a2RkME5VdC1JQ0lfVTZuRTMySUg2d0g5M3pzb2xk?oc=5",
+     "title": "Nahid Rana to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T21:01:48Z"
+    }
+   ]
+  },
   {
    "id": "bab27ec855",
    "title": "Head: No franchise cricket for next ten months",
@@ -89,7 +117,7 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-19T11:39:16Z",
+   "firstSeen": "2026-12-19T14:52:40Z",
    "lastUpdate": "2026-12-19T14:52:40Z",
    "publishers": 1,
    "sources": [
@@ -1578,25 +1606,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
-    }
-   ]
-  },
-  {
-   "id": "6064d3e42e",
-   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T08:00:00Z",
-   "lastUpdate": "2026-12-16T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
-     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-     "time": "2026-12-16T08:00:00Z"
     }
    ]
   },
