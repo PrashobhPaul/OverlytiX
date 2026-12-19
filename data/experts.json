@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:38:03Z",
+ "generatedAt": "2026-12-19T09:09:38Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -650,19 +650,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "dfBycEP4li0",
-   "title": "LSG Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T12:26:23+00:00",
-   "url": "https://www.youtube.com/watch?v=dfBycEP4li0",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
   },
   {
    "id": "6P7_oO-jG6g",
