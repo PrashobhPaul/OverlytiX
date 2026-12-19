@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:31:58Z",
+ "generatedAt": "2026-12-19T11:03:07Z",
  "windowDays": 5,
  "counts": {
   "reported": 32,
@@ -15,8 +15,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-moves",
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
@@ -725,7 +725,7 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-16T15:19:42Z",
+   "firstSeen": "2026-12-16T14:59:39Z",
    "lastUpdate": "2026-12-16T15:19:42Z",
    "publishers": 1,
    "sources": [
