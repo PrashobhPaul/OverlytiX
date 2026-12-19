@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T01:44:29Z",
+ "generatedAt": "2026-12-19T02:15:41Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
   "unconfirmed": 10,
-  "official": 30,
-  "analysis": 5
+  "official": 29,
+  "analysis": 6
  },
  "feeds": [
   {
@@ -192,7 +192,7 @@
    ],
    "firstSeen": "2026-12-16T08:41:00Z",
    "lastUpdate": "2026-12-18T05:40:00Z",
-   "publishers": 3,
+   "publishers": 4,
    "sources": [
     {
      "name": "IPL",
@@ -207,6 +207,13 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
      "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T09:33:45Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
     },
     {
      "name": "ESPNcricinfo",
@@ -596,30 +603,14 @@
   },
   {
    "id": "6064d3e42e",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T08:00:00Z",
+   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
+   "by": "Cricbuzz",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T16:11:36Z",
    "lastUpdate": "2026-12-16T16:11:36Z",
-   "publishers": 3,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
-     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-     "time": "2026-12-16T08:00:00Z"
-    },
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -795,6 +786,27 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
      "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
      "time": "2026-12-16T15:10:28Z"
+    }
+   ]
+  },
+  {
+   "id": "99c0d156db",
+   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T15:03:26Z",
+   "lastUpdate": "2026-12-16T15:03:26Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0d4dUF5LWNlLTk0dEZuSmMzTVkyRlR3V1VNSm5sbkhzWHdBOUduZ0ctd2dqMm5FWmFwRUxWb2hGOWtNdXRKN28ySThkZTByaTl1SjdOZTJ0bVFETUFuei1ibUNlVzFCLXliVDJ4OTRGMnJNd3VsaVRtSDgybXlrV0RlQXZqWkpXTUF4bXVFQ3lGU1RSa2VhVXRGeTRkUkQyTjlOX2JB?oc=5",
+     "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
+     "time": "2026-12-16T15:03:26Z"
     }
    ]
   },
@@ -1363,6 +1375,25 @@
    ]
   },
   {
+   "id": "6064d3e42e",
+   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T08:00:00Z",
+   "lastUpdate": "2026-12-16T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
+    }
+   ]
+  },
+  {
    "id": "6ebf4e35e7",
    "title": "'Not much doubt about KKR's new captain'",
    "by": "ESPNcricinfo",
@@ -1649,44 +1680,6 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNllaazVrbDFtaGRzZmh6aFVHR2VrdUR5M0Nfb3hTSktfVUJWM3RkNkZrTjdMVi1rbFF3U2lqakdvdXRqMXhjQlVsTHd6MFB4SUV5RTQ1M3ktZ1ZPRHdoT2FIVHhOMEJiRHVmVTBtejk0Rk9IeWpPY3g5ZEg0MEZWT1FiVk5VYmJhTWhoMHBFaUJWLWRLZGc5VVZSTFRvdXR6cWc?oc=5",
      "title": "PSL vs IPL? Harsha Bhogle questions Pakistan’s money game",
      "time": "2026-12-16T05:42:59Z"
-    }
-   ]
-  },
-  {
-   "id": "7980ef50eb",
-   "title": "IPL Auction 2027 - Live Blog",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:30:43Z",
-   "lastUpdate": "2026-12-16T05:30:43Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0eTBKT0ZwckxpQnJqT0JxRS1vZGpmQVlCbkhmMWhuQXlDMC03ZVAyR3ZFckYzY1ZacFBBQ2lMblBKRm02N3d3T2pjaWIwYkFFcmVza3RoR1ZyWEdVTFc5a0hFc2ZUNFl3U2tLSUR2VTJtMFNw?oc=5",
-     "title": "IPL Auction 2027 - Live Blog",
-     "time": "2026-12-16T05:30:43Z"
-    }
-   ]
-  },
-  {
-   "id": "3a81109f27",
-   "title": "IPL 2027 auction LIVE: Who will the ten teams splurge on?",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:26:35Z",
-   "lastUpdate": "2026-12-16T05:26:35Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUU2UkJRS2luUGdhV3k3VHJ0dzZfLWhBNk9aT01QRE9XSDhwVU9NeVV3dktBNTBaVDhiSmFOTm5kSzNhQnE5bXJpRkkzZjMwN0pEb1BYUi1HdHVWbTllQ3RiWE5TLW43dktFNUMteHpyZ3RTalVRWnhxZUxoa2l2NTZaSHgzemg5TzRYR0xFNjFQa05aUlFMTnRfaldVbVZMbWFJTExGck96azgxUzFJcnp3VDJFUGc?oc=5",
-     "title": "IPL 2027 auction LIVE: Who will the ten teams splurge on?",
-     "time": "2026-12-16T05:26:35Z"
     }
    ]
   }
