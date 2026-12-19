@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-19T08:27:44Z",
+ "generatedAt": "2026-12-19T09:30:09Z",
  "windowDays": 5,
  "counts": {
-  "reported": 33,
-  "unconfirmed": 12,
+  "reported": 32,
+  "unconfirmed": 13,
   "official": 29,
   "analysis": 6
  },
@@ -46,6 +46,44 @@
  ],
  "stories": [
   {
+   "id": "1c156e8f76",
+   "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-18T18:12:15Z",
+   "lastUpdate": "2026-12-19T09:21:15Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+     "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
+     "time": "2026-12-19T09:21:15Z"
+    }
+   ]
+  },
+  {
+   "id": "9e377a7bec",
+   "title": "5-6 good IPL games? Not enough for Team India: Rahane",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-19T09:11:41Z",
+   "lastUpdate": "2026-12-19T09:11:41Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTduOXhTWFJITFJCVUYtSlhwYlhFQ2hjRS1nNjFQakprazllYTRFNThSOElvYzFGYWMyY1ZPZm5YemNxb1VSNFN0YXQ2djFXM2QyZ2diTU56LUVqLUtxYmM0UnlkUXB4UzBQMGR1elVxX196ekVxWnhkNGFPd1prWFVZd3F5MWpCYUN1anpyNEJiQ1lFbkNHRXVDMk5KQQ?oc=5",
+     "title": "5-6 good IPL games? Not enough for Team India: Rahane",
+     "time": "2026-12-19T09:11:41Z"
+    }
+   ]
+  },
+  {
    "id": "b0fadd96a7",
    "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
    "by": "Cricbuzz",
@@ -61,25 +99,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM19EcTNzOEttUnFTN2haNVVvMGphcmpmV0Vaa1UzWEVfNFJoUmk5QlBHTkF1QmVIckUySjVXU3BhM0JlNEhiTDlGNzhmTUNkYmMxR09tS281UXNYYlltaUhaOG44UVFodzhiY0ZGT2haeTQ4Y1pSTmNtdFJWRTNrSlozdk9fb3RQWDJ6UUY5REdoRE9OUHFodl9MUnByQ1htZzFOcTA0OHJsbnNKTi15cTRCdC0zNmpsQlFMOTZ2YklFQUJiZFY3MA?oc=5",
      "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
      "time": "2026-12-19T01:14:38Z"
-    }
-   ]
-  },
-  {
-   "id": "1c156e8f76",
-   "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-18T18:12:15Z",
-   "lastUpdate": "2026-12-18T18:12:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-     "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
-     "time": "2026-12-18T18:12:15Z"
     }
    ]
   },
@@ -1670,25 +1689,6 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd09BMVh1SXlFVGQ5X1pKS2VSdnZBODZheFlMU0VJcjFLRlVyNHZVQjNQUFVNbGxFS012bGhVQm1vTUd4SmRiMVk0MzIwVk8yZjBQWlJNRVNSRFZvblBRZ1h6STJVbWk3MmNybXhhaHRvTi1BY0JUSzNmdzh2M2ZiUERsd2pwQkpwVC1tUUE2T252OVhfNmpTSk5tTGY4QUd4eUR6VlpIZkNsMDBqc2ZVemp5RjBBTDA?oc=5",
      "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
      "time": "2026-12-16T05:51:00Z"
-    }
-   ]
-  },
-  {
-   "id": "f4a2840888",
-   "title": "IPL 2027 Auction: Complete Squads",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:47:07Z",
-   "lastUpdate": "2026-12-16T05:47:07Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDVFLVllMGNQLTBZV1k1TFQxZVV5a0lhc2p4ZHN3LVJJTUhVZUI4bVowSTRHZTRhcWp3eUdIWTdwX0paVFF5NXNtMWxUQjJSLUUtZjJ2bUFUREkyT0FlejlQMDU3YjRETGhTYWV6MGVidkJJcTRqc3c4MWJoZlAwb2FWRG5pc1RLZDlVdnpySDFZdzVDNWhzMWx3VQ?oc=5",
-     "title": "IPL 2027 Auction: Complete Squads",
-     "time": "2026-12-16T05:47:07Z"
     }
    ]
   }
