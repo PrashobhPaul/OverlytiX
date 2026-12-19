@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:30:09Z",
+ "generatedAt": "2026-12-19T10:01:01Z",
  "windowDays": 5,
  "counts": {
   "reported": 32,
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -40,8 +40,8 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
@@ -51,7 +51,7 @@
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-18T18:12:15Z",
+   "firstSeen": "2026-12-19T09:21:15Z",
    "lastUpdate": "2026-12-19T09:21:15Z",
    "publishers": 1,
    "sources": [
