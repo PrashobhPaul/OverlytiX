@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-19T13:49:00Z",
+ "generatedAt": "2026-12-19T15:22:10Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "sP-G3jYrAsI",
+   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
+   "channel": "R Ashwin",
+   "published": "2026-12-19T15:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
+   "teams": [
+    "SRH"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "46LgH2Ejc4U",
    "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
@@ -613,19 +626,6 @@
    "short": true
   },
   {
-   "id": "Q4VfDZjy5xU",
-   "title": "RCB Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #talent #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T15:29:59+00:00",
-   "url": "https://www.youtube.com/watch?v=Q4VfDZjy5xU",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "3iqIoznTUUc",
    "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
    "channel": "Harsha Bhogle",
@@ -1025,7 +1025,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 35
+   "uploads": 37
   },
   {
    "channel": "R Ashwin",
