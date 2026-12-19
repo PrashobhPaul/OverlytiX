@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T12:05:08Z",
+ "generatedAt": "2026-12-19T14:09:25Z",
  "windowDays": 5,
  "counts": {
   "reported": 33,
-  "unconfirmed": 13,
-  "official": 28,
+  "unconfirmed": 12,
+  "official": 29,
   "analysis": 6
  },
  "feeds": [
@@ -99,6 +99,27 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTduOXhTWFJITFJCVUYtSlhwYlhFQ2hjRS1nNjFQakprazllYTRFNThSOElvYzFGYWMyY1ZPZm5YemNxb1VSNFN0YXQ2djFXM2QyZ2diTU56LUVqLUtxYmM0UnlkUXB4UzBQMGR1elVxX196ekVxWnhkNGFPd1prWFVZd3F5MWpCYUN1anpyNEJiQ1lFbkNHRXVDMk5KQQ?oc=5",
      "title": "5-6 good IPL games? Not enough for Team India: Rahane",
      "time": "2026-12-19T09:11:41Z"
+    }
+   ]
+  },
+  {
+   "id": "00b327d462",
+   "title": "\"Overwhelming favourites\" - Harsha Bhogle on RCB ahead of IPL 2027",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-19T03:13:11Z",
+   "lastUpdate": "2026-12-19T03:13:11Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVljQnZyQnh1MmxBR0ZqQW52bk5EN1NwOXlfNzFScm1aSTFBTlEtXzRCZTFwTHhVYmQyeUNieHF6LWNMZ3BFYk0yajZCVGFwR3lWQTdDdnE4WmV6LXBDdXdxY29Qdmw4Ykl4cVdPdEh3TE5STUxOYUhvcHRKdFZGaVRfcXUzVTVkcENIalVydkZVWnNtZU5GLXl3TktLTDg4dm1IWWJTSU12LUdBS2o0V1lyQ3ZPOUx1M1E?oc=5",
+     "title": "\"Overwhelming favourites\" - Harsha Bhogle on RCB ahead of IPL 2027",
+     "time": "2026-12-19T03:13:11Z"
     }
    ]
   },
@@ -954,6 +975,27 @@
    ]
   },
   {
+   "id": "c9ac957950",
+   "title": "TATA IPL Player Auction 2027 - Delhi Capitals",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "DC"
+   ],
+   "firstSeen": "2026-12-16T14:24:00Z",
+   "lastUpdate": "2026-12-16T14:24:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeVZnNFlfa29SQlFCVmVqbWZtYTIxZ1hKNFZMbi1nQjNrTVpkdk53V1VzbEdCbkFabmFwaDE4WVdMaVJ1U1lEaHNNa01BeTdtTUJMd1pWUHJHc3BGWV9xSHliWjRKaGFkX0syOTlJbS1OWWhudS1kS08yQzZRMGpwTFYyNnFHTGMtQVE?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Delhi Capitals",
+     "time": "2026-12-16T14:24:00Z"
+    }
+   ]
+  },
+  {
    "id": "eae59459a6",
    "title": "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
    "by": "Cricbuzz",
@@ -1644,51 +1686,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWo4ZDdMZ2x1eHhKdi1JV0NJSVRjVmdzS3pFM2Y5TERCNzRCQm83ejhSYl8talNWSDNOMkdTVC1UVERjR3UySGxZajFfY1ZiTXczWjVlQm0tMnYwNzdmSUJmTV81Ul9CUmpIVzhtMzJVYm5maEV5aFJfWmVVVF9TZEQ0N0wtLTZ6TWtkRG1MR0ZBZlg3dlE?oc=5",
      "title": "Celebrating 20 Glorious Years: Presenting the IPL Opus",
      "time": "2026-12-16T06:08:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a35c22401d",
-   "title": "IPL 2027 to begin on March 27",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T03:42:06Z",
-   "lastUpdate": "2026-12-16T06:06:23Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ENWNWbXZJbkJ2elVzOGhzT2ZPU1l2UkdSX09KYmp4ZEhwZmhTSUhpanFKeGpSOGlQdmJBRmhMbk8yZU1fQ3d5RjROTl9hRzR3Nk9QUWFTZmNQY2hib1hrYjNnSGtCMXU4SGdMWkwyZ2gwd1VBVTVtYWVvMjRGUUU?oc=5",
-     "title": "IPL 2027 to begin on March 27",
-     "time": "2026-12-16T03:42:06Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
-     "title": "IPL 2027 to be played from March 27 to May 30",
-     "time": "2026-12-16T06:06:23Z"
-    }
-   ]
-  },
-  {
-   "id": "8bcc114e3e",
-   "title": "A Historic Season: First Look at the Offical Emblem for TATA IPL 2027",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:03:00Z",
-   "lastUpdate": "2026-12-16T06:03:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JfclBYeUVxZ1ExUzcya2xfeXBDY2t6MkZILTdUbTBpVHNIX3dLenJnYmFVR3d0V3gyUVZwTC1seV81VmE5THNhLWgycXFPSzZ1LXRhMVlDYTYxd2ZZVGcyNkZlRnNvSTJwY3NIZVlEMUxpeFFXNV95OGhGc3h0bkRYM0c3bXdHYS1OR1NyNkQyUGV4eUt5WVZwWmxYS0xUck96RHBYcGlmQQ?oc=5",
-     "title": "A Historic Season: First Look at the Offical Emblem for TATA IPL 2027",
-     "time": "2026-12-16T06:03:00Z"
     }
    ]
   }
