@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:05:08Z",
+ "generatedAt": "2026-12-19T07:36:17Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -55,6 +55,22 @@
    ],
    "kind": "expert",
    "short": false
+  },
+  {
+   "id": "8RzMw1j-SYY",
+   "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
+   "channel": "R Ashwin",
+   "published": "2026-11-30T10:01:15+00:00",
+   "url": "https://www.youtube.com/watch?v=8RzMw1j-SYY",
+   "teams": [
+    "CSK"
+   ],
+   "players": [
+    "Ben Stokes",
+    "Trent Boult"
+   ],
+   "kind": "expert",
+   "short": false
   }
  ],
  "teams": {
@@ -69,6 +85,14 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
+     },
+     {
+      "channel": "R Ashwin",
+      "kind": "expert",
+      "id": "8RzMw1j-SYY",
+      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
+      "published": "2026-11-30T10:01:15+00:00",
+      "short": false
      }
     ]
    },
@@ -108,6 +132,19 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Trent Boult",
+    "by": [
+     {
+      "channel": "R Ashwin",
+      "kind": "expert",
+      "id": "8RzMw1j-SYY",
+      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
+      "published": "2026-11-30T10:01:15+00:00",
+      "short": false
      }
     ]
    }
@@ -258,7 +295,7 @@
   {
    "channel": "R Ashwin",
    "ok": true,
-   "uploads": 15
+   "uploads": 25
   },
   {
    "channel": "Harsha Bhogle",
