@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-19T06:54:29Z",
+ "generatedAt": "2026-12-19T08:27:44Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
-  "unconfirmed": 11,
+  "reported": 33,
+  "unconfirmed": 12,
   "official": 29,
   "analysis": 6
  },
@@ -762,23 +762,23 @@
    ]
   },
   {
-   "id": "0934b60d87",
+   "id": "7bd272aabc",
    "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T08:22:50Z",
+   "firstSeen": "2026-12-16T08:36:47Z",
    "lastUpdate": "2026-12-16T15:10:28Z",
    "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
      "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
-     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-     "time": "2026-12-16T10:52:09Z"
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
+     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
+     "time": "2026-12-16T08:36:47Z"
     },
     {
      "name": "ESPNcricinfo",
@@ -952,6 +952,32 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
      "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
      "time": "2026-12-16T14:02:06Z"
+    }
+   ]
+  },
+  {
+   "id": "0934b60d87",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-16T10:52:09Z",
+   "lastUpdate": "2026-12-16T14:01:20Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
+     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
+     "time": "2026-12-16T10:52:09Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T14:01:20Z"
     }
    ]
   },
@@ -1371,27 +1397,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTjJQSXhhNE5lZ1NqUUZncXJEbnc1VUpUWGVaNEYyUXFoajNXTVRnckxMbFJwV0tCTm8xQ2VBZFV4RlF0VmFCZHBFLXl2SjlRZU1pWjJZT2c1V1JVSHo5Ty1iY1dNUTRZVmdVWHBvVHR3SHhOdGc?oc=5",
      "title": "Nehal Wadheera to KKR | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:44:46Z"
-    }
-   ]
-  },
-  {
-   "id": "7bd272aabc",
-   "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T07:43:02Z",
-   "lastUpdate": "2026-12-16T08:36:47Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
-     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:36:47Z"
     }
    ]
   },
