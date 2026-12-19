@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:15:41Z",
+ "generatedAt": "2026-12-19T04:19:34Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
@@ -828,6 +828,27 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZC1KdENfZjJPQV85N0wyazNQeHM2X2syWVhJRFN3UWZsTGhwTEVmUzlGSkRPUXQ4dTJSU2xUVU1iTnpROXZxeGt4SDRMazF0bWVMNlhYOGlick93eXpvbkZ4RXZOSWNCbzFEbmxPVndKMzg3RW5uNEtYMGI3a2x4R2cxRkNtUWJmbHMyczRwcUNwQldtdFA0RnZ5RVgxTXN4NkZNX2FFOFJ2bDJRUXpudQ?oc=5",
      "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
      "time": "2026-12-16T15:00:30Z"
+    }
+   ]
+  },
+  {
+   "id": "62a715ab44",
+   "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-16T14:58:46Z",
+   "lastUpdate": "2026-12-16T14:58:46Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWd3NlRhQWZDZUpySVNTUGlrOEZjOXlBUmdsRGtKODdpN0hVZ0poakRKUHBad0pmZE9MVEtsNzdlb0g3WE5NV1g5ZDlWbFVDcnpKaE9QaUtfV3MySlBtaERhZHdZd1ZrVEd2V2VLR01FbHR1Y0o2TnI1dDMyRkEzOGtUN1NGdGxCWnE5OEF1bkJPRmxmSlRSZDFDa0JxSzJxdThfZHhSa3ZldUtp?oc=5",
+     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+     "time": "2026-12-16T14:58:46Z"
     }
    ]
   },
@@ -1661,25 +1682,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblV3OEd0TmhxT1hzMDV0aEo1N3JsZUk5N25VemRHY3pZc2V1OXRWRm1nOHB3RlF0QjV6d2taSHctZFo3YTFsa3hCM0Vic1FYTFhmYk9lU05OVWo3QjdkNVVoN0ZVNDZsTFpSNmdYNGRnYm41OGt5YVFTR0hmZkFsYU1yWG5ZMEFuZV9B?oc=5",
      "title": "IPL 2027 Auction: Squads As They Happen",
      "time": "2026-12-16T05:46:17Z"
-    }
-   ]
-  },
-  {
-   "id": "80a48700b4",
-   "title": "PSL vs IPL? Harsha Bhogle questions Pakistan’s money game",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:42:59Z",
-   "lastUpdate": "2026-12-16T05:42:59Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNllaazVrbDFtaGRzZmh6aFVHR2VrdUR5M0Nfb3hTSktfVUJWM3RkNkZrTjdMVi1rbFF3U2lqakdvdXRqMXhjQlVsTHd6MFB4SUV5RTQ1M3ktZ1ZPRHdoT2FIVHhOMEJiRHVmVTBtejk0Rk9IeWpPY3g5ZEg0MEZWT1FiVk5VYmJhTWhoMHBFaUJWLWRLZGc5VVZSTFRvdXR6cWc?oc=5",
-     "title": "PSL vs IPL? Harsha Bhogle questions Pakistan’s money game",
-     "time": "2026-12-16T05:42:59Z"
     }
    ]
   }
