@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T17:35:54Z",
+ "generatedAt": "2026-12-19T18:07:17Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
+  "reported": 35,
   "unconfirmed": 12,
-  "official": 28,
+  "official": 27,
   "analysis": 6
  },
  "feeds": [
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "bab27ec855",
+   "title": "Head: No franchise cricket for next ten months",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T17:56:42Z",
+   "lastUpdate": "2026-12-19T17:56:42Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
+     "title": "Head: No franchise cricket for next ten months",
+     "time": "2026-12-19T17:56:42Z"
+    }
+   ]
+  },
   {
    "id": "56ad6a764f",
    "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
@@ -1658,34 +1677,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TnlWRVl2TnFHaVJ4TmQzVGVJM3pmNm41YzAyMldpXzFvY3FBWXpVcVQ4cHRlNEtoVUpVZEhWMHc3cnJDNThhZHRuVUhHeWswTlN1YkFHUWFmMUVicXZZRQ?oc=5",
      "title": "TATA IPL Auction 2027",
      "time": "2026-12-16T06:57:01Z"
-    }
-   ]
-  },
-  {
-   "id": "8a9ddee91c",
-   "title": "KKR are stoked! Ben Stokes joins them for a whopping INR 14 Crore",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T06:29:00Z",
-   "lastUpdate": "2026-12-16T06:54:38Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlZLYmcwanF4MWdsaFdQSkxlY09VaTliSUo2cnhiQmpnd0pEaG9YNk5iME5XQW5ic1BvRHpCYWtIRnJCQ0hiMWNJOHRJWFdhN3NfeEQwbGdXRnRtUXZkUUFkMUxJRkU1eG8ya2s0UVpUamVySDZEZ3RsNUlpTXF0dks2WmVOQ3ZnN2wxLTROSjZhY2hmRy15TVJMSElqY3hDQTk4Ng?oc=5",
-     "title": "KKR are stoked! Ben Stokes joins them for a whopping INR 14 Crore",
-     "time": "2026-12-16T06:29:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
-     "title": "14 Cr for Ben Stokes! KKR's new Captain?",
-     "time": "2026-12-16T06:54:38Z"
     }
    ]
   }
