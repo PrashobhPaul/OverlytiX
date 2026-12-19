@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-19T05:52:46Z",
+ "generatedAt": "2026-12-19T06:54:29Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
-  "unconfirmed": 10,
+  "reported": 34,
+  "unconfirmed": 11,
   "official": 29,
   "analysis": 6
  },
@@ -935,6 +935,27 @@
    ]
   },
   {
+   "id": "236253d350",
+   "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "SRH"
+   ],
+   "firstSeen": "2026-12-16T14:02:06Z",
+   "lastUpdate": "2026-12-16T14:02:06Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
+     "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
+     "time": "2026-12-16T14:02:06Z"
+    }
+   ]
+  },
+  {
    "id": "73e0a6d10c",
    "title": "James Coles to RR | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -1361,7 +1382,7 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T06:46:36Z",
+   "firstSeen": "2026-12-16T07:43:02Z",
    "lastUpdate": "2026-12-16T08:36:47Z",
    "publishers": 1,
    "sources": [
@@ -1663,25 +1684,6 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDVFLVllMGNQLTBZV1k1TFQxZVV5a0lhc2p4ZHN3LVJJTUhVZUI4bVowSTRHZTRhcWp3eUdIWTdwX0paVFF5NXNtMWxUQjJSLUUtZjJ2bUFUREkyT0FlejlQMDU3YjRETGhTYWV6MGVidkJJcTRqc3c4MWJoZlAwb2FWRG5pc1RLZDlVdnpySDFZdzVDNWhzMWx3VQ?oc=5",
      "title": "IPL 2027 Auction: Complete Squads",
      "time": "2026-12-16T05:47:07Z"
-    }
-   ]
-  },
-  {
-   "id": "fb6747d21c",
-   "title": "IPL 2027 Auction: Squads As They Happen",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:46:17Z",
-   "lastUpdate": "2026-12-16T05:46:17Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblV3OEd0TmhxT1hzMDV0aEo1N3JsZUk5N25VemRHY3pZc2V1OXRWRm1nOHB3RlF0QjV6d2taSHctZFo3YTFsa3hCM0Vic1FYTFhmYk9lU05OVWo3QjdkNVVoN0ZVNDZsTFpSNmdYNGRnYm41OGt5YVFTR0hmZkFsYU1yWG5ZMEFuZV9B?oc=5",
-     "title": "IPL 2027 Auction: Squads As They Happen",
-     "time": "2026-12-16T05:46:17Z"
     }
    ]
   }
