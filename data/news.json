@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T01:03:34Z",
+ "generatedAt": "2026-12-19T01:44:29Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
   "unconfirmed": 10,
-  "official": 29,
-  "analysis": 6
+  "official": 30,
+  "analysis": 5
  },
  "feeds": [
   {
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "b0fadd96a7",
+   "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T01:14:38Z",
+   "lastUpdate": "2026-12-19T01:14:38Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM19EcTNzOEttUnFTN2haNVVvMGphcmpmV0Vaa1UzWEVfNFJoUmk5QlBHTkF1QmVIckUySjVXU3BhM0JlNEhiTDlGNzhmTUNkYmMxR09tS281UXNYYlltaUhaOG44UVFodzhiY0ZGT2haeTQ4Y1pSTmNtdFJWRTNrSlozdk9fb3RQWDJ6UUY5REdoRE9OUHFodl9MUnByQ1htZzFOcTA0OHJsbnNKTi15cTRCdC0zNmpsQlFMOTZ2YklFQUJiZFY3MA?oc=5",
+     "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
+     "time": "2026-12-19T01:14:38Z"
+    }
+   ]
+  },
   {
    "id": "1c156e8f76",
    "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
@@ -173,7 +192,7 @@
    ],
    "firstSeen": "2026-12-16T08:41:00Z",
    "lastUpdate": "2026-12-18T05:40:00Z",
-   "publishers": 4,
+   "publishers": 3,
    "sources": [
     {
      "name": "IPL",
@@ -188,13 +207,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0t6Z2JlMzZrZW83MmE1d0NCTTBTVV9KdTlTR2I3bEJ6TUtFWHY0Z211aS0yd2RKNXRUYlNqYUlPZzY2M1dFSG9yNWpLU3IzUGNkQnVwdU5QU01Hc1p0WWN4NE9idE5PVmM0TUliN09yc21EY0p4Q1lja2Eyc3lvZ3VxMkF0Ul9QYUtJNWNHR084V2hueWRaQQ?oc=5",
      "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T09:33:45Z"
-    },
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
     },
     {
      "name": "ESPNcricinfo",
@@ -584,14 +596,30 @@
   },
   {
    "id": "6064d3e42e",
-   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T16:11:36Z",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T08:00:00Z",
    "lastUpdate": "2026-12-16T16:11:36Z",
-   "publishers": 1,
+   "publishers": 3,
    "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
+     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
+     "time": "2026-12-16T08:00:00Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
+    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -750,16 +778,16 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-16T05:24:43Z",
    "lastUpdate": "2026-12-16T15:10:28Z",
    "publishers": 2,
    "sources": [
     {
      "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTIwcktfcVVBdGhZZTBTUVA3eGpJazBRQ3ZGazZlMnBUYkhRVzhVUWRiWXVHb0t2SnhFLVNiWVF5TnJkcndPZXJLaWJhSTFPUURwSzFueGVvN3pCN1FnY21BVFhhMzlaOGIwcjdRYkUzNkZlUzdpcjVESjF0c0t0VUNMZlZ4MVdoOXc1aDI4UFRvZzNET0MzS1Y3MTRlRms?oc=5",
-     "title": "IPL 2027 Auction LIVE: MI make Pathirana most expensive buy of auction history",
-     "time": "2026-12-16T05:24:43Z"
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
+     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
+     "time": "2026-12-16T10:52:09Z"
     },
     {
      "name": "ESPNcricinfo",
@@ -1331,25 +1359,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
-    }
-   ]
-  },
-  {
-   "id": "6064d3e42e",
-   "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T08:00:00Z",
-   "lastUpdate": "2026-12-16T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHJ5RFNtS2JDUmJ0LXlWUWg3UERXQWF3QzZhREt6dUtzYnB5T2FmdWxPUFUxWTk2bHZCZUo0bFRSUUt4RUoyWjgwUEk5MzZYU2taOVlEczFBSW1nZTVxcTR1eldRYm1ubjF4LVhPSFViUmkwZUtBbzBwM0g2cFV2OXpHS2tJLVZiQzRVMVVMRWlUY3p4YXh2Vy1QVU5VMS1ZSnBGTGRWZ2Q5bkdLY2d1TFQ2alJXbUhxb1BENTJRZ3ljMlByLUotSQ?oc=5",
-     "title": "'Nahid Rana buy shows that the best young talent plays in the IPL'",
-     "time": "2026-12-16T08:00:00Z"
     }
    ]
   },
