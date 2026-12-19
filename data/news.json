@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-19T00:01:14Z",
+ "generatedAt": "2026-12-19T00:32:09Z",
  "windowDays": 5,
  "counts": {
-  "reported": 37,
-  "unconfirmed": 8,
+  "reported": 36,
+  "unconfirmed": 9,
   "official": 29,
   "analysis": 6
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -30,13 +30,13 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -722,6 +722,27 @@
    ]
   },
   {
+   "id": "1e4b5cf6bb",
+   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "DC"
+   ],
+   "firstSeen": "2026-12-16T15:16:06Z",
+   "lastUpdate": "2026-12-16T15:16:06Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTklBdVM4YllQZGE0ejBvNkR2VDhGX0R3LUc0RDlJTV9Jci13X1l4Tnp3ZWQtUE5Wa29RN2hBdVZRRkJxWmt4b3pDVEVKNGwwS1VhdlpDZWdiSWdFOVpoVmxmMU9qbHRWRmFZWmlXcnJPdUpsRldWWEJrTUl6eG1COG83M0RITDljRnE2SWZHZTNLTUhGN1ZfemtHVHR0c204THZ3TWlWcmRuNzBEbFNz?oc=5",
+     "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+     "time": "2026-12-16T15:16:06Z"
+    }
+   ]
+  },
+  {
    "id": "0934b60d87",
    "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
    "by": "ESPNcricinfo",
@@ -729,7 +750,7 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T05:24:43Z",
+   "firstSeen": "2026-12-16T01:05:08Z",
    "lastUpdate": "2026-12-16T15:10:28Z",
    "publishers": 2,
    "sources": [
@@ -828,25 +849,6 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUF6YmNFRXcyajU2NHdvWXNhVWV6NlVpY1hlc19mY0xmajQ2eFVjV0F0SDhoWlc3cTh3WTF0VElwdm0wY29UaWZDbUN0a2RvTmpLbVltUnFXUTFwbi1sTWtiZkt5dXdzZzlXVXd1OVBPRl83M0pGZ3pVQVhlRlNHSTF1V0QxMEI2WE10RlFHRnpFUjhPRGRteUs4TkhmdzVIdFg0UUp4UGI2Q1Z0NHJkSGhwaTRnenY0bjBOd1RUMm0zVk8zVmhpbXBZYzFSbTg?oc=5",
      "title": "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
      "time": "2026-12-16T14:16:40Z"
-    }
-   ]
-  },
-  {
-   "id": "c9f8cf53a3",
-   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T14:01:20Z",
-   "lastUpdate": "2026-12-16T14:01:20Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T14:01:20Z"
     }
    ]
   },
