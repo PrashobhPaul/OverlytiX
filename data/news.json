@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:09:25Z",
+ "generatedAt": "2026-12-19T14:40:39Z",
  "windowDays": 5,
  "counts": {
   "reported": 33,
@@ -99,6 +99,27 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTduOXhTWFJITFJCVUYtSlhwYlhFQ2hjRS1nNjFQakprazllYTRFNThSOElvYzFGYWMyY1ZPZm5YemNxb1VSNFN0YXQ2djFXM2QyZ2diTU56LUVqLUtxYmM0UnlkUXB4UzBQMGR1elVxX196ekVxWnhkNGFPd1prWFVZd3F5MWpCYUN1anpyNEJiQ1lFbkNHRXVDMk5KQQ?oc=5",
      "title": "5-6 good IPL games? Not enough for Team India: Rahane",
      "time": "2026-12-19T09:11:41Z"
+    }
+   ]
+  },
+  {
+   "id": "667d9cb169",
+   "title": "Harsha Bhogle explains what makes IPL a 'far superior league' on the RCB Podcast",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-19T03:15:17Z",
+   "lastUpdate": "2026-12-19T03:15:17Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRVBScnU0MWt1b3QzVC05cTFkWUlHamZIeE1zeUs2X1dWZl9IVVRLNVNpV01RNWEwR29DUG5nWS1NWEl6UzNiek9uVmNIeTZxNGJzSEE3OG5SSWZzLUVZT2FWSVBtQnRMLWgyVjJUWjVwQklnaEx3MWIyalZ3U2ZRN2NuMWREaTZqQ3BTRlZHcTNnejdMWGpmSHZrV3g1RHdpdE9oRUZacGZ6UGV1VHhBZEIzdVpOelRtQm5meDFqNUlIUGM?oc=5",
+     "title": "Harsha Bhogle explains what makes IPL a 'far superior league' on the RCB Podcast",
+     "time": "2026-12-19T03:15:17Z"
     }
    ]
   },
@@ -1667,25 +1688,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODVQcUFKeFh4eWYyLW91YlBnY0FUcTZFVzJsSmNWOXlEZnhyTUIwX0hQVDN0VUsweHNtZnZvMUdiaDBfazllcGJXTHRQZHljcEZyQXNSb0FfeS1mSmtLVElfTGZaYzZpR21yc1N4RmZsSUY5UklCTFVGUDF2N3VNd3RsN2JLMlotWEhyQzNRbEpKRGlVSlYyc2JOaG1FT1dRWDhqdw?oc=5",
      "title": "First pick of TATA IPL Auction 2027: Shimron Hetmyer goes to SRH",
      "time": "2026-12-16T06:16:00Z"
-    }
-   ]
-  },
-  {
-   "id": "59828cb82d",
-   "title": "Celebrating 20 Glorious Years: Presenting the IPL Opus",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:08:00Z",
-   "lastUpdate": "2026-12-16T06:08:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWo4ZDdMZ2x1eHhKdi1JV0NJSVRjVmdzS3pFM2Y5TERCNzRCQm83ejhSYl8talNWSDNOMkdTVC1UVERjR3UySGxZajFfY1ZiTXczWjVlQm0tMnYwNzdmSUJmTV81Ul9CUmpIVzhtMzJVYm5maEV5aFJfWmVVVF9TZEQ0N0wtLTZ6TWtkRG1MR0ZBZlg3dlE?oc=5",
-     "title": "Celebrating 20 Glorious Years: Presenting the IPL Opus",
-     "time": "2026-12-16T06:08:00Z"
     }
    ]
   }
