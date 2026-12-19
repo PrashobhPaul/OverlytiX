@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T15:22:10Z",
+ "generatedAt": "2026-12-19T16:44:53Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -399,19 +399,6 @@
    "short": true
   },
   {
-   "id": "wB5fyY0vi6I",
-   "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T14:13:22+00:00",
-   "url": "https://www.youtube.com/watch?v=wB5fyY0vi6I",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "LKVS2JLVn00",
    "title": "#KKR have got a new captain in #BenStokes",
    "channel": "Cricbuzz",
@@ -432,19 +419,6 @@
    "url": "https://www.youtube.com/watch?v=dslsaZP7WRI",
    "teams": [
     "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "z-6MfLNM24s",
-   "title": "'CSK have failed to nurture young talent' #IPL2027 #IPL2027Auction",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T05:21:38+00:00",
-   "url": "https://www.youtube.com/watch?v=z-6MfLNM24s",
-   "teams": [
-    "CSK"
    ],
    "players": [],
    "kind": "expert",
