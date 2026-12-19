@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T11:03:07Z",
+ "generatedAt": "2026-12-19T12:05:08Z",
  "windowDays": 5,
  "counts": {
-  "reported": 32,
+  "reported": 33,
   "unconfirmed": 13,
-  "official": 29,
+  "official": 28,
   "analysis": 6
  },
  "feeds": [
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "59f3e96cae",
+   "title": "BCCI-IPL team owners meeting to be held at the end January 2027",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T11:39:16Z",
+   "lastUpdate": "2026-12-19T11:39:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORXpybXNYTDZaWXM3RUJBOG54bGlnMloybkVqQllDekdIN3hWQkt5bDRFX3hhcmFXYkExYXE1ZU5jSTlnMW5FV0o5dHNIbU1rbXp3ZWdnanN4WFVkeDc1R01YNE1JU2QtWFEtb3pMLTV3RkJGdTJ1NDg5WEh3di1QS0ItRzYtOTE3Y0wxRkFzTERVYVVHY3l5aWctT3VCUVE4U2FmUVNiOGROVFF2?oc=5",
+     "title": "BCCI-IPL team owners meeting to be held at the end January 2027",
+     "time": "2026-12-19T11:39:16Z"
+    }
+   ]
+  },
   {
    "id": "1c156e8f76",
    "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
@@ -1670,25 +1689,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JfclBYeUVxZ1ExUzcya2xfeXBDY2t6MkZILTdUbTBpVHNIX3dLenJnYmFVR3d0V3gyUVZwTC1seV81VmE5THNhLWgycXFPSzZ1LXRhMVlDYTYxd2ZZVGcyNkZlRnNvSTJwY3NIZVlEMUxpeFFXNV95OGhGc3h0bkRYM0c3bXdHYS1OR1NyNkQyUGV4eUt5WVZwWmxYS0xUck96RHBYcGlmQQ?oc=5",
      "title": "A Historic Season: First Look at the Offical Emblem for TATA IPL 2027",
      "time": "2026-12-16T06:03:00Z"
-    }
-   ]
-  },
-  {
-   "id": "331b415597",
-   "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:51:00Z",
-   "lastUpdate": "2026-12-16T05:51:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd09BMVh1SXlFVGQ5X1pKS2VSdnZBODZheFlMU0VJcjFLRlVyNHZVQjNQUFVNbGxFS012bGhVQm1vTUd4SmRiMVk0MzIwVk8yZjBQWlJNRVNSRFZvblBRZ1h6STJVbWk3MmNybXhhaHRvTi1BY0JUSzNmdzh2M2ZiUERsd2pwQkpwVC1tUUE2T252OVhfNmpTSk5tTGY4QUd4eUR6VlpIZkNsMDBqc2ZVemp5RjBBTDA?oc=5",
-     "title": "BCCI Hon. Secretary Mr Devajit Saikia's welcome speech at TATA IPL Auction 2027",
-     "time": "2026-12-16T05:51:00Z"
     }
    ]
   }
