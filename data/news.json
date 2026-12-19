@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-19T00:32:09Z",
+ "generatedAt": "2026-12-19T01:03:34Z",
  "windowDays": 5,
  "counts": {
-  "reported": 36,
-  "unconfirmed": 9,
+  "reported": 35,
+  "unconfirmed": 10,
   "official": 29,
   "analysis": 6
  },
@@ -767,6 +767,27 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
      "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
      "time": "2026-12-16T15:10:28Z"
+    }
+   ]
+  },
+  {
+   "id": "ba07097e70",
+   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "GT"
+   ],
+   "firstSeen": "2026-12-16T15:00:30Z",
+   "lastUpdate": "2026-12-16T15:00:30Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZC1KdENfZjJPQV85N0wyazNQeHM2X2syWVhJRFN3UWZsTGhwTEVmUzlGSkRPUXQ4dTJSU2xUVU1iTnpROXZxeGt4SDRMazF0bWVMNlhYOGlick93eXpvbkZ4RXZOSWNCbzFEbmxPVndKMzg3RW5uNEtYMGI3a2x4R2cxRkNtUWJmbHMyczRwcUNwQldtdFA0RnZ5RVgxTXN4NkZNX2FFOFJ2bDJRUXpudQ?oc=5",
+     "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+     "time": "2026-12-16T15:00:30Z"
     }
    ]
   },
@@ -1657,25 +1678,6 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUU2UkJRS2luUGdhV3k3VHJ0dzZfLWhBNk9aT01QRE9XSDhwVU9NeVV3dktBNTBaVDhiSmFOTm5kSzNhQnE5bXJpRkkzZjMwN0pEb1BYUi1HdHVWbTllQ3RiWE5TLW43dktFNUMteHpyZ3RTalVRWnhxZUxoa2l2NTZaSHgzemg5TzRYR0xFNjFQa05aUlFMTnRfaldVbVZMbWFJTExGck96azgxUzFJcnp3VDJFUGc?oc=5",
      "title": "IPL 2027 auction LIVE: Who will the ten teams splurge on?",
      "time": "2026-12-16T05:26:35Z"
-    }
-   ]
-  },
-  {
-   "id": "e5b8d4ba4e",
-   "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:23:57Z",
-   "lastUpdate": "2026-12-16T05:23:57Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567137.html?ex_cid=OTC-RSS",
-     "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
-     "time": "2026-12-16T05:23:57Z"
     }
    ]
   }
