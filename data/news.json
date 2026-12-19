@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:40:39Z",
+ "generatedAt": "2026-12-19T17:15:40Z",
  "windowDays": 5,
  "counts": {
   "reported": 33,
@@ -786,7 +786,7 @@
    "by": "Cricbuzz",
    "status": "analysis",
    "teams": [],
-   "firstSeen": "2026-12-16T14:59:39Z",
+   "firstSeen": "2026-12-16T15:19:42Z",
    "lastUpdate": "2026-12-16T15:19:42Z",
    "publishers": 1,
    "sources": [
@@ -929,6 +929,27 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWd3NlRhQWZDZUpySVNTUGlrOEZjOXlBUmdsRGtKODdpN0hVZ0poakRKUHBad0pmZE9MVEtsNzdlb0g3WE5NV1g5ZDlWbFVDcnpKaE9QaUtfV3MySlBtaERhZHdZd1ZrVEd2V2VLR01FbHR1Y0o2TnI1dDMyRkEzOGtUN1NGdGxCWnE5OEF1bkJPRmxmSlRSZDFDa0JxSzJxdThfZHhSa3ZldUtp?oc=5",
      "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
      "time": "2026-12-16T14:58:46Z"
+    }
+   ]
+  },
+  {
+   "id": "625b9a00f4",
+   "title": "TATA IPL Player Auction 2027 - Chennai Super Kings",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-16T14:52:00Z",
+   "lastUpdate": "2026-12-16T14:52:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFY3Smt5MFlBQXdwaURTQ19xRWJSbFBNZ2JOaEJSa2xSX0lrclpNa1lGNEN4YXdvdkF4SWpodnZQWnExYnRhRUtyY3JIc2NCWVdhbkFrVXFzQjBKTGtpNlh5SXdMRVF5RmppYVJuTEstUHlXOVVsZWhac1J2dFZlZHVoQ2FvWDFlTEYtdFR6U3Y?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Chennai Super Kings",
+     "time": "2026-12-16T14:52:00Z"
     }
    ]
   },
@@ -1667,27 +1688,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk1GMXhZNHltd0Y3MzlyQkVyZDQ2UGZ5bnBsZmgtTjlTTEVxbEFTTTZLbUt3dk5vMUZ5SVZsQmNDSE93M0JCcHllLS1ncTlMb1BsU3BkYWpmOFRhR2JCdXUwTl9aUkd1MEpsMHhhOXF3OTVibnpyeU5qSjNFLWZMZzlLMldKN2tOcDBKNHFEZnB4cVpTX1hOLUJFTXhFa0szRUsw?oc=5",
      "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
      "time": "2026-12-16T06:24:00Z"
-    }
-   ]
-  },
-  {
-   "id": "6f89aa63ee",
-   "title": "First pick of TATA IPL Auction 2027: Shimron Hetmyer goes to SRH",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "SRH"
-   ],
-   "firstSeen": "2026-12-16T06:16:00Z",
-   "lastUpdate": "2026-12-16T06:16:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODVQcUFKeFh4eWYyLW91YlBnY0FUcTZFVzJsSmNWOXlEZnhyTUIwX0hQVDN0VUsweHNtZnZvMUdiaDBfazllcGJXTHRQZHljcEZyQXNSb0FfeS1mSmtLVElfTGZaYzZpR21yc1N4RmZsSUY5UklCTFVGUDF2N3VNd3RsN2JLMlotWEhyQzNRbEpKRGlVSlYyc2JOaG1FT1dRWDhqdw?oc=5",
-     "title": "First pick of TATA IPL Auction 2027: Shimron Hetmyer goes to SRH",
-     "time": "2026-12-16T06:16:00Z"
     }
    ]
   }
