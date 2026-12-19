@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:56:42Z",
+ "generatedAt": "2026-12-19T00:01:14Z",
  "windowDays": 5,
  "counts": {
   "reported": 37,
@@ -10,8 +10,8 @@
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -30,13 +30,13 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
@@ -729,7 +729,7 @@
    "teams": [
     "MI"
    ],
-   "firstSeen": "2026-12-16T01:05:08Z",
+   "firstSeen": "2026-12-16T05:24:43Z",
    "lastUpdate": "2026-12-16T15:10:28Z",
    "publishers": 2,
    "sources": [
@@ -828,6 +828,25 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUF6YmNFRXcyajU2NHdvWXNhVWV6NlVpY1hlc19mY0xmajQ2eFVjV0F0SDhoWlc3cTh3WTF0VElwdm0wY29UaWZDbUN0a2RvTmpLbVltUnFXUTFwbi1sTWtiZkt5dXdzZzlXVXd1OVBPRl83M0pGZ3pVQVhlRlNHSTF1V0QxMEI2WE10RlFHRnpFUjhPRGRteUs4TkhmdzVIdFg0UUp4UGI2Q1Z0NHJkSGhwaTRnenY0bjBOd1RUMm0zVk8zVmhpbXBZYzFSbTg?oc=5",
      "title": "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
      "time": "2026-12-16T14:16:40Z"
+    }
+   ]
+  },
+  {
+   "id": "c9f8cf53a3",
+   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-16T14:01:20Z",
+   "lastUpdate": "2026-12-16T14:01:20Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+     "time": "2026-12-16T14:01:20Z"
     }
    ]
   },
@@ -1655,25 +1674,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567137.html?ex_cid=OTC-RSS",
      "title": "Rana, Taskin, Hridoy, Mahmud make late entries into IPL auction shortlist",
      "time": "2026-12-16T05:23:57Z"
-    }
-   ]
-  },
-  {
-   "id": "ba06d1bbba",
-   "title": "LIVE: TATA IPL 2027 | Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T05:22:52Z",
-   "lastUpdate": "2026-12-16T05:22:52Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
-     "title": "LIVE: TATA IPL 2027 | Player Auction",
-     "time": "2026-12-16T05:22:52Z"
     }
    ]
   }
