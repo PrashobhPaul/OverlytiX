@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T17:15:40Z",
+ "generatedAt": "2026-12-19T17:35:54Z",
  "windowDays": 5,
  "counts": {
-  "reported": 33,
+  "reported": 34,
   "unconfirmed": 12,
-  "official": 29,
+  "official": 28,
   "analysis": 6
  },
  "feeds": [
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "56ad6a764f",
+   "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T17:33:00Z",
+   "lastUpdate": "2026-12-19T17:33:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+     "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+     "time": "2026-12-19T17:33:00Z"
+    }
+   ]
+  },
   {
    "id": "59f3e96cae",
    "title": "BCCI-IPL team owners meeting to be held at the end January 2027",
@@ -1667,27 +1686,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFGSXhSdmdLR0pnbVg4RkxxVTNpRGxtTnhLT3B5NXhRRGhGdTBKUjNjcm5aWm82M3Bmc3hzM0Iwb2pHczZtLUFrLVhkVkEwbzAwVzJOQURVbVduZU4wUTlqOGZZYXZOaFlHbExMZC1hbW0yR09yenl5S0RDNkpjWGRGQWpwVE5qQUh0Ry03aDFCY1dTVkE?oc=5",
      "title": "14 Cr for Ben Stokes! KKR's new Captain?",
      "time": "2026-12-16T06:54:38Z"
-    }
-   ]
-  },
-  {
-   "id": "a998c04bf4",
-   "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T06:24:00Z",
-   "lastUpdate": "2026-12-16T06:24:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYk1GMXhZNHltd0Y3MzlyQkVyZDQ2UGZ5bnBsZmgtTjlTTEVxbEFTTTZLbUt3dk5vMUZ5SVZsQmNDSE93M0JCcHllLS1ncTlMb1BsU3BkYWpmOFRhR2JCdXUwTl9aUkd1MEpsMHhhOXF3OTVibnpyeU5qSjNFLWZMZzlLMldKN2tOcDBKNHFEZnB4cVpTX1hOLUJFTXhFa0szRUsw?oc=5",
-     "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
-     "time": "2026-12-16T06:24:00Z"
     }
    ]
   }
