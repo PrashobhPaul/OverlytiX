@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:15:40Z",
+ "generatedAt": "2026-12-19T13:49:00Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -626,19 +626,6 @@
    "short": true
   },
   {
-   "id": "CBDnDfQv8eo",
-   "title": "RR Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #cricket #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T14:29:52+00:00",
-   "url": "https://www.youtube.com/watch?v=CBDnDfQv8eo",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "3iqIoznTUUc",
    "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
    "channel": "Harsha Bhogle",
@@ -1038,7 +1025,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 34
+   "uploads": 35
   },
   {
    "channel": "R Ashwin",
