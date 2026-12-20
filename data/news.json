@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:55:09Z",
+ "generatedAt": "2026-12-20T13:26:38Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 89
+   "items": 95
   },
   {
    "feed": "cricinfo",
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "feed": "google-official",
@@ -511,6 +511,27 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVRTcVRwa2RKNHFjb2RxVmx0OFhIM05VTkQzZDZQbzVuS1JGdFg0YUJSdXU1Y2FicVN2RWxyNjc4WDl5WG5xekJuNlNOUnFkUnRZbms1NjRSVDdQdTluemR2WmYwcmdWdVJRMzNma1RxRlE3TVItV0ZpVURFZXVUMXlEWlNzYjQyTGdrMjRUQ0NjcU5EXy1YdWxiS2pCdWhFSHdFbTNPd0hoTEdtOVVnM3lXVjdVektVNVV3?oc=5",
      "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
      "time": "2026-12-18T02:44:49Z"
+    }
+   ]
+  },
+  {
+   "id": "2b2ed463d5",
+   "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-18T00:47:05Z",
+   "lastUpdate": "2026-12-18T00:47:05Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
+     "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
+     "time": "2026-12-18T00:47:05Z"
     }
    ]
   },
@@ -1668,27 +1689,6 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVNJaWhmSmRGTEdRR3VseFplN29jYmUwLUNvejVLMjU5ZzFLdVpGNXVCWC1qWlZubF9Kb1FoT0ZMWGhyYjVUT1FkTl8tMERLNVV1ZjFnTEJEQVhRaFN3aTZNWkZqNmZJZnM0VXRTaGJVOXhyU3hwMXd2Mm9OWHNoRmEzRnJMaDdhQUVFMUhQQ1dYRzhiUUFYUmJJRkpCY1Eyck1EZTRSeXJRTk44SlhIQm9QRzE4NXBZXzJWOUl0clUwTmQtX3lGRUJn0gHbAUFVX3lxTFBoUGdDeVlHbjJ1NlRaSjZSVEtzcVhocTctNndJSXh6UFRpaXpqTkZSNHBUOVpUdU9MSUlGYi04TXdsZEFBdU1zUzFiNXZNXzhMZlZ0d3FQRzJ2X0lzTnZBaE9md2gxUFpURXBCQ1VqcTJ0SU1RVHJybU9jVi15czRDRlozWTVWcXdsX1hGbDZVSlhzUWExYVBlenpDcDlSZ09SVFB0aG53STg3MUtKUkFSWXhsN2tWX0FUSG9nQVZPMG5RSk5sRDlYSXRrU2xnbWkwSm9xUjZyTWRNNA?oc=5",
      "title": "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
      "time": "2026-12-16T08:52:34Z"
-    }
-   ]
-  },
-  {
-   "id": "59d3d710a6",
-   "title": "Nehal Wadheera to KKR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T08:44:46Z",
-   "lastUpdate": "2026-12-16T08:44:46Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTjJQSXhhNE5lZ1NqUUZncXJEbnc1VUpUWGVaNEYyUXFoajNXTVRnckxMbFJwV0tCTm8xQ2VBZFV4RlF0VmFCZHBFLXl2SjlRZU1pWjJZT2c1V1JVSHo5Ty1iY1dNUTRZVmdVWHBvVHR3SHhOdGc?oc=5",
-     "title": "Nehal Wadheera to KKR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:44:46Z"
     }
    ]
   }
