@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T20:37:50Z",
+ "generatedAt": "2026-12-20T21:08:42Z",
  "windowDays": 5,
  "counts": {
-  "reported": 36,
-  "official": 26,
+  "reported": 35,
+  "official": 27,
   "unconfirmed": 13,
   "analysis": 5
  },
@@ -1290,6 +1290,27 @@
    ]
   },
   {
+   "id": "b2e7e0bf2a",
+   "title": "TATA IPL Player Auction 2027 - Gujarat Titans",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "GT"
+   ],
+   "firstSeen": "2026-12-16T14:26:00Z",
+   "lastUpdate": "2026-12-16T14:26:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVm9tdnYybFpfSXhPNlNKWGhEUXJIRmFYZ1lhVG5mLVJKNldGOHFCQkhtU1Z0Zld1QjRyNEFSU1ZZamFVa1ljRk5hLXQxNHpjSVIwejRwZVNleTZXb3d2MDJVb1JFVzJRUGdfNTFTblZSSndqWVhKempUdWNpOGd1RmN6Z3dnZC05bVE?oc=5",
+     "title": "TATA IPL Player Auction 2027 - Gujarat Titans",
+     "time": "2026-12-16T14:26:00Z"
+    }
+   ]
+  },
+  {
    "id": "c9ac957950",
    "title": "TATA IPL Player Auction 2027 - Delhi Capitals",
    "by": "IPL",
@@ -1672,25 +1693,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpkNG9GSWdkZ0p3d3E1cU94RmsyMkxYcEZVT0pXWkdMQU1CS2ZETGlQcm9EY1piRlo3bG5RVFFVWFN5QkJyUXYycFNlT2dfa0NSbXVpV2dtQzE5WGNkRTVwWDZZaWh1eFRZbzNETTBpM3JhVXZuRlBmaHlwQkF5ZVhmYWZ2VHA0VEtwb3dISnFTYWN2QUlkY0NMdDFyUzQwR2N2SEdJTWY?oc=5",
      "title": "What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC",
      "time": "2026-12-16T11:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b7fb71a2d8",
-   "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T10:31:08Z",
-   "lastUpdate": "2026-12-16T10:31:08Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUJRZUhiR1ZYOGYyT0w2aGk3c3hoZm5GR1dqRE5nTnhFVGpPb0ZfeEQtd04yY2doUnQ4OWVyVzlWRl9sT3BDN2JfcDNEZGVIMUxZQ3JqR2szeTFPMkFZNnBxSXN6Z2RwWTdCSXR5Q0Q1VkJQTkItaHJISTZSUDJBbDFtWERrMEVDeGl6TkJKMldnNmVjdkhUbTZUYzZEWVo2NGJSb21CdmJpazJsanRGOU9nR3g2QThjQUNJclNXTXp0bkxVa3B6bGl1UWVleXBJbW04RDFR0gHnAUFVX3lxTE1pR1lxU3loU0FxVnNjOHplX0RvMGJha2JxZF93Q0lEN2RETHRHYndUQ3hhcEF5ZURvemhIdVNySlJhWmtjV0VpYUFDM3doZldRU0d5ZU5NYUNsa3Fxa0FDbF9WTzZlZ0NVUV9CRFZQUU0xRm5CQ25PMFo1bW1mSk8yQkJBVmRob0swT18zTWpqTXU2R2QwcnBhczQxd3dVUzg1ZGRGTG9JLUtjX05INWg1ZVNHdWhJZUt1bHMtdWd4NmFjYjN0ekdobklCSEhKQWppWkRQQzl4Yi1KZG14UUJQb215UEpYNA?oc=5",
-     "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
-     "time": "2026-12-16T10:31:08Z"
     }
    ]
   }
