@@ -1,48 +1,9 @@
 {
- "generatedAt": "2026-12-20T06:01:50Z",
+ "generatedAt": "2026-12-20T06:32:42Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
-  {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "hfxDzdwe_rs",
-   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T07:59:27+00:00",
-   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
-   "teams": [],
-   "players": [
-    "James Coles"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "lBtboWWKf68",
-   "title": "THAGGEDHE LE! SRH Build a Formidable Squad at IPL Auction | Can They Win IPL 2027?",
-   "channel": "R Ashwin",
-   "published": "2026-12-18T17:35:58+00:00",
-   "url": "https://www.youtube.com/watch?v=lBtboWWKf68",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
   {
    "id": "rteKDXFNtlk",
    "title": "GT Auction Review #IPL2027",
@@ -53,45 +14,6 @@
     "GT"
    ],
    "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "7iq2FyDHHv0",
-   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T13:08:43+00:00",
-   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "wQ_hkDJ3zng",
-   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T11:59:46+00:00",
-   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "5kfhjnIyLRg",
-   "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-12T15:44:18+00:00",
-   "url": "https://www.youtube.com/watch?v=5kfhjnIyLRg",
-   "teams": [],
-   "players": [
-    "Ashwin Hebbar"
-   ],
    "kind": "expert",
    "short": false
   }
@@ -296,8 +218,8 @@
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
