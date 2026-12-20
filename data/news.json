@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T06:33:00Z",
+ "generatedAt": "2026-12-20T07:34:59Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
-  "official": 26,
+  "reported": 36,
+  "official": 25,
   "unconfirmed": 13,
   "analysis": 6
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 97
+   "items": 95
   },
   {
    "feed": "cricinfo",
@@ -127,6 +127,25 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
      "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
      "time": "2026-12-19T17:33:00Z"
+    }
+   ]
+  },
+  {
+   "id": "845b2439a4",
+   "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T15:20:13Z",
+   "lastUpdate": "2026-12-19T15:20:13Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ05MbGdwaENDRHdmSnA5M3NIOTNEUHBVa1NlUVJRbGh0SzQtX195Ynk2Sjcxd0p1T2RmYWNROUpuUjRaYnNpaTdud1BXcDBWUTA1b1VUYTJXRkpTWHFoSWc0blJwaDJYWmNwdmI0Y0YwVXhENzhBZXZETWozTTlwQmpSMk44NDNfRGZRU3g0dTI1akhCSUVIa0FNMlA?oc=5",
+     "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T15:20:13Z"
     }
    ]
   },
@@ -1671,25 +1690,6 @@
      "site": "cricinfo.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEZjX1M0YzdJSlUxT3FTVVROWWs4bmtIYVZtQi1GU21yWFFfWmpaSE50elprN1ZuUGVGSlIycDZTT2FYdF9aSUVMTUFhZXk4NTRKRUtYYUpRZG1MbWNkaUozQ281TUlBX0J2WDVBNi1lbWprWGR1WHQ2eFNkdEFtc3lhZUxhMDUyLXY3VFdxY1lqUmVtNk1VMXJvRC0ycGpCSm9SY0ZkUE5BMFJVT1hvcU14TUJBcmM?oc=5",
      "title": "'Not much doubt about KKR's new captain'",
-     "time": "2026-12-16T08:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "066c43f5bf",
-   "title": "TATA IPL Auction",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T08:00:00Z",
-   "lastUpdate": "2026-12-16T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MUlubnVwTVpTTmR5Q1ZzLUpiekNYbEdzT0VLeTdBSDZwVjdkSHdGeE5JWmVuc3hiMEJickRiWVNoZDhsYV8yQnFzdw?oc=5",
-     "title": "TATA IPL Auction",
      "time": "2026-12-16T08:00:00Z"
     }
    ]
