@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:20:53Z",
+ "generatedAt": "2026-12-20T12:55:09Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
@@ -20,8 +20,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 89
   },
   {
    "feed": "cricinfo",
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "da76d50f1d",
+   "title": "See what fans think in the IPL 2027 auction fan polls",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-20T09:35:30Z",
+   "lastUpdate": "2026-12-20T09:35:30Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
+     "title": "See what fans think in the IPL 2027 auction fan polls",
+     "time": "2026-12-20T09:35:30Z"
+    }
+   ]
+  },
   {
    "id": "d31f7eb2da",
    "title": "Inside PBKS' bet on Boult to fill the Arshdeep-Jansen void",
@@ -1670,27 +1689,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTjJQSXhhNE5lZ1NqUUZncXJEbnc1VUpUWGVaNEYyUXFoajNXTVRnckxMbFJwV0tCTm8xQ2VBZFV4RlF0VmFCZHBFLXl2SjlRZU1pWjJZT2c1V1JVSHo5Ty1iY1dNUTRZVmdVWHBvVHR3SHhOdGc?oc=5",
      "title": "Nehal Wadheera to KKR | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:44:46Z"
-    }
-   ]
-  },
-  {
-   "id": "2b2ed463d5",
-   "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T08:22:45Z",
-   "lastUpdate": "2026-12-16T08:22:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
-     "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:22:45Z"
     }
    ]
   }
