@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:04:38Z",
+ "generatedAt": "2026-12-20T20:37:50Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
@@ -296,6 +296,25 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHU2aUpzc0d6THJWRHBnWklnSWhvcDlBcHZxSjctWm5XSGxNOGVXaWRqMFRGR2pyVEVHSjJQdzZrTjVNbU5LaGZzOF9Xa0V2NFBud055Y3pMblRocWk3T2xtYzA0M2laVjV5OHlfc2hyaUpuSmR5YllnaU93d1dXRFJ0V2duN2o5RXg5dU1rVmNmc2Z0WkFHcS1BUmE?oc=5",
      "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-19T11:55:20Z"
+    }
+   ]
+  },
+  {
+   "id": "9319c2a19f",
+   "title": "IPL 2027 - Ricky Ponting - 'Marco Jansen left us in the lurch'",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T11:06:00Z",
+   "lastUpdate": "2026-12-19T11:06:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espn.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDby1EMFVIRHVsN2x1Q2ZMTHpFaWMzekhWU3JYQkhmR2J3UDl1aHJXSUdidWZfdDZ3S1ZhZnFKdDJLcmJTaW1MSVNjVXdlRnpzQ01obEVfWHBSbExVRm9uRUEtNHF4VWNsSkE?oc=5",
+     "title": "IPL 2027 - Ricky Ponting - 'Marco Jansen left us in the lurch'",
+     "time": "2026-12-19T11:06:00Z"
     }
    ]
   },
@@ -1672,25 +1691,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUJRZUhiR1ZYOGYyT0w2aGk3c3hoZm5GR1dqRE5nTnhFVGpPb0ZfeEQtd04yY2doUnQ4OWVyVzlWRl9sT3BDN2JfcDNEZGVIMUxZQ3JqR2szeTFPMkFZNnBxSXN6Z2RwWTdCSXR5Q0Q1VkJQTkItaHJISTZSUDJBbDFtWERrMEVDeGl6TkJKMldnNmVjdkhUbTZUYzZEWVo2NGJSb21CdmJpazJsanRGOU9nR3g2QThjQUNJclNXTXp0bkxVa3B6bGl1UWVleXBJbW04RDFR0gHnAUFVX3lxTE1pR1lxU3loU0FxVnNjOHplX0RvMGJha2JxZF93Q0lEN2RETHRHYndUQ3hhcEF5ZURvemhIdVNySlJhWmtjV0VpYUFDM3doZldRU0d5ZU5NYUNsa3Fxa0FDbF9WTzZlZ0NVUV9CRFZQUU0xRm5CQ25PMFo1bW1mSk8yQkJBVmRob0swT18zTWpqTXU2R2QwcnBhczQxd3dVUzg1ZGRGTG9JLUtjX05INWg1ZVNHdWhJZUt1bHMtdWd4NmFjYjN0ekdobklCSEhKQWppWkRQQzl4Yi1KZG14UUJQb215UEpYNA?oc=5",
      "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
      "time": "2026-12-16T10:31:08Z"
-    }
-   ]
-  },
-  {
-   "id": "297099476e",
-   "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T10:19:38Z",
-   "lastUpdate": "2026-12-16T10:19:38Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREdzNFVLMUp2WnVIcUtNZUpsMEgwaTNwZk04SUc2Zy1TdWdWbWljdkFid192bFdKWHdXcnhnMWtsU3BjMXhidGZCaERvRl9QdlZ0YUVrcDJ2MFZBSjN4S3dZMlhPSldNNHpfT20yd3ZXN2pmVUZGRGlLX3g0V216X2lWVkNFcE5Bd0tXcDBVMEE3ZjFzb3hKclZBODNTS3ZPcDFVamgyaEtsN3puMjZYVWdWZXc2aU5YUzhXeEFVT3VwS1BiS3piMg?oc=5",
-     "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
-     "time": "2026-12-16T10:19:38Z"
     }
    ]
   }
