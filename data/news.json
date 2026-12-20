@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:34:59Z",
+ "generatedAt": "2026-12-20T09:18:44Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 95
+   "items": 88
   },
   {
    "feed": "cricinfo",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "d31f7eb2da",
+   "title": "IPL 2027 Auction: Inside PBKS' bet on Trent Boult to fill the Arshdeep Singh -Marco Jansen void",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "PBKS"
+   ],
+   "firstSeen": "2026-12-20T09:14:47Z",
+   "lastUpdate": "2026-12-20T09:14:47Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGtEVy1oNmVFNXBuT1E2TVBHUDZqa3FWbEVJUDNBb05WZHlmSFNudDJMaHNyY0FUOE9idW9jMGliUFlkSjdwT0NKcDlFQ2FOS2U3RFN1TFRzbHlKTlRzVm1fQXRyRU5ycGpCR1JUTnM3NEM0aVI3UE9tbTN2NF9iMnU5dERGMXdaX3c1clRUWXNMdmIzVE9ZZVdKUWhjdnZuMWdoZA?oc=5",
+     "title": "IPL 2027 Auction: Inside PBKS' bet on Trent Boult to fill the Arshdeep Singh -Marco Jansen void",
+     "time": "2026-12-20T09:14:47Z"
+    }
+   ]
+  },
   {
    "id": "99232d34b5",
    "title": "Replay: TATA IPL 2027 | Player Auction",
@@ -1670,27 +1691,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
      "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
      "time": "2026-12-16T08:22:45Z"
-    }
-   ]
-  },
-  {
-   "id": "6ebf4e35e7",
-   "title": "'Not much doubt about KKR's new captain'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T08:00:00Z",
-   "lastUpdate": "2026-12-16T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEZjX1M0YzdJSlUxT3FTVVROWWs4bmtIYVZtQi1GU21yWFFfWmpaSE50elprN1ZuUGVGSlIycDZTT2FYdF9aSUVMTUFhZXk4NTRKRUtYYUpRZG1MbWNkaUozQ281TUlBX0J2WDVBNi1lbWprWGR1WHQ2eFNkdEFtc3lhZUxhMDUyLXY3VFdxY1lqUmVtNk1VMXJvRC0ycGpCSm9SY0ZkUE5BMFJVT1hvcU14TUJBcmM?oc=5",
-     "title": "'Not much doubt about KKR's new captain'",
-     "time": "2026-12-16T08:00:00Z"
     }
    ]
   }
