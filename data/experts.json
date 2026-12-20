@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:06:06Z",
+ "generatedAt": "2026-12-20T12:44:52Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -338,21 +338,6 @@
    ],
    "players": [
     "Shimron Hetmyer"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "gEsAz9VLCyk",
-   "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T15:10:15+00:00",
-   "url": "https://www.youtube.com/watch?v=gEsAz9VLCyk",
-   "teams": [
-    "KKR"
-   ],
-   "players": [
-    "Ben Stokes"
    ],
    "kind": "expert",
    "short": false
@@ -743,21 +728,6 @@
       "id": "zCbYeAbYY1Q",
       "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
       "published": "2026-12-16T16:50:16+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "KKR": [
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "gEsAz9VLCyk",
-      "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-      "published": "2026-12-16T15:10:15+00:00",
       "short": false
      }
     ]
