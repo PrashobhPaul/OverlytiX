@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:30:50Z",
+ "generatedAt": "2026-12-20T06:01:50Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -54,33 +54,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "9tQibTMXDiA",
-   "title": "LSG Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:30:35+00:00",
-   "url": "https://www.youtube.com/watch?v=9tQibTMXDiA",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "qccWzqXbpiw",
-   "title": "DC Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:00:14+00:00",
-   "url": "https://www.youtube.com/watch?v=qccWzqXbpiw",
-   "teams": [
-    "DC"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "7iq2FyDHHv0",
@@ -96,32 +70,6 @@
    "short": false
   },
   {
-   "id": "HzsAkWgYJis",
-   "title": "RR Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T12:30:32+00:00",
-   "url": "https://www.youtube.com/watch?v=HzsAkWgYJis",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "5IYTkvFH4sA",
-   "title": "PBKS Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T12:00:33+00:00",
-   "url": "https://www.youtube.com/watch?v=5IYTkvFH4sA",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "wQ_hkDJ3zng",
    "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
    "channel": "R Ashwin",
@@ -129,265 +77,6 @@
    "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
    "teams": [
     "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "-AuKA7IPk9g",
-   "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T04:30:27+00:00",
-   "url": "https://www.youtube.com/watch?v=-AuKA7IPk9g",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "VCNBF6A4EAc",
-   "title": "🟠 SRH Auction Review 👀 How do you rate their picks? 🤔 Tell us in the comments 👇 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T04:30:24+00:00",
-   "url": "https://www.youtube.com/watch?v=VCNBF6A4EAc",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "WKZ5tgamhsA",
-   "title": "🟣 KKR Auction Review 👀 How do you rate their picks? 🤔 Tell us in the comments 👇 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T03:39:22+00:00",
-   "url": "https://www.youtube.com/watch?v=WKZ5tgamhsA",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "TqKr3eOw6qY",
-   "title": "#RCB IPL 2027 Auction Review",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T02:30:23+00:00",
-   "url": "https://www.youtube.com/watch?v=TqKr3eOw6qY",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "-1nTIuyLEdU",
-   "title": "MI auction review ft. Ajinkya Rahane #iplauction",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T17:25:50+00:00",
-   "url": "https://www.youtube.com/watch?v=-1nTIuyLEdU",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "-D80HOftowU",
-   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T17:10:38+00:00",
-   "url": "https://www.youtube.com/watch?v=-D80HOftowU",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "zCbYeAbYY1Q",
-   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:50:16+00:00",
-   "url": "https://www.youtube.com/watch?v=zCbYeAbYY1Q",
-   "teams": [
-    "DC"
-   ],
-   "players": [
-    "Mahli Beardman",
-    "Sonny Baker"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "Tqbl2ewf_yo",
-   "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:30:31+00:00",
-   "url": "https://www.youtube.com/watch?v=Tqbl2ewf_yo",
-   "teams": [
-    "LSG"
-   ],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "9v9FY9NpeVI",
-   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:10:22+00:00",
-   "url": "https://www.youtube.com/watch?v=9v9FY9NpeVI",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "WiZZGEPwBcI",
-   "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T15:50:04+00:00",
-   "url": "https://www.youtube.com/watch?v=WiZZGEPwBcI",
-   "teams": [],
-   "players": [
-    "Duan Jansen",
-    "Trent Boult"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "jS5QiQw5PKo",
-   "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T15:30:39+00:00",
-   "url": "https://www.youtube.com/watch?v=jS5QiQw5PKo",
-   "teams": [
-    "SRH"
-   ],
-   "players": [
-    "Shimron Hetmyer"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "gEsAz9VLCyk",
-   "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T15:10:15+00:00",
-   "url": "https://www.youtube.com/watch?v=gEsAz9VLCyk",
-   "teams": [
-    "KKR"
-   ],
-   "players": [
-    "Ben Stokes"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "QNIFiWbtRN4",
-   "title": "Dinesh Karthik reviews RCB auction! #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T14:19:51+00:00",
-   "url": "https://www.youtube.com/watch?v=QNIFiWbtRN4",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "n_2suAipEJg",
-   "title": "Harsha Bhogle on GT's auction requirement",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:55:28+00:00",
-   "url": "https://www.youtube.com/watch?v=n_2suAipEJg",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "c8xOY6tXIgc",
-   "title": "Harsha Bhogle on KKR's auction plans",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:48:57+00:00",
-   "url": "https://www.youtube.com/watch?v=c8xOY6tXIgc",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "AN5-FwnxW7Y",
-   "title": "Harsha Bhogle on LSG leadership",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:43:09+00:00",
-   "url": "https://www.youtube.com/watch?v=AN5-FwnxW7Y",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "47-72vrMoR4",
-   "title": "Harsha Bhogle on DC and RR's IPL 2027 auction hopes",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-14T16:54:21+00:00",
-   "url": "https://www.youtube.com/watch?v=47-72vrMoR4",
-   "teams": [
-    "DC",
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "SyZyNzs1jac",
-   "title": "Harsha Bhogle on the CSK reset",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-14T12:25:44+00:00",
-   "url": "https://www.youtube.com/watch?v=SyZyNzs1jac",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "LlU-FyMVrXM",
-   "title": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-13T12:30:19+00:00",
-   "url": "https://www.youtube.com/watch?v=LlU-FyMVrXM",
-   "teams": [
-    "KKR",
-    "GT"
    ],
    "players": [],
    "kind": "expert",
@@ -405,63 +94,6 @@
    ],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "TsCRcwa8NLs",
-   "title": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-12T14:20:54+00:00",
-   "url": "https://www.youtube.com/watch?v=TsCRcwa8NLs",
-   "teams": [
-    "CSK",
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "oc3Y0umlSUU",
-   "title": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-11T11:52:18+00:00",
-   "url": "https://www.youtube.com/watch?v=oc3Y0umlSUU",
-   "teams": [
-    "MI",
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "3iqIoznTUUc",
-   "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-10T13:40:34+00:00",
-   "url": "https://www.youtube.com/watch?v=3iqIoznTUUc",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "8RzMw1j-SYY",
-   "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-   "channel": "R Ashwin",
-   "published": "2026-11-30T10:01:15+00:00",
-   "url": "https://www.youtube.com/watch?v=8RzMw1j-SYY",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Ben Stokes",
-    "Trent Boult"
-   ],
-   "kind": "expert",
-   "short": false
   }
  ],
  "teams": {
@@ -476,14 +108,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     },
-     {
-      "channel": "R Ashwin",
-      "kind": "expert",
-      "id": "8RzMw1j-SYY",
-      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-      "published": "2026-11-30T10:01:15+00:00",
-      "short": false
      }
     ]
    },
@@ -523,77 +147,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   },
-   {
-    "player": "Trent Boult",
-    "by": [
-     {
-      "channel": "R Ashwin",
-      "kind": "expert",
-      "id": "8RzMw1j-SYY",
-      "title": "Should CSK Target Ben Stokes? Who Will Land Trent Boult? | CSK's Probable Bids | Ash x PDogg",
-      "published": "2026-11-30T10:01:15+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "DC": [
-   {
-    "player": "Mahli Beardman",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "zCbYeAbYY1Q",
-      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-      "published": "2026-12-16T16:50:16+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Sonny Baker",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "zCbYeAbYY1Q",
-      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-      "published": "2026-12-16T16:50:16+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "KKR": [
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "gEsAz9VLCyk",
-      "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-      "published": "2026-12-16T15:10:15+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "LSG": [
-   {
-    "player": "Siddharth Joon",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "Tqbl2ewf_yo",
-      "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-      "published": "2026-12-16T16:30:31+00:00",
-      "short": false
      }
     ]
    }
@@ -721,19 +274,6 @@
     ]
    },
    {
-    "player": "Shimron Hetmyer",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "jS5QiQw5PKo",
-      "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-      "published": "2026-12-16T15:30:39+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
     "player": "Wanindu Hasaranga",
     "by": [
      {
@@ -752,17 +292,17 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 37
+   "uploads": 15
   },
   {
    "channel": "R Ashwin",
    "ok": true,
-   "uploads": 27
+   "uploads": 15
   },
   {
    "channel": "Harsha Bhogle",
-   "ok": true,
-   "uploads": 24
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Ashwath Bobo",
