@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-20T06:01:43Z",
+ "generatedAt": "2026-12-20T06:33:00Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
+  "reported": 35,
+  "official": 26,
   "unconfirmed": 13,
-  "official": 27,
   "analysis": 6
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 100
+   "items": 97
   },
   {
    "feed": "cricinfo",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "99232d34b5",
+   "title": "Replay: TATA IPL 2027 | Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-20T04:17:51Z",
+   "lastUpdate": "2026-12-20T04:17:51Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
+     "title": "Replay: TATA IPL 2027 | Player Auction",
+     "time": "2026-12-20T04:17:51Z"
+    }
+   ]
+  },
   {
    "id": "6064d3e42e",
    "title": "Nahid Rana to RR | TATA IPL 2027, Player Auction",
@@ -127,6 +146,34 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
+    }
+   ]
+  },
+  {
+   "id": "57f52c4f4e",
+   "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+   "by": "IPL",
+   "status": "official",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-16T07:28:00Z",
+   "lastUpdate": "2026-12-19T11:55:20Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDcxVldyTU9XbmZ0MHB2SjJyRjVEcUl6LVJIMVd4MVktUzgxdkZuN2lsR2hYeE5QdEhWV0RINnJNNDBDRDdWOEh3YVN6R1c0eDNyNGpXbk5IanBvb0JBQVMwYnRaTk1QLWFQaC1YVFNqT0NMVHVGQVJ3c2RCWlJvM1VRVHl0allGdkwwWmNtanV2V29abWc?oc=5",
+     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+     "time": "2026-12-16T07:28:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHU2aUpzc0d6THJWRHBnWklnSWhvcDlBcHZxSjctWm5XSGxNOGVXaWRqMFRGR2pyVEVHSjJQdzZrTjVNbU5LaGZzOF9Xa0V2NFBud055Y3pMblRocWk3T2xtYzA0M2laVjV5OHlfc2hyaUpuSmR5YllnaU93d1dXRFJ0V2duN2o5RXg5dU1rVmNmc2Z0WkFHcS1BUmE?oc=5",
+     "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T11:55:20Z"
     }
    ]
   },
@@ -290,13 +337,11 @@
   },
   {
    "id": "0934b60d87",
-   "title": "Cricbuzz Live: MI go big for Pathirana at ₹28 cr | IPL Auction 2027",
+   "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
    "by": "Cricbuzz",
    "status": "unconfirmed",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-17T05:41:23Z",
+   "teams": [],
+   "firstSeen": "2026-12-18T09:12:00Z",
    "lastUpdate": "2026-12-18T09:12:00Z",
    "publishers": 1,
    "sources": [
@@ -1646,46 +1691,6 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MUlubnVwTVpTTmR5Q1ZzLUpiekNYbEdzT0VLeTdBSDZwVjdkSHdGeE5JWmVuc3hiMEJickRiWVNoZDhsYV8yQnFzdw?oc=5",
      "title": "TATA IPL Auction",
      "time": "2026-12-16T08:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "57f52c4f4e",
-   "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T07:28:00Z",
-   "lastUpdate": "2026-12-16T07:28:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDcxVldyTU9XbmZ0MHB2SjJyRjVEcUl6LVJIMVd4MVktUzgxdkZuN2lsR2hYeE5QdEhWV0RINnJNNDBDRDdWOEh3YVN6R1c0eDNyNGpXbk5IanBvb0JBQVMwYnRaTk1QLWFQaC1YVFNqT0NMVHVGQVJ3c2RCWlJvM1VRVHl0allGdkwwWmNtanV2V29abWc?oc=5",
-     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-     "time": "2026-12-16T07:28:00Z"
-    }
-   ]
-  },
-  {
-   "id": "d9a8e6aad0",
-   "title": "TATA IPL Auction 2027",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T06:57:01Z",
-   "lastUpdate": "2026-12-16T06:57:01Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10TnlWRVl2TnFHaVJ4TmQzVGVJM3pmNm41YzAyMldpXzFvY3FBWXpVcVQ4cHRlNEtoVUpVZEhWMHc3cnJDNThhZHRuVUhHeWswTlN1YkFHUWFmMUVicXZZRQ?oc=5",
-     "title": "TATA IPL Auction 2027",
-     "time": "2026-12-16T06:57:01Z"
     }
    ]
   }
