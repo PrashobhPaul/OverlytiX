@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T18:02:58Z",
+ "generatedAt": "2026-12-20T19:04:38Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
-  "official": 25,
+  "official": 26,
   "unconfirmed": 13,
-  "analysis": 6
+  "analysis": 5
  },
  "feeds": [
   {
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "feed": "google-official",
@@ -45,6 +45,69 @@
   }
  ],
  "stories": [
+  {
+   "id": "63a2976994",
+   "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-20T18:55:46Z",
+   "lastUpdate": "2026-12-20T18:55:46Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
+     "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
+     "time": "2026-12-20T18:55:46Z"
+    }
+   ]
+  },
+  {
+   "id": "919b7af029",
+   "title": "Thank you, RCB Class of 2026 | IPL 2026",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-20T18:33:41Z",
+   "lastUpdate": "2026-12-20T18:33:41Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZXVvVDlhTXl5M2gwQXpmSVZsYWlOUFA1dEl6Wk56bXpoRmdwVXlDeXU1RVRva294YnhmWjdaYlNKOVNQNDZ2VlJzcG9sVDFXTHc1REpuak54UTJwWWMzM2hRQ1N6MERwWnB6T1lpc0RpaTI0X3h6WTlyWWNqQ2hVQmZRdURpQmJQemFka2o0a1NUVnFG?oc=5",
+     "title": "Thank you, RCB Class of 2026 | IPL 2026",
+     "time": "2026-12-20T18:33:41Z"
+    }
+   ]
+  },
+  {
+   "id": "aa05c3b432",
+   "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-20T12:37:31Z",
+   "lastUpdate": "2026-12-20T12:37:31Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbXhUZTVtTFFmUVc0NmRYSFdsYjkybDExVFNqM1VZa21KOUV1bW5Bc2t0Vl9heVoyWGZRUkJqR01WYUwzU1RUU09XZ2J3S1FaT016RG1qX1BCTjZRVE11V0Y0dTdqQ21ZV2ZjbWxObVg4ZEd6Nmttb0xqbkdRNlpQRG00ZkVTNFlrQU1QYzQ4WVZwUTA2WjU2UnZ3?oc=5",
+     "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
+     "time": "2026-12-20T12:37:31Z"
+    }
+   ]
+  },
   {
    "id": "da76d50f1d",
    "title": "See what fans think in the IPL 2027 auction fan polls",
@@ -1628,67 +1691,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREdzNFVLMUp2WnVIcUtNZUpsMEgwaTNwZk04SUc2Zy1TdWdWbWljdkFid192bFdKWHdXcnhnMWtsU3BjMXhidGZCaERvRl9QdlZ0YUVrcDJ2MFZBSjN4S3dZMlhPSldNNHpfT20yd3ZXN2pmVUZGRGlLX3g0V216X2lWVkNFcE5Bd0tXcDBVMEE3ZjFzb3hKclZBODNTS3ZPcDFVamgyaEtsN3puMjZYVWdWZXc2aU5YUzhXeEFVT3VwS1BiS3piMg?oc=5",
      "title": "IPL 2027 auction LIVE - Reactions on Siddharth Joon, B Yeswanth, Raj Limbani and more",
      "time": "2026-12-16T10:19:38Z"
-    }
-   ]
-  },
-  {
-   "id": "341a46db04",
-   "title": "Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "SRH"
-   ],
-   "firstSeen": "2026-12-16T10:17:00Z",
-   "lastUpdate": "2026-12-16T10:17:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzR2WS1uN3k4SzBTaloxaFprdVpjSnpGaWxPOVpUaDh0R25PN0F5Zkp2ODB0aF9WaEFmSDBWOGJRMjN1X0tyajBVRkUwUzdVRTZLbFoxN0d2Wlg0Q0VacklOMnNlS0FxejJKekFRbjE1R2RJVHprOE5wRXJKQUhzUDdkTXdDeWZsQ3dTRTVrVzdiU1NKZGpkUmpuSmc0eGQyLTJ5RC1EYVd4M09I?oc=5",
-     "title": "Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war",
-     "time": "2026-12-16T10:17:00Z"
-    }
-   ]
-  },
-  {
-   "id": "554742e966",
-   "title": "Why are LSG not bidding big yet? Rayudu has a theory",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T09:12:51Z",
-   "lastUpdate": "2026-12-16T09:12:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEM3dzJBeWxtQ21HU0twbkQ2eFZrRll3Umg5cS1PZGhEZGc4c0ptNTBSYm9HZ3BCY05lV002OWpTMU9ZeE55NDREZHVLZ3paU05kNjdwV1V4bF91bjgxMXZkU0lZcFprQVl1QngwblRPSFp6S0Z0MjJDZExtQTZwUTl6YUJaWFY5M3RLbTFkTWdvQlY0aFcwVnBRNjByZw?oc=5",
-     "title": "Why are LSG not bidding big yet? Rayudu has a theory",
-     "time": "2026-12-16T09:12:51Z"
-    }
-   ]
-  },
-  {
-   "id": "b97e7b01c5",
-   "title": "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T08:52:34Z",
-   "lastUpdate": "2026-12-16T08:52:34Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVNJaWhmSmRGTEdRR3VseFplN29jYmUwLUNvejVLMjU5ZzFLdVpGNXVCWC1qWlZubF9Kb1FoT0ZMWGhyYjVUT1FkTl8tMERLNVV1ZjFnTEJEQVhRaFN3aTZNWkZqNmZJZnM0VXRTaGJVOXhyU3hwMXd2Mm9OWHNoRmEzRnJMaDdhQUVFMUhQQ1dYRzhiUUFYUmJJRkpCY1Eyck1EZTRSeXJRTk44SlhIQm9QRzE4NXBZXzJWOUl0clUwTmQtX3lGRUJn0gHbAUFVX3lxTFBoUGdDeVlHbjJ1NlRaSjZSVEtzcVhocTctNndJSXh6UFRpaXpqTkZSNHBUOVpUdU9MSUlGYi04TXdsZEFBdU1zUzFiNXZNXzhMZlZ0d3FQRzJ2X0lzTnZBaE9md2gxUFpURXBCQ1VqcTJ0SU1RVHJybU9jVi15czRDRlozWTVWcXdsX1hGbDZVSlhzUWExYVBlenpDcDlSZ09SVFB0aG53STg3MUtKUkFSWXhsN2tWX0FUSG9nQVZPMG5RSk5sRDlYSXRrU2xnbWkwSm9xUjZyTWRNNA?oc=5",
-     "title": "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
-     "time": "2026-12-16T08:52:34Z"
     }
    ]
   }
