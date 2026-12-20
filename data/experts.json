@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:44:53Z",
+ "generatedAt": "2026-12-20T02:55:43Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -373,19 +373,6 @@
    "short": false
   },
   {
-   "id": "U3RFU59JUPw",
-   "title": "Mumbai’s IPL Auction Review: ALL IN on Pathirana - Right call?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T14:29:25+00:00",
-   "url": "https://www.youtube.com/watch?v=U3RFU59JUPw",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "QNIFiWbtRN4",
    "title": "Dinesh Karthik reviews RCB auction! #IPL2027",
    "channel": "Cricbuzz",
@@ -406,19 +393,6 @@
    "url": "https://www.youtube.com/watch?v=LKVS2JLVn00",
    "teams": [
     "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "dslsaZP7WRI",
-   "title": "Why Rohit as captain is good for MI? 👀 #MI #IPL2027 #IPL2027Auction",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T05:47:21+00:00",
-   "url": "https://www.youtube.com/watch?v=dslsaZP7WRI",
-   "teams": [
-    "MI"
    ],
    "players": [],
    "kind": "expert",
