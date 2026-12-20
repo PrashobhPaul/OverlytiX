@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-20T05:30:49Z",
+ "generatedAt": "2026-12-20T06:01:43Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
-  "unconfirmed": 12,
+  "reported": 34,
+  "unconfirmed": 13,
   "official": 27,
   "analysis": 6
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 97
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -30,8 +30,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
@@ -285,6 +285,27 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
      "title": "Pollard retires from Mumbai Indians franchises as a player",
      "time": "2026-12-18T10:01:13Z"
+    }
+   ]
+  },
+  {
+   "id": "0934b60d87",
+   "title": "Cricbuzz Live: MI go big for Pathirana at ₹28 cr | IPL Auction 2027",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [
+    "MI"
+   ],
+   "firstSeen": "2026-12-17T05:41:23Z",
+   "lastUpdate": "2026-12-18T09:12:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWNidnZfMjQybTU5dTB1XzZBaTBnNHpoMlFndzgwYlNsTjZybHMwcmc0dmlBV2E0Z01JSHRfR2hZMEdpNFhqbF95OElpWEJBY3dTMlVrdmZRaThLVVh3Wmxtc2JNWVVqMkd3bFp5YzVIOHFFemZWSnFrN2xJTnhUb0Q5c1NuczRnNndpRUtZd19XYmFCd01YX2lmbWE4TW5pTlkyZ25RWXNQTlFQMjBMQm5n?oc=5",
+     "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
+     "time": "2026-12-18T09:12:00Z"
     }
    ]
   },
@@ -567,27 +588,6 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2k5NE83aktoaVNuQmlmdUhNTTZwQW5EcGxUQ0wtcENQX0NMTXI2WWszOHZVSzU2QkJrVHFoX2dnT3RKek5yVzU5RzNIdkJqcU1SSWpZTVZITGlEWmI0MzlwOFktUlB2clAyc0UwdHN1S1U3alI1M0hteXhLUnZMRnktTm5udVgxN0RkanE1MEFWRUMxcENhOW56NThONnpKZ2gzZGtfTzQxQzFtQ2tOdFE4bGg?oc=5",
      "title": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane",
      "time": "2026-12-17T07:06:51Z"
-    }
-   ]
-  },
-  {
-   "id": "0934b60d87",
-   "title": "Cricbuzz Live: MI go big for Pathirana at ₹28 cr | IPL Auction 2027",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-17T05:41:23Z",
-   "lastUpdate": "2026-12-17T05:41:23Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nME5hVzJpRXp3bC1pOWQwSnRsYnhkSmYtSFlpaEZ0R080aDlFQUNnUDQ3MnZ1cHA3STI0bWIxQjVxWTk4UWVSY25hYlNvSkkwVTN4bUt1WGw1VUp3SXViYlBBWGtvVDlmbVdkanQtLTlfNjE5?oc=5",
-     "title": "Cricbuzz Live: MI go big for Pathirana at ₹28 cr | IPL Auction 2027",
-     "time": "2026-12-17T05:41:23Z"
     }
    ]
   },
