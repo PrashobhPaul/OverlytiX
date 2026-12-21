@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T12:52:27Z",
+ "generatedAt": "2026-12-21T13:23:18Z",
  "windowDays": 5,
  "counts": {
-  "reported": 40,
+  "reported": 37,
   "official": 22,
-  "unconfirmed": 12,
+  "unconfirmed": 11,
   "analysis": 5
  },
  "feeds": [
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 97
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -47,15 +47,15 @@
  "stories": [
   {
    "id": "01aa06ed6f",
-   "title": "Nicholas Pooran named LSG captain for IPL 2027",
-   "by": "ESPNcricinfo",
+   "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+   "by": "Cricbuzz",
    "status": "reported",
    "teams": [
     "LSG"
    ],
    "firstSeen": "2026-12-21T12:14:59Z",
-   "lastUpdate": "2026-12-21T12:18:23Z",
-   "publishers": 1,
+   "lastUpdate": "2026-12-21T13:11:05Z",
+   "publishers": 2,
    "sources": [
     {
      "name": "ESPNcricinfo",
@@ -63,6 +63,13 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
      "title": "Nicholas Pooran named LSG captain for IPL 2027",
      "time": "2026-12-21T12:18:23Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2FhcWl4bUZVSkVMQzlVaWZhNmFjSzFpYkNucFBWLUEzTmxzdmhhWXhmdDROcjViLWVRVXRzN3MzN092WkVyU2xyaUtROHVCZmhZeEw2cUxJWjlCN0R2Wk85ZkxJcl9Rc3JPUHpJTThaS0gySEliS2tXWWtPWWZIM3VNUGxMRHlfNlVXZjVPSFgxcGUxcWltWUpwbGVxcVFMYnRuOWxQbExXUzgyUm92bWpYN0h1dmxNelFPVGt4dng?oc=5",
+     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+     "time": "2026-12-21T13:11:05Z"
     }
    ]
   },
@@ -1552,84 +1559,6 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnZvYS1CQ1dsdTdCZnc0cG9qTU1QckkycHRXdWowaTlmMWRXN1Z4dXVkU2NFcURRV2JKMktKZU56VVE3cVd2LUdtN0xMVlBKNnBOS0Y0eDVXSlZJQzhZelE2bzI4a1VDRmV2QzlrODlHVFlWMEh3bnk3WGpvTmJ0WW5rWldKSGJVUldSTVZVYlN4Mll1ODNMRE5Jd3N6bHFaNXQ3LXFUUjh3RUM3T0FsZlA5X1FYeDhjSXIzbEFhd9IB0AFBVV95cUxNRHJZQmQyR1BIdVhGLWQ1VUlCSzdHY095TFRseVhNZFY5bkV3ZE96d24xd0UzN3NRZ0Q4Rmk3dktzNmd3dThzUDBHVWJZbDF0cUthamxkVzRzRU80VThWVmZsZTMxaFp4R05QYWg4UHFSSXRUcm8teE1Zbkphb3A5YUg5WEFYcno0UnBZZlFVTy02TVMwZlBDVGl1bVdYejNLWktCaDQ3aXUwb2hrQ01ZMlJTN1dmT09tWGVPM0g0cmJDRVBrTmM5Q3hWbmd4a3JJ?oc=5",
      "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
      "time": "2026-12-16T13:28:00Z"
-    }
-   ]
-  },
-  {
-   "id": "691270532a",
-   "title": "MI's big Pathirana bet backed by fitness assurances",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T13:13:35Z",
-   "lastUpdate": "2026-12-16T13:13:35Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWF4aERicm03M1A5bGFQRklqYm0xSkxUV2VFWWVydHF1b2FMUE1EMS1XVHBOT0FkdzQ4aWt4VG5fQ2M2N3ptX2RRX0VEQUprZFIwQndZcDY1YjExcDhoWWctVzVnM3VwMXRtS0RYa2FEMVlONXpFWWE5RHBRaG4xS2wxajBoNlRiVWpiYktHaFJlQUlFa28zSVFlTQ?oc=5",
-     "title": "MI's big Pathirana bet backed by fitness assurances",
-     "time": "2026-12-16T13:13:35Z"
-    }
-   ]
-  },
-  {
-   "id": "263601665a",
-   "title": "IPL withdrawals: BCCI backs franchises, signals wider consequences",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T13:07:30Z",
-   "lastUpdate": "2026-12-16T13:07:30Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWpJX3F5R0thVl9icmF5NW9FUDJFRDR3MXBNZFNYYXNLNC1JYUV0dFlMdkpPcm0xekZ4QnVnNjc3UGRmSTlBNFdRcVUya28zQVF3eGdtMWlTUWdKNGR0bVRER1hxekdLbEFFSTdnaWp1cUdlbDFBNVdjckl5bER1RHFkS0czV1pzY0g0RzBaQVlRZzFlejlFUEdWeGRtMkYxaFNEcHZLcHVXMmJ2eEE?oc=5",
-     "title": "IPL withdrawals: BCCI backs franchises, signals wider consequences",
-     "time": "2026-12-16T13:07:30Z"
-    }
-   ]
-  },
-  {
-   "id": "ad8b6d971b",
-   "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T13:04:18Z",
-   "lastUpdate": "2026-12-16T13:04:18Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3dZWmVWVVJPX3lNbm9BNlV2cU1ZRXdISVZSV2hEWXByRWZ3azFBYU9oOXlVOUI1OFpnM0M5aklnWnNTN3Nhb1ljZ0NJR0tXa3BiZkdpb3RBQjl2SEx6SWpYa2NxSU5XNUlHYVFPV21OY1huMkM2SmxtTXgyVXFVS2YxRlY2LUR1MEJTSWN3N3BRRWFt?oc=5",
-     "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
-     "time": "2026-12-16T13:04:18Z"
-    }
-   ]
-  },
-  {
-   "id": "540efbd891",
-   "title": "Auction Day LIVE - Reviewing IPL 2027 auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T12:58:57Z",
-   "lastUpdate": "2026-12-16T12:58:57Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzE1U1YtZ1dmV1BXM1NNTkNhdGtOc1FGQ0JPTEZDNWhLZkdlVjN6X3ktbEpzVzJtZjhxaXVYRkRiekprUHhtcWVXQVl4d202bEJGb0hicy1FNElZU1p2S01Bd3JJMUF1dFk5T09XNWFaLTBMVVBhaURSRHdVS2FHRGdVbWNvY1c3T0ExM1BZalRBVDNETEE?oc=5",
-     "title": "Auction Day LIVE - Reviewing IPL 2027 auction",
-     "time": "2026-12-16T12:58:57Z"
     }
    ]
   }
