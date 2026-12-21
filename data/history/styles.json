@@ -1,6 +1,6 @@
 {
  "source": "English Wikipedia infoboxes (CC BY-SA), found through Cricsheet's people register and Wikidata (ESPNcricinfo id, P2697); bowlers on the official IPL 2027 auction list take pace or spin from its set code",
- "generatedAt": "2026-12-21T01:51:31Z",
+ "generatedAt": "2026-12-21T07:41:58Z",
  "counts": {
   "players": 496,
   "withHand": 266,
@@ -152,7 +152,7 @@
    "bowlRaw": "Right arm medium-fast",
    "bowl": "pace",
    "wiki": "Aniket Verma",
-   "revid": 1390300322
+   "revid": 1392648894
   },
   "Anirudh Singh": {
    "bat": "L",
@@ -1035,7 +1035,7 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA1",
    "wiki": "Matheesha Pathirana",
-   "revid": 1391997224
+   "revid": 1392638215
   },
   "Matt Henry": {
    "bat": "R",
