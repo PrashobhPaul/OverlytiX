@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T11:19:16Z",
+ "generatedAt": "2026-12-21T11:50:14Z",
  "windowDays": 5,
  "counts": {
-  "reported": 39,
   "official": 24,
+  "reported": 38,
   "unconfirmed": 12,
   "analysis": 5
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 88
+   "items": 86
   },
   {
    "feed": "cricinfo",
@@ -47,14 +47,23 @@
  "stories": [
   {
    "id": "73e0a6d10c",
-   "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-21T10:24:40Z",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T13:58:47Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
-   "publishers": 1,
+   "publishers": 2,
    "sources": [
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
+    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -339,34 +348,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T13:58:47Z",
-   "lastUpdate": "2026-12-19T13:08:09Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
     }
    ]
   },
