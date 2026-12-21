@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T20:59:05Z",
+ "generatedAt": "2026-12-21T22:01:20Z",
  "windowDays": 5,
  "counts": {
-  "reported": 34,
+  "reported": 35,
   "official": 12,
   "unconfirmed": 3
  },
@@ -44,6 +44,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "a9c8612175",
+   "title": "Won't be surprised if MS Dhoni retires before IPL 2026: Harsha Bhogle",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-21T21:54:51Z",
+   "lastUpdate": "2026-12-21T21:54:51Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcEtaS19hQ2M3ZklPYWd3Um5oSTZoMHowT0UwWElhNlUtQWt1UlZDdmd3ZUlGTl9aVXYzQ3VFb0FZeU1xNW13TmFTSk9HX3hYVUF5aW43MlEyVTZKTnhtcGZMR1d6Y0kzQy1tOWxaSk9JeFZjMklpSUhnNUpycGxxTnFlTWlZYzN5Z2ZkcTZTeS1DRHZ0b1NSNkRsVnh0ZVNsZV9vWDZnLTZUWnFoZUJmR0RFTjJJWDRRNENPQg?oc=5",
+     "title": "Won't be surprised if MS Dhoni retires before IPL 2026: Harsha Bhogle",
+     "time": "2026-12-21T21:54:51Z"
+    }
+   ]
+  },
   {
    "id": "01aa06ed6f",
    "title": "Nicholas Pooran named Lucknow Super Giants captain",
