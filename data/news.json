@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:51:26Z",
+ "generatedAt": "2026-12-21T19:25:54Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
@@ -9,18 +9,18 @@
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "cricinfo",
@@ -29,18 +29,18 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ],
  "stories": [
@@ -124,10 +124,8 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-20T20:40:55Z",
+   "teams": [],
+   "firstSeen": "2026-12-21T10:24:40Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
