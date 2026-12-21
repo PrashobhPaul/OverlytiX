@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T15:58:50Z",
+ "generatedAt": "2026-12-21T17:00:55Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
   "official": 12,
-  "unconfirmed": 5,
-  "analysis": 2
+  "unconfirmed": 4,
+  "analysis": 1
  },
  "feeds": [
   {
@@ -40,11 +40,39 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
+  {
+   "id": "01aa06ed6f",
+   "title": "Nicholas Pooran named Lucknow Super Giants captain",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-21T12:14:59Z",
+   "lastUpdate": "2026-12-21T16:10:56Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+     "title": "Nicholas Pooran named LSG captain for IPL 2027",
+     "time": "2026-12-21T12:18:23Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzlIWXM3ZjNkUFRrUXl6N3IwaGZCSl9heWtNX1MwaXJTTFJwRUtxU0J2dTU1b3hZcVYtdjJQT0xrVUhlWUxFaVZuRU5JenZNNm95RVhmb2FuSVBDaVhHOU5WZnRJa3pqRS1SakNmbFVxVHg4RlFUUVlrdE1zcVR4RUhEZkF1QXJQdHc?oc=5",
+     "title": "Nicholas Pooran named Lucknow Super Giants captain",
+     "time": "2026-12-21T16:10:56Z"
+    }
+   ]
+  },
   {
    "id": "62a715ab44",
    "title": "Ben Stokes named KKR captain ahead of IPL 2027",
@@ -89,34 +117,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EWGdxZmgyVXhFU0oxRUV5T1VBMUM1c2g2U3c1SWJaMnhlckl0RGlBZmw0UlVlUms1eWw1SHZ3b0JHcmFhMTNxaFM2ZzJzTjFKc3c0UExmdHFSdFZyT1ZhckxNN0Fpdw?oc=5",
      "title": "Our Tigers for IPL 2027",
      "time": "2026-12-21T13:22:53Z"
-    }
-   ]
-  },
-  {
-   "id": "01aa06ed6f",
-   "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-21T12:14:59Z",
-   "lastUpdate": "2026-12-21T13:11:05Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
-     "title": "Nicholas Pooran named LSG captain for IPL 2027",
-     "time": "2026-12-21T12:18:23Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2FhcWl4bUZVSkVMQzlVaWZhNmFjSzFpYkNucFBWLUEzTmxzdmhhWXhmdDROcjViLWVRVXRzN3MzN092WkVyU2xyaUtROHVCZmhZeEw2cUxJWjlCN0R2Wk85ZkxJcl9Rc3JPUHpJTThaS0gySEliS2tXWWtPWWZIM3VNUGxMRHlfNlVXZjVPSFgxcGUxcWltWUpwbGVxcVFMYnRuOWxQbExXUzgyUm92bWpYN0h1dmxNelFPVGt4dng?oc=5",
-     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-     "time": "2026-12-21T13:11:05Z"
     }
    ]
   },
@@ -1080,44 +1080,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenc4ajRscmNkMVlJN0xRUTVZbHpfTGZybWRRYTQxcGJCZHB5OHhVMGdaMVlwd2R4czBVUXhYbTNYV2VrSTBXR0lqWnFCSFJUaUR1c3dBUk8wd21hOGw4MDk1RlQtcXpPY2JEX0p0LVV3em13YWp3enZKNDhuMWNJU0lwVFZpQlVV?oc=5",
      "title": "Top Uncapped Buys in TATA IPL Auction 2027",
      "time": "2026-12-16T17:16:00Z"
-    }
-   ]
-  },
-  {
-   "id": "8cdbd66477",
-   "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T16:42:37Z",
-   "lastUpdate": "2026-12-16T16:42:37Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9MdjhhN3JadkI0ai1seU1jTmZKN0l6OGhyZ0tEQkpvNWdZVWNDbk52NWMyMHg1b2hIOFoyUEx5OFBFS0VPN1hORlphaS1yQjBrdE9SYjZFbjZpTjM0ZEpHbDAwQUZwRXVGTFhkMVFBRW1pNVFfUTBIekRnM2lJM1MyTXNjc285V3Z3clhEUW5IdzJ4VWlQX0plQWY0SzdOdS1fVHc2MmVISXFUOHc?oc=5",
-     "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
-     "time": "2026-12-16T16:42:37Z"
-    }
-   ]
-  },
-  {
-   "id": "dc3737b678",
-   "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T16:42:30Z",
-   "lastUpdate": "2026-12-16T16:42:30Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUthRzZRSEZfQ00yeENxMVlLMEV3d1pGVGRLMTUxb2FLeVpNR0c5NWVfVmxyVXdaeUlFU0ZZdHRJZ2FDVUZveml2VE81YW5yM3dnOUR6cDM1ai01bnZGZUg0eW5admZEdzdiRTl4eDhlWVlYM18tUEh6LXJydW1QTmFRQ29CanFpWDZBWXNhdFFSNTc4dHhkVUkxSUptOUxLRF9RZA?oc=5",
-     "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
-     "time": "2026-12-16T16:42:30Z"
     }
    ]
   }
