@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T12:21:28Z",
+ "generatedAt": "2026-12-21T12:52:27Z",
  "windowDays": 5,
  "counts": {
   "reported": 40,
-  "official": 23,
+  "official": 22,
   "unconfirmed": 12,
   "analysis": 5
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 85
+   "items": 97
   },
   {
    "feed": "cricinfo",
@@ -1630,27 +1630,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzE1U1YtZ1dmV1BXM1NNTkNhdGtOc1FGQ0JPTEZDNWhLZkdlVjN6X3ktbEpzVzJtZjhxaXVYRkRiekprUHhtcWVXQVl4d202bEJGb0hicy1FNElZU1p2S01Bd3JJMUF1dFk5T09XNWFaLTBMVVBhaURSRHdVS2FHRGdVbWNvY1c3T0ExM1BZalRBVDNETEE?oc=5",
      "title": "Auction Day LIVE - Reviewing IPL 2027 auction",
      "time": "2026-12-16T12:58:57Z"
-    }
-   ]
-  },
-  {
-   "id": "b4b672ff97",
-   "title": "MI LIVE BLOG: IPL Auction 2027, Pathirana, Jhathavedh, Rahul...Aale Re!",
-   "by": "Mumbai Indians | Official website",
-   "status": "official",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T12:30:19Z",
-   "lastUpdate": "2026-12-16T12:30:19Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Mumbai Indians | Official website",
-     "site": "mumbaiindians.com",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
-     "title": "MI LIVE BLOG: IPL Auction 2027, Pathirana, Jhathavedh, Rahul...Aale Re!",
-     "time": "2026-12-16T12:30:19Z"
     }
    ]
   }
