@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T10:47:44Z",
+ "generatedAt": "2026-12-21T11:19:16Z",
  "windowDays": 5,
  "counts": {
+  "reported": 39,
   "official": 24,
-  "reported": 38,
-  "unconfirmed": 13,
+  "unconfirmed": 12,
   "analysis": 5
  },
  "feeds": [
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 92
+   "items": 88
   },
   {
    "feed": "cricinfo",
@@ -47,23 +47,14 @@
  "stories": [
   {
    "id": "73e0a6d10c",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T13:58:47Z",
+   "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-21T10:24:40Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -348,6 +339,34 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-16T13:58:47Z",
+   "lastUpdate": "2026-12-19T13:08:09Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
+     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+     "time": "2026-12-16T13:58:47Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
     }
    ]
   },
@@ -1439,19 +1458,12 @@
    "id": "0934b60d87",
    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
    "by": "ESPNcricinfo",
-   "status": "unconfirmed",
+   "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-16T10:52:09Z",
+   "firstSeen": "2026-12-16T14:01:20Z",
    "lastUpdate": "2026-12-16T14:01:20Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NTVVVYWlgtd2tVNW1LSDdnTFExYV8xeUpKS0lqTjR1ZGVKWnRTcGsycHRSZWhkUmJ1V2I1QmtvbDhFNVpMaXdtZ3Ric1RVcFRxTmctZGgtekhzU3M4dVR5T19ZWjNIUWY1THN4WGdtS2tDbU50NGJTUEFweFhmemhuWEJOZHlPcE5aQkxRdkdRVkJxWHc0cm5yT1J6bEtlUmhzeHBFcUJQdVRlLW9NbGhTV2s?oc=5",
-     "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-     "time": "2026-12-16T10:52:09Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -1637,25 +1649,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmpKUDUzRC1Bbm5QQ004OUxJM1lrRjV2Si1aVEZraTJtZTdqdWpnOUFzeERpZm1nS1JxSGVZWXlKX2xIaDJvSXh4M0tWRFhrUGQwVVZrSjYyOUpnMnJhNS1adTZKSkJ4dHhuMXZuc1NjNjQycHk5SkdDdnk0RWZkU3RKallORWpnRGc?oc=5",
      "title": "Behind a record bid & MI’s blueprint ft. Akash Ambani",
      "time": "2026-12-16T12:23:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b88a49476b",
-   "title": "Joon's six-hitting journey from dusty Delhi grounds to making millions in the auction",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T12:22:00Z",
-   "lastUpdate": "2026-12-16T12:22:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNWlFdzVoSFVfdnJvYzNaN0k5LVV6Q2Ztb2M1anRYTzBlYkVZNXcyWEhSLWJfU1prcVdiOHB3UzhLU1licVdDY2stNnR4VXd0V2JJRzBVcXQxQ0NoaHctYjAtUjJLTTJ3T2hlZExVeWpSdVoxWFQ3VWRQVHNzbnJZVEZqQ1cwOC1JSjhMT1l2bldOaDBnZnFUOTd2cnV4LTJsd0ZpUzc1ZXh5QkY5SGpfWFhTeEd3ZVJFTzRlQ01xX3hWSUNIUXhDOHN2MVBvUy15QTZjQ2FMUEh5MDdNMFNv0gHwAUFVX3lxTFBCaDE3aXZHYW1fN2duLWdjTGRQM09QT0lWaWFPajlKTWVVOGY1TzJWMWtNUWR4WUQyMWpvZG1wSmRQT3VmUzk0VzBwRUxiak1EM0lDTjhXdlRxWGFuYktxWDB3UVlfSTAxYWNQMkpBU3VGYllqdEFJd0xLenZOTXdETXR0Uko3aWdkTGxTdmdjOXVkT2VMN3IwTmJjQjJZRDR3OFJxaHBld1pXNFdJa1JCem1UVW5kU2tBVlFwZnJlMUtQUUpJMlVkNlA1YnhaR0wwcnpsQk52TVY5TDNxeUNNbWNSSXQwdE10OGx2NFZIOQ?oc=5",
-     "title": "Joon's six-hitting journey from dusty Delhi grounds to making millions in the auction",
-     "time": "2026-12-16T12:22:00Z"
     }
    ]
   }
