@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T09:14:25Z",
+ "generatedAt": "2026-12-21T09:45:41Z",
  "windowDays": 5,
  "counts": {
-  "reported": 37,
-  "official": 25,
+  "reported": 38,
+  "official": 24,
   "unconfirmed": 13,
   "analysis": 5
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 92
+   "items": 93
   },
   {
    "feed": "cricinfo",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "2c13c6a5bb",
+   "title": "BCCI shares 1188-player replacement list with IPL teams",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-21T09:40:58Z",
+   "lastUpdate": "2026-12-21T09:40:58Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVE5TajV1TnhMVkhxSjBVcGZPNUVJZmFNdUx1N0RWeFRfSzZSbmxuV2pnWE9nQ05TaURWSFJrNE5XSzlYeFBDbXIwTkFEZHc0X24tc05kTHI4WUE0U1Rtdm1wN0lseXRrdmlzczBHUlJDRmNjZXIwUXJlUHM5ZTFhNmhLVkNxeVhDOFhwOE9OVUFoQlAyUi1JRWc4OVU1V2puUGc?oc=5",
+     "title": "BCCI shares 1188-player replacement list with IPL teams",
+     "time": "2026-12-21T09:40:58Z"
+    }
+   ]
+  },
   {
    "id": "ddc7da6587",
    "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
@@ -1637,25 +1656,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNWlFdzVoSFVfdnJvYzNaN0k5LVV6Q2Ztb2M1anRYTzBlYkVZNXcyWEhSLWJfU1prcVdiOHB3UzhLU1licVdDY2stNnR4VXd0V2JJRzBVcXQxQ0NoaHctYjAtUjJLTTJ3T2hlZExVeWpSdVoxWFQ3VWRQVHNzbnJZVEZqQ1cwOC1JSjhMT1l2bldOaDBnZnFUOTd2cnV4LTJsd0ZpUzc1ZXh5QkY5SGpfWFhTeEd3ZVJFTzRlQ01xX3hWSUNIUXhDOHN2MVBvUy15QTZjQ2FMUEh5MDdNMFNv0gHwAUFVX3lxTFBCaDE3aXZHYW1fN2duLWdjTGRQM09QT0lWaWFPajlKTWVVOGY1TzJWMWtNUWR4WUQyMWpvZG1wSmRQT3VmUzk0VzBwRUxiak1EM0lDTjhXdlRxWGFuYktxWDB3UVlfSTAxYWNQMkpBU3VGYllqdEFJd0xLenZOTXdETXR0Uko3aWdkTGxTdmdjOXVkT2VMN3IwTmJjQjJZRDR3OFJxaHBld1pXNFdJa1JCem1UVW5kU2tBVlFwZnJlMUtQUUpJMlVkNlA1YnhaR0wwcnpsQk52TVY5TDNxeUNNbWNSSXQwdE10OGx2NFZIOQ?oc=5",
      "title": "Joon's six-hitting journey from dusty Delhi grounds to making millions in the auction",
      "time": "2026-12-16T12:22:00Z"
-    }
-   ]
-  },
-  {
-   "id": "605eddf73b",
-   "title": "IPL and WPL are the two biggest cricket leagues in the world: Mr Devajit Saikia",
-   "by": "BCCI",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T12:09:00Z",
-   "lastUpdate": "2026-12-16T12:09:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "BCCI",
-     "site": "bcci.tv",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVZUdXZMTF9OcHFVM3U2NzlUNC1scFctTXN6M3N4MHg5eUNjMXQ4WVFhbnBoRGpsYTB0VHpodVB3OUNnTWRRZkltVWdfYk5QTjBKeXJWMUNzMHZLWUFtVm94cXp6MXFTcko1SE5VNUp5SFNpekRLMm95UDZvYnhaX0FuWU1Ha3ktaGdldGlQczhjUEttVzRsWGFEMDlwbkE0Q05GT1RGX1lsd1ZZTUVOM2h6aWI?oc=5",
-     "title": "IPL and WPL are the two biggest cricket leagues in the world: Mr Devajit Saikia",
-     "time": "2026-12-16T12:09:00Z"
     }
    ]
   }
