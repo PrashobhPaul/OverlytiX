@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T13:23:18Z",
+ "generatedAt": "2026-12-21T13:54:31Z",
  "windowDays": 5,
  "counts": {
-  "reported": 37,
   "official": 22,
+  "reported": 36,
   "unconfirmed": 11,
-  "analysis": 5
+  "analysis": 4
  },
  "feeds": [
   {
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "8f8e48a29f",
+   "title": "Our Tigers for IPL 2027",
+   "by": "rajasthanroyals.com",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-21T13:22:53Z",
+   "lastUpdate": "2026-12-21T13:22:53Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "rajasthanroyals.com",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EWGdxZmgyVXhFU0oxRUV5T1VBMUM1c2g2U3c1SWJaMnhlckl0RGlBZmw0UlVlUms1eWw1SHZ3b0JHcmFhMTNxaFM2ZzJzTjFKc3c0UExmdHFSdFZyT1ZhckxNN0Fpdw?oc=5",
+     "title": "Our Tigers for IPL 2027",
+     "time": "2026-12-21T13:22:53Z"
+    }
+   ]
+  },
   {
    "id": "01aa06ed6f",
    "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
@@ -1500,65 +1519,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
      "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
      "time": "2026-12-16T14:01:20Z"
-    }
-   ]
-  },
-  {
-   "id": "1f222e564d",
-   "title": "For a cause: A unique and special bid for the IPL Opus",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T13:30:00Z",
-   "lastUpdate": "2026-12-16T13:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPejk3d2RrdHdaY1l1Q1NyTWZqUGlHSFNSbTl4VkVoQjIyZlJhUkpPQndoZVRWMmVOY3RPTlg4TDJ3N3pXTml6cUZkYUZVNUdDRGdwbWlqODRPVWZWQ1lOdjNVZXU2c0RJVVQtRHBUb3FjMzVNY3BEeWdvd0pybWZVVFRIeGFLb2ZzTGZ6Wlo4MVkwYVVHQVV3?oc=5",
-     "title": "For a cause: A unique and special bid for the IPL Opus",
-     "time": "2026-12-16T13:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "65bf95b1e2",
-   "title": "How the squads stack up after the IPL 2027 auction",
-   "by": "ESPNcricinfo",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T13:30:00Z",
-   "lastUpdate": "2026-12-16T13:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2Y5d1hKVEMtTWI3eGpGSmVPMUdFMnJNQTVfWmxDVUdkNTNtbEV4VFA5Mm9GUWhrRnp6bWh0MWdaNFZ4c2R4LUdvQjFQOXRJTExKaXlmWGlCNUc1SE9PU01zZWdzUFhkdk50Q0xwMXA3R05RQUVMblpQS3EtcFZ1NXlHUjV3akl5YTF1RndXQW9vMmvSAaQBQVVfeXFMUGZoREFYa0FHTEFFVEJVUmR6cXBJSGJ6YkdWOUh2SjIyZm9xSTdPZEFPNXNYdzliUUtYcmVXV085d2ZGN3d2aUlCLUxFMDZ6LTRrb1BJNjZ0N0NUMGM4T0JZcGpXTFkzdXZtY1N0ZEVDR2JlRTRXU1VOQlJBdTZhallGZE1IeFNWdWlTWVVsVUtadGd0Z2s3c1pvNEdqWkVDeVF5bGk?oc=5",
-     "title": "How the squads stack up after the IPL 2027 auction",
-     "time": "2026-12-16T13:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "ab25dc59c9",
-   "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T13:28:00Z",
-   "lastUpdate": "2026-12-16T13:28:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnZvYS1CQ1dsdTdCZnc0cG9qTU1QckkycHRXdWowaTlmMWRXN1Z4dXVkU2NFcURRV2JKMktKZU56VVE3cVd2LUdtN0xMVlBKNnBOS0Y0eDVXSlZJQzhZelE2bzI4a1VDRmV2QzlrODlHVFlWMEh3bnk3WGpvTmJ0WW5rWldKSGJVUldSTVZVYlN4Mll1ODNMRE5Jd3N6bHFaNXQ3LXFUUjh3RUM3T0FsZlA5X1FYeDhjSXIzbEFhd9IB0AFBVV95cUxNRHJZQmQyR1BIdVhGLWQ1VUlCSzdHY095TFRseVhNZFY5bkV3ZE96d24xd0UzN3NRZ0Q4Rmk3dktzNmd3dThzUDBHVWJZbDF0cUthamxkVzRzRU80VThWVmZsZTMxaFp4R05QYWg4UHFSSXRUcm8teE1Zbkphb3A5YUg5WEFYcno0UnBZZlFVTy02TVMwZlBDVGl1bVdYejNLWktCaDQ3aXUwb2hrQ01ZMlJTN1dmT09tWGVPM0g0cmJDRVBrTmM5Q3hWbmd4a3JJ?oc=5",
-     "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
-     "time": "2026-12-16T13:28:00Z"
     }
    ]
   }
