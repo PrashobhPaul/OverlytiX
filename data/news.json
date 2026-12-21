@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T14:25:43Z",
+ "generatedAt": "2026-12-21T14:57:00Z",
  "windowDays": 5,
  "counts": {
   "reported": 36,
-  "official": 20,
+  "official": 14,
   "unconfirmed": 9,
   "analysis": 3
  },
@@ -47,30 +47,30 @@
  "stories": [
   {
    "id": "62a715ab44",
-   "title": "Ben Stokes to lead KKR in IPL 2027",
-   "by": "ESPNcricinfo",
+   "title": "Ben Stokes named KKR captain ahead of IPL 2027",
+   "by": "Cricbuzz",
    "status": "reported",
    "teams": [
     "RCB",
     "KKR"
    ],
    "firstSeen": "2026-12-16T14:58:46Z",
-   "lastUpdate": "2026-12-21T14:15:00Z",
+   "lastUpdate": "2026-12-21T14:24:49Z",
    "publishers": 2,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWd3NlRhQWZDZUpySVNTUGlrOEZjOXlBUmdsRGtKODdpN0hVZ0poakRKUHBad0pmZE9MVEtsNzdlb0g3WE5NV1g5ZDlWbFVDcnpKaE9QaUtfV3MySlBtaERhZHdZd1ZrVEd2V2VLR01FbHR1Y0o2TnI1dDMyRkEzOGtUN1NGdGxCWnE5OEF1bkJPRmxmSlRSZDFDa0JxSzJxdThfZHhSa3ZldUtp?oc=5",
-     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-     "time": "2026-12-16T14:58:46Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
      "title": "Ben Stokes to lead KKR in IPL 2027",
      "time": "2026-12-21T14:15:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUF9TQXJtT0k3aHQ2OWhXeUVQMzd1Ql95MmxXRkNPSWhqelhJZ1VYbFZCY2lVbDBuY25BWXFaLWZOTTlUbEJvSjBXUmRDNWltNjJsWGZSLWxwV1FKdVlXV1RPRnlGTmQ2MjF2Q1ktMlNoSF9GRklYX1Q3eVlxR3dkeVAwdHR1SzJUYmlEUEJtUExla21NNWc?oc=5",
+     "title": "Ben Stokes named KKR captain ahead of IPL 2027",
+     "time": "2026-12-21T14:24:49Z"
     }
    ]
   },
@@ -129,7 +129,7 @@
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-16T16:11:36Z",
+   "firstSeen": "2026-12-20T20:40:55Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
@@ -1302,132 +1302,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZC1KdENfZjJPQV85N0wyazNQeHM2X2syWVhJRFN3UWZsTGhwTEVmUzlGSkRPUXQ4dTJSU2xUVU1iTnpROXZxeGt4SDRMazF0bWVMNlhYOGlick93eXpvbkZ4RXZOSWNCbzFEbmxPVndKMzg3RW5uNEtYMGI3a2x4R2cxRkNtUWJmbHMyczRwcUNwQldtdFA0RnZ5RVgxTXN4NkZNX2FFOFJ2bDJRUXpudQ?oc=5",
      "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
      "time": "2026-12-16T15:00:30Z"
-    }
-   ]
-  },
-  {
-   "id": "ca92d21990",
-   "title": "TATA IPL Player Auction 2027 - Kolkata Knight Riders",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T14:56:00Z",
-   "lastUpdate": "2026-12-16T14:56:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjQxUlpSYnhfMmhwdndxQk4xZHl4ZWhrY2tpMUVmQmxOZjhzdC05UEI2ZGRCNmVRRFN4b2E2M1VBVm1VXzM3TTlZLW1XUlJDZG1BeEN3a1BsZ1RTaW9aMF9tM3FNZEI1T2k2X0tSOGdSdnF5TXg3Vl94X1ZmR1hwcHBUREE5MDFILWlOOVFVeHdFOTg?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Kolkata Knight Riders",
-     "time": "2026-12-16T14:56:00Z"
-    }
-   ]
-  },
-  {
-   "id": "625b9a00f4",
-   "title": "TATA IPL Player Auction 2027 - Chennai Super Kings",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-16T14:52:00Z",
-   "lastUpdate": "2026-12-16T14:52:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFY3Smt5MFlBQXdwaURTQ19xRWJSbFBNZ2JOaEJSa2xSX0lrclpNa1lGNEN4YXdvdkF4SWpodnZQWnExYnRhRUtyY3JIc2NCWVdhbkFrVXFzQjBKTGtpNlh5SXdMRVF5RmppYVJuTEstUHlXOVVsZWhac1J2dFZlZHVoQ2FvWDFlTEYtdFR6U3Y?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Chennai Super Kings",
-     "time": "2026-12-16T14:52:00Z"
-    }
-   ]
-  },
-  {
-   "id": "c0c9f6faf3",
-   "title": "TATA IPL Player Auction 2027 - Mumbai Indians",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T14:51:00Z",
-   "lastUpdate": "2026-12-16T14:51:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21pQk13anoxRDB4RGQxa08xZllJclRYY1FOUTlmSmZmU3BRQkx5VjIyMlowUWxnRUg5Q2lIUkhrV1RWT0pPRUVZNWd5Q3FzVGlYbV82Uno1OGVONGVlbGRzZVhXZ2UxUzJCRFFfeUZGUUtnYmhtQ0F6bzlNS1Fkd3B3RmVrTnhN?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Mumbai Indians",
-     "time": "2026-12-16T14:51:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a62ff4e086",
-   "title": "TATA IPL Player Auction 2027 - Lucknow Super Giants",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T14:43:00Z",
-   "lastUpdate": "2026-12-16T14:43:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb0VvUHFNeExlclBqcnM4dmZPUlNOb3ZuTjRaaVZLMVEzaHVqR1JKZFU5eTh1T2U4bGhfeWNLY1FpY1ZCZU13aGdXdE0tTFdpTGZkSXJ6UDJLOGEyd3dUTld2ZS1sS04wMnp5bktIYkh1dlFYcXlqdlRkakkxQzBBeV9LM1Q4OUdFbWVZb0hDcmhXZw?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Lucknow Super Giants",
-     "time": "2026-12-16T14:43:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a01e7bc689",
-   "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-16T14:42:00Z",
-   "lastUpdate": "2026-12-16T14:42:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlFQc21Fci16Q0VEemo3dE16VTdUZk1xSXJDZ09sUlpjUUtQTFh4UXRqRERGb3FldFVfY05pdXZvOXZGOEJLaFl3cEdMMUtXb1p6dlZjVy1OVV9Ec01vMGpvT3k3elZ2S205dFQ4S0NhaHJtMFBfS1BVa0lVOHB6VUFPRm12clR5Y290WDUybTVIbThqWDBzSVln?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Royal Challengers Bengaluru",
-     "time": "2026-12-16T14:42:00Z"
-    }
-   ]
-  },
-  {
-   "id": "b2e7e0bf2a",
-   "title": "TATA IPL Player Auction 2027 - Gujarat Titans",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-16T14:26:00Z",
-   "lastUpdate": "2026-12-16T14:26:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVm9tdnYybFpfSXhPNlNKWGhEUXJIRmFYZ1lhVG5mLVJKNldGOHFCQkhtU1Z0Zld1QjRyNEFSU1ZZamFVa1ljRk5hLXQxNHpjSVIwejRwZVNleTZXb3d2MDJVb1JFVzJRUGdfNTFTblZSSndqWVhKempUdWNpOGd1RmN6Z3dnZC05bVE?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Gujarat Titans",
-     "time": "2026-12-16T14:26:00Z"
     }
    ]
   }
