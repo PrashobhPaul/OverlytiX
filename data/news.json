@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-21T18:34:04Z",
+ "generatedAt": "2026-12-21T18:51:26Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
   "official": 11,
-  "unconfirmed": 4,
-  "analysis": 1
+  "unconfirmed": 4
  },
  "feeds": [
   {
@@ -1042,25 +1041,6 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjF3SjFOYmUwUk0tNnJ6dy1admhOTkVDSXFMSnNkNjZiQUJ0RVNxVUsyNDRnWFpxSnk2Z2ozTmU0dnVCaWJyQlp0TTdsY1pwS3VVcEFnaUJpbS1ZdmpvOUVvR3hFWExTMU5fcVlOc2lHTG5DbDZFdXFpMk5fODFyeU4zNnlvNUpXVC1Zdk1xWVFYOWk3cWkxUmhleE5zREV5Z1VfcDVEYm5QMDYt?oc=5",
      "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
      "time": "2026-12-16T20:00:35Z"
-    }
-   ]
-  },
-  {
-   "id": "9eee80ca3b",
-   "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-   "by": "ESPNcricinfo",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T18:36:12Z",
-   "lastUpdate": "2026-12-16T18:36:12Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
-     "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-     "time": "2026-12-16T18:36:12Z"
     }
    ]
   }
