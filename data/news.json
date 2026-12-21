@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T08:12:16Z",
+ "generatedAt": "2026-12-21T08:43:30Z",
  "windowDays": 5,
  "counts": {
-  "reported": 36,
-  "official": 26,
+  "reported": 37,
+  "official": 25,
   "unconfirmed": 13,
   "analysis": 5
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 97
+   "items": 95
   },
   {
    "feed": "cricinfo",
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "feed": "google-official",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "ddc7da6587",
+   "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-21T08:37:59Z",
+   "lastUpdate": "2026-12-21T08:37:59Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjJ0YkRGYWJqU3NRVC1uWksxcHkzYTNQa1dlaFpqSHVUU3kyeDhfMzdQY2ZlcFRPanh5Qk5BRDdieWdmczh3ZHVYRUlBcVdSbVRuZm1lM1lOcFFjVXJfTU0tUnlGcUVablFUbGQ4U1BFWDBEN1l3Y2JkOGNMcU5WUFJJbEVwS29FTklIdVYwalktaXEzN214ZVZab0NqTDZ4VW1SYTZFMURxYjI4WlJIVXRNWGVVR1RpUS1wZmtUR25jUXowXy1XUXdtdHRRX05MQlN3RmprT3VMR1dDX3BKLUZfU3fSAfYBQVVfeXFMTUhyMmoxSWNKWUFCWndVbWdZdTNhY2l3NE1LOVJxUURSSDEzWjRkd0FVR1c2LUtyNnRiN3E4ZFlDS0dkUjJmQjREazhoS3RmeWFEOU9feGZyXzBVZkdGWmFVd01UNVc4MVE3c1U2WTlmRjYtZDAyampzZ2w5QUVUYjhZaUZaUDBaMVJlTFFzazJLcXRYUGVXdkpCeG1wSUtxSFJ3RjM2Skl4c3djdzY1Z2hKaHBQRnIwZEo2Mk9iRHhfamY0UWs2bFRrZ1pHNEZXdWJoMW1GS1dxNUwxQWhucERHSFNWcUJvLVFuczl6Vk85eDF2cy1B?oc=5",
+     "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
+     "time": "2026-12-21T08:37:59Z"
+    }
+   ]
+  },
   {
    "id": "a36b193cc8",
    "title": "IPL Auction: The leap of faith that brought Badal Rawat to RCB's doorstep",
@@ -211,36 +230,22 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "Youngest player at this auction: RR's INR 2.6 Cr bid for 17-year-old Vikalp Tiwari",
-   "by": "IPL",
+   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
+   "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-16T08:41:00Z",
+   "firstSeen": "2026-12-16T13:38:13Z",
    "lastUpdate": "2026-12-19T21:01:48Z",
-   "publishers": 4,
+   "publishers": 2,
    "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0pwbDJjcy1RbHkxc2xDSGxIV2x0VnJhWW1hSUlxaUM2bWRpNUljdGlDdFNZamw2QkliZld5bWtWeGV3ZnpyODJPa2lDWGl1Tmw0ZkFnZE0teGRBc19NR1FTWmk3ZXdSelN2aS0zc2thQkRxOGZsUGNrOXJsX3I1Zms0Nm0waE5DZDFEeFdCdllIdDN3d3JNM2FrS0NsSnphQjdvVmtvSklsRXV1elRYNjFsa1JLQlFj?oc=5",
-     "title": "Youngest player at this auction: RR's INR 2.6 Cr bid for 17-year-old Vikalp Tiwari",
-     "time": "2026-12-16T08:41:00Z"
-    },
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
      "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
      "time": "2026-12-16T13:58:47Z"
-    },
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
-     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-     "time": "2026-12-18T05:40:00Z"
     },
     {
      "name": "Cricbuzz",
@@ -581,6 +586,27 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNYNGNBTmpfbEtHeHhkMFAzZXBsSXVJc0pOUDlrMHF0WTF5OHVmaGR1OEpXX1YzX1ZqOXpFWEQ4UUxuV2J3SFhnOUxnVGhpQlptRWxlWjhVdE0zcUtDOWFWS0JNRVpIa01SVkVfeHJIUVNyOW91WWRmbzU1bVU5RDBhdDNwRTJ1c00xbg?oc=5",
      "title": "IPL: BCCI approval obtained for RCB takeover",
      "time": "2026-12-18T06:13:28Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-18T05:40:00Z",
+   "lastUpdate": "2026-12-18T05:40:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
+     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
+     "time": "2026-12-18T05:40:00Z"
     }
    ]
   },
@@ -1126,20 +1152,11 @@
    "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
    "by": "ESPNcricinfo",
    "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T08:36:47Z",
+   "teams": [],
+   "firstSeen": "2026-12-16T15:10:28Z",
    "lastUpdate": "2026-12-16T15:10:28Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hQY2pTbmRIM2MybERKWFQydTVsVmVJeVB1UVpTVUV6Z3VsRlIwa2JnRFZMbWR6eDFYVHlJa0xwQ0ZTRXZWMmU3MFV6ZFRLaThYZ3hxV2VpRExxQ2JkV1BDbEd3N2FHZVNJVFpodTFhbmZPUTlkZnI3SC1EeFBLeFpDaFplY1B4WVV1MGZoNGp5SGxaNElMdEdidkFNN3pi?oc=5",
-     "title": "Matheesha Pathirana to MI | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T08:36:47Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -1426,27 +1443,6 @@
    ]
   },
   {
-   "id": "73e0a6d10c",
-   "title": "James Coles to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T13:38:13Z",
-   "lastUpdate": "2026-12-16T13:38:13Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3ZhTnlUT1c4NDZVMUpzTlRoMG1lTjMycjhoc1c3cUJOM0YyQURudm9LVXhsME81d0l4ckFvd0EwMWdyaUNVSXZYNVBxNHpwSlNRUTB3N1hFVmNqSHUwSDFqUGlRS1FYYlpnVXhmenpzc3RrRFlPU3UzVVRIajJrQU50X0xNWEdqQXg1T2Z5Tlk3LUJkQ3c?oc=5",
-     "title": "James Coles to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T13:38:13Z"
-    }
-   ]
-  },
-  {
    "id": "1f222e564d",
    "title": "For a cause: A unique and special bid for the IPL Opus",
    "by": "IPL",
@@ -1660,25 +1656,6 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVZUdXZMTF9OcHFVM3U2NzlUNC1scFctTXN6M3N4MHg5eUNjMXQ4WVFhbnBoRGpsYTB0VHpodVB3OUNnTWRRZkltVWdfYk5QTjBKeXJWMUNzMHZLWUFtVm94cXp6MXFTcko1SE5VNUp5SFNpekRLMm95UDZvYnhaX0FuWU1Ha3ktaGdldGlQczhjUEttVzRsWGFEMDlwbkE0Q05GT1RGX1lsd1ZZTUVOM2h6aWI?oc=5",
      "title": "IPL and WPL are the two biggest cricket leagues in the world: Mr Devajit Saikia",
      "time": "2026-12-16T12:09:00Z"
-    }
-   ]
-  },
-  {
-   "id": "2cb9e24626",
-   "title": "Teams | TATA IPL Auction",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T11:34:00Z",
-   "lastUpdate": "2026-12-16T11:34:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bazd2dHNaMDBCd0pfSHh4QnoxTDhCT0RfMkgzNWsyTHI1WlRUVVhpdTJTZWJ4NXoyYmQ2TW1VYTl0VU10ZXgtRFRDOGNGcjJDNGNJ?oc=5",
-     "title": "Teams | TATA IPL Auction",
-     "time": "2026-12-16T11:34:00Z"
     }
    ]
   }
