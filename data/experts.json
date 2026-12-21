@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-21T10:16:50Z",
+ "generatedAt": "2026-12-21T11:19:17Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "GWWsDI0Is2U",
+   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
+   "channel": "R Ashwin",
+   "published": "2026-12-21T11:03:49+00:00",
+   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
+   "teams": [
+    "SRH"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "sP-G3jYrAsI",
    "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
@@ -497,19 +510,6 @@
    "url": "https://www.youtube.com/watch?v=WNEm9Cm5W7o",
    "teams": [
     "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "lt0qOcJP0GI",
-   "title": "MI Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T16:33:59+00:00",
-   "url": "https://www.youtube.com/watch?v=lt0qOcJP0GI",
-   "teams": [
-    "MI"
    ],
    "players": [],
    "kind": "expert",
