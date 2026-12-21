@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T13:54:31Z",
+ "generatedAt": "2026-12-21T14:25:43Z",
  "windowDays": 5,
  "counts": {
-  "official": 22,
   "reported": 36,
-  "unconfirmed": 11,
-  "analysis": 4
+  "official": 20,
+  "unconfirmed": 9,
+  "analysis": 3
  },
  "feeds": [
   {
@@ -45,6 +45,35 @@
   }
  ],
  "stories": [
+  {
+   "id": "62a715ab44",
+   "title": "Ben Stokes to lead KKR in IPL 2027",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "RCB",
+    "KKR"
+   ],
+   "firstSeen": "2026-12-16T14:58:46Z",
+   "lastUpdate": "2026-12-21T14:15:00Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWd3NlRhQWZDZUpySVNTUGlrOEZjOXlBUmdsRGtKODdpN0hVZ0poakRKUHBad0pmZE9MVEtsNzdlb0g3WE5NV1g5ZDlWbFVDcnpKaE9QaUtfV3MySlBtaERhZHdZd1ZrVEd2V2VLR01FbHR1Y0o2TnI1dDMyRkEzOGtUN1NGdGxCWnE5OEF1bkJPRmxmSlRSZDFDa0JxSzJxdThfZHhSa3ZldUtp?oc=5",
+     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+     "time": "2026-12-16T14:58:46Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
+     "title": "Ben Stokes to lead KKR in IPL 2027",
+     "time": "2026-12-21T14:15:00Z"
+    }
+   ]
+  },
   {
    "id": "8f8e48a29f",
    "title": "Our Tigers for IPL 2027",
@@ -93,24 +122,17 @@
    ]
   },
   {
-   "id": "73e0a6d10c",
-   "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-   "by": "Rajasthan Royals",
-   "status": "official",
+   "id": "6064d3e42e",
+   "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
+   "by": "Cricbuzz",
+   "status": "reported",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-16T13:58:47Z",
+   "firstSeen": "2026-12-16T16:11:36Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFE4bmZVYkJuMTZaRTQ0SlJ3M2tNemlzdElQYzRrc19EZDFpd2xoVVBnOGwxWHNnalgwWjhVUXBhZHVYUlVhN2xpaWNmWXpKQndlWThma01NM1FmT1IwX0NBS0Y5ZmRwbnJKcHlGcTJ5bGZWMG5vMTBRRWlnLVVsTFJGX1Z6WHBJb09NRjJaY1FmR25QNU51cTFmUmFmUEJWZ2lUaEVmUXlFdw?oc=5",
-     "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
-     "time": "2026-12-16T13:58:47Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -420,6 +442,34 @@
    ]
   },
   {
+   "id": "73e0a6d10c",
+   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-18T05:40:00Z",
+   "lastUpdate": "2026-12-19T13:08:09Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
+     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
+     "time": "2026-12-18T05:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
+    }
+   ]
+  },
+  {
    "id": "57f52c4f4e",
    "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -673,27 +723,6 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNYNGNBTmpfbEtHeHhkMFAzZXBsSXVJc0pOUDlrMHF0WTF5OHVmaGR1OEpXX1YzX1ZqOXpFWEQ4UUxuV2J3SFhnOUxnVGhpQlptRWxlWjhVdE0zcUtDOWFWS0JNRVpIa01SVkVfeHJIUVNyOW91WWRmbzU1bVU5RDBhdDNwRTJ1c00xbg?oc=5",
      "title": "IPL: BCCI approval obtained for RCB takeover",
      "time": "2026-12-18T06:13:28Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-18T05:40:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
-     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-     "time": "2026-12-18T05:40:00Z"
     }
    ]
   },
@@ -1075,25 +1104,6 @@
    ]
   },
   {
-   "id": "6064d3e42e",
-   "title": "How Nahid Rana came in late, and earned big in the IPL auction",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T16:11:36Z",
-   "lastUpdate": "2026-12-16T16:11:36Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2tnaXVxV3NYbjNtS3JjeXJzTzRqZmZXUUhkN2NYcFlxbVhFREFUaVJfU1dUaWt4ZFpnNXNqS016YndLVmxQZXk4SElHdVpkdXM5WDFEVjdRMlRJYzcyM3pYdldUc0xNbGVrNHg3QmMySGw0bmFSWkZNVFk5Nkk4SHhEZnRIQlJhVHNxdy1JekwyTGtzZ1IxVkJneWJ3NEdLNWtTN3ByYjB1dw?oc=5",
-     "title": "How Nahid Rana came in late, and earned big in the IPL auction",
-     "time": "2026-12-16T16:11:36Z"
-    }
-   ]
-  },
-  {
    "id": "9eee80ca3b",
    "title": "How Sonny Baker became the IPL's highest-paid Englishman",
    "by": "ESPNcricinfo",
@@ -1296,27 +1306,6 @@
    ]
   },
   {
-   "id": "62a715ab44",
-   "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-16T14:58:46Z",
-   "lastUpdate": "2026-12-16T14:58:46Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWd3NlRhQWZDZUpySVNTUGlrOEZjOXlBUmdsRGtKODdpN0hVZ0poakRKUHBad0pmZE9MVEtsNzdlb0g3WE5NV1g5ZDlWbFVDcnpKaE9QaUtfV3MySlBtaERhZHdZd1ZrVEd2V2VLR01FbHR1Y0o2TnI1dDMyRkEzOGtUN1NGdGxCWnE5OEF1bkJPRmxmSlRSZDFDa0JxSzJxdThfZHhSa3ZldUtp?oc=5",
-     "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-     "time": "2026-12-16T14:58:46Z"
-    }
-   ]
-  },
-  {
    "id": "ca92d21990",
    "title": "TATA IPL Player Auction 2027 - Kolkata Knight Riders",
    "by": "IPL",
@@ -1439,86 +1428,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVm9tdnYybFpfSXhPNlNKWGhEUXJIRmFYZ1lhVG5mLVJKNldGOHFCQkhtU1Z0Zld1QjRyNEFSU1ZZamFVa1ljRk5hLXQxNHpjSVIwejRwZVNleTZXb3d2MDJVb1JFVzJRUGdfNTFTblZSSndqWVhKempUdWNpOGd1RmN6Z3dnZC05bVE?oc=5",
      "title": "TATA IPL Player Auction 2027 - Gujarat Titans",
      "time": "2026-12-16T14:26:00Z"
-    }
-   ]
-  },
-  {
-   "id": "c9ac957950",
-   "title": "TATA IPL Player Auction 2027 - Delhi Capitals",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-16T14:24:00Z",
-   "lastUpdate": "2026-12-16T14:24:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeVZnNFlfa29SQlFCVmVqbWZtYTIxZ1hKNFZMbi1nQjNrTVpkdk53V1VzbEdCbkFabmFwaDE4WVdMaVJ1U1lEaHNNa01BeTdtTUJMd1pWUHJHc3BGWV9xSHliWjRKaGFkX0syOTlJbS1OWWhudS1kS08yQzZRMGpwTFYyNnFHTGMtQVE?oc=5",
-     "title": "TATA IPL Player Auction 2027 - Delhi Capitals",
-     "time": "2026-12-16T14:24:00Z"
-    }
-   ]
-  },
-  {
-   "id": "eae59459a6",
-   "title": "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T14:16:40Z",
-   "lastUpdate": "2026-12-16T14:16:40Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUF6YmNFRXcyajU2NHdvWXNhVWV6NlVpY1hlc19mY0xmajQ2eFVjV0F0SDhoWlc3cTh3WTF0VElwdm0wY29UaWZDbUN0a2RvTmpLbVltUnFXUTFwbi1sTWtiZkt5dXdzZzlXVXd1OVBPRl83M0pGZ3pVQVhlRlNHSTF1V0QxMEI2WE10RlFHRnpFUjhPRGRteUs4TkhmdzVIdFg0UUp4UGI2Q1Z0NHJkSGhwaTRnenY0bjBOd1RUMm0zVk8zVmhpbXBZYzFSbTg?oc=5",
-     "title": "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
-     "time": "2026-12-16T14:16:40Z"
-    }
-   ]
-  },
-  {
-   "id": "236253d350",
-   "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "SRH"
-   ],
-   "firstSeen": "2026-12-16T14:02:06Z",
-   "lastUpdate": "2026-12-16T14:02:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2t3LU1YRHFaQXBpUkdYcWQySXRFUjhMYzVvODBuZW5VSHNNb2RxbU1lbDZuRGRmMklqeXh4OVF5MDZJeWF5UnVDWDY1T1RwOVpBeE40bGdvckJfaEF0eGVzWTVVSGJTUFA2VWZ0dlp0Z1prTGpQUHJBNjQtNzdwci1VVUhkcUlVT0ZQSTRZMi1wX1lUcE1Nc1NKZUxUeUE?oc=5",
-     "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-     "time": "2026-12-16T14:02:06Z"
-    }
-   ]
-  },
-  {
-   "id": "0934b60d87",
-   "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T14:01:20Z",
-   "lastUpdate": "2026-12-16T14:01:20Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
-     "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-     "time": "2026-12-16T14:01:20Z"
     }
    ]
   }
