@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T11:50:14Z",
+ "generatedAt": "2026-12-21T12:21:28Z",
  "windowDays": 5,
  "counts": {
-  "official": 24,
-  "reported": 38,
+  "reported": 40,
+  "official": 23,
   "unconfirmed": 12,
   "analysis": 5
  },
@@ -21,7 +21,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 86
+   "items": 85
   },
   {
    "feed": "cricinfo",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "01aa06ed6f",
+   "title": "Nicholas Pooran named LSG captain for IPL 2027",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-21T12:14:59Z",
+   "lastUpdate": "2026-12-21T12:18:23Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+     "title": "Nicholas Pooran named LSG captain for IPL 2027",
+     "time": "2026-12-21T12:18:23Z"
+    }
+   ]
+  },
   {
    "id": "73e0a6d10c",
    "title": "RR buys in IPL 2027 auction: Nahid Rana, James Coles and Vikalp Tiwari headline Rajasthan Royals’ list",
@@ -89,6 +110,27 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVE5TajV1TnhMVkhxSjBVcGZPNUVJZmFNdUx1N0RWeFRfSzZSbmxuV2pnWE9nQ05TaURWSFJrNE5XSzlYeFBDbXIwTkFEZHc0X24tc05kTHI4WUE0U1Rtdm1wN0lseXRrdmlzczBHUlJDRmNjZXIwUXJlUHM5ZTFhNmhLVkNxeVhDOFhwOE9OVUFoQlAyUi1JRWc4OVU1V2puUGc?oc=5",
      "title": "BCCI shares 1188-player replacement list with IPL teams",
      "time": "2026-12-21T09:40:58Z"
+    }
+   ]
+  },
+  {
+   "id": "019abc4018",
+   "title": "Former CSK physio Tommy Simsek in contention for India role",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "CSK"
+   ],
+   "firstSeen": "2026-12-21T08:57:31Z",
+   "lastUpdate": "2026-12-21T08:57:31Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2hRNlhDT0ZQZXdlRFd6dnZ2V3FpRHc5UkM1TUdyUUROOEZ4blBSTklONlExdTBZMHZxak4ySzBpUkJ4VTlscW5HYlNPeXlLd3hxc3kyd2NYX25wUjd6dVRBWExza05TV3hDMkFhODNNOG5OVWxPN0xtMmZmS0R0WlhCN1RHaEpYUnY5QXFQLWFOazl1WjFNUEhrUlU3b2NEZjNtVEZzVQ?oc=5",
+     "title": "Former CSK physio Tommy Simsek in contention for India role",
+     "time": "2026-12-21T08:57:31Z"
     }
    ]
   },
@@ -1609,27 +1651,6 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
      "title": "MI LIVE BLOG: IPL Auction 2027, Pathirana, Jhathavedh, Rahul...Aale Re!",
      "time": "2026-12-16T12:30:19Z"
-    }
-   ]
-  },
-  {
-   "id": "2fd5886bbf",
-   "title": "Behind a record bid & MI’s blueprint ft. Akash Ambani",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T12:23:00Z",
-   "lastUpdate": "2026-12-16T12:23:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmpKUDUzRC1Bbm5QQ004OUxJM1lrRjV2Si1aVEZraTJtZTdqdWpnOUFzeERpZm1nS1JxSGVZWXlKX2xIaDJvSXh4M0tWRFhrUGQwVVZrSjYyOUpnMnJhNS1adTZKSkJ4dHhuMXZuc1NjNjQycHk5SkdDdnk0RWZkU3RKallORWpnRGc?oc=5",
-     "title": "Behind a record bid & MI’s blueprint ft. Akash Ambani",
-     "time": "2026-12-16T12:23:00Z"
     }
    ]
   }
