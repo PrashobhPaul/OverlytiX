@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T17:00:55Z",
+ "generatedAt": "2026-12-21T17:32:09Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
-  "official": 12,
+  "official": 11,
   "unconfirmed": 4,
   "analysis": 1
  },
@@ -40,8 +40,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -1061,25 +1061,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
      "title": "How Sonny Baker became the IPL's highest-paid Englishman",
      "time": "2026-12-16T18:36:12Z"
-    }
-   ]
-  },
-  {
-   "id": "a6ae6c9d1d",
-   "title": "Top Uncapped Buys in TATA IPL Auction 2027",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-16T17:16:00Z",
-   "lastUpdate": "2026-12-16T17:16:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenc4ajRscmNkMVlJN0xRUTVZbHpfTGZybWRRYTQxcGJCZHB5OHhVMGdaMVlwd2R4czBVUXhYbTNYV2VrSTBXR0lqWnFCSFJUaUR1c3dBUk8wd21hOGw4MDk1RlQtcXpPY2JEX0p0LVV3em13YWp3enZKNDhuMWNJU0lwVFZpQlVV?oc=5",
-     "title": "Top Uncapped Buys in TATA IPL Auction 2027",
-     "time": "2026-12-16T17:16:00Z"
     }
    ]
   }
