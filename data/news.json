@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:32:09Z",
+ "generatedAt": "2026-12-21T18:02:50Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
@@ -35,8 +35,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
