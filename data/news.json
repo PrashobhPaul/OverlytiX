@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T14:57:00Z",
+ "generatedAt": "2026-12-21T15:27:44Z",
  "windowDays": 5,
  "counts": {
-  "reported": 36,
+  "reported": 34,
   "official": 14,
-  "unconfirmed": 9,
-  "analysis": 3
+  "unconfirmed": 6,
+  "analysis": 2
  },
  "feeds": [
   {
@@ -51,10 +51,9 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
-    "RCB",
     "KKR"
    ],
-   "firstSeen": "2026-12-16T14:58:46Z",
+   "firstSeen": "2026-12-21T14:15:00Z",
    "lastUpdate": "2026-12-21T14:24:49Z",
    "publishers": 2,
    "sources": [
@@ -1180,128 +1179,6 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
      "title": "MI LIVE BLOG: IPL Auction 2027",
      "time": "2026-12-16T15:41:46Z"
-    }
-   ]
-  },
-  {
-   "id": "82efa03f80",
-   "title": "IPL 2027 Auction: How the teams fared - Part II",
-   "by": "Cricbuzz",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T15:19:42Z",
-   "lastUpdate": "2026-12-16T15:19:42Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmsybmlzaTR1RkFfbVU5N1E2QXJ2NEhmMXhjRHJIYVNlaUU0QlhiTjA2ZGVxNVdlNFVOUDQtU1luNllxbnlOOFZuem95Nm9EWVU0dnMtbjB6bmVyNWxqdnN2SjNzQU5Xb2lZRzlfa2hpbUxZMUo0OWU1NWlCQmp4Vi1JYkgxaUJiNnF6SUE0aFkySWc?oc=5",
-     "title": "IPL 2027 Auction: How the teams fared - Part II",
-     "time": "2026-12-16T15:19:42Z"
-    }
-   ]
-  },
-  {
-   "id": "a446983487",
-   "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T15:18:24Z",
-   "lastUpdate": "2026-12-16T15:18:24Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnhOY0E2aXBVUEQ1RDU2VGI0T21oV05RaWZnWWI1TEg5LTRlYjlNclo0V1dLTU9RSUlobkdtQXRQT0QzMjRNVDBWdkgtQjlCd21hU1hzeVNDNFR6d2gtbHVjWDJVUXJCZFBnMGRqcU9UQS1ueGg3R2lNOU5nQ1VlWWFwOWUta2t4aUJtY1BvZ1VoVF93Z21IdjAxdTA5QlZRTG1XY1ZvbGNmNUczLWc?oc=5",
-     "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-     "time": "2026-12-16T15:18:24Z"
-    }
-   ]
-  },
-  {
-   "id": "1e4b5cf6bb",
-   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "DC"
-   ],
-   "firstSeen": "2026-12-16T15:16:06Z",
-   "lastUpdate": "2026-12-16T15:16:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTklBdVM4YllQZGE0ejBvNkR2VDhGX0R3LUc0RDlJTV9Jci13X1l4Tnp3ZWQtUE5Wa29RN2hBdVZRRkJxWmt4b3pDVEVKNGwwS1VhdlpDZWdiSWdFOVpoVmxmMU9qbHRWRmFZWmlXcnJPdUpsRldWWEJrTUl6eG1COG83M0RITDljRnE2SWZHZTNLTUhGN1ZfemtHVHR0c204THZ3TWlWcmRuNzBEbFNz?oc=5",
-     "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-     "time": "2026-12-16T15:16:06Z"
-    }
-   ]
-  },
-  {
-   "id": "7bd272aabc",
-   "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-16T15:10:28Z",
-   "lastUpdate": "2026-12-16T15:10:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
-     "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-     "time": "2026-12-16T15:10:28Z"
-    }
-   ]
-  },
-  {
-   "id": "99c0d156db",
-   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-16T15:03:26Z",
-   "lastUpdate": "2026-12-16T15:03:26Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0d4dUF5LWNlLTk0dEZuSmMzTVkyRlR3V1VNSm5sbkhzWHdBOUduZ0ctd2dqMm5FWmFwRUxWb2hGOWtNdXRKN28ySThkZTByaTl1SjdOZTJ0bVFETUFuei1ibUNlVzFCLXliVDJ4OTRGMnJNd3VsaVRtSDgybXlrV0RlQXZqWkpXTUF4bXVFQ3lGU1RSa2VhVXRGeTRkUkQyTjlOX2JB?oc=5",
-     "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-     "time": "2026-12-16T15:03:26Z"
-    }
-   ]
-  },
-  {
-   "id": "ba07097e70",
-   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-16T15:00:30Z",
-   "lastUpdate": "2026-12-16T15:00:30Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZC1KdENfZjJPQV85N0wyazNQeHM2X2syWVhJRFN3UWZsTGhwTEVmUzlGSkRPUXQ4dTJSU2xUVU1iTnpROXZxeGt4SDRMazF0bWVMNlhYOGlick93eXpvbkZ4RXZOSWNCbzFEbmxPVndKMzg3RW5uNEtYMGI3a2x4R2cxRkNtUWJmbHMyczRwcUNwQldtdFA0RnZ5RVgxTXN4NkZNX2FFOFJ2bDJRUXpudQ?oc=5",
-     "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-     "time": "2026-12-16T15:00:30Z"
     }
    ]
   }
