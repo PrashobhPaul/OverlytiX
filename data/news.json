@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T19:56:43Z",
+ "generatedAt": "2026-12-21T20:27:56Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
   "official": 11,
-  "unconfirmed": 4
+  "unconfirmed": 3
  },
  "feeds": [
   {
@@ -1020,27 +1020,6 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OU2ZSMlk4YmJUM3gwWlRoUnU1VXItenBJV3EwZXhsUlU1Unc3aXRtOUVUNHdiQ1kyckFkUFRRc05EcjU5SDlVRm1DejN1aHJsV2E5a29nWVhPaGlGWHJ2U2c1RHg3R1RiUG0xSko5Yk5NdFE?oc=5",
      "title": "TATA IPL Auction 2027 Wrap",
      "time": "2026-12-17T04:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "297099476e",
-   "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-16T20:00:35Z",
-   "lastUpdate": "2026-12-16T20:00:35Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjF3SjFOYmUwUk0tNnJ6dy1admhOTkVDSXFMSnNkNjZiQUJ0RVNxVUsyNDRnWFpxSnk2Z2ozTmU0dnVCaWJyQlp0TTdsY1pwS3VVcEFnaUJpbS1ZdmpvOUVvR3hFWExTMU5fcVlOc2lHTG5DbDZFdXFpMk5fODFyeU4zNnlvNUpXVC1Zdk1xWVFYOWk3cWkxUmhleE5zREV5Z1VfcDVEYm5QMDYt?oc=5",
-     "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-     "time": "2026-12-16T20:00:35Z"
     }
    ]
   }
