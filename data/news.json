@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21T15:27:44Z",
+ "generatedAt": "2026-12-21T15:58:50Z",
  "windowDays": 5,
  "counts": {
   "reported": 34,
-  "official": 14,
-  "unconfirmed": 6,
+  "official": 12,
+  "unconfirmed": 5,
   "analysis": 2
  },
  "feeds": [
@@ -1046,6 +1046,25 @@
    ]
   },
   {
+   "id": "9eee80ca3b",
+   "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+   "by": "ESPNcricinfo",
+   "status": "analysis",
+   "teams": [],
+   "firstSeen": "2026-12-16T18:36:12Z",
+   "lastUpdate": "2026-12-16T18:36:12Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+     "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+     "time": "2026-12-16T18:36:12Z"
+    }
+   ]
+  },
+  {
    "id": "a6ae6c9d1d",
    "title": "Top Uncapped Buys in TATA IPL Auction 2027",
    "by": "IPL",
@@ -1099,86 +1118,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUthRzZRSEZfQ00yeENxMVlLMEV3d1pGVGRLMTUxb2FLeVpNR0c5NWVfVmxyVXdaeUlFU0ZZdHRJZ2FDVUZveml2VE81YW5yM3dnOUR6cDM1ai01bnZGZUg0eW5admZEdzdiRTl4eDhlWVlYM18tUEh6LXJydW1QTmFRQ29CanFpWDZBWXNhdFFSNTc4dHhkVUkxSUptOUxLRF9RZA?oc=5",
      "title": "IPL 2027 Player auction analysis Bowlers rule the roost as IPL franchises spend big in Goa",
      "time": "2026-12-16T16:42:30Z"
-    }
-   ]
-  },
-  {
-   "id": "9eee80ca3b",
-   "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-   "by": "ESPNcricinfo",
-   "status": "analysis",
-   "teams": [],
-   "firstSeen": "2026-12-16T15:58:13Z",
-   "lastUpdate": "2026-12-16T15:58:13Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
-     "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-     "time": "2026-12-16T15:58:13Z"
-    }
-   ]
-  },
-  {
-   "id": "935117ffe5",
-   "title": "Mumbai’s IPL Auction Review: ALL IN on Pathirana - Right call?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-16T15:56:49Z",
-   "lastUpdate": "2026-12-16T15:56:49Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamlVdmZYWmlsbnVNdU5IZ0hNN0JyMlVWYV93clhjZmFwZkV6dGptTXpIeVNrNWZHYjUxeUV5aUgySWljdDc3TGM4bTV2d1JMZ2diV2dLTXNRc1Z4aER3VHBuekc5LWp0eDU4Y19WYXR6Q1VoUWZSMmlYUTNUS1ZmTTVXdzBULTJRRzZ4dG9DMU1LaGtUVTVvQjNkWGVkSkI3RDY4QQ?oc=5",
-     "title": "Mumbai’s IPL Auction Review: ALL IN on Pathirana - Right call?",
-     "time": "2026-12-16T15:56:49Z"
-    }
-   ]
-  },
-  {
-   "id": "737ddbe633",
-   "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
-   "by": "Home of Gujarat Titans",
-   "status": "official",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-16T15:45:59Z",
-   "lastUpdate": "2026-12-16T15:45:59Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Home of Gujarat Titans",
-     "site": "gujarattitansipl.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnhFMXFsVkR6YlNWSi14Sl9RUmFXWGQzQnJxWlcyblVUYVVLSE9XeEN0QnlHX05mYUU2d01JODkxN2V3M25oZXhpSF9aTGxXLWJ2S01YYmJjOXpsUXo3YjUzMGhlTXVDWFlKcUNuTTlXRlotOE9ZdG1mNjh3a2d6NkkycjN5QnFJTUpmNXljdXBSaTQ?oc=5",
-     "title": "Gujarat Titans TATA IPL 2027 Auction: GT Sign Anrich Nortje, Two Indian Players",
-     "time": "2026-12-16T15:45:59Z"
-    }
-   ]
-  },
-  {
-   "id": "7980ef50eb",
-   "title": "MI LIVE BLOG: IPL Auction 2027",
-   "by": "Mumbai Indians | Official website",
-   "status": "official",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-16T15:41:46Z",
-   "lastUpdate": "2026-12-16T15:41:46Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Mumbai Indians | Official website",
-     "site": "mumbaiindians.com",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqZTFTblZTQ0FlcUtTTTR6bkdoUmVMUDRSVE9YT3BYejJkejRtdmExMUdqT25aQ09hVThBZTNuRTd2bHdzY1huUEtsNnlGd0Y3N05kTHNmMmxjUF9yeEZ6bUFJOUg5U0FfRjZRMnROcVhtQQ?oc=5",
-     "title": "MI LIVE BLOG: IPL Auction 2027",
-     "time": "2026-12-16T15:41:46Z"
     }
    ]
   }
