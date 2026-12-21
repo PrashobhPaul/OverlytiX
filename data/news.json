@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T06:38:59Z",
+ "generatedAt": "2026-12-21T07:40:48Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
-  "official": 27,
+  "reported": 36,
+  "official": 26,
   "unconfirmed": 13,
   "analysis": 5
  },
@@ -36,7 +36,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "feed": "google-official",
@@ -45,6 +45,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "a36b193cc8",
+   "title": "IPL Auction: The leap of faith that brought Badal Rawat to RCB's doorstep",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-21T07:14:34Z",
+   "lastUpdate": "2026-12-21T07:14:34Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmdUdEw0TG1hdERHaThyS29IQ2p1TGpOQTBKTXItbm5zeG54dEphWkQtb2hVbzByRkxQTHpMa0lHUDF3TDFnNU1NU0pMREMwc2RhQ1dPOThEVVN2N3Vad2JwN1N5NklLRURRWC02LTFOYkVvMzMwYjJkVm94SGJadTZUc0VmbE56Wnd2MFdQQl9WSVRwWkJrZTh3NFlfbDhBWmhRZWRMSQ?oc=5",
+     "title": "IPL Auction: The leap of faith that brought Badal Rawat to RCB's doorstep",
+     "time": "2026-12-21T07:14:34Z"
+    }
+   ]
+  },
   {
    "id": "63a2976994",
    "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
@@ -273,23 +294,16 @@
   },
   {
    "id": "57f52c4f4e",
-   "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-   "by": "IPL",
-   "status": "official",
+   "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-16T07:28:00Z",
+   "firstSeen": "2026-12-19T11:55:20Z",
    "lastUpdate": "2026-12-19T11:55:20Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcDcxVldyTU9XbmZ0MHB2SjJyRjVEcUl6LVJIMVd4MVktUzgxdkZuN2lsR2hYeE5QdEhWV0RINnJNNDBDRDdWOEh3YVN6R1c0eDNyNGpXbk5IanBvb0JBQVMwYnRaTk1QLWFQaC1YVFNqT0NMVHVGQVJ3c2RCWlJvM1VRVHl0allGdkwwWmNtanV2V29abWc?oc=5",
-     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-     "time": "2026-12-16T07:28:00Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
@@ -1672,27 +1686,6 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bazd2dHNaMDBCd0pfSHh4QnoxTDhCT0RfMkgzNWsyTHI1WlRUVVhpdTJTZWJ4NXoyYmQ2TW1VYTl0VU10ZXgtRFRDOGNGcjJDNGNJ?oc=5",
      "title": "Teams | TATA IPL Auction",
      "time": "2026-12-16T11:34:00Z"
-    }
-   ]
-  },
-  {
-   "id": "8cceea8c21",
-   "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-16T11:19:14Z",
-   "lastUpdate": "2026-12-16T11:19:14Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDNJS2NqOWRjUUZnX29Pd1RuQ1NkTUFld1RJT042RGI4bDI3bEVCRV9KTjRKM3Y5ZzJVSWZTbUJhT3djbmt1ZGJjQTc1VzRESFJoMmZPbllOLVZjMGZyb0JRa2V6QmRtekdLcVdsTC11WFA5VVFCbS0xSkRBN2tHb1NaQkZIQjQ1Y1dpWVFKRFdaOGRpRGp3V0oxYw?oc=5",
-     "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-16T11:19:14Z"
     }
    ]
   }
