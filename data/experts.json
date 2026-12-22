@@ -1,248 +1,9 @@
 {
- "generatedAt": "2026-12-22T05:46:12Z",
+ "generatedAt": "2026-12-22T06:17:16Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
- "items": [
-  {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
-   "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "hfxDzdwe_rs",
-   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T07:59:27+00:00",
-   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
-   "teams": [],
-   "players": [
-    "James Coles"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "lBtboWWKf68",
-   "title": "THAGGEDHE LE! SRH Build a Formidable Squad at IPL Auction | Can They Win IPL 2027?",
-   "channel": "R Ashwin",
-   "published": "2026-12-18T17:35:58+00:00",
-   "url": "https://www.youtube.com/watch?v=lBtboWWKf68",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "7iq2FyDHHv0",
-   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T13:08:43+00:00",
-   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "wQ_hkDJ3zng",
-   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T11:59:46+00:00",
-   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "n_2suAipEJg",
-   "title": "Harsha Bhogle on GT's auction requirement",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:55:28+00:00",
-   "url": "https://www.youtube.com/watch?v=n_2suAipEJg",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "c8xOY6tXIgc",
-   "title": "Harsha Bhogle on KKR's auction plans",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:48:57+00:00",
-   "url": "https://www.youtube.com/watch?v=c8xOY6tXIgc",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "AN5-FwnxW7Y",
-   "title": "Harsha Bhogle on LSG leadership",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-15T08:43:09+00:00",
-   "url": "https://www.youtube.com/watch?v=AN5-FwnxW7Y",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "47-72vrMoR4",
-   "title": "Harsha Bhogle on DC and RR's IPL 2027 auction hopes",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-14T16:54:21+00:00",
-   "url": "https://www.youtube.com/watch?v=47-72vrMoR4",
-   "teams": [
-    "DC",
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "SyZyNzs1jac",
-   "title": "Harsha Bhogle on the CSK reset",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-14T12:25:44+00:00",
-   "url": "https://www.youtube.com/watch?v=SyZyNzs1jac",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "LlU-FyMVrXM",
-   "title": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-13T12:30:19+00:00",
-   "url": "https://www.youtube.com/watch?v=LlU-FyMVrXM",
-   "teams": [
-    "KKR",
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "5kfhjnIyLRg",
-   "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-12T15:44:18+00:00",
-   "url": "https://www.youtube.com/watch?v=5kfhjnIyLRg",
-   "teams": [],
-   "players": [
-    "Ashwin Hebbar"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "TsCRcwa8NLs",
-   "title": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-12T14:20:54+00:00",
-   "url": "https://www.youtube.com/watch?v=TsCRcwa8NLs",
-   "teams": [
-    "CSK",
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "oc3Y0umlSUU",
-   "title": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-11T11:52:18+00:00",
-   "url": "https://www.youtube.com/watch?v=oc3Y0umlSUU",
-   "teams": [
-    "MI",
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "R_wgT6qzEhg",
-   "title": "CSK Pre-Auction Huddle | Episode Drops Today! | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T18:37:41+00:00",
-   "url": "https://www.youtube.com/watch?v=R_wgT6qzEhg",
-   "teams": [
-    "CSK"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "WNEm9Cm5W7o",
-   "title": "GT Pre-Auction Huddle | Episode Drops Tomorrow | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-10T17:28:20+00:00",
-   "url": "https://www.youtube.com/watch?v=WNEm9Cm5W7o",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "3iqIoznTUUc",
-   "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-10T13:40:34+00:00",
-   "url": "https://www.youtube.com/watch?v=3iqIoznTUUc",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  }
- ],
+ "items": [],
  "teams": {
   "CSK": [
    {
@@ -438,18 +199,18 @@
  "channels": [
   {
    "channel": "Cricbuzz",
+   "ok": true,
+   "uploads": 15
+  },
+  {
+   "channel": "R Ashwin",
    "ok": false,
    "error": "HTTP Error 503: Service Unavailable"
   },
   {
-   "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 21
-  },
-  {
    "channel": "Harsha Bhogle",
-   "ok": true,
-   "uploads": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Ashwath Bobo",
