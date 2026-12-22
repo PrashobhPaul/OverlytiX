@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:29:35Z",
+ "generatedAt": "2026-12-22T07:54:48Z",
  "windowDays": 5,
  "counts": {
   "reported": 32,
@@ -72,7 +72,7 @@
     "RR"
    ],
    "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-22T00:33:48Z",
+   "lastUpdate": "2026-12-22T05:57:15Z",
    "publishers": 3,
    "sources": [
     {
@@ -92,9 +92,9 @@
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0xlTlM0WGN5WFFnWk1sRTd4SWJhZlhPVW5zanZVQUM2SVZJa0lPYzY0SFROV2FfMFdqOWt2MTJ3SWJqSkhUb0x5RGZTQUdpY1hCRWE2RVBBNkN1VS1zVVBrME9QdHVsMHNqNTJ0VDRxbV9WU21rWUh1Z3ZNd1gzQQ?oc=5",
-     "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
-     "time": "2026-12-22T00:33:48Z"
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVktPUC1JLXZ4YTRCZTBkRmx1RHJnS093TW85ZWxhYWdBekJDY0lVeEw5aXhuMUJ6MFRJUkNDeHJOSFZJekJEYXZ6dFM1SzBSV29sSkRLRmpJTGtmX2ozc1FnakdCVzlKUEdqUlQ3WFVyWXE1T3pFbzQxZ2p3WjMwRGpaRWwwdw?oc=5",
+     "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
+     "time": "2026-12-22T05:57:15Z"
     }
    ]
   },
