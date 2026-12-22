@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T12:09:51Z",
+ "generatedAt": "2026-12-22T12:40:48Z",
  "windowDays": 5,
  "counts": {
-  "reported": 31,
   "official": 10,
+  "reported": 31,
   "unconfirmed": 3
  },
  "feeds": [
@@ -45,25 +45,6 @@
  ],
  "stories": [
   {
-   "id": "abaa5ed281",
-   "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-22T07:18:45Z",
-   "lastUpdate": "2026-12-22T07:18:45Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXBQV3pZaHVPWWg3d20zZkxZXzZ3b295eU80WURndEd5T1BUdDlfaG8zeFBkQ2R0aVNTRFA3VnNlS0tpaGNNSUFQajUwMlRaYm4ySFdvWGN3TGtkV2hRSmdzWUZldFFuclUzMFpUSHhGVldLTmlsOS00SDBuZmtQVWJfWnQyZ0ZieE14Sm0xeDE?oc=5",
-     "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
-     "time": "2026-12-22T07:18:45Z"
-    }
-   ]
-  },
-  {
    "id": "73e0a6d10c",
    "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
@@ -72,7 +53,7 @@
     "RR"
    ],
    "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-22T05:57:17Z",
+   "lastUpdate": "2026-12-22T10:33:47Z",
    "publishers": 3,
    "sources": [
     {
@@ -92,9 +73,28 @@
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0xlTlM0WGN5WFFnWk1sRTd4SWJhZlhPVW5zanZVQUM2SVZJa0lPYzY0SFROV2FfMFdqOWt2MTJ3SWJqSkhUb0x5RGZTQUdpY1hCRWE2RVBBNkN1VS1zVVBrME9QdHVsMHNqNTJ0VDRxbV9WU21rWUh1Z3ZNd1gzQQ?oc=5",
-     "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
-     "time": "2026-12-22T05:57:17Z"
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYejB0Z2FsYk01cHRfOHQ5ZXMzVmhkcGYzczlrRTZvZEtVcXJWZXhCc1lmbnBXbEpnZjFRV2FSeXBmdXJTRE00N0V4Qnh5cGl3ZGhUV1YzeG1ZeVFmaWY2YjFCc1VwZTZxOW40Z0c2TEdSZHcxQ3lMN3dFd0g?oc=5",
+     "title": "James Coles IPL Career Profile & Stats | RR 2027",
+     "time": "2026-12-22T10:33:47Z"
+    }
+   ]
+  },
+  {
+   "id": "abaa5ed281",
+   "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-22T07:18:45Z",
+   "lastUpdate": "2026-12-22T07:18:45Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXBQV3pZaHVPWWg3d20zZkxZXzZ3b295eU80WURndEd5T1BUdDlfaG8zeFBkQ2R0aVNTRFA3VnNlS0tpaGNNSUFQajUwMlRaYm4ySFdvWGN3TGtkV2hRSmdzWUZldFFuclUzMFpUSHhGVldLTmlsOS00SDBuZmtQVWJfWnQyZ0ZieE14Sm0xeDE?oc=5",
+     "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
+     "time": "2026-12-22T07:18:45Z"
     }
    ]
   },
