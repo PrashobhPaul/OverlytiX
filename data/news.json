@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T12:40:48Z",
+ "generatedAt": "2026-12-22T13:43:06Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
-  "reported": 31,
+  "reported": 30,
   "unconfirmed": 3
  },
  "feeds": [
@@ -29,8 +29,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -924,27 +924,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0g5SFBJYnlTWk42Y1ppZGVCTWpWQjJkeVNHcUV0a2RWYnN2amd2eXdTVGRrN1d4c08ycWFBaHNQVnUtSTIwYUVjdVFqcHJhc29KWDRVYWlsUVl0ZHFzamh6NW1jbFV6WExIN1ZfTmZzQjlTNnJmS1BURmNzNndxN1JYMkMxMkNwWmQ4dEd3?oc=5",
      "title": "IPL 2027 news Liam Livingstone confirms IPL retirement",
      "time": "2026-12-17T14:13:01Z"
-    }
-   ]
-  },
-  {
-   "id": "693c9d8f53",
-   "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "PBKS"
-   ],
-   "firstSeen": "2026-12-17T13:25:41Z",
-   "lastUpdate": "2026-12-17T13:25:41Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODk2bTJvcmM4SWZ1ZER3XzNlV24wNkZzYUJxUmNOWTh2cGdBYW5oaWhGSnNrcGc1b2lRS08wYmlibno3UlRFNGtCbG83VU85UU5ObkR1MTl4SHp0aXpUY2VQYTZDQVB1dVZGUmE5dEhtLTgxQVJPbzZhM1FuWm1HS3dNLTZjbjc5Zmd4SFNQR05pVmhER3VyMDk1Z3RudkVJQkdxTFZR?oc=5",
-     "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
-     "time": "2026-12-17T13:25:41Z"
     }
    ]
   }
