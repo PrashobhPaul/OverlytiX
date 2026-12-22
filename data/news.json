@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22T05:56:16Z",
+ "generatedAt": "2026-12-22T06:27:13Z",
  "windowDays": 5,
  "counts": {
-  "official": 11,
+  "official": 12,
   "reported": 33,
   "unconfirmed": 3
  },
@@ -39,8 +39,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -787,6 +787,25 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNYNGNBTmpfbEtHeHhkMFAzZXBsSXVJc0pOUDlrMHF0WTF5OHVmaGR1OEpXX1YzX1ZqOXpFWEQ4UUxuV2J3SFhnOUxnVGhpQlptRWxlWjhVdE0zcUtDOWFWS0JNRVpIa01SVkVfeHJIUVNyOW91WWRmbzU1bVU5RDBhdDNwRTJ1c00xbg?oc=5",
      "title": "IPL: BCCI approval obtained for RCB takeover",
      "time": "2026-12-18T06:13:28Z"
+    }
+   ]
+  },
+  {
+   "id": "27a9f7c05f",
+   "title": "Sold | TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-18T06:08:40Z",
+   "lastUpdate": "2026-12-18T06:08:40Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
+     "title": "Sold | TATA IPL Auction",
+     "time": "2026-12-18T06:08:40Z"
     }
    ]
   },
