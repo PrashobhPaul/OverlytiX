@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T07:54:48Z",
+ "generatedAt": "2026-12-22T08:31:54Z",
  "windowDays": 5,
  "counts": {
   "reported": 32,
-  "official": 12,
+  "official": 11,
   "unconfirmed": 3
  },
  "feeds": [
@@ -20,7 +20,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 99
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -29,8 +29,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -72,7 +72,7 @@
     "RR"
    ],
    "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-22T05:57:15Z",
+   "lastUpdate": "2026-12-22T05:57:17Z",
    "publishers": 3,
    "sources": [
     {
@@ -89,6 +89,27 @@
      "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
      "time": "2026-12-19T13:08:09Z"
     },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0xlTlM0WGN5WFFnWk1sRTd4SWJhZlhPVW5zanZVQUM2SVZJa0lPYzY0SFROV2FfMFdqOWt2MTJ3SWJqSkhUb0x5RGZTQUdpY1hCRWE2RVBBNkN1VS1zVVBrME9QdHVsMHNqNTJ0VDRxbV9WU21rWUh1Z3ZNd1gzQQ?oc=5",
+     "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
+     "time": "2026-12-22T05:57:17Z"
+    }
+   ]
+  },
+  {
+   "id": "73e0a6d10c",
+   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-22T05:57:15Z",
+   "lastUpdate": "2026-12-22T05:57:15Z",
+   "publishers": 1,
+   "sources": [
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
@@ -216,10 +237,8 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-20T20:40:55Z",
+   "teams": [],
+   "firstSeen": "2026-12-21T10:24:40Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
@@ -968,46 +987,6 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGZkZTlZVlpCSWxEcllmbHRYQnNkc0FkRkg3dnFhZGJwV29fRDVOcVpwSmV4dWZsTzM3SVZkVDlJY3JYWkpwdTVlQmpEVDJlOTdHSXVnazRtOTBleGw2OVdUV0VrVXp0TXduczF6SWlid21FWm01bEs3TVJUWUE5VnRUV3lrX3lyeS1ObUNGbWdXNHEyYURqNzBmdkNkb3FCR3Btclh4TEhXSlgzZF9RNkRra3BLdFNsYm5KTDFLWWFFZ2xpXzU1S3VR?oc=5",
      "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
      "time": "2026-12-17T08:48:02Z"
-    }
-   ]
-  },
-  {
-   "id": "97da6fecec",
-   "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-17T08:30:00Z",
-   "lastUpdate": "2026-12-17T08:30:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEtqQTJCbmlEYWtPMGNoaU9GcF9wbjZoOFVKbmxGMm51Wlc2VXNiYWRrS08tZHRkX0tCc0xDTjBtcFBnQnNpMTNVeHpOM1JqbzRWYWpSNHV2bE1ILWgxQWhYQ3hyMzRzUWFTb2xaamx4UUJJMHBDa3p3NUtqM0VSbmJFRy0wNW9Hemh3YndyQmxqQThlTXZJR1BrU3Rwdm9na1pJSTl5a1BORktaOGkxTl96Wl9tYnljMWZFS09LWGJDUHprSmc?oc=5",
-     "title": "BCCI Vice-President Mr. Rajeev Shukla reflects on a historic TATA IPL 2027 Auction in Goa",
-     "time": "2026-12-17T08:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "576f569cb5",
-   "title": "SRH Head Coach Daniel Vettori welcomes Orange Army's new signings",
-   "by": "IPL",
-   "status": "official",
-   "teams": [
-    "SRH"
-   ],
-   "firstSeen": "2026-12-17T08:15:00Z",
-   "lastUpdate": "2026-12-17T08:15:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkM5OTh4Mi1EclZHSE1BT2VjMnB4UmVpTlNjZVlVb01kbW9mM3FFZktrV2lUTFhHb2VIV21RckE5clU5VDBVMmdORGJ5cW5QdUNOMm9WX1U5am8xZTRnMWhDZ1R6WjhOOWJYSnI4SjJoUWpHZ0VfT3pfOXRjUDAxclZiQzBCM3RvOEx2NVpJTVhKSjNIbkpIYVZUN2ZZWDdsTnN3dg?oc=5",
-     "title": "SRH Head Coach Daniel Vettori welcomes Orange Army's new signings",
-     "time": "2026-12-17T08:15:00Z"
     }
    ]
   }
