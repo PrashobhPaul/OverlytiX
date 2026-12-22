@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-22T20:57:25Z",
+ "generatedAt": "2026-12-22T23:01:26Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 31,
   "official": 9,
   "unconfirmed": 3
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -29,18 +29,18 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
@@ -62,6 +62,34 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUxqWFYwSmM1ODNqX1ZTa1NGYk90Y01YSmwyYzdrWFQ3cTUwczZSVWxON3A3cGp0bmpfMUQ4SHBEQ0JpM2FXX1Z3blNwZlZuZFB2ZWM4RDVGS1U0c0VzSjhqZXpxMHFoOGk2Um1lQnVDX2p4M2FWbUhHQW1FT3RUc2w2OUdYMEExc0c1S0VHU0lhQjRha2xJMkFnUlFCSDhqcS1kbTJQTHA3MlJZRDJJ?oc=5",
      "title": "'I'll give my 100 percent': LSG's Uday Saharan ready for his IPL break",
      "time": "2026-12-22T18:57:18Z"
+    }
+   ]
+  },
+  {
+   "id": "01aa06ed6f",
+   "title": "Nicholas Pooran named LSG captain for IPL 2027",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-22T00:29:48Z",
+   "lastUpdate": "2026-12-22T14:30:11Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
+     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+     "time": "2026-12-22T00:29:48Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+     "title": "Nicholas Pooran named LSG captain for IPL 2027",
+     "time": "2026-12-22T14:30:11Z"
     }
    ]
   },
@@ -94,17 +122,10 @@
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-21T12:05:00Z",
+   "firstSeen": "2026-12-22T08:00:00Z",
    "lastUpdate": "2026-12-22T08:00:00Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
-     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-     "time": "2026-12-22T00:29:48Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "cricinfo.com",
@@ -244,10 +265,8 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-20T20:40:55Z",
+   "teams": [],
+   "firstSeen": "2026-12-21T10:24:40Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
