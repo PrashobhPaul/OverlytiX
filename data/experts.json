@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:43:07Z",
+ "generatedAt": "2026-12-22T14:14:02Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -325,32 +325,6 @@
    ],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "9v9FY9NpeVI",
-   "title": "RR’s IPL Auction Review: Nahid, Archer & Shami - best pace trio?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:10:22+00:00",
-   "url": "https://www.youtube.com/watch?v=9v9FY9NpeVI",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "QNIFiWbtRN4",
-   "title": "Dinesh Karthik reviews RCB auction! #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T14:19:51+00:00",
-   "url": "https://www.youtube.com/watch?v=QNIFiWbtRN4",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
   },
   {
    "id": "n_2suAipEJg",
