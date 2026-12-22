@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-22T09:02:54Z",
+ "generatedAt": "2026-12-22T10:36:06Z",
  "windowDays": 5,
  "counts": {
-  "reported": 32,
+  "reported": 33,
   "official": 10,
   "unconfirmed": 3
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -39,8 +39,8 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
@@ -144,6 +144,27 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
      "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
      "time": "2026-12-22T00:29:48Z"
+    }
+   ]
+  },
+  {
+   "id": "7a13feb13c",
+   "title": "Exclusive - RCB enters New Era!",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-22T00:15:52Z",
+   "lastUpdate": "2026-12-22T00:15:52Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGQ4cVZZdUpUOVRtTlVkakRKek1ERE51QTktd3ppR1JxNFFsYTl4TWJOcHVDcHVhX29fV3dvZTJpSDBvRFNSWVpQWGNlU29qdkN5bE1HNjM5eVhyRTI3SHBiakRidXZMWDZwRy1SWnI5S0ltTzNwZnZiaWJnRHA2OA?oc=5",
+     "title": "Exclusive - RCB enters New Era!",
+     "time": "2026-12-22T00:15:52Z"
     }
    ]
   },
