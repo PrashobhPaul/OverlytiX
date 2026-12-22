@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-22T23:01:26Z",
+ "generatedAt": "2026-12-22T23:32:41Z",
  "windowDays": 5,
  "counts": {
-  "reported": 31,
+  "reported": 30,
   "official": 9,
   "unconfirmed": 3
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -29,18 +29,18 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 3
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -73,7 +73,7 @@
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-22T00:29:48Z",
+   "firstSeen": "2026-12-21T16:10:56Z",
    "lastUpdate": "2026-12-22T14:30:11Z",
    "publishers": 2,
    "sources": [
@@ -111,27 +111,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYejB0Z2FsYk01cHRfOHQ5ZXMzVmhkcGYzczlrRTZvZEtVcXJWZXhCc1lmbnBXbEpnZjFRV2FSeXBmdXJTRE00N0V4Qnh5cGl3ZGhUV1YzeG1ZeVFmaWY2YjFCc1VwZTZxOW40Z0c2TEdSZHcxQ3lMN3dFd0g?oc=5",
      "title": "James Coles IPL Career Profile & Stats | RR 2027",
      "time": "2026-12-22T10:33:47Z"
-    }
-   ]
-  },
-  {
-   "id": "01aa06ed6f",
-   "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-22T08:00:00Z",
-   "lastUpdate": "2026-12-22T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFVbWM0MTdxM0NPZUJjMEdqSmVZT3lWbmFBT3IwcG92MW40U1ZOaHdDQ3A3Z3VkcnJ5MU5faGVubHo2UVhRRWZXcS0tU2ViVWRYai1IcWFfTGhoYmduLUJxdjQ1T092UEJuaGR1LU00WTlEdzhLc081VDYzWlJXMVZhQk95cGZReGF3MnNKY291U3dvTGZxQ2pDRTc4SVFkSHJqQU52eV8wdjliVWc?oc=5",
-     "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
-     "time": "2026-12-22T08:00:00Z"
     }
    ]
   },
@@ -265,8 +244,10 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-21T10:24:40Z",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-20T20:40:55Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
