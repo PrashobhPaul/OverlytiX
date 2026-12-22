@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:17:16Z",
+ "generatedAt": "2026-12-22T06:48:06Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -199,8 +199,8 @@
  "channels": [
   {
    "channel": "Cricbuzz",
-   "ok": true,
-   "uploads": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "R Ashwin",
