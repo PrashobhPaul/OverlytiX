@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:47:05Z",
+ "generatedAt": "2026-12-22T16:18:12Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
@@ -39,8 +39,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
