@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22T11:38:31Z",
+ "generatedAt": "2026-12-22T12:09:51Z",
  "windowDays": 5,
  "counts": {
-  "reported": 33,
+  "reported": 31,
   "official": 10,
   "unconfirmed": 3
  },
@@ -579,7 +579,7 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-19T11:39:16Z",
+   "firstSeen": "2026-12-19T14:52:40Z",
    "lastUpdate": "2026-12-19T14:52:40Z",
    "publishers": 1,
    "sources": [
@@ -945,48 +945,6 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODk2bTJvcmM4SWZ1ZER3XzNlV24wNkZzYUJxUmNOWTh2cGdBYW5oaWhGSnNrcGc1b2lRS08wYmlibno3UlRFNGtCbG83VU85UU5ObkR1MTl4SHp0aXpUY2VQYTZDQVB1dVZGUmE5dEhtLTgxQVJPbzZhM1FuWm1HS3dNLTZjbjc5Zmd4SFNQR05pVmhER3VyMDk1Z3RudkVJQkdxTFZR?oc=5",
      "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
      "time": "2026-12-17T13:25:41Z"
-    }
-   ]
-  },
-  {
-   "id": "2262e0c33a",
-   "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "GT"
-   ],
-   "firstSeen": "2026-12-17T12:05:56Z",
-   "lastUpdate": "2026-12-17T12:05:56Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnFBYTdwMDN2QnZHR2JycWlUa1VBYTZLOEVrRzQ5cjRrNml2RHpKSEVXWURmV1BLMDE2aW9GYWhiNnpGVDZYdGRuMWNocXVnektua0VBeDhiMjBmbk1zdkhYSmNKQ0RwRC1hS0lYMS04VUNOWU5rc2FOMkNlQllsWHdyZG10a2hHUzBhUDRpWjVicThTV1BjY2l2eWFZekV5d3NhSkRGQ2c1ODFpUDRFOFJLaTVTMFZuY0k0TFFabjNYX1pJQ0thVFM5YmM0cUZ3YlZKS2VzeHQtT0Vk?oc=5",
-     "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
-     "time": "2026-12-17T12:05:56Z"
-    }
-   ]
-  },
-  {
-   "id": "2fef272bc6",
-   "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "CSK"
-   ],
-   "firstSeen": "2026-12-17T11:39:51Z",
-   "lastUpdate": "2026-12-17T11:39:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEpQUzc2TWRGRklXdXpZMDdxRWdPM0dkSkxXSld3RmFXN19faFgtd1J3d21LUXlVeFJza0Y2aHhtaGJRYUhFMXhOc2lkdExPQWk0d2haV1MzT0xVVFdXdVFMcnQyMHo2emRXQzNfMzNyS0JwMjh5YjloM0Q0dWpnT3NwX2tpdXJ1bVZEMHZBZ0l0TUE0YzZGUg?oc=5",
-     "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
-     "time": "2026-12-17T11:39:51Z"
     }
    ]
   }
