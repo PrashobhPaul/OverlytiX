@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T08:31:54Z",
+ "generatedAt": "2026-12-22T09:02:54Z",
  "windowDays": 5,
  "counts": {
   "reported": 32,
-  "official": 11,
+  "official": 10,
   "unconfirmed": 3
  },
  "feeds": [
@@ -29,8 +29,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
@@ -237,8 +237,10 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-21T10:24:40Z",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-20T20:40:55Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
@@ -966,27 +968,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEpQUzc2TWRGRklXdXpZMDdxRWdPM0dkSkxXSld3RmFXN19faFgtd1J3d21LUXlVeFJza0Y2aHhtaGJRYUhFMXhOc2lkdExPQWk0d2haV1MzT0xVVFdXdVFMcnQyMHo2emRXQzNfMzNyS0JwMjh5YjloM0Q0dWpnT3NwX2tpdXJ1bVZEMHZBZ0l0TUE0YzZGUg?oc=5",
      "title": "IPL 2027 Player auction Chennai Super Kings The making of Samant Jakhar, CSK's big-hitting bet",
      "time": "2026-12-17T11:39:51Z"
-    }
-   ]
-  },
-  {
-   "id": "d01609456a",
-   "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-17T08:48:02Z",
-   "lastUpdate": "2026-12-17T08:48:02Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGZkZTlZVlpCSWxEcllmbHRYQnNkc0FkRkg3dnFhZGJwV29fRDVOcVpwSmV4dWZsTzM3SVZkVDlJY3JYWkpwdTVlQmpEVDJlOTdHSXVnazRtOTBleGw2OVdUV0VrVXp0TXduczF6SWlid21FWm01bEs3TVJUWUE5VnRUV3lrX3lyeS1ObUNGbWdXNHEyYURqNzBmdkNkb3FCR3Btclh4TEhXSlgzZF9RNkRra3BLdFNsYm5KTDFLWWFFZ2xpXzU1S3VR?oc=5",
-     "title": "“Pretty happy with our squad” - Mo Bobat breaks down RCB's five IPL 2027 auction signings",
-     "time": "2026-12-17T08:48:02Z"
     }
    ]
   }
