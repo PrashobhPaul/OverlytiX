@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T00:04:43Z",
+ "generatedAt": "2026-12-22T03:21:36Z",
  "windowDays": 5,
  "counts": {
-  "reported": 35,
-  "official": 13,
+  "official": 14,
+  "reported": 34,
   "unconfirmed": 3
  },
  "feeds": [
@@ -20,7 +20,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 100
+   "items": 99
   },
   {
    "feed": "cricinfo",
@@ -44,6 +44,41 @@
   }
  ],
  "stories": [
+  {
+   "id": "73e0a6d10c",
+   "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
+   "by": "Rajasthan Royals",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-18T05:40:00Z",
+   "lastUpdate": "2026-12-22T00:33:48Z",
+   "publishers": 3,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
+     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
+     "time": "2026-12-18T05:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
+    },
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0xlTlM0WGN5WFFnWk1sRTd4SWJhZlhPVW5zanZVQUM2SVZJa0lPYzY0SFROV2FfMFdqOWt2MTJ3SWJqSkhUb0x5RGZTQUdpY1hCRWE2RVBBNkN1VS1zVVBrME9QdHVsMHNqNTJ0VDRxbV9WU21rWUh1Z3ZNd1gzQQ?oc=5",
+     "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
+     "time": "2026-12-22T00:33:48Z"
+    }
+   ]
+  },
   {
    "id": "a9c8612175",
    "title": "Won't be surprised if MS Dhoni retires before IPL 2026: Harsha Bhogle",
@@ -495,34 +530,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-19T13:08:09Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
-     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-     "time": "2026-12-18T05:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
     }
    ]
   },
