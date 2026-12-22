@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:27:13Z",
+ "generatedAt": "2026-12-22T06:58:15Z",
  "windowDays": 5,
  "counts": {
   "official": 12,
@@ -80,6 +80,34 @@
    ]
   },
   {
+   "id": "01aa06ed6f",
+   "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-21T12:18:23Z",
+   "lastUpdate": "2026-12-22T00:29:48Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+     "title": "Nicholas Pooran named LSG captain for IPL 2027",
+     "time": "2026-12-21T12:18:23Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
+     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+     "time": "2026-12-22T00:29:48Z"
+    }
+   ]
+  },
+  {
    "id": "a9c8612175",
    "title": "Won't be surprised if MS Dhoni retires before IPL 2026: Harsha Bhogle",
    "by": "Cricbuzz",
@@ -114,34 +142,6 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmpKMmZvckhpLUlHRHJyZWd2ZWkya1hKbVd1ai0wdzZoSkFJUW5VYVdkUTBhZG5IVzlJSEczUVRMSFRkNVNkNndpRzFmb3lFelJtSHpQa1lRV0x0MWpzTWNPSzdsOHZTVGtDRkxVUUc2dUdaQl9CekpzYlM3WGppWThkek05N0hFVGlKd1hjcw?oc=5",
      "title": "Our Tigers for IPL 2027",
      "time": "2026-12-21T19:22:57Z"
-    }
-   ]
-  },
-  {
-   "id": "01aa06ed6f",
-   "title": "Nicholas Pooran named Lucknow Super Giants captain",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-21T12:18:23Z",
-   "lastUpdate": "2026-12-21T16:10:56Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
-     "title": "Nicholas Pooran named LSG captain for IPL 2027",
-     "time": "2026-12-21T12:18:23Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzlIWXM3ZjNkUFRrUXl6N3IwaGZCSl9heWtNX1MwaXJTTFJwRUtxU0J2dTU1b3hZcVYtdjJQT0xrVUhlWUxFaVZuRU5JenZNNm95RVhmb2FuSVBDaVhHOU5WZnRJa3pqRS1SakNmbFVxVHg4RlFUUVlrdE1zcVR4RUhEZkF1QXJQdHc?oc=5",
-     "title": "Nicholas Pooran named Lucknow Super Giants captain",
-     "time": "2026-12-21T16:10:56Z"
     }
    ]
   },
