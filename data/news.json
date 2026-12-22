@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T16:18:12Z",
+ "generatedAt": "2026-12-22T19:24:21Z",
  "windowDays": 5,
  "counts": {
-  "official": 10,
-  "reported": 29,
+  "reported": 30,
+  "official": 9,
   "unconfirmed": 3
  },
  "feeds": [
@@ -45,31 +45,38 @@
  ],
  "stories": [
   {
+   "id": "2b2ed463d5",
+   "title": "'I'll give my 100 percent': LSG's Uday Saharan ready for his IPL break",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-18T00:47:05Z",
+   "lastUpdate": "2026-12-22T18:57:18Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUxqWFYwSmM1ODNqX1ZTa1NGYk90Y01YSmwyYzdrWFQ3cTUwczZSVWxON3A3cGp0bmpfMUQ4SHBEQ0JpM2FXX1Z3blNwZlZuZFB2ZWM4RDVGS1U0c0VzSjhqZXpxMHFoOGk2Um1lQnVDX2p4M2FWbUhHQW1FT3RUc2w2OUdYMEExc0c1S0VHU0lhQjRha2xJMkFnUlFCSDhqcS1kbTJQTHA3MlJZRDJJ?oc=5",
+     "title": "'I'll give my 100 percent': LSG's Uday Saharan ready for his IPL break",
+     "time": "2026-12-22T18:57:18Z"
+    }
+   ]
+  },
+  {
    "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
+   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-18T05:40:00Z",
+   "firstSeen": "2026-12-22T05:57:15Z",
    "lastUpdate": "2026-12-22T10:33:47Z",
-   "publishers": 3,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
-     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-     "time": "2026-12-18T05:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
-    },
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
@@ -123,27 +130,6 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXBQV3pZaHVPWWg3d20zZkxZXzZ3b295eU80WURndEd5T1BUdDlfaG8zeFBkQ2R0aVNTRFA3VnNlS0tpaGNNSUFQajUwMlRaYm4ySFdvWGN3TGtkV2hRSmdzWUZldFFuclUzMFpUSHhGVldLTmlsOS00SDBuZmtQVWJfWnQyZ0ZieE14Sm0xeDE?oc=5",
      "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
      "time": "2026-12-22T07:18:45Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
-   "by": "Rajasthan Royals",
-   "status": "official",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-22T05:57:15Z",
-   "lastUpdate": "2026-12-22T05:57:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Rajasthan Royals",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVktPUC1JLXZ4YTRCZTBkRmx1RHJnS093TW85ZWxhYWdBekJDY0lVeEw5aXhuMUJ6MFRJUkNDeHJOSFZJekJEYXZ6dFM1SzBSV29sSkRLRmpJTGtmX2ozc1FnakdCVzlKUEdqUlQ3WFVyWXE1T3pFbzQxZ2p3WjMwRGpaRWwwdw?oc=5",
-     "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
-     "time": "2026-12-22T05:57:15Z"
     }
    ]
   },
@@ -595,6 +581,34 @@
    ]
   },
   {
+   "id": "73e0a6d10c",
+   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-18T05:40:00Z",
+   "lastUpdate": "2026-12-19T13:08:09Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
+     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
+     "time": "2026-12-18T05:40:00Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
+    }
+   ]
+  },
+  {
    "id": "57f52c4f4e",
    "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -886,27 +900,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVRTcVRwa2RKNHFjb2RxVmx0OFhIM05VTkQzZDZQbzVuS1JGdFg0YUJSdXU1Y2FicVN2RWxyNjc4WDl5WG5xekJuNlNOUnFkUnRZbms1NjRSVDdQdTluemR2WmYwcmdWdVJRMzNma1RxRlE3TVItV0ZpVURFZXVUMXlEWlNzYjQyTGdrMjRUQ0NjcU5EXy1YdWxiS2pCdWhFSHdFbTNPd0hoTEdtOVVnM3lXVjdVektVNVV3?oc=5",
      "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
      "time": "2026-12-18T02:44:49Z"
-    }
-   ]
-  },
-  {
-   "id": "2b2ed463d5",
-   "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-18T00:47:05Z",
-   "lastUpdate": "2026-12-18T00:47:05Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2RySFF0MWZ0a1F3em53RkpsWXRscFBBT2xsV1JZakg2aXI5WGxSc1g2WnpPanFSMG9TbF96WTBseUpIU05WX05NLVZ2ZGhBMG83YjFkRjkzYkc3c0hEeDBQaTA5N1FsNE9LT1RERzVrdHRha3RsZS1NSnpZUXZjRjl6bmtXOHpFVzkwaWxmMkdGN2JDR3ZCVA?oc=5",
-     "title": "Uday Saharan to LSG | TATA IPL 2027, Player Auction",
-     "time": "2026-12-18T00:47:05Z"
     }
    ]
   }
