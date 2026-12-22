@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T06:58:15Z",
+ "generatedAt": "2026-12-22T07:29:35Z",
  "windowDays": 5,
  "counts": {
+  "reported": 32,
   "official": 12,
-  "reported": 33,
   "unconfirmed": 3
  },
  "feeds": [
@@ -44,6 +44,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "abaa5ed281",
+   "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-22T07:18:45Z",
+   "lastUpdate": "2026-12-22T07:18:45Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXBQV3pZaHVPWWg3d20zZkxZXzZ3b295eU80WURndEd5T1BUdDlfaG8zeFBkQ2R0aVNTRFA3VnNlS0tpaGNNSUFQajUwMlRaYm4ySFdvWGN3TGtkV2hRSmdzWUZldFFuclUzMFpUSHhGVldLTmlsOS00SDBuZmtQVWJfWnQyZ0ZieE14Sm0xeDE?oc=5",
+     "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
+     "time": "2026-12-22T07:18:45Z"
+    }
+   ]
+  },
   {
    "id": "73e0a6d10c",
    "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
@@ -989,44 +1008,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkM5OTh4Mi1EclZHSE1BT2VjMnB4UmVpTlNjZVlVb01kbW9mM3FFZktrV2lUTFhHb2VIV21RckE5clU5VDBVMmdORGJ5cW5QdUNOMm9WX1U5am8xZTRnMWhDZ1R6WjhOOWJYSnI4SjJoUWpHZ0VfT3pfOXRjUDAxclZiQzBCM3RvOEx2NVpJTVhKSjNIbkpIYVZUN2ZZWDdsTnN3dg?oc=5",
      "title": "SRH Head Coach Daniel Vettori welcomes Orange Army's new signings",
      "time": "2026-12-17T08:15:00Z"
-    }
-   ]
-  },
-  {
-   "id": "a42c607705",
-   "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-17T07:29:00Z",
-   "lastUpdate": "2026-12-17T07:29:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espn.com",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmd3ZlA1d3JlSUZXYUFia2RQd0hLVFQ5X1FCblBuVGZNYTFwU284Ynk1OXRON0VNdlZYZDhZcE1hTmx6TU03Tmc4NmY0SHVSRmtqeERUY2ctVmpKZ210bGF2WFpYdFVObm1YdzZrQzBxYW1pRVJXOEctZkhLVlVGVGM3aU9FNVhabDQ3aHVuRm1WMVp2ZFUyVThaSUVoVlFhelpYeUJuY1BOdGNxeUVtV1E2NktsRGhwYVNEdUNlX1prWjY3Tml1RVhiMmFOMk9vZGUyRG5BV0tiZms?oc=5",
-     "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
-     "time": "2026-12-17T07:29:00Z"
-    }
-   ]
-  },
-  {
-   "id": "679cfd0614",
-   "title": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-17T07:06:51Z",
-   "lastUpdate": "2026-12-17T07:06:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2k5NE83aktoaVNuQmlmdUhNTTZwQW5EcGxUQ0wtcENQX0NMTXI2WWszOHZVSzU2QkJrVHFoX2dnT3RKek5yVzU5RzNIdkJqcU1SSWpZTVZITGlEWmI0MzlwOFktUlB2clAyc0UwdHN1S1U3alI1M0hteXhLUnZMRnktTm5udVgxN0RkanE1MEFWRUMxcENhOW56NThONnpKZ2gzZGtfTzQxQzFtQ2tOdFE4bGg?oc=5",
-     "title": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane",
-     "time": "2026-12-17T07:06:51Z"
     }
    ]
   }
