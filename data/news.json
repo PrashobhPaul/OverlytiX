@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:36:06Z",
+ "generatedAt": "2026-12-22T11:06:59Z",
  "windowDays": 5,
  "counts": {
   "reported": 33,
@@ -19,8 +19,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -39,8 +39,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -258,10 +258,8 @@
    "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
    "by": "Cricbuzz",
    "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-20T20:40:55Z",
+   "teams": [],
+   "firstSeen": "2026-12-21T10:24:40Z",
    "lastUpdate": "2026-12-21T10:24:40Z",
    "publishers": 1,
    "sources": [
@@ -581,7 +579,7 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2026-12-19T14:52:40Z",
+   "firstSeen": "2026-12-19T11:39:16Z",
    "lastUpdate": "2026-12-19T14:52:40Z",
    "publishers": 1,
    "sources": [
