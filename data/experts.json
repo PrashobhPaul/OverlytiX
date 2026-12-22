@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-22T08:21:23Z",
+ "generatedAt": "2026-12-22T10:25:47Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "_dJKu-htvBM",
+   "title": "Exclusive - RCB enters New Era!",
+   "channel": "Cricbuzz",
+   "published": "2026-12-22T10:22:15+00:00",
+   "url": "https://www.youtube.com/watch?v=_dJKu-htvBM",
+   "teams": [
+    "RCB"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
   {
    "id": "GWWsDI0Is2U",
    "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
@@ -323,20 +336,6 @@
     "RR"
    ],
    "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "WiZZGEPwBcI",
-   "title": "Punjab’s IPL Auction Review: Can Boult replicate Jansen’s heroics?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T15:50:04+00:00",
-   "url": "https://www.youtube.com/watch?v=WiZZGEPwBcI",
-   "teams": [],
-   "players": [
-    "Duan Jansen",
-    "Trent Boult"
-   ],
    "kind": "expert",
    "short": false
   },
