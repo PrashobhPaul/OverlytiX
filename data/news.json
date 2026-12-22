@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21T23:02:55Z",
+ "generatedAt": "2026-12-22T00:04:43Z",
  "windowDays": 5,
  "counts": {
   "reported": 35,
-  "official": 12,
+  "official": 13,
   "unconfirmed": 3
  },
  "feeds": [
@@ -60,6 +60,25 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcEtaS19hQ2M3ZklPYWd3Um5oSTZoMHowT0UwWElhNlUtQWt1UlZDdmd3ZUlGTl9aVXYzQ3VFb0FZeU1xNW13TmFTSk9HX3hYVUF5aW43MlEyVTZKTnhtcGZMR1d6Y0kzQy1tOWxaSk9JeFZjMklpSUhnNUpycGxxTnFlTWlZYzN5Z2ZkcTZTeS1DRHZ0b1NSNkRsVnh0ZVNsZV9vWDZnLTZUWnFoZUJmR0RFTjJJWDRRNENPQg?oc=5",
      "title": "Won't be surprised if MS Dhoni retires before IPL 2026: Harsha Bhogle",
      "time": "2026-12-21T21:54:51Z"
+    }
+   ]
+  },
+  {
+   "id": "8f8e48a29f",
+   "title": "Our Tigers for IPL 2027",
+   "by": "Delhi Capitals",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-21T19:22:57Z",
+   "lastUpdate": "2026-12-21T19:22:57Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Delhi Capitals",
+     "site": "delhicapitals.in",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmpKMmZvckhpLUlHRHJyZWd2ZWkya1hKbVd1ai0wdzZoSkFJUW5VYVdkUTBhZG5IVzlJSEczUVRMSFRkNVNkNndpRzFmb3lFelJtSHpQa1lRV0x0MWpzTWNPSzdsOHZTVGtDRkxVUUc2dUdaQl9CekpzYlM3WGppWThkek05N0hFVGlKd1hjcw?oc=5",
+     "title": "Our Tigers for IPL 2027",
+     "time": "2026-12-21T19:22:57Z"
     }
    ]
   },
