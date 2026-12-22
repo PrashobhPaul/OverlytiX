@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:14:01Z",
+ "generatedAt": "2026-12-22T14:45:02Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
@@ -19,8 +19,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "cricinfo",
@@ -39,8 +39,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -76,6 +76,34 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYejB0Z2FsYk01cHRfOHQ5ZXMzVmhkcGYzczlrRTZvZEtVcXJWZXhCc1lmbnBXbEpnZjFRV2FSeXBmdXJTRE00N0V4Qnh5cGl3ZGhUV1YzeG1ZeVFmaWY2YjFCc1VwZTZxOW40Z0c2TEdSZHcxQ3lMN3dFd0g?oc=5",
      "title": "James Coles IPL Career Profile & Stats | RR 2027",
      "time": "2026-12-22T10:33:47Z"
+    }
+   ]
+  },
+  {
+   "id": "01aa06ed6f",
+   "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-21T12:18:23Z",
+   "lastUpdate": "2026-12-22T08:00:00Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
+     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
+     "time": "2026-12-22T00:29:48Z"
+    },
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFVbWM0MTdxM0NPZUJjMEdqSmVZT3lWbmFBT3IwcG92MW40U1ZOaHdDQ3A3Z3VkcnJ5MU5faGVubHo2UVhRRWZXcS0tU2ViVWRYai1IcWFfTGhoYmduLUJxdjQ1T092UEJuaGR1LU00WTlEdzhLc081VDYzWlJXMVZhQk95cGZReGF3MnNKY291U3dvTGZxQ2pDRTc4SVFkSHJqQU52eV8wdjliVWc?oc=5",
+     "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+     "time": "2026-12-22T08:00:00Z"
     }
    ]
   },
@@ -116,34 +144,6 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVktPUC1JLXZ4YTRCZTBkRmx1RHJnS093TW85ZWxhYWdBekJDY0lVeEw5aXhuMUJ6MFRJUkNDeHJOSFZJekJEYXZ6dFM1SzBSV29sSkRLRmpJTGtmX2ozc1FnakdCVzlKUEdqUlQ3WFVyWXE1T3pFbzQxZ2p3WjMwRGpaRWwwdw?oc=5",
      "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
      "time": "2026-12-22T05:57:15Z"
-    }
-   ]
-  },
-  {
-   "id": "01aa06ed6f",
-   "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-21T12:18:23Z",
-   "lastUpdate": "2026-12-22T00:29:48Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
-     "title": "Nicholas Pooran named LSG captain for IPL 2027",
-     "time": "2026-12-21T12:18:23Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
-     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-     "time": "2026-12-22T00:29:48Z"
     }
    ]
   },
