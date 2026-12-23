@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T08:30:37Z",
+ "generatedAt": "2026-12-23T09:12:03Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 31,
   "official": 9,
-  "unconfirmed": 3
+  "unconfirmed": 2
  },
  "feeds": [
   {
@@ -29,8 +29,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -132,7 +132,7 @@
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-21T16:10:56Z",
+   "firstSeen": "2026-12-22T00:29:48Z",
    "lastUpdate": "2026-12-22T14:30:11Z",
    "publishers": 2,
    "sources": [
@@ -170,6 +170,27 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYejB0Z2FsYk01cHRfOHQ5ZXMzVmhkcGYzczlrRTZvZEtVcXJWZXhCc1lmbnBXbEpnZjFRV2FSeXBmdXJTRE00N0V4Qnh5cGl3ZGhUV1YzeG1ZeVFmaWY2YjFCc1VwZTZxOW40Z0c2TEdSZHcxQ3lMN3dFd0g?oc=5",
      "title": "James Coles IPL Career Profile & Stats | RR 2027",
      "time": "2026-12-22T10:33:47Z"
+    }
+   ]
+  },
+  {
+   "id": "4d9f88322f",
+   "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-22T08:00:00Z",
+   "lastUpdate": "2026-12-22T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFVbWM0MTdxM0NPZUJjMEdqSmVZT3lWbmFBT3IwcG92MW40U1ZOaHdDQ3A3Z3VkcnJ5MU5faGVubHo2UVhRRWZXcS0tU2ViVWRYai1IcWFfTGhoYmduLUJxdjQ1T092UEJuaGR1LU00WTlEdzhLc081VDYzWlJXMVZhQk95cGZReGF3MnNKY291U3dvTGZxQ2pDRTc4SVFkSHJqQU52eV8wdjliVWc?oc=5",
+     "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+     "time": "2026-12-22T08:00:00Z"
     }
    ]
   },
@@ -872,25 +893,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
      "title": "Pollard retires from Mumbai Indians franchises as a player",
      "time": "2026-12-18T10:01:13Z"
-    }
-   ]
-  },
-  {
-   "id": "0934b60d87",
-   "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-18T09:12:00Z",
-   "lastUpdate": "2026-12-18T09:12:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWNidnZfMjQybTU5dTB1XzZBaTBnNHpoMlFndzgwYlNsTjZybHMwcmc0dmlBV2E0Z01JSHRfR2hZMEdpNFhqbF95OElpWEJBY3dTMlVrdmZRaThLVVh3Wmxtc2JNWVVqMkd3bFp5YzVIOHFFemZWSnFrN2xJTnhUb0Q5c1NuczRnNndpRUtZd19XYmFCd01YX2lmbWE4TW5pTlkyZ25RWXNQTlFQMjBMQm5n?oc=5",
-     "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
-     "time": "2026-12-18T09:12:00Z"
     }
    ]
   }
