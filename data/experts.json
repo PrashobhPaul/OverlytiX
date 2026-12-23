@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T08:20:26Z",
+ "generatedAt": "2026-12-23T09:22:27Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -405,19 +405,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "5kfhjnIyLRg",
-   "title": "Bidding War for Ashwin Hebbar | Winning Bid 3.0 | #ashwin #ipl #cricket",
-   "channel": "R Ashwin",
-   "published": "2026-12-12T15:44:18+00:00",
-   "url": "https://www.youtube.com/watch?v=5kfhjnIyLRg",
-   "teams": [],
-   "players": [
-    "Ashwin Hebbar"
-   ],
-   "kind": "expert",
-   "short": true
   },
   {
    "id": "TsCRcwa8NLs",
