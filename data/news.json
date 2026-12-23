@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T01:42:36Z",
+ "generatedAt": "2026-12-23T02:49:31Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 29,
   "official": 10,
   "unconfirmed": 3
  },
@@ -898,25 +898,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
      "title": "Sold | TATA IPL Auction",
      "time": "2026-12-18T06:08:40Z"
-    }
-   ]
-  },
-  {
-   "id": "901e5a4a17",
-   "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-18T02:44:49Z",
-   "lastUpdate": "2026-12-18T02:44:49Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "africa.espn.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVRTcVRwa2RKNHFjb2RxVmx0OFhIM05VTkQzZDZQbzVuS1JGdFg0YUJSdXU1Y2FicVN2RWxyNjc4WDl5WG5xekJuNlNOUnFkUnRZbms1NjRSVDdQdTluemR2WmYwcmdWdVJRMzNma1RxRlE3TVItV0ZpVURFZXVUMXlEWlNzYjQyTGdrMjRUQ0NjcU5EXy1YdWxiS2pCdWhFSHdFbTNPd0hoTEdtOVVnM3lXVjdVektVNVV3?oc=5",
-     "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
-     "time": "2026-12-18T02:44:49Z"
     }
    ]
   }
