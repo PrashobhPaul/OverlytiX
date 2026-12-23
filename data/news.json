@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T14:21:49Z",
+ "generatedAt": "2026-12-23T15:23:36Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
-  "reported": 31,
+  "reported": 30,
   "unconfirmed": 1
  },
  "feeds": [
@@ -883,25 +883,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kT2I2cFNoSS12bk0wRHpBcFF3N0pTYnZOaFF3OXd6Ym9Od01weHR1c2llWERRODgyMmlSNWdOTmNWTnVOSWd3MjVQMlNPczJBdVZzaQ?oc=5",
      "title": "Unsold | TATA IPL Auction",
      "time": "2026-12-18T21:18:52Z"
-    }
-   ]
-  },
-  {
-   "id": "24ca238048",
-   "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-18T14:59:55Z",
-   "lastUpdate": "2026-12-18T14:59:55Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
-     "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-     "time": "2026-12-18T14:59:55Z"
     }
    ]
   }
