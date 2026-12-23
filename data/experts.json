@@ -1,9 +1,22 @@
 {
- "generatedAt": "2026-12-23T14:01:09Z",
+ "generatedAt": "2026-12-23T14:32:07Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "G9s6B6WQGT4",
+   "title": "Pathirana at ₹28 Cr ➡️ B-tier? @bhogleharsha rates the IPL auction buys! 🔨#IPLAuction2027 #IPL2027",
+   "channel": "Cricbuzz",
+   "published": "2026-12-23T14:30:16+00:00",
+   "url": "https://www.youtube.com/watch?v=G9s6B6WQGT4",
+   "teams": [],
+   "players": [
+    "Matheesha Pathirana"
+   ],
+   "kind": "expert",
+   "short": true
+  },
   {
    "id": "NCfj1BV3BiY",
    "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
