@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T05:55:35Z",
+ "generatedAt": "2026-12-23T06:26:31Z",
  "windowDays": 5,
  "counts": {
   "reported": 30,
-  "official": 10,
+  "official": 9,
   "unconfirmed": 3
  },
  "feeds": [
@@ -35,7 +35,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -135,23 +135,16 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
+   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-19T13:08:09Z",
+   "firstSeen": "2026-12-22T09:33:46Z",
    "lastUpdate": "2026-12-22T10:33:47Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
-    },
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
@@ -626,6 +619,27 @@
    ]
   },
   {
+   "id": "73e0a6d10c",
+   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-19T13:08:09Z",
+   "lastUpdate": "2026-12-19T13:08:09Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
+    }
+   ]
+  },
+  {
    "id": "57f52c4f4e",
    "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -877,46 +891,6 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHd3aHZTNDN4YnR2NDZ0MmQ2UDNEaDZXX29DRzEyMWhlODdQMGlKRXZxOWVTaDU2YUxBOUlINEg1RmVlTkJhaTE4T0F5Zk0xeVIwbEdlanNHUm1DNGZrVUQ0Y0RjV2FzNFBaRXd0cGFqSFZwbExybVlONWpIZm8wbmFnR0dLZEdOR2lRbTluREotY29FOG1nUVNwMHo2bFpoZzJjMkN2c05pVXMwZlE?oc=5",
      "title": "Joon's windfall, Veer's fall and the debate over IPL's auction model",
      "time": "2026-12-18T07:08:31Z"
-    }
-   ]
-  },
-  {
-   "id": "a7492bb282",
-   "title": "IPL: BCCI approval obtained for RCB takeover",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-18T06:13:28Z",
-   "lastUpdate": "2026-12-18T06:13:28Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNYNGNBTmpfbEtHeHhkMFAzZXBsSXVJc0pOUDlrMHF0WTF5OHVmaGR1OEpXX1YzX1ZqOXpFWEQ4UUxuV2J3SFhnOUxnVGhpQlptRWxlWjhVdE0zcUtDOWFWS0JNRVpIa01SVkVfeHJIUVNyOW91WWRmbzU1bVU5RDBhdDNwRTJ1c00xbg?oc=5",
-     "title": "IPL: BCCI approval obtained for RCB takeover",
-     "time": "2026-12-18T06:13:28Z"
-    }
-   ]
-  },
-  {
-   "id": "27a9f7c05f",
-   "title": "Sold | TATA IPL Auction",
-   "by": "IPL",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-18T06:08:40Z",
-   "lastUpdate": "2026-12-18T06:08:40Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "IPL",
-     "site": "iplt20.com",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rODFCLXRwZGx3TWFrMHJ4MW0yNGxoQnBRZUc0Z3RYc002cHVoV3lWSkRaWVlsVks3NEJNaElqWUx0emNYb0M2djBYQ21naWpYbWc?oc=5",
-     "title": "Sold | TATA IPL Auction",
-     "time": "2026-12-18T06:08:40Z"
     }
    ]
   }
