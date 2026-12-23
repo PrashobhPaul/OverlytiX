@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:22:27Z",
+ "generatedAt": "2026-12-23T11:57:35Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -296,22 +296,6 @@
    "short": false
   },
   {
-   "id": "zCbYeAbYY1Q",
-   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:50:16+00:00",
-   "url": "https://www.youtube.com/watch?v=zCbYeAbYY1Q",
-   "teams": [
-    "DC"
-   ],
-   "players": [
-    "Mahli Beardman",
-    "Sonny Baker"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "n_2suAipEJg",
    "title": "Harsha Bhogle on GT's auction requirement",
    "channel": "Harsha Bhogle",
@@ -572,34 +556,6 @@
       "id": "U0MePr9IygM",
       "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
       "published": "2026-12-16T21:25:14+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "DC": [
-   {
-    "player": "Mahli Beardman",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "zCbYeAbYY1Q",
-      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-      "published": "2026-12-16T16:50:16+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Sonny Baker",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "zCbYeAbYY1Q",
-      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-      "published": "2026-12-16T16:50:16+00:00",
       "short": false
      }
     ]
