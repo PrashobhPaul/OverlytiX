@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-23T10:14:11Z",
+ "generatedAt": "2026-12-23T10:45:05Z",
  "windowDays": 5,
  "counts": {
-  "reported": 29,
+  "reported": 30,
   "official": 9,
   "unconfirmed": 2
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -34,8 +34,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
@@ -132,7 +132,7 @@
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-21T16:10:56Z",
+   "firstSeen": "2026-12-22T00:29:48Z",
    "lastUpdate": "2026-12-22T14:30:11Z",
    "publishers": 2,
    "sources": [
@@ -154,13 +154,13 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
+   "title": "James Coles IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-22T09:33:46Z",
+   "firstSeen": "2026-12-22T10:33:47Z",
    "lastUpdate": "2026-12-22T10:33:47Z",
    "publishers": 1,
    "sources": [
@@ -170,6 +170,27 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYejB0Z2FsYk01cHRfOHQ5ZXMzVmhkcGYzczlrRTZvZEtVcXJWZXhCc1lmbnBXbEpnZjFRV2FSeXBmdXJTRE00N0V4Qnh5cGl3ZGhUV1YzeG1ZeVFmaWY2YjFCc1VwZTZxOW40Z0c2TEdSZHcxQ3lMN3dFd0g?oc=5",
      "title": "James Coles IPL Career Profile & Stats | RR 2027",
      "time": "2026-12-22T10:33:47Z"
+    }
+   ]
+  },
+  {
+   "id": "4d9f88322f",
+   "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "LSG"
+   ],
+   "firstSeen": "2026-12-22T08:00:00Z",
+   "lastUpdate": "2026-12-22T08:00:00Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFVbWM0MTdxM0NPZUJjMEdqSmVZT3lWbmFBT3IwcG92MW40U1ZOaHdDQ3A3Z3VkcnJ5MU5faGVubHo2UVhRRWZXcS0tU2ViVWRYai1IcWFfTGhoYmduLUJxdjQ1T092UEJuaGR1LU00WTlEdzhLc081VDYzWlJXMVZhQk95cGZReGF3MnNKY291U3dvTGZxQ2pDRTc4SVFkSHJqQU52eV8wdjliVWc?oc=5",
+     "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
+     "time": "2026-12-22T08:00:00Z"
     }
    ]
   },
