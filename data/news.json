@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T02:49:31Z",
+ "generatedAt": "2026-12-23T03:20:36Z",
  "windowDays": 5,
  "counts": {
-  "reported": 29,
+  "reported": 30,
   "official": 10,
   "unconfirmed": 3
  },
@@ -44,6 +44,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "235c1bb4b8",
+   "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-23T03:08:25Z",
+   "lastUpdate": "2026-12-23T03:08:25Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFdRWTBhZGFndWdjVkpyRF84WE5iaUVIREYxQV9CakowRDNOUTJyb3BUeXhkVGE4NW5uRkI4LUY0aGlrWmNSSmJxOGhRU3BlTlBLa1IzMGQzT2lpWlBTaUdBeUNLYlFERXNpRko3NmNuUGIwX25DbmhJZFpPbDZWWUtJQnV4OFozc1NNRE96RGJMN0lHb0k2OTZoQjZGeDFyZlBqbE43MUxIdzZrVXJrUkdWWmI5Z2hPRGF0VWw0b3A4dw?oc=5",
+     "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
+     "time": "2026-12-23T03:08:25Z"
+    }
+   ]
+  },
   {
    "id": "2b2ed463d5",
    "title": "'I'll give my 100 percent': LSG's Uday Saharan ready for his IPL break",
