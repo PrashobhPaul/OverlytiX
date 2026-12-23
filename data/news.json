@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T09:42:58Z",
+ "generatedAt": "2026-12-23T10:14:11Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 29,
   "official": 9,
   "unconfirmed": 2
  },
@@ -851,27 +851,6 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRnc09qWDFrZE9JdDllV3p5UlgwLWEzb2ZCZ21RdmdnaFl5cThtZW5CS1IwRGJDcGhpVFVNVy1nYnpDYkp4cUE3aGRIT0xySmd5dkxIRDdZZmJ2RDhhb0c5dXF0WjZPSTJRbHF5VmlXMWdXLThYSUUyeTJ0ZlFTU3g0bUhKNGNuREZRV0Q3Z3JZTjV6cGRxWWxMY3cxWkh3eFVycjR6RDBCczV3VTNSWllkdDZQeG13SzhZY1Nn0gHPAUFVX3lxTE5BaFdqNnVXLVZKekhaX2xQZW5BaDEtUnJNN3hia0xGcTZPM1dHS0NsM2dqdlVPekhtYkhXXzA3cWVKMk1pTVZNNzJQNDhZbV82VHBHUGhJWlZwVkJJbzRNa2NQSXlqYm52T3VNSE5taDI5aTZya2tkSkFaUzN1TXVOUGR5TGZmdl90UGhuRS1GeTNrMnpnSERKNkRuVXpzSnZjOG5Ib3FtVDUwSllia0xrVFRDSTl2dTZnU3VTS1BWbHUxZEJ2elBQQjRwNVVFOA?oc=5",
      "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
      "time": "2026-12-18T13:57:06Z"
-    }
-   ]
-  },
-  {
-   "id": "9dfe06fe77",
-   "title": "Pollard retires from Mumbai Indians franchises as a player",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-18T10:01:13Z",
-   "lastUpdate": "2026-12-18T10:01:13Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
-     "title": "Pollard retires from Mumbai Indians franchises as a player",
-     "time": "2026-12-18T10:01:13Z"
     }
    ]
   }
