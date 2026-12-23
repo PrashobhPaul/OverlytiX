@@ -1,9 +1,25 @@
 {
- "generatedAt": "2026-12-23T11:57:35Z",
+ "generatedAt": "2026-12-23T14:01:09Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
+  {
+   "id": "NCfj1BV3BiY",
+   "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
+   "channel": "Cricbuzz",
+   "published": "2026-12-23T13:34:43+00:00",
+   "url": "https://www.youtube.com/watch?v=NCfj1BV3BiY",
+   "teams": [
+    "KKR"
+   ],
+   "players": [
+    "Ben Stokes",
+    "Matheesha Pathirana"
+   ],
+   "kind": "expert",
+   "short": false
+  },
   {
    "id": "_dJKu-htvBM",
    "title": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!",
@@ -283,19 +299,6 @@
    "short": true
   },
   {
-   "id": "-D80HOftowU",
-   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T17:10:38+00:00",
-   "url": "https://www.youtube.com/watch?v=-D80HOftowU",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "n_2suAipEJg",
    "title": "Harsha Bhogle on GT's auction requirement",
    "channel": "Harsha Bhogle",
@@ -556,6 +559,34 @@
       "id": "U0MePr9IygM",
       "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
       "published": "2026-12-16T21:25:14+00:00",
+      "short": false
+     }
+    ]
+   }
+  ],
+  "KKR": [
+   {
+    "player": "Ben Stokes",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "NCfj1BV3BiY",
+      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
+      "published": "2026-12-23T13:34:43+00:00",
+      "short": false
+     }
+    ]
+   },
+   {
+    "player": "Matheesha Pathirana",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "NCfj1BV3BiY",
+      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
+      "published": "2026-12-23T13:34:43+00:00",
       "short": false
      }
     ]
