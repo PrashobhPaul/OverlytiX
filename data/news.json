@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T06:26:31Z",
+ "generatedAt": "2026-12-23T07:28:34Z",
  "windowDays": 5,
  "counts": {
-  "reported": 30,
+  "reported": 29,
   "official": 9,
   "unconfirmed": 3
  },
@@ -34,8 +34,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-official",
@@ -872,25 +872,6 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWNidnZfMjQybTU5dTB1XzZBaTBnNHpoMlFndzgwYlNsTjZybHMwcmc0dmlBV2E0Z01JSHRfR2hZMEdpNFhqbF95OElpWEJBY3dTMlVrdmZRaThLVVh3Wmxtc2JNWVVqMkd3bFp5YzVIOHFFemZWSnFrN2xJTnhUb0Q5c1NuczRnNndpRUtZd19XYmFCd01YX2lmbWE4TW5pTlkyZ25RWXNQTlFQMjBMQm5n?oc=5",
      "title": "Mumbai break IPL record! Pathirana for ₹28 cr: Masterstroke or Mistake?",
      "time": "2026-12-18T09:12:00Z"
-    }
-   ]
-  },
-  {
-   "id": "00e79cae1e",
-   "title": "Joon's windfall, Veer's fall and the debate over IPL's auction model",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-18T07:08:31Z",
-   "lastUpdate": "2026-12-18T07:08:31Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHd3aHZTNDN4YnR2NDZ0MmQ2UDNEaDZXX29DRzEyMWhlODdQMGlKRXZxOWVTaDU2YUxBOUlINEg1RmVlTkJhaTE4T0F5Zk0xeVIwbEdlanNHUm1DNGZrVUQ0Y0RjV2FzNFBaRXd0cGFqSFZwbExybVlONWpIZm8wbmFnR0dLZEdOR2lRbTluREotY29FOG1nUVNwMHo2bFpoZzJjMkN2c05pVXMwZlE?oc=5",
-     "title": "Joon's windfall, Veer's fall and the debate over IPL's auction model",
-     "time": "2026-12-18T07:08:31Z"
     }
    ]
   }
