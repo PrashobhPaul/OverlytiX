@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T04:12:14Z",
+ "generatedAt": "2026-12-23T04:43:05Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -18,86 +18,135 @@
    "short": false
   },
   {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
-   "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
+   "id": "46LgH2Ejc4U",
+   "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-19T08:17:29+00:00",
+   "url": "https://www.youtube.com/watch?v=46LgH2Ejc4U",
    "teams": [
     "SRH"
    ],
    "players": [],
-   "kind": "expert",
+   "kind": "fan",
    "short": false
   },
   {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "hfxDzdwe_rs",
-   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T07:59:27+00:00",
-   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
+   "id": "2aqjhBVSqIc",
+   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-17T15:31:04+00:00",
+   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
    "teams": [],
    "players": [
-    "James Coles"
+    "Siddharth Joon"
    ],
-   "kind": "expert",
+   "kind": "fan",
    "short": false
   },
   {
-   "id": "lBtboWWKf68",
-   "title": "THAGGEDHE LE! SRH Build a Formidable Squad at IPL Auction | Can They Win IPL 2027?",
-   "channel": "R Ashwin",
-   "published": "2026-12-18T17:35:58+00:00",
-   "url": "https://www.youtube.com/watch?v=lBtboWWKf68",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "7iq2FyDHHv0",
-   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T13:08:43+00:00",
-   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
+   "id": "-AuKA7IPk9g",
+   "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
+   "channel": "Cricbuzz",
+   "published": "2026-12-17T04:30:27+00:00",
+   "url": "https://www.youtube.com/watch?v=-AuKA7IPk9g",
    "teams": [],
    "players": [
-    "Matheesha Pathirana"
+    "Siddharth Joon"
    ],
    "kind": "expert",
    "short": false
   },
   {
-   "id": "wQ_hkDJ3zng",
-   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T11:59:46+00:00",
-   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
+   "id": "U0MePr9IygM",
+   "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-16T21:25:14+00:00",
+   "url": "https://www.youtube.com/watch?v=U0MePr9IygM",
    "teams": [
-    "SRH"
+    "CSK"
+   ],
+   "players": [
+    "Avesh Khan",
+    "Tushar Deshpande"
+   ],
+   "kind": "fan",
+   "short": false
+  },
+  {
+   "id": "XkfSDuz7YEE",
+   "title": "IPL 2027 Auction Review | Pathirana ₹28 CR, Sonny Baker ₹24 CR, Siddharth Joon ₹19.75 CR! 🤯",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-16T21:09:14+00:00",
+   "url": "https://www.youtube.com/watch?v=XkfSDuz7YEE",
+   "teams": [],
+   "players": [
+    "Matheesha Pathirana",
+    "Siddharth Joon",
+    "Sonny Baker"
+   ],
+   "kind": "fan",
+   "short": false
+  },
+  {
+   "id": "-D80HOftowU",
+   "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+   "channel": "Cricbuzz",
+   "published": "2026-12-16T17:10:38+00:00",
+   "url": "https://www.youtube.com/watch?v=-D80HOftowU",
+   "teams": [
+    "GT"
    ],
    "players": [],
    "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "zCbYeAbYY1Q",
+   "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+   "channel": "Cricbuzz",
+   "published": "2026-12-16T16:50:16+00:00",
+   "url": "https://www.youtube.com/watch?v=zCbYeAbYY1Q",
+   "teams": [
+    "DC"
+   ],
+   "players": [
+    "Mahli Beardman",
+    "Sonny Baker"
+   ],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "t1rM0DkfypA",
+   "title": "Avesh Khan, Deepak Chahar, Tushar Deshpande - Indian Capped players to watch out for in the Auction",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-14T13:23:58+00:00",
+   "url": "https://www.youtube.com/watch?v=t1rM0DkfypA",
+   "teams": [],
+   "players": [
+    "Avesh Khan",
+    "Deepak Chahar",
+    "Tushar Deshpande"
+   ],
+   "kind": "fan",
    "short": false
   }
  ],
  "teams": {
   "CSK": [
+   {
+    "player": "Avesh Khan",
+    "by": [
+     {
+      "channel": "Ashwath Bobo",
+      "kind": "fan",
+      "id": "U0MePr9IygM",
+      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+      "published": "2026-12-16T21:25:14+00:00",
+      "short": false
+     }
+    ]
+   },
    {
     "player": "Ben Stokes",
     "by": [
@@ -147,6 +196,47 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
+     }
+    ]
+   },
+   {
+    "player": "Tushar Deshpande",
+    "by": [
+     {
+      "channel": "Ashwath Bobo",
+      "kind": "fan",
+      "id": "U0MePr9IygM",
+      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
+      "published": "2026-12-16T21:25:14+00:00",
+      "short": false
+     }
+    ]
+   }
+  ],
+  "DC": [
+   {
+    "player": "Mahli Beardman",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "zCbYeAbYY1Q",
+      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+      "published": "2026-12-16T16:50:16+00:00",
+      "short": false
+     }
+    ]
+   },
+   {
+    "player": "Sonny Baker",
+    "by": [
+     {
+      "channel": "Cricbuzz",
+      "kind": "expert",
+      "id": "zCbYeAbYY1Q",
+      "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
+      "published": "2026-12-16T16:50:16+00:00",
+      "short": false
      }
     ]
    }
@@ -292,12 +382,12 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 15
+   "uploads": 23
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 26
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
@@ -306,8 +396,8 @@
   },
   {
    "channel": "Ashwath Bobo",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "uploads": 15
   }
  ]
 }
