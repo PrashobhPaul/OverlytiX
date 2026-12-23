@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T00:34:31Z",
+ "generatedAt": "2026-12-23T01:42:36Z",
  "windowDays": 5,
  "counts": {
   "reported": 30,
-  "official": 9,
+  "official": 10,
   "unconfirmed": 3
  },
  "feeds": [
@@ -742,6 +742,25 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM19EcTNzOEttUnFTN2haNVVvMGphcmpmV0Vaa1UzWEVfNFJoUmk5QlBHTkF1QmVIckUySjVXU3BhM0JlNEhiTDlGNzhmTUNkYmMxR09tS281UXNYYlltaUhaOG44UVFodzhiY0ZGT2haeTQ4Y1pSTmNtdFJWRTNrSlozdk9fb3RQWDJ6UUY5REdoRE9OUHFodl9MUnByQ1htZzFOcTA0OHJsbnNKTi15cTRCdC0zNmpsQlFMOTZ2YklFQUJiZFY3MA?oc=5",
      "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
      "time": "2026-12-19T01:14:38Z"
+    }
+   ]
+  },
+  {
+   "id": "978c83fa39",
+   "title": "Unsold | TATA IPL Auction",
+   "by": "IPL",
+   "status": "official",
+   "teams": [],
+   "firstSeen": "2026-12-18T21:18:52Z",
+   "lastUpdate": "2026-12-18T21:18:52Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "IPL",
+     "site": "iplt20.com",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kT2I2cFNoSS12bk0wRHpBcFF3N0pTYnZOaFF3OXd6Ym9Od01weHR1c2llWERRODgyMmlSNWdOTmNWTnVOSWd3MjVQMlNPczJBdVZzaQ?oc=5",
+     "title": "Unsold | TATA IPL Auction",
+     "time": "2026-12-18T21:18:52Z"
     }
    ]
   },
