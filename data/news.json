@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23T13:50:53Z",
+ "generatedAt": "2026-12-23T14:21:49Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
-  "reported": 30,
-  "unconfirmed": 2
+  "reported": 31,
+  "unconfirmed": 1
  },
  "feeds": [
   {
@@ -19,8 +19,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -128,6 +128,27 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFdRWTBhZGFndWdjVkpyRF84WE5iaUVIREYxQV9CakowRDNOUTJyb3BUeXhkVGE4NW5uRkI4LUY0aGlrWmNSSmJxOGhRU3BlTlBLa1IzMGQzT2lpWlBTaUdBeUNLYlFERXNpRko3NmNuUGIwX25DbmhJZFpPbDZWWUtJQnV4OFozc1NNRE96RGJMN0lHb0k2OTZoQjZGeDFyZlBqbE43MUxIdzZrVXJrUkdWWmI5Z2hPRGF0VWw0b3A4dw?oc=5",
      "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
      "time": "2026-12-23T03:08:25Z"
+    }
+   ]
+  },
+  {
+   "id": "162db2c685",
+   "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "KKR"
+   ],
+   "firstSeen": "2026-12-23T00:55:10Z",
+   "lastUpdate": "2026-12-23T00:55:10Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2k0T0tJM0ZlUHl5NHlPUFVtdTd1eEdBWnA3Zkg0QU9raXZ3M2FFZFFXeDZCcnRRR0VTSVdSUlFyQ1hjVnBzSExocVpxSVJqdmtqV0RTNzBoM1pUQXFuTTBkLTkxUmtCVUUtTC1wTzVaQ0lzTWx0Nzdlcm1RdjJSRFBubTN6YW9VRW5DSlVoX0JRZlg2UWMxNkkxQ0NINmlNZW84LXNkQ0RJd1FNOUE?oc=5",
+     "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
+     "time": "2026-12-23T00:55:10Z"
     }
    ]
   },
@@ -881,25 +902,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
      "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
      "time": "2026-12-18T14:59:55Z"
-    }
-   ]
-  },
-  {
-   "id": "9962e314dc",
-   "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
-   "by": "ESPNcricinfo",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-18T13:57:06Z",
-   "lastUpdate": "2026-12-18T13:57:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDRnc09qWDFrZE9JdDllV3p5UlgwLWEzb2ZCZ21RdmdnaFl5cThtZW5CS1IwRGJDcGhpVFVNVy1nYnpDYkp4cUE3aGRIT0xySmd5dkxIRDdZZmJ2RDhhb0c5dXF0WjZPSTJRbHF5VmlXMWdXLThYSUUyeTJ0ZlFTU3g0bUhKNGNuREZRV0Q3Z3JZTjV6cGRxWWxMY3cxWkh3eFVycjR6RDBCczV3VTNSWllkdDZQeG13SzhZY1Nn0gHPAUFVX3lxTE5BaFdqNnVXLVZKekhaX2xQZW5BaDEtUnJNN3hia0xGcTZPM1dHS0NsM2dqdlVPekhtYkhXXzA3cWVKMk1pTVZNNzJQNDhZbV82VHBHUGhJWlZwVkJJbzRNa2NQSXlqYm52T3VNSE5taDI5aTZya2tkSkFaUzN1TXVOUGR5TGZmdl90UGhuRS1GeTNrMnpnSERKNkRuVXpzSnZjOG5Ib3FtVDUwSllia0xrVFRDSTl2dTZnU3VTS1BWbHUxZEJ2elBQQjRwNVVFOA?oc=5",
-     "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
-     "time": "2026-12-18T13:57:06Z"
     }
    ]
   }
