@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-23T10:45:05Z",
+ "generatedAt": "2026-12-23T11:16:17Z",
  "windowDays": 5,
  "counts": {
+  "official": 10,
   "reported": 30,
-  "official": 9,
   "unconfirmed": 2
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
@@ -44,6 +44,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "568d34876f",
+   "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
+   "by": "www.rajasthanroyals.com",
+   "status": "official",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-23T10:54:25Z",
+   "lastUpdate": "2026-12-23T10:54:25Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "www.rajasthanroyals.com",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVURDTjNYRU1obWhab3c0RGlBem5SNmIyd1pyQjVmMmlVXzdIWTVvSGluUGhNZTJ5LU5pdWticHR3VG9xYzBPcTFuQ3ZlMFJJYTVmWng1akk5aWFqUkl3cDdVX1Y5RGNiVzZqWjRDMU1oYWxKd3lZQmI5OUFtS1drVXNkM0FjNS1QbEJISkNmeTY?oc=5",
+     "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
+     "time": "2026-12-23T10:54:25Z"
+    }
+   ]
+  },
   {
    "id": "e48a8d3d28",
    "title": "Lalit Modi - 'Make the IPl year-round. Put 15, 20 teams in'",
@@ -154,13 +175,13 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "James Coles IPL Career Profile & Stats | RR 2027",
+   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-22T10:33:47Z",
+   "firstSeen": "2026-12-22T09:33:46Z",
    "lastUpdate": "2026-12-22T10:33:47Z",
    "publishers": 1,
    "sources": [
