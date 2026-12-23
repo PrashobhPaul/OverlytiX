@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T05:24:47Z",
+ "generatedAt": "2026-12-23T05:55:35Z",
  "windowDays": 5,
  "counts": {
   "reported": 30,
@@ -44,6 +44,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "b457aeb45b",
+   "title": "IPL ratifies new RCB and Royals ownership structure",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-23T05:36:16Z",
+   "lastUpdate": "2026-12-23T05:36:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
+     "title": "IPL ratifies new RCB and Royals ownership structure",
+     "time": "2026-12-23T05:36:16Z"
+    }
+   ]
+  },
   {
    "id": "235c1bb4b8",
    "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
@@ -114,16 +135,23 @@
   },
   {
    "id": "73e0a6d10c",
-   "title": "Kodimela Himateja IPL Career Profile & Stats | RR 2027",
+   "title": "Vikalp Tiwari IPL Career Profile & Stats | RR 2027",
    "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-22T09:33:46Z",
+   "firstSeen": "2026-12-19T13:08:09Z",
    "lastUpdate": "2026-12-22T10:33:47Z",
-   "publishers": 1,
+   "publishers": 2,
    "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
+     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
+     "time": "2026-12-19T13:08:09Z"
+    },
     {
      "name": "Rajasthan Royals",
      "site": "rajasthanroyals.com",
@@ -594,34 +622,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-18T05:40:00Z",
-   "lastUpdate": "2026-12-19T13:08:09Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX19XSVpUOGgxM0thOXFzQXRlRjBlc0x1clRncnYyMjRtMGRVUTNvWF80WHltNUE5SC00akdOYkdDamMtM1ZCMnhhN0RuaVh2bjl0NU10N2VlZ3pobDNJeEM2eWRqWThmSmp1VWh3dGV3QUtMRFBzSzQ2UU9LTE1QbUZfMERTWkdmV05KSGdCZ1V1QkxJRDlQemdZOWNSS0V6MVFzaXZvcHRMWV9KUEtwbmxieERPd9IBxwFBVV95cUxPeEVWeTk2YkZqcFB4cDBMQ25CZ1ZNeWxjRjd1REF1ZFdEdFNGdXIyTU9ieGUyNTBDY05hQTFFRXdlUEtBaWRGeXlHRlBnb0x6ZTRDYTNlYnF2N3ZYVHVDYmhTSTl6WTRfeDVyQmt4TWtYdmV5VzR5M1dSZndmWkN4aHc2b1ItZGdUZHRFR2thamtiaUlCT3NBMkdyNVpLazdXUEo1a1NnM1pQV0RuQVRIbm9XYXJwZ3VZTjRSMjZRQ1NNcXVWOC1v?oc=5",
-     "title": "Vikalp Tiwari: State captain at 17, and Rajasthan Royals' latest teenage buy",
-     "time": "2026-12-18T05:40:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
     }
    ]
   },
