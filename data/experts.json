@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:16:02Z",
+ "generatedAt": "2026-12-23T03:38:39Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -312,21 +312,6 @@
    "short": false
   },
   {
-   "id": "Tqbl2ewf_yo",
-   "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T16:30:31+00:00",
-   "url": "https://www.youtube.com/watch?v=Tqbl2ewf_yo",
-   "teams": [
-    "LSG"
-   ],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
    "id": "n_2suAipEJg",
    "title": "Harsha Bhogle on GT's auction requirement",
    "channel": "Harsha Bhogle",
@@ -628,21 +613,6 @@
       "id": "zCbYeAbYY1Q",
       "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
       "published": "2026-12-16T16:50:16+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "LSG": [
-   {
-    "player": "Siddharth Joon",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "Tqbl2ewf_yo",
-      "title": "LSG’s IPL Auction Review: Can Siddharth Joon fill in Marsh’s shoes?",
-      "published": "2026-12-16T16:30:31+00:00",
       "short": false
      }
     ]
