@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:47:27Z",
+ "generatedAt": "2026-12-23T12:48:56Z",
  "windowDays": 5,
  "counts": {
   "official": 10,
@@ -47,15 +47,22 @@
   {
    "id": "568d34876f",
    "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
-   "by": "www.rajasthanroyals.com",
+   "by": "Rajasthan Royals",
    "status": "official",
    "teams": [
     "RR"
    ],
-   "firstSeen": "2026-12-23T10:54:25Z",
+   "firstSeen": "2026-12-23T10:53:44Z",
    "lastUpdate": "2026-12-23T10:54:25Z",
-   "publishers": 1,
+   "publishers": 2,
    "sources": [
+    {
+     "name": "Rajasthan Royals",
+     "site": "rajasthanroyals.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWTJCWlJ6bnJBekxwalpOU0FUcTNSMkYyVE5uSFFzVDJtRW5qdUpJVkVPcFVUU3ZMZnN1VGJZdXM5Rm5UeEpDMTdUbHpnOFhrZDlhMGFfamROU0tMNDZhYWRNVGR0V2ZrN2oyNmg1WTI4NzBoVjhmODZUdTZ1cHJLcGMtdFBBZmJ2ZmJOOU9wVENQUkk5MUo1NEVhQUtfclJn?oc=5",
+     "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
+     "time": "2026-12-23T10:53:44Z"
+    },
     {
      "name": "www.rajasthanroyals.com",
      "site": "rajasthanroyals.com",
