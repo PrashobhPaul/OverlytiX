@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-24T13:28:18Z",
+ "generatedAt": "2026-12-24T15:01:05Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 27
+  "reported": 26
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -38,8 +38,8 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
@@ -745,25 +745,6 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ05MbGdwaENDRHdmSnA5M3NIOTNEUHBVa1NlUVJRbGh0SzQtX195Ynk2Sjcxd0p1T2RmYWNROUpuUjRaYnNpaTdud1BXcDBWUTA1b1VUYTJXRkpTWHFoSWc0blJwaDJYWmNwdmI0Y0YwVXhENzhBZXZETWozTTlwQmpSMk44NDNfRGZRU3g0dTI1akhCSUVIa0FNMlA?oc=5",
      "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
      "time": "2026-12-19T15:20:13Z"
-    }
-   ]
-  },
-  {
-   "id": "59f3e96cae",
-   "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T14:52:40Z",
-   "lastUpdate": "2026-12-19T14:52:40Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
-     "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
-     "time": "2026-12-19T14:52:40Z"
     }
    ]
   }
