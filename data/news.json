@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T06:33:47Z",
+ "generatedAt": "2026-12-24T07:04:54Z",
  "windowDays": 5,
  "counts": {
-  "official": 7,
+  "official": 8,
   "reported": 29,
   "unconfirmed": 1
  },
@@ -34,8 +34,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -69,6 +69,27 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVURDTjNYRU1obWhab3c0RGlBem5SNmIyd1pyQjVmMmlVXzdIWTVvSGluUGhNZTJ5LU5pdWticHR3VG9xYzBPcTFuQ3ZlMFJJYTVmWng1akk5aWFqUkl3cDdVX1Y5RGNiVzZqWjRDMU1oYWxKd3lZQmI5OUFtS1drVXNkM0FjNS1QbEJISkNmeTY?oc=5",
      "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
      "time": "2026-12-23T10:54:25Z"
+    }
+   ]
+  },
+  {
+   "id": "0a675b5148",
+   "title": "\"Very satisfied\" - Aryaman Birla on RCB’s signings at the IPL 2027 mini-auction",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-23T09:00:07Z",
+   "lastUpdate": "2026-12-23T09:00:07Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkVkMjlidlFwRFJfRnd3STFvUlpFY1pybUtnVno2STQ2SnlYRDJUeVRsaHlKQllhRjVGbXZNTTdBN2xqT21fWVhYbkNvNDhqcUEzMFNvVEtLWmJycWw0Qkl1Wk5lQ2poSlVLcjNqOUZZREk5cnhTWDNXbGc5aWJIcUNmUFZVZTdMREtJOFB4QzIzQnJmVGlYLVRHSnMtWktxakdyVi03RFJSSzl0YjNTMzhWVklxRUczc1BmTE1GYTNrTmo5?oc=5",
+     "title": "\"Very satisfied\" - Aryaman Birla on RCB’s signings at the IPL 2027 mini-auction",
+     "time": "2026-12-23T09:00:07Z"
     }
    ]
   },
