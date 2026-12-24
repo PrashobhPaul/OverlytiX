@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T02:56:27Z",
+ "generatedAt": "2026-12-24T03:27:24Z",
  "windowDays": 5,
  "counts": {
-  "official": 9,
+  "official": 7,
   "reported": 29,
   "unconfirmed": 1
  },
@@ -19,8 +19,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -803,48 +803,6 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTduOXhTWFJITFJCVUYtSlhwYlhFQ2hjRS1nNjFQakprazllYTRFNThSOElvYzFGYWMyY1ZPZm5YemNxb1VSNFN0YXQ2djFXM2QyZ2diTU56LUVqLUtxYmM0UnlkUXB4UzBQMGR1elVxX196ekVxWnhkNGFPd1prWFVZd3F5MWpCYUN1anpyNEJiQ1lFbkNHRXVDMk5KQQ?oc=5",
      "title": "5-6 good IPL games? Not enough for Team India: Rahane",
      "time": "2026-12-19T09:11:41Z"
-    }
-   ]
-  },
-  {
-   "id": "667d9cb169",
-   "title": "Harsha Bhogle explains what makes IPL a 'far superior league' on the RCB Podcast",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-19T03:15:17Z",
-   "lastUpdate": "2026-12-19T03:15:17Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRVBScnU0MWt1b3QzVC05cTFkWUlHamZIeE1zeUs2X1dWZl9IVVRLNVNpV01RNWEwR29DUG5nWS1NWEl6UzNiek9uVmNIeTZxNGJzSEE3OG5SSWZzLUVZT2FWSVBtQnRMLWgyVjJUWjVwQklnaEx3MWIyalZ3U2ZRN2NuMWREaTZqQ3BTRlZHcTNnejdMWGpmSHZrV3g1RHdpdE9oRUZacGZ6UGV1VHhBZEIzdVpOelRtQm5meDFqNUlIUGM?oc=5",
-     "title": "Harsha Bhogle explains what makes IPL a 'far superior league' on the RCB Podcast",
-     "time": "2026-12-19T03:15:17Z"
-    }
-   ]
-  },
-  {
-   "id": "00b327d462",
-   "title": "\"Overwhelming favourites\" - Harsha Bhogle on RCB ahead of IPL 2027",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-19T03:13:11Z",
-   "lastUpdate": "2026-12-19T03:13:11Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVljQnZyQnh1MmxBR0ZqQW52bk5EN1NwOXlfNzFScm1aSTFBTlEtXzRCZTFwTHhVYmQyeUNieHF6LWNMZ3BFYk0yajZCVGFwR3lWQTdDdnE4WmV6LXBDdXdxY29Qdmw4Ykl4cVdPdEh3TE5STUxOYUhvcHRKdFZGaVRfcXUzVTVkcENIalVydkZVWnNtZU5GLXl3TktLTDg4dm1IWWJTSU12LUdBS2o0V1lyQ3ZPOUx1M1E?oc=5",
-     "title": "\"Overwhelming favourites\" - Harsha Bhogle on RCB ahead of IPL 2027",
-     "time": "2026-12-19T03:13:11Z"
     }
    ]
   }
