@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:06:46Z",
+ "generatedAt": "2026-12-24T01:54:25Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -83,7 +83,7 @@
    ],
    "players": [],
    "kind": "fan",
-   "short": true
+   "short": false
   },
   {
    "id": "hfxDzdwe_rs",
@@ -122,7 +122,7 @@
     "Siddharth Joon"
    ],
    "kind": "fan",
-   "short": true
+   "short": false
   },
   {
    "id": "rteKDXFNtlk",
@@ -363,21 +363,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "t1rM0DkfypA",
-   "title": "Avesh Khan, Deepak Chahar, Tushar Deshpande - Indian Capped players to watch out for in the Auction",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-14T13:23:58+00:00",
-   "url": "https://www.youtube.com/watch?v=t1rM0DkfypA",
-   "teams": [],
-   "players": [
-    "Avesh Khan",
-    "Deepak Chahar",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": true
   },
   {
    "id": "SyZyNzs1jac",
@@ -761,7 +746,7 @@
   {
    "channel": "Ashwath Bobo",
    "ok": true,
-   "uploads": 30
+   "uploads": 22
   }
  ]
 }
