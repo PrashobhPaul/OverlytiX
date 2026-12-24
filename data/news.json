@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T23:06:23Z",
+ "generatedAt": "2026-12-24T23:37:03Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 23
+  "reported": 22
  },
  "feeds": [
   {
@@ -667,25 +667,6 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
      "title": "Replay: TATA IPL 2027 | Player Auction",
      "time": "2026-12-20T04:17:51Z"
-    }
-   ]
-  },
-  {
-   "id": "56ad6a764f",
-   "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T23:28:04Z",
-   "lastUpdate": "2026-12-19T23:28:04Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
-     "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
-     "time": "2026-12-19T23:28:04Z"
     }
    ]
   }
