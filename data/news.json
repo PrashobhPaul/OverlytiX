@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T21:27:36Z",
+ "generatedAt": "2026-12-24T23:06:23Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 24
+  "reported": 23
  },
  "feeds": [
   {
@@ -686,27 +686,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
      "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
      "time": "2026-12-19T23:28:04Z"
-    }
-   ]
-  },
-  {
-   "id": "8cceea8c21",
-   "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-19T22:55:48Z",
-   "lastUpdate": "2026-12-19T22:55:48Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNkVMTHB2SzVyVlVQSmJLRWlMU3JkNU4yaHoxdVJPaTdGSjJRNlg3SW9sbGFoUEZGTDdPZzZEMjJybUhwa0dWczl6YnVldHo5d25XR0ZOT2JxMUZkc0dsd0E3RkFuYndSdkRpQ0VpSDZrTjM0?oc=5",
-     "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T22:55:48Z"
     }
    ]
   }
