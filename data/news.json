@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-24T15:01:05Z",
+ "generatedAt": "2026-12-24T15:31:58Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 26
+  "reported": 25
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
@@ -38,8 +38,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -726,25 +726,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
      "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
      "time": "2026-12-19T17:32:44Z"
-    }
-   ]
-  },
-  {
-   "id": "845b2439a4",
-   "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T15:20:13Z",
-   "lastUpdate": "2026-12-19T15:20:13Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ05MbGdwaENDRHdmSnA5M3NIOTNEUHBVa1NlUVJRbGh0SzQtX195Ynk2Sjcxd0p1T2RmYWNROUpuUjRaYnNpaTdud1BXcDBWUTA1b1VUYTJXRkpTWHFoSWc0blJwaDJYWmNwdmI0Y0YwVXhENzhBZXZETWozTTlwQmpSMk44NDNfRGZRU3g0dTI1akhCSUVIa0FNMlA?oc=5",
-     "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T15:20:13Z"
     }
    ]
   }
