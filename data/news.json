@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T21:02:01Z",
+ "generatedAt": "2026-12-24T21:27:36Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 23
+  "reported": 24
  },
  "feeds": [
   {
@@ -89,6 +89,25 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkVkMjlidlFwRFJfRnd3STFvUlpFY1pybUtnVno2STQ2SnlYRDJUeVRsaHlKQllhRjVGbXZNTTdBN2xqT21fWVhYbkNvNDhqcUEzMFNvVEtLWmJycWw0Qkl1Wk5lQ2poSlVLcjNqOUZZREk5cnhTWDNXbGc5aWJIcUNmUFZVZTdMREtJOFB4QzIzQnJmVGlYLVRHSnMtWktxakdyVi03RFJSSzl0YjNTMzhWVklxRUczc1BmTE1GYTNrTmo5?oc=5",
      "title": "\"Very satisfied\" - Aryaman Birla on RCB’s signings at the IPL 2027 mini-auction",
      "time": "2026-12-23T09:00:07Z"
+    }
+   ]
+  },
+  {
+   "id": "670f25cc32",
+   "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-23T07:03:16Z",
+   "lastUpdate": "2026-12-23T07:03:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
+     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
+     "time": "2026-12-23T07:03:16Z"
     }
    ]
   },
