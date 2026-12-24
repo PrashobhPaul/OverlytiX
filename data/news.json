@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T11:23:49Z",
+ "generatedAt": "2026-12-24T12:26:19Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 29
+  "reported": 28
  },
  "feeds": [
   {
@@ -785,27 +785,6 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
      "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
      "time": "2026-12-19T13:08:09Z"
-    }
-   ]
-  },
-  {
-   "id": "57f52c4f4e",
-   "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-19T11:55:20Z",
-   "lastUpdate": "2026-12-19T11:55:20Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHU2aUpzc0d6THJWRHBnWklnSWhvcDlBcHZxSjctWm5XSGxNOGVXaWRqMFRGR2pyVEVHSjJQdzZrTjVNbU5LaGZzOF9Xa0V2NFBud055Y3pMblRocWk3T2xtYzA0M2laVjV5OHlfc2hyaUpuSmR5YllnaU93d1dXRFJ0V2duN2o5RXg5dU1rVmNmc2Z0WkFHcS1BUmE?oc=5",
-     "title": "Deepak Chahar to LSG | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T11:55:20Z"
     }
    ]
   }
