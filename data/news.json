@@ -1,10 +1,9 @@
 {
- "generatedAt": "2026-12-24T07:04:54Z",
+ "generatedAt": "2026-12-24T09:19:20Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 29,
-  "unconfirmed": 1
+  "reported": 30
  },
  "feeds": [
   {
@@ -130,6 +129,27 @@
      "url": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
      "title": "IPL ratifies new RCB and Royals ownership structure",
      "time": "2026-12-23T05:36:16Z"
+    }
+   ]
+  },
+  {
+   "id": "de05f44e1a",
+   "title": "Rajasthan Royals acquisition complete; Aditya Mittal to serve as lead owner",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "RR"
+   ],
+   "firstSeen": "2026-12-23T04:46:52Z",
+   "lastUpdate": "2026-12-23T04:46:52Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0RnTkQ5ZHNYRHVNWDR5cEE3MklGeXhmVnE1YzZyM2did2FVc1BFYzBSbDdhdzBBZVhMcUphZWxuNlhSM0t4blk1OGlFWWVhR1RiaXFGeFhCMDJTdjl3cVQzZ0ZnbEkybzhUaW92UWpUc3EtR3g5TDBKRGtzTFJjdFJ4a0NkMUR2MkNNTFp4M01TdkVJcFpOV1BZdEo2eHA0MTVSZFE0RFVwdThUS0NiQzQ4U3hYMmRj?oc=5",
+     "title": "Rajasthan Royals acquisition complete; Aditya Mittal to serve as lead owner",
+     "time": "2026-12-23T04:46:52Z"
     }
    ]
   },
@@ -805,25 +825,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
      "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
      "time": "2026-12-19T09:21:15Z"
-    }
-   ]
-  },
-  {
-   "id": "9e377a7bec",
-   "title": "5-6 good IPL games? Not enough for Team India: Rahane",
-   "by": "Cricbuzz",
-   "status": "unconfirmed",
-   "teams": [],
-   "firstSeen": "2026-12-19T09:11:41Z",
-   "lastUpdate": "2026-12-19T09:11:41Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRTduOXhTWFJITFJCVUYtSlhwYlhFQ2hjRS1nNjFQakprazllYTRFNThSOElvYzFGYWMyY1ZPZm5YemNxb1VSNFN0YXQ2djFXM2QyZ2diTU56LUVqLUtxYmM0UnlkUXB4UzBQMGR1elVxX196ekVxWnhkNGFPd1prWFVZd3F5MWpCYUN1anpyNEJiQ1lFbkNHRXVDMk5KQQ?oc=5",
-     "title": "5-6 good IPL games? Not enough for Team India: Rahane",
-     "time": "2026-12-19T09:11:41Z"
     }
    ]
   }
