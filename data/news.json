@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T00:41:09Z",
+ "generatedAt": "2026-12-24T01:44:04Z",
  "windowDays": 5,
  "counts": {
   "official": 9,
-  "reported": 30,
+  "reported": 29,
   "unconfirmed": 1
  },
  "feeds": [
@@ -845,25 +845,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVljQnZyQnh1MmxBR0ZqQW52bk5EN1NwOXlfNzFScm1aSTFBTlEtXzRCZTFwTHhVYmQyeUNieHF6LWNMZ3BFYk0yajZCVGFwR3lWQTdDdnE4WmV6LXBDdXdxY29Qdmw4Ykl4cVdPdEh3TE5STUxOYUhvcHRKdFZGaVRfcXUzVTVkcENIalVydkZVWnNtZU5GLXl3TktLTDg4dm1IWWJTSU12LUdBS2o0V1lyQ3ZPOUx1M1E?oc=5",
      "title": "\"Overwhelming favourites\" - Harsha Bhogle on RCB ahead of IPL 2027",
      "time": "2026-12-19T03:13:11Z"
-    }
-   ]
-  },
-  {
-   "id": "b0fadd96a7",
-   "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T01:14:38Z",
-   "lastUpdate": "2026-12-19T01:14:38Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM19EcTNzOEttUnFTN2haNVVvMGphcmpmV0Vaa1UzWEVfNFJoUmk5QlBHTkF1QmVIckUySjVXU3BhM0JlNEhiTDlGNzhmTUNkYmMxR09tS281UXNYYlltaUhaOG44UVFodzhiY0ZGT2haeTQ4Y1pSTmNtdFJWRTNrSlozdk9fb3RQWDJ6UUY5REdoRE9OUHFodl9MUnByQ1htZzFOcTA0OHJsbnNKTi15cTRCdC0zNmpsQlFMOTZ2YklFQUJiZFY3MA?oc=5",
-     "title": "'I will play in the IPL with the same mindset' - Siddharth Joon on his fearless approach",
-     "time": "2026-12-19T01:14:38Z"
     }
    ]
   }
