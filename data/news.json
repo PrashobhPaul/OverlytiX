@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T12:26:19Z",
+ "generatedAt": "2026-12-24T13:28:18Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 28
+  "reported": 27
  },
  "feeds": [
   {
@@ -764,27 +764,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem9IYmVJakk1UXFUYm5KcGZUTG1oVmFwNFdxQ1lGZHNPVjZ6UjlMRU5xZ2pKRlRMeVlaTWNFbENzd01lOTAxbW8zTkhZMlNkY3hwUF84V0JKQ21fUHI1RU1YNS13XzFFMzljaVg5VGZqb0tZQmdjU3BVdU1jcjhNSXV6V0xBM09pMGh2VEFIc2trRXQ0bDE2NkNndGotNmZDY255RThnTDkxeHRXMW1rYw?oc=5",
      "title": "BCCI-IPL team owners meeting to be held at the end of January 2027",
      "time": "2026-12-19T14:52:40Z"
-    }
-   ]
-  },
-  {
-   "id": "73e0a6d10c",
-   "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RR"
-   ],
-   "firstSeen": "2026-12-19T13:08:09Z",
-   "lastUpdate": "2026-12-19T13:08:09Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYTZzc05mZTNNMG1nLVZqcUVPc1FOWXJHck5teDRxUks0LWlMQ0JPZjFEeVF6ZDRKV1ZlNW5uNkVwRl9VeGRtWDJST3g5RlpsTDBDYTltc2QwM3QxbnFkbU4tenp6RHVJQzEyTUJVNG5iVFZhd2c?oc=5",
-     "title": "Vikalp Tiwari to RR | TATA IPL 2027, Player Auction",
-     "time": "2026-12-19T13:08:09Z"
     }
    ]
   }
