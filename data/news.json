@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T15:31:58Z",
+ "generatedAt": "2026-12-24T17:56:23Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 25
+  "reported": 24
  },
  "feeds": [
   {
@@ -652,6 +652,25 @@
    ]
   },
   {
+   "id": "56ad6a764f",
+   "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T23:28:04Z",
+   "lastUpdate": "2026-12-19T23:28:04Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+     "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+     "time": "2026-12-19T23:28:04Z"
+    }
+   ]
+  },
+  {
    "id": "8cceea8c21",
    "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -688,44 +707,6 @@
      "url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
      "title": "Head: No franchise cricket for next ten months",
      "time": "2026-12-19T17:56:42Z"
-    }
-   ]
-  },
-  {
-   "id": "56ad6a764f",
-   "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T17:33:00Z",
-   "lastUpdate": "2026-12-19T17:33:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
-     "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
-     "time": "2026-12-19T17:33:00Z"
-    }
-   ]
-  },
-  {
-   "id": "1c156e8f76",
-   "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T17:32:44Z",
-   "lastUpdate": "2026-12-19T17:32:44Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-     "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-     "time": "2026-12-19T17:32:44Z"
     }
    ]
   }
