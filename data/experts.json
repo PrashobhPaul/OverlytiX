@@ -1,316 +1,9 @@
 {
- "generatedAt": "2026-12-24T01:54:25Z",
+ "generatedAt": "2026-12-24T02:25:51Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
-  {
-   "id": "G9s6B6WQGT4",
-   "title": "Pathirana at ₹28 Cr ➡️ B-tier? @bhogleharsha rates the IPL auction buys! 🔨#IPLAuction2027 #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T14:30:16+00:00",
-   "url": "https://www.youtube.com/watch?v=G9s6B6WQGT4",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "NCfj1BV3BiY",
-   "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T13:34:43+00:00",
-   "url": "https://www.youtube.com/watch?v=NCfj1BV3BiY",
-   "teams": [
-    "KKR"
-   ],
-   "players": [
-    "Ben Stokes",
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "_dJKu-htvBM",
-   "title": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!",
-   "channel": "Cricbuzz",
-   "published": "2026-12-22T10:22:15+00:00",
-   "url": "https://www.youtube.com/watch?v=_dJKu-htvBM",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
-   "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "46LgH2Ejc4U",
-   "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-19T08:17:29+00:00",
-   "url": "https://www.youtube.com/watch?v=46LgH2Ejc4U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "hfxDzdwe_rs",
-   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T07:59:27+00:00",
-   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
-   "teams": [],
-   "players": [
-    "James Coles"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "lBtboWWKf68",
-   "title": "THAGGEDHE LE! SRH Build a Formidable Squad at IPL Auction | Can They Win IPL 2027?",
-   "channel": "R Ashwin",
-   "published": "2026-12-18T17:35:58+00:00",
-   "url": "https://www.youtube.com/watch?v=lBtboWWKf68",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "2aqjhBVSqIc",
-   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-17T15:31:04+00:00",
-   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "rteKDXFNtlk",
-   "title": "GT Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T15:30:12+00:00",
-   "url": "https://www.youtube.com/watch?v=rteKDXFNtlk",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "9tQibTMXDiA",
-   "title": "LSG Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:30:35+00:00",
-   "url": "https://www.youtube.com/watch?v=9tQibTMXDiA",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "qccWzqXbpiw",
-   "title": "DC Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:00:14+00:00",
-   "url": "https://www.youtube.com/watch?v=qccWzqXbpiw",
-   "teams": [
-    "DC"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "7iq2FyDHHv0",
-   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T13:08:43+00:00",
-   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "HzsAkWgYJis",
-   "title": "RR Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T12:30:32+00:00",
-   "url": "https://www.youtube.com/watch?v=HzsAkWgYJis",
-   "teams": [
-    "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "5IYTkvFH4sA",
-   "title": "PBKS Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T12:00:33+00:00",
-   "url": "https://www.youtube.com/watch?v=5IYTkvFH4sA",
-   "teams": [
-    "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "wQ_hkDJ3zng",
-   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T11:59:46+00:00",
-   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "-AuKA7IPk9g",
-   "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T04:30:27+00:00",
-   "url": "https://www.youtube.com/watch?v=-AuKA7IPk9g",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "VCNBF6A4EAc",
-   "title": "🟠 SRH Auction Review 👀 How do you rate their picks? 🤔 Tell us in the comments 👇 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T04:30:24+00:00",
-   "url": "https://www.youtube.com/watch?v=VCNBF6A4EAc",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "WKZ5tgamhsA",
-   "title": "🟣 KKR Auction Review 👀 How do you rate their picks? 🤔 Tell us in the comments 👇 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T03:39:22+00:00",
-   "url": "https://www.youtube.com/watch?v=WKZ5tgamhsA",
-   "teams": [
-    "KKR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "TqKr3eOw6qY",
-   "title": "#RCB IPL 2027 Auction Review",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T02:30:23+00:00",
-   "url": "https://www.youtube.com/watch?v=TqKr3eOw6qY",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "U0MePr9IygM",
-   "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-16T21:25:14+00:00",
-   "url": "https://www.youtube.com/watch?v=U0MePr9IygM",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Avesh Khan",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "XkfSDuz7YEE",
-   "title": "IPL 2027 Auction Review | Pathirana ₹28 CR, Sonny Baker ₹24 CR, Siddharth Joon ₹19.75 CR! 🤯",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-16T21:09:14+00:00",
-   "url": "https://www.youtube.com/watch?v=XkfSDuz7YEE",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana",
-    "Siddharth Joon",
-    "Sonny Baker"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "-1nTIuyLEdU",
-   "title": "MI auction review ft. Ajinkya Rahane #iplauction",
-   "channel": "Cricbuzz",
-   "published": "2026-12-16T17:25:50+00:00",
-   "url": "https://www.youtube.com/watch?v=-1nTIuyLEdU",
-   "teams": [
-    "MI"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
   {
    "id": "n_2suAipEJg",
    "title": "Harsha Bhogle on GT's auction requirement",
@@ -322,7 +15,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "c8xOY6tXIgc",
@@ -335,7 +28,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "AN5-FwnxW7Y",
@@ -348,7 +41,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "47-72vrMoR4",
@@ -375,7 +68,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "LlU-FyMVrXM",
@@ -431,58 +124,10 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "6P7_oO-jG6g",
-   "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-09T08:33:29+00:00",
-   "url": "https://www.youtube.com/watch?v=6P7_oO-jG6g",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Trent Boult"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "3IxLBS_NPd0",
-   "title": "IPL Mini Auction 2027 Preview: CSK's Plan? | RCB, GT, MI settled | LSG, KKR, SRH, DC with big purse",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-08T08:18:27+00:00",
-   "url": "https://www.youtube.com/watch?v=3IxLBS_NPd0",
-   "teams": [
-    "CSK",
-    "MI",
-    "RCB",
-    "KKR",
-    "SRH",
-    "DC",
-    "GT",
-    "LSG"
-   ],
-   "players": [],
-   "kind": "fan",
-   "short": false
   }
  ],
  "teams": {
   "CSK": [
-   {
-    "player": "Avesh Khan",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "U0MePr9IygM",
-      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-      "published": "2026-12-16T21:25:14+00:00",
-      "short": false
-     }
-    ]
-   },
    {
     "player": "Ben Stokes",
     "by": [
@@ -532,60 +177,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   },
-   {
-    "player": "Trent Boult",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "6P7_oO-jG6g",
-      "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-      "published": "2026-12-09T08:33:29+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Tushar Deshpande",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "U0MePr9IygM",
-      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-      "published": "2026-12-16T21:25:14+00:00",
-      "short": false
-     }
-    ]
-   }
-  ],
-  "KKR": [
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Matheesha Pathirana",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
      }
     ]
    }
@@ -730,23 +321,23 @@
  "channels": [
   {
    "channel": "Cricbuzz",
-   "ok": true,
-   "uploads": 34
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 30
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
    "ok": true,
-   "uploads": 30
+   "uploads": 15
   },
   {
    "channel": "Ashwath Bobo",
-   "ok": true,
-   "uploads": 22
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ]
 }
