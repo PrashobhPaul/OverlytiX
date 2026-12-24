@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:19:20Z",
+ "generatedAt": "2026-12-24T09:50:17Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
@@ -711,6 +711,25 @@
    ]
   },
   {
+   "id": "1c156e8f76",
+   "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-19T17:32:44Z",
+   "lastUpdate": "2026-12-19T17:32:44Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+     "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
+     "time": "2026-12-19T17:32:44Z"
+    }
+   ]
+  },
+  {
    "id": "845b2439a4",
    "title": "Trent Boult to PBKSI | TATA IPL 2027, Player Auction",
    "by": "Cricbuzz",
@@ -806,25 +825,6 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDby1EMFVIRHVsN2x1Q2ZMTHpFaWMzekhWU3JYQkhmR2J3UDl1aHJXSUdidWZfdDZ3S1ZhZnFKdDJLcmJTaW1MSVNjVXdlRnpzQ01obEVfWHBSbExVRm9uRUEtNHF4VWNsSkE?oc=5",
      "title": "IPL 2027 - Ricky Ponting - 'Marco Jansen left us in the lurch'",
      "time": "2026-12-19T11:06:00Z"
-    }
-   ]
-  },
-  {
-   "id": "1c156e8f76",
-   "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T09:21:15Z",
-   "lastUpdate": "2026-12-19T09:21:15Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-     "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-     "time": "2026-12-19T09:21:15Z"
     }
    ]
   }
