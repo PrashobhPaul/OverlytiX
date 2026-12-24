@@ -1,66 +1,9 @@
 {
- "generatedAt": "2026-12-24T03:48:22Z",
+ "generatedAt": "2026-12-24T04:50:18Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
-  {
-   "id": "46LgH2Ejc4U",
-   "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-19T08:17:29+00:00",
-   "url": "https://www.youtube.com/watch?v=46LgH2Ejc4U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "2aqjhBVSqIc",
-   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-17T15:31:04+00:00",
-   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "U0MePr9IygM",
-   "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-16T21:25:14+00:00",
-   "url": "https://www.youtube.com/watch?v=U0MePr9IygM",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Avesh Khan",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": false
-  },
-  {
-   "id": "XkfSDuz7YEE",
-   "title": "IPL 2027 Auction Review | Pathirana ₹28 CR, Sonny Baker ₹24 CR, Siddharth Joon ₹19.75 CR! 🤯",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-16T21:09:14+00:00",
-   "url": "https://www.youtube.com/watch?v=XkfSDuz7YEE",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana",
-    "Siddharth Joon",
-    "Sonny Baker"
-   ],
-   "kind": "fan",
-   "short": false
-  },
   {
    "id": "n_2suAipEJg",
    "title": "Harsha Bhogle on GT's auction requirement",
@@ -113,21 +56,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "t1rM0DkfypA",
-   "title": "Avesh Khan, Deepak Chahar, Tushar Deshpande - Indian Capped players to watch out for in the Auction",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-14T13:23:58+00:00",
-   "url": "https://www.youtube.com/watch?v=t1rM0DkfypA",
-   "teams": [],
-   "players": [
-    "Avesh Khan",
-    "Deepak Chahar",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": true
   },
   {
    "id": "SyZyNzs1jac",
@@ -201,19 +129,6 @@
  "teams": {
   "CSK": [
    {
-    "player": "Avesh Khan",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "U0MePr9IygM",
-      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-      "published": "2026-12-16T21:25:14+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
     "player": "Ben Stokes",
     "by": [
      {
@@ -262,19 +177,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   },
-   {
-    "player": "Tushar Deshpande",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "U0MePr9IygM",
-      "title": "CSK's IPL Auction Review | Avesh Khan, Tushar Deshpande picked | 19.35 Crores Purse left",
-      "published": "2026-12-16T21:25:14+00:00",
-      "short": false
      }
     ]
    }
@@ -430,12 +332,12 @@
   {
    "channel": "Harsha Bhogle",
    "ok": true,
-   "uploads": 24
+   "uploads": 15
   },
   {
    "channel": "Ashwath Bobo",
-   "ok": true,
-   "uploads": 23
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ]
 }
