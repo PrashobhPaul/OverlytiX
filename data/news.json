@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T17:56:23Z",
+ "generatedAt": "2026-12-24T18:27:17Z",
  "windowDays": 5,
  "counts": {
   "official": 8,
-  "reported": 24
+  "reported": 23
  },
  "feeds": [
   {
@@ -688,25 +688,6 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNkVMTHB2SzVyVlVQSmJLRWlMU3JkNU4yaHoxdVJPaTdGSjJRNlg3SW9sbGFoUEZGTDdPZzZEMjJybUhwa0dWczl6YnVldHo5d25XR0ZOT2JxMUZkc0dsd0E3RkFuYndSdkRpQ0VpSDZrTjM0?oc=5",
      "title": "Dan Lawrence to KKR | TATA IPL 2027, Player Auction",
      "time": "2026-12-19T22:55:48Z"
-    }
-   ]
-  },
-  {
-   "id": "bab27ec855",
-   "title": "Head: No franchise cricket for next ten months",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-19T17:56:42Z",
-   "lastUpdate": "2026-12-19T17:56:42Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
-     "title": "Head: No franchise cricket for next ten months",
-     "time": "2026-12-19T17:56:42Z"
     }
    ]
   }
