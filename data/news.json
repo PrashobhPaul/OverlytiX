@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:28:19Z",
+ "generatedAt": "2026-12-25T18:02:03Z",
  "windowDays": 5,
  "counts": {
   "reported": 22,
@@ -13,8 +13,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
@@ -28,8 +28,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
