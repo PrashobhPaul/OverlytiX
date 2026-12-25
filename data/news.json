@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-25T12:31:57Z",
+ "generatedAt": "2026-12-25T13:02:57Z",
  "windowDays": 5,
  "counts": {
   "reported": 21,
-  "official": 8
+  "official": 7
  },
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 89
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
@@ -38,8 +38,8 @@
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
@@ -625,27 +625,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZXVvVDlhTXl5M2gwQXpmSVZsYWlOUFA1dEl6Wk56bXpoRmdwVXlDeXU1RVRva294YnhmWjdaYlNKOVNQNDZ2VlJzcG9sVDFXTHc1REpuak54UTJwWWMzM2hRQ1N6MERwWnB6T1lpc0RpaTI0X3h6WTlyWWNqQ2hVQmZRdURpQmJQemFka2o0a1NUVnFG?oc=5",
      "title": "Thank you, RCB Class of 2026 | IPL 2026",
      "time": "2026-12-20T18:33:41Z"
-    }
-   ]
-  },
-  {
-   "id": "aa05c3b432",
-   "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-20T12:37:31Z",
-   "lastUpdate": "2026-12-20T12:37:31Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbXhUZTVtTFFmUVc0NmRYSFdsYjkybDExVFNqM1VZa21KOUV1bW5Bc2t0Vl9heVoyWGZRUkJqR01WYUwzU1RUU09XZ2J3S1FaT016RG1qX1BCTjZRVE11V0Y0dTdqQ21ZV2ZjbWxObVg4ZEd6Nmttb0xqbkdRNlpQRG00ZkVTNFlrQU1QYzQ4WVZwUTA2WjU2UnZ3?oc=5",
-     "title": "𝗠𝗜𝗦𝗦𝗜𝗢𝗡 𝟯𝗣𝗘𝗔𝗧: A legacy worth fighting for. 🔥🎬🍿 | IPL 2027 | RCB",
-     "time": "2026-12-20T12:37:31Z"
     }
    ]
   }
