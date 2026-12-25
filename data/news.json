@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:01:38Z",
+ "generatedAt": "2026-12-25T23:28:59Z",
  "windowDays": 5,
  "counts": {
   "reported": 21,
@@ -8,18 +8,18 @@
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -28,18 +28,18 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 2
   },
   {
    "feed": "google-official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 100
   }
  ],
  "stories": [
