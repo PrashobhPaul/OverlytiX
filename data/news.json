@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:56:37Z",
+ "generatedAt": "2026-12-25T12:31:57Z",
  "windowDays": 5,
  "counts": {
   "reported": 21,
@@ -8,8 +8,8 @@
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-auction",
@@ -38,8 +38,8 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
