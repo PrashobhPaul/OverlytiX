@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:26:57Z",
+ "generatedAt": "2026-12-25T02:22:23Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -47,32 +47,6 @@
    "short": false
   },
   {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
-   "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "46LgH2Ejc4U",
    "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
    "channel": "Ashwath Bobo",
@@ -84,32 +58,6 @@
    "players": [],
    "kind": "fan",
    "short": true
-  },
-  {
-   "id": "hfxDzdwe_rs",
-   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T07:59:27+00:00",
-   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
-   "teams": [],
-   "players": [
-    "James Coles"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "lBtboWWKf68",
-   "title": "THAGGEDHE LE! SRH Build a Formidable Squad at IPL Auction | Can They Win IPL 2027?",
-   "channel": "R Ashwin",
-   "published": "2026-12-18T17:35:58+00:00",
-   "url": "https://www.youtube.com/watch?v=lBtboWWKf68",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
   },
   {
    "id": "2aqjhBVSqIc",
@@ -164,19 +112,6 @@
    "short": true
   },
   {
-   "id": "7iq2FyDHHv0",
-   "title": "₹28 CRORE FOR ONE PLAYER OR A STRONGER SQUAD? #pathirana #mumbaiindians #ipl",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T13:08:43+00:00",
-   "url": "https://www.youtube.com/watch?v=7iq2FyDHHv0",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
    "id": "HzsAkWgYJis",
    "title": "RR Auction Review #IPL2027",
    "channel": "Cricbuzz",
@@ -197,19 +132,6 @@
    "url": "https://www.youtube.com/watch?v=5IYTkvFH4sA",
    "teams": [
     "PBKS"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "wQ_hkDJ3zng",
-   "title": "SRH KNEW EXACTLY WHEN TO STRIKE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-17T11:59:46+00:00",
-   "url": "https://www.youtube.com/watch?v=wQ_hkDJ3zng",
-   "teams": [
-    "SRH"
    ],
    "players": [],
    "kind": "expert",
@@ -750,8 +672,8 @@
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 30
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
