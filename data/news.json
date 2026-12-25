@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T18:32:59Z",
+ "generatedAt": "2026-12-25T19:03:49Z",
  "windowDays": 5,
  "counts": {
-  "reported": 22,
-  "official": 7
+  "reported": 21,
+  "official": 6
  },
  "feeds": [
   {
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 69
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -605,48 +605,6 @@
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeF9nZ2p1alpNeHRsWUhGdWg4eWVDT1NHaDBvX1JDZFFOY1hLM3FibW44X2VvSV92SDhwM3JBTHIzaDRMSV9iX3dheEwtUnc2WHBYa0NYR0dLUkhQUTBGVmxiNUJPMC1RM0N0X1BDLW9NNGZKeUxUOWZHMXBoX2dXallHSGxGX0xlbVo5U3BfaHpHOHl4Z2ZjUVI4bGR3SFU2dVRzMEZocjMwNnRQQzM4S1ZLZklTMkdsN0R3blRvSmY1d2U4Q3YxS2l1QVZycVFNcmxIMk9EcGFmMXRtTHhfUWlLb0U2ZUdn?oc=5",
      "title": "Nike and Mumbai Indians Unveil Their First Kits, Bringing Their Exciting New Partnership to Life With Signature Designs",
      "time": "2026-12-21T06:28:51Z"
-    }
-   ]
-  },
-  {
-   "id": "63a2976994",
-   "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "KKR"
-   ],
-   "firstSeen": "2026-12-20T18:55:46Z",
-   "lastUpdate": "2026-12-20T18:55:46Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
-     "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
-     "time": "2026-12-20T18:55:46Z"
-    }
-   ]
-  },
-  {
-   "id": "919b7af029",
-   "title": "Thank you, RCB Class of 2026 | IPL 2026",
-   "by": "Royal Challengers Bengaluru Official Website",
-   "status": "official",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-20T18:33:41Z",
-   "lastUpdate": "2026-12-20T18:33:41Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Royal Challengers Bengaluru Official Website",
-     "site": "royalchallengers.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZXVvVDlhTXl5M2gwQXpmSVZsYWlOUFA1dEl6Wk56bXpoRmdwVXlDeXU1RVRva294YnhmWjdaYlNKOVNQNDZ2VlJzcG9sVDFXTHc1REpuak54UTJwWWMzM2hRQ1N6MERwWnB6T1lpc0RpaTI0X3h6WTlyWWNqQ2hVQmZRdURpQmJQemFka2o0a1NUVnFG?oc=5",
-     "title": "Thank you, RCB Class of 2026 | IPL 2026",
-     "time": "2026-12-20T18:33:41Z"
     }
    ]
   }
