@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:31:54Z",
+ "generatedAt": "2026-12-25T13:34:15Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -223,19 +223,6 @@
    "url": "https://www.youtube.com/watch?v=VCNBF6A4EAc",
    "teams": [
     "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "WKZ5tgamhsA",
-   "title": "🟣 KKR Auction Review 👀 How do you rate their picks? 🤔 Tell us in the comments 👇 #IPL",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T03:39:22+00:00",
-   "url": "https://www.youtube.com/watch?v=WKZ5tgamhsA",
-   "teams": [
-    "KKR"
    ],
    "players": [],
    "kind": "expert",
@@ -707,7 +694,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 37
+   "uploads": 36
   },
   {
    "channel": "R Ashwin",
