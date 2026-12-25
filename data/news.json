@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25T04:16:19Z",
+ "generatedAt": "2026-12-25T04:46:54Z",
  "windowDays": 5,
  "counts": {
-  "reported": 23,
+  "reported": 22,
   "official": 8
  },
  "feeds": [
@@ -14,12 +14,12 @@
   {
    "feed": "google-auction",
    "ok": true,
-   "items": 98
+   "items": 100
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -33,8 +33,8 @@
   },
   {
    "feed": "google-cricinfo",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -667,25 +667,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGtEVy1oNmVFNXBuT1E2TVBHUDZqa3FWbEVJUDNBb05WZHlmSFNudDJMaHNyY0FUOE9idW9jMGliUFlkSjdwT0NKcDlFQ2FOS2U3RFN1TFRzbHlKTlRzVm1fQXRyRU5ycGpCR1JUTnM3NEM0aVI3UE9tbTN2NF9iMnU5dERGMXdaX3c1clRUWXNMdmIzVE9ZZVdKUWhjdnZuMWdoZA?oc=5",
      "title": "Inside PBKS' bet on Boult to fill the Arshdeep-Jansen void",
      "time": "2026-12-20T09:16:46Z"
-    }
-   ]
-  },
-  {
-   "id": "99232d34b5",
-   "title": "Replay: TATA IPL 2027 | Player Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-20T04:17:51Z",
-   "lastUpdate": "2026-12-20T04:17:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUx1ckI4cERGc3dzbXg5c19zR0lvdzVlUWdwVmVmSndMc1lnWk90XzR3OUhSRnFLRGRSUm1RRVJIeXhIR1RkU0dxTDJMc2xKSEJJTjJZM3J5U2ZQV2lOMkwtUEpmaDZSQ3ZNQWVid0JLV1h1UnJKWHM0akxkbWZDX1dNNXRQa28?oc=5",
-     "title": "Replay: TATA IPL 2027 | Player Auction",
-     "time": "2026-12-20T04:17:51Z"
     }
    ]
   }
