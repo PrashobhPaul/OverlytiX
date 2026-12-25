@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25T15:06:55Z",
+ "generatedAt": "2026-12-25T16:09:04Z",
  "windowDays": 5,
  "counts": {
-  "reported": 21,
+  "reported": 22,
   "official": 7
  },
  "feeds": [
@@ -13,8 +13,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
@@ -43,6 +43,28 @@
   }
  ],
  "stories": [
+  {
+   "id": "02d3f4ed81",
+   "title": "Highlights: Kolkata Knight Riders vs Lucknow Super Giants | TATA IPL 2026",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "KKR",
+    "LSG"
+   ],
+   "firstSeen": "2026-12-25T07:16:48Z",
+   "lastUpdate": "2026-12-25T07:16:48Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGhlWjF5eHpaWWp4NDFVM1lzSGh5Q1dJTS1jXzRvb0lUU0lSS24wbFdYbTFIMEo3TUtlRXYyU3hjMjZUaHM1S1RwWU02ZXlzMXpJazhLYThQTFo1Z2x1SUJRZUQ5QnVXNGVhSXVXcUZHLVltcGFrdEVkVGFEWV9HQmZlaWV3aEc0WmQwdjJ0S1BtYkNtOEhzUGp6VkdrbDJvY1E?oc=5",
+     "title": "Highlights: Kolkata Knight Riders vs Lucknow Super Giants | TATA IPL 2026",
+     "time": "2026-12-25T07:16:48Z"
+    }
+   ]
+  },
   {
    "id": "da76d50f1d",
    "title": "See what fans think in the IPL 2027 auction fan polls",
