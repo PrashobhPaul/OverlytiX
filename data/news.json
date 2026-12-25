@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T23:37:03Z",
+ "generatedAt": "2026-12-25T03:14:07Z",
  "windowDays": 5,
  "counts": {
-  "official": 8,
-  "reported": 22
+  "reported": 23,
+  "official": 8
  },
  "feeds": [
   {
@@ -14,7 +14,7 @@
   {
    "feed": "google-auction",
    "ok": true,
-   "items": 100
+   "items": 99
   },
   {
    "feed": "google-moves",
@@ -43,6 +43,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "b3633ad418",
+   "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-25T02:50:51Z",
+   "lastUpdate": "2026-12-25T02:50:51Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmlscGMxOFo0ZzUxUGh2RWc4S0Q4TnMwMjFJY3ZEeWI5MHlmNGFVZElZSy1RWTJObUFheDdCYTNMZnhXUWx1VU9pYlVQUGhwLW5qRWxSQUFkTURVWUZSZFRxZUtKcm80SWxFVVNMdndqdDhPcDB2cGxpUExwOUVPOWlHTXR4SUZpT1lXU0g5Q3dLZnhNTlRORENncUhma3dMWkRIag?oc=5",
+     "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
+     "time": "2026-12-25T02:50:51Z"
+    }
+   ]
+  },
   {
    "id": "568d34876f",
    "title": "‘I’m very fortunate to be part of this phenomenal team and I’m here for the long term’: Aditya Mittal on Rajasthan Royals",
