@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:13:45Z",
+ "generatedAt": "2026-12-25T12:31:54Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -214,19 +214,6 @@
    "players": [],
    "kind": "expert",
    "short": true
-  },
-  {
-   "id": "-AuKA7IPk9g",
-   "title": "IPL’s most expensive uncapped buy! Who is Siddharth Joon?",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T04:30:27+00:00",
-   "url": "https://www.youtube.com/watch?v=-AuKA7IPk9g",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "expert",
-   "short": false
   },
   {
    "id": "VCNBF6A4EAc",
@@ -720,7 +707,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 38
+   "uploads": 37
   },
   {
    "channel": "R Ashwin",
