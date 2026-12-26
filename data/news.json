@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T23:28:59Z",
+ "generatedAt": "2026-12-26T05:23:07Z",
  "windowDays": 5,
  "counts": {
   "reported": 21,
-  "official": 6
+  "official": 7
  },
  "feeds": [
   {
@@ -148,6 +148,27 @@
      "site": "royalchallengers.com",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkVkMjlidlFwRFJfRnd3STFvUlpFY1pybUtnVno2STQ2SnlYRDJUeVRsaHlKQllhRjVGbXZNTTdBN2xqT21fWVhYbkNvNDhqcUEzMFNvVEtLWmJycWw0Qkl1Wk5lQ2poSlVLcjNqOUZZREk5cnhTWDNXbGc5aWJIcUNmUFZVZTdMREtJOFB4QzIzQnJmVGlYLVRHSnMtWktxakdyVi03RFJSSzl0YjNTMzhWVklxRUczc1BmTE1GYTNrTmo5?oc=5",
      "title": "\"Very satisfied\" - Aryaman Birla on RCB’s signings at the IPL 2027 mini-auction",
+     "time": "2026-12-23T09:00:07Z"
+    }
+   ]
+  },
+  {
+   "id": "916e92af16",
+   "title": "A surreal feeling – RCB chairman Aryaman Vikram Birla on being at the IPL auction table for the first time",
+   "by": "Royal Challengers Bengaluru Official Website",
+   "status": "official",
+   "teams": [
+    "RCB"
+   ],
+   "firstSeen": "2026-12-23T09:00:07Z",
+   "lastUpdate": "2026-12-23T09:00:07Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Royal Challengers Bengaluru Official Website",
+     "site": "royalchallengers.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkVkMjlidlFwRFJfRnd3STFvUlpFY1pybUtnVno2STQ2SnlYRDJUeVRsaHlKQllhRjVGbXZNTTdBN2xqT21fWVhYbkNvNDhqcUEzMFNvVEtLWmJycWw0Qkl1Wk5lQ2poSlVLcjNqOUZZREk5cnhTWDNXbGc5aWJIcUNmUFZVZTdMREtJOFB4QzIzQnJmVGlYLVRHSnMtWktxakdyVi03RFJSSzl0YjNTMzhWVklxRUczc1BmTE1GYTNrTmo5?oc=5",
+     "title": "A surreal feeling – RCB chairman Aryaman Vikram Birla on being at the IPL auction table for the first time",
      "time": "2026-12-23T09:00:07Z"
     }
    ]
