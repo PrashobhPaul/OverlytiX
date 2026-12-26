@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:38:23Z",
+ "generatedAt": "2026-12-26T14:40:26Z",
  "windowDays": 5,
  "counts": {
   "reported": 16,
@@ -464,29 +464,22 @@
   },
   {
    "id": "62a715ab44",
-   "title": "Ben Stokes named KKR captain ahead of IPL 2027",
-   "by": "Cricbuzz",
+   "title": "Ben Stokes to lead KKR in IPL 2027",
+   "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [
     "KKR"
    ],
-   "firstSeen": "2026-12-21T14:15:00Z",
-   "lastUpdate": "2026-12-21T14:24:49Z",
-   "publishers": 2,
+   "firstSeen": "2026-12-21T14:58:04Z",
+   "lastUpdate": "2026-12-21T14:58:04Z",
+   "publishers": 1,
    "sources": [
     {
      "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJwRFIwaWM3ekowUW5IVlBFcjd0Z0JnRDZxMU50WF9OR21FZm5EZnVteE9TaHBvQkg3RnB0RlRxMUwtMkVaUE9mbzlxQkpnMjNCZERjbFdxc19fSWRteTItSW1HRk1PX1Q2V29UakcwZGRrdDZMYmN0X1JjOHpYcm1BVTdYdkNVV1FkQ2MwaEo1OTluZmY2NmxIU2NPMEXSAbABQVVfeXFMTi1CMXVfaXZOQWtrSThESTVRV01GZEpsaW80TXEwSExWS1FxT3BSWHpkWDNhVXd1djVtbFZTenM4Q1lUc0daOXpiZ21pTXI2VVIycUhHb1NYS1E5NUdXTjRiZGJRTmVEeTNxU25VbXJBUm44VnNHaFFLYlAyYmRfT2JlNS01SkdmaUlYZm9uTUhUcE9uWkltMXV3WnRfdWdpT3gyWHVKTnI2eDhwdGJMNGQ?oc=5",
+     "site": "espncricinfo.com",
+     "url": "https://www.cricinfo.com/ci/content/story/1567921.html?ex_cid=OTC-RSS",
      "title": "Ben Stokes to lead KKR in IPL 2027",
-     "time": "2026-12-21T14:15:00Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUF9TQXJtT0k3aHQ2OWhXeUVQMzd1Ql95MmxXRkNPSWhqelhJZ1VYbFZCY2lVbDBuY25BWXFaLWZOTTlUbEJvSjBXUmRDNWltNjJsWGZSLWxwV1FKdVlXV1RPRnlGTmQ2MjF2Q1ktMlNoSF9GRklYX1Q3eVlxR3dkeVAwdHR1SzJUYmlEUEJtUExla21NNWc?oc=5",
-     "title": "Ben Stokes named KKR captain ahead of IPL 2027",
-     "time": "2026-12-21T14:24:49Z"
+     "time": "2026-12-21T14:58:04Z"
     }
    ]
   }
