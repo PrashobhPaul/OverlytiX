@@ -1,35 +1,127 @@
 {
- "generatedAt": "2026-12-26T02:47:54Z",
+ "generatedAt": "2026-12-26T03:16:45Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
   {
-   "id": "G9s6B6WQGT4",
-   "title": "Pathirana at ₹28 Cr ➡️ B-tier? @bhogleharsha rates the IPL auction buys! 🔨#IPLAuction2027 #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T14:30:16+00:00",
-   "url": "https://www.youtube.com/watch?v=G9s6B6WQGT4",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
+   "id": "n_2suAipEJg",
+   "title": "Harsha Bhogle on GT's auction requirement",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:55:28+00:00",
+   "url": "https://www.youtube.com/watch?v=n_2suAipEJg",
+   "teams": [
+    "GT"
    ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "c8xOY6tXIgc",
+   "title": "Harsha Bhogle on KKR's auction plans",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:48:57+00:00",
+   "url": "https://www.youtube.com/watch?v=c8xOY6tXIgc",
+   "teams": [
+    "KKR"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "AN5-FwnxW7Y",
+   "title": "Harsha Bhogle on LSG leadership",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-15T08:43:09+00:00",
+   "url": "https://www.youtube.com/watch?v=AN5-FwnxW7Y",
+   "teams": [
+    "LSG"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "47-72vrMoR4",
+   "title": "Harsha Bhogle on DC and RR's IPL 2027 auction hopes",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-14T16:54:21+00:00",
+   "url": "https://www.youtube.com/watch?v=47-72vrMoR4",
+   "teams": [
+    "DC",
+    "RR"
+   ],
+   "players": [],
    "kind": "expert",
    "short": false
   },
   {
-   "id": "NCfj1BV3BiY",
-   "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T13:34:43+00:00",
-   "url": "https://www.youtube.com/watch?v=NCfj1BV3BiY",
+   "id": "SyZyNzs1jac",
+   "title": "Harsha Bhogle on the CSK reset",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-14T12:25:44+00:00",
+   "url": "https://www.youtube.com/watch?v=SyZyNzs1jac",
    "teams": [
-    "KKR"
+    "CSK"
    ],
-   "players": [
-    "Ben Stokes",
-    "Matheesha Pathirana"
+   "players": [],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "LlU-FyMVrXM",
+   "title": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-13T12:30:19+00:00",
+   "url": "https://www.youtube.com/watch?v=LlU-FyMVrXM",
+   "teams": [
+    "KKR",
+    "GT"
    ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "TsCRcwa8NLs",
+   "title": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-12T14:20:54+00:00",
+   "url": "https://www.youtube.com/watch?v=TsCRcwa8NLs",
+   "teams": [
+    "CSK",
+    "LSG"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "oc3Y0umlSUU",
+   "title": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-11T11:52:18+00:00",
+   "url": "https://www.youtube.com/watch?v=oc3Y0umlSUU",
+   "teams": [
+    "MI",
+    "SRH"
+   ],
+   "players": [],
+   "kind": "expert",
+   "short": false
+  },
+  {
+   "id": "3iqIoznTUUc",
+   "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
+   "channel": "Harsha Bhogle",
+   "published": "2026-12-10T13:40:34+00:00",
+   "url": "https://www.youtube.com/watch?v=3iqIoznTUUc",
+   "teams": [
+    "RCB"
+   ],
+   "players": [],
    "kind": "expert",
    "short": false
   }
@@ -85,34 +177,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   }
-  ],
-  "KKR": [
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Matheesha Pathirana",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
      }
     ]
    }
@@ -257,8 +321,8 @@
  "channels": [
   {
    "channel": "Cricbuzz",
-   "ok": true,
-   "uploads": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "R Ashwin",
@@ -267,8 +331,8 @@
   },
   {
    "channel": "Harsha Bhogle",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "uploads": 21
   },
   {
    "channel": "Ashwath Bobo",
