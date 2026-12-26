@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T10:01:46Z",
+ "generatedAt": "2026-12-26T10:32:51Z",
  "windowDays": 5,
  "counts": {
-  "reported": 17,
+  "reported": 16,
   "official": 6
  },
  "feeds": [
@@ -506,25 +506,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EWGdxZmgyVXhFU0oxRUV5T1VBMUM1c2g2U3c1SWJaMnhlckl0RGlBZmw0UlVlUms1eWw1SHZ3b0JHcmFhMTNxaFM2ZzJzTjFKc3c0UExmdHFSdFZyT1ZhckxNN0Fpdw?oc=5",
      "title": "Our Tigers for IPL 2027",
      "time": "2026-12-21T13:22:53Z"
-    }
-   ]
-  },
-  {
-   "id": "6064d3e42e",
-   "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-21T10:24:40Z",
-   "lastUpdate": "2026-12-21T10:24:40Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JVeU9yT04yVU9qNGQ0UThQX2R0ZURuR2VjZzZjbDY5Rk9JcjMwSEN3eXdiV2FiS1JFUHlrdEhtX3NyamNqVEQ1QkZhSlh4b0VoS3BWRkZpVUhCdWMtb01hMXhKMDQ2cENXQU16UEo5UzkzX2VKSWxTdDdrRmJHdHNGV1ZNYjQxVE00VVBaME1fTTdobXQ4aGJGWC1VaXlsRHc?oc=5",
-     "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
-     "time": "2026-12-21T10:24:40Z"
     }
    ]
   }
