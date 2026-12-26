@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T09:30:40Z",
+ "generatedAt": "2026-12-26T10:01:46Z",
  "windowDays": 5,
  "counts": {
-  "reported": 18,
+  "reported": 17,
   "official": 6
  },
  "feeds": [
@@ -525,25 +525,6 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JVeU9yT04yVU9qNGQ0UThQX2R0ZURuR2VjZzZjbDY5Rk9JcjMwSEN3eXdiV2FiS1JFUHlrdEhtX3NyamNqVEQ1QkZhSlh4b0VoS3BWRkZpVUhCdWMtb01hMXhKMDQ2cENXQU16UEo5UzkzX2VKSWxTdDdrRmJHdHNGV1ZNYjQxVE00VVBaME1fTTdobXQ4aGJGWC1VaXlsRHc?oc=5",
      "title": "Every cricketer dreams of playing in the IPL: Nahid Rana",
      "time": "2026-12-21T10:24:40Z"
-    }
-   ]
-  },
-  {
-   "id": "2c13c6a5bb",
-   "title": "BCCI shares 1188-player replacement list with IPL teams",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-21T09:40:58Z",
-   "lastUpdate": "2026-12-21T09:40:58Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVE5TajV1TnhMVkhxSjBVcGZPNUVJZmFNdUx1N0RWeFRfSzZSbmxuV2pnWE9nQ05TaURWSFJrNE5XSzlYeFBDbXIwTkFEZHc0X24tc05kTHI4WUE0U1Rtdm1wN0lseXRrdmlzczBHUlJDRmNjZXIwUXJlUHM5ZTFhNmhLVkNxeVhDOFhwOE9OVUFoQlAyUi1JRWc4OVU1V2puUGc?oc=5",
-     "title": "BCCI shares 1188-player replacement list with IPL teams",
-     "time": "2026-12-21T09:40:58Z"
     }
    ]
   }
