@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:34:42Z",
+ "generatedAt": "2026-12-26T12:36:33Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -171,19 +171,6 @@
    "url": "https://www.youtube.com/watch?v=HzsAkWgYJis",
    "teams": [
     "RR"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "5IYTkvFH4sA",
-   "title": "PBKS Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T12:00:33+00:00",
-   "url": "https://www.youtube.com/watch?v=5IYTkvFH4sA",
-   "teams": [
-    "PBKS"
    ],
    "players": [],
    "kind": "expert",
