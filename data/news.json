@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26T05:23:07Z",
+ "generatedAt": "2026-12-26T06:55:52Z",
  "windowDays": 5,
  "counts": {
   "reported": 21,
-  "official": 7
+  "official": 6
  },
  "feeds": [
   {
@@ -605,27 +605,6 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmdUdEw0TG1hdERHaThyS29IQ2p1TGpOQTBKTXItbm5zeG54dEphWkQtb2hVbzByRkxQTHpMa0lHUDF3TDFnNU1NU0pMREMwc2RhQ1dPOThEVVN2N3Vad2JwN1N5NklLRURRWC02LTFOYkVvMzMwYjJkVm94SGJadTZUc0VmbE56Wnd2MFdQQl9WSVRwWkJrZTh3NFlfbDhBWmhRZWRMSQ?oc=5",
      "title": "IPL Auction: The leap of faith that brought Badal Rawat to RCB's doorstep",
      "time": "2026-12-21T07:14:34Z"
-    }
-   ]
-  },
-  {
-   "id": "215e0342ab",
-   "title": "Nike and Mumbai Indians Unveil Their First Kits, Bringing Their Exciting New Partnership to Life With Signature Designs",
-   "by": "Mumbai Indians | Official website",
-   "status": "official",
-   "teams": [
-    "MI"
-   ],
-   "firstSeen": "2026-12-21T06:28:51Z",
-   "lastUpdate": "2026-12-21T06:28:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Mumbai Indians | Official website",
-     "site": "mumbaiindians.com",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeF9nZ2p1alpNeHRsWUhGdWg4eWVDT1NHaDBvX1JDZFFOY1hLM3FibW44X2VvSV92SDhwM3JBTHIzaDRMSV9iX3dheEwtUnc2WHBYa0NYR0dLUkhQUTBGVmxiNUJPMC1RM0N0X1BDLW9NNGZKeUxUOWZHMXBoX2dXallHSGxGX0xlbVo5U3BfaHpHOHl4Z2ZjUVI4bGR3SFU2dVRzMEZocjMwNnRQQzM4S1ZLZklTMkdsN0R3blRvSmY1d2U4Q3YxS2l1QVZycVFNcmxIMk9EcGFmMXRtTHhfUWlLb0U2ZUdn?oc=5",
-     "title": "Nike and Mumbai Indians Unveil Their First Kits, Bringing Their Exciting New Partnership to Life With Signature Designs",
-     "time": "2026-12-21T06:28:51Z"
     }
    ]
   }
