@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26T10:32:51Z",
+ "generatedAt": "2026-12-26T13:38:23Z",
  "windowDays": 5,
  "counts": {
   "reported": 16,
-  "official": 6
+  "official": 5
  },
  "feeds": [
   {
@@ -487,25 +487,6 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUF9TQXJtT0k3aHQ2OWhXeUVQMzd1Ql95MmxXRkNPSWhqelhJZ1VYbFZCY2lVbDBuY25BWXFaLWZOTTlUbEJvSjBXUmRDNWltNjJsWGZSLWxwV1FKdVlXV1RPRnlGTmQ2MjF2Q1ktMlNoSF9GRklYX1Q3eVlxR3dkeVAwdHR1SzJUYmlEUEJtUExla21NNWc?oc=5",
      "title": "Ben Stokes named KKR captain ahead of IPL 2027",
      "time": "2026-12-21T14:24:49Z"
-    }
-   ]
-  },
-  {
-   "id": "8f8e48a29f",
-   "title": "Our Tigers for IPL 2027",
-   "by": "rajasthanroyals.com",
-   "status": "official",
-   "teams": [],
-   "firstSeen": "2026-12-21T13:22:53Z",
-   "lastUpdate": "2026-12-21T13:22:53Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "rajasthanroyals.com",
-     "site": "rajasthanroyals.com",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EWGdxZmgyVXhFU0oxRUV5T1VBMUM1c2g2U3c1SWJaMnhlckl0RGlBZmw0UlVlUms1eWw1SHZ3b0JHcmFhMTNxaFM2ZzJzTjFKc3c0UExmdHFSdFZyT1ZhckxNN0Fpdw?oc=5",
-     "title": "Our Tigers for IPL 2027",
-     "time": "2026-12-21T13:22:53Z"
     }
    ]
   }
