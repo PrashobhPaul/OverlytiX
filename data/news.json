@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T22:14:40Z",
+ "generatedAt": "2026-12-27T00:39:13Z",
  "windowDays": 5,
  "counts": {
-  "reported": 14,
+  "reported": 12,
   "official": 4
  },
  "feeds": [
@@ -315,24 +315,17 @@
    ]
   },
   {
-   "id": "01aa06ed6f",
+   "id": "4d9f88322f",
    "title": "Nicholas Pooran named LSG captain for IPL 2027",
    "by": "ESPNcricinfo",
    "status": "reported",
    "teams": [
     "LSG"
    ],
-   "firstSeen": "2026-12-22T00:29:48Z",
+   "firstSeen": "2026-12-22T08:00:00Z",
    "lastUpdate": "2026-12-22T14:30:11Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGVldVI5OU1BRFpObWVUZF9fb21WbkgzQ3FMRHR4V0RqcDlZSmo0d0FLR0ZHS2RsWFd5cmNOT1lBaW8ycnJVaVl5eEczMnF0Zy1SNVJncHdwS2NqdHB0RjdSdzd6Y1p2VlprU1VjU2Fkc0VGSWIwRWN5cjFqaGhiS3QwTVhidlFuYVhMSnlfTG1iN292bUljbklFUVpLYm4xckRwa3NmNUNlWXRPdWY4SThpUUwxeWZuSlk4ODhUZHNVZVNydV81cmlvclhVTE9X?oc=5",
-     "title": "'It is all about learning from those tough seasons': Nicholas Pooran's LSG mission",
-     "time": "2026-12-22T00:29:48Z"
-    },
     {
      "name": "ESPNcricinfo",
      "site": "espncricinfo.com",
@@ -364,27 +357,6 @@
    ]
   },
   {
-   "id": "4d9f88322f",
-   "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-22T08:00:00Z",
-   "lastUpdate": "2026-12-22T08:00:00Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFVbWM0MTdxM0NPZUJjMEdqSmVZT3lWbmFBT3IwcG92MW40U1ZOaHdDQ3A3Z3VkcnJ5MU5faGVubHo2UVhRRWZXcS0tU2ViVWRYai1IcWFfTGhoYmduLUJxdjQ1T092UEJuaGR1LU00WTlEdzhLc081VDYzWlJXMVZhQk95cGZReGF3MnNKY291U3dvTGZxQ2pDRTc4SVFkSHJqQU52eV8wdjliVWc?oc=5",
-     "title": "IPL - Nicholas Pooran hopes to do 'special things' as LSG captain",
-     "time": "2026-12-22T08:00:00Z"
-    }
-   ]
-  },
-  {
    "id": "abaa5ed281",
    "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
    "by": "Cricbuzz",
@@ -400,27 +372,6 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXBQV3pZaHVPWWg3d20zZkxZXzZ3b295eU80WURndEd5T1BUdDlfaG8zeFBkQ2R0aVNTRFA3VnNlS0tpaGNNSUFQajUwMlRaYm4ySFdvWGN3TGtkV2hRSmdzWUZldFFuclUzMFpUSHhGVldLTmlsOS00SDBuZmtQVWJfWnQyZ0ZieE14Sm0xeDE?oc=5",
      "title": "IPL Auction 2027 - Ashwin Hebbar: Dropping down, moving forward",
      "time": "2026-12-22T07:18:45Z"
-    }
-   ]
-  },
-  {
-   "id": "7a13feb13c",
-   "title": "Exclusive - RCB enters New Era!",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-22T00:15:52Z",
-   "lastUpdate": "2026-12-22T00:15:52Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGQ4cVZZdUpUOVRtTlVkakRKek1ERE51QTktd3ppR1JxNFFsYTl4TWJOcHVDcHVhX29fV3dvZTJpSDBvRFNSWVpQWGNlU29qdkN5bE1HNjM5eVhyRTI3SHBiakRidXZMWDZwRy1SWnI5S0ltTzNwZnZiaWJnRHA2OA?oc=5",
-     "title": "Exclusive - RCB enters New Era!",
-     "time": "2026-12-22T00:15:52Z"
     }
    ]
   }
