@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T16:20:01Z",
+ "generatedAt": "2026-12-27T18:03:36Z",
  "windowDays": 5,
  "counts": {
-  "reported": 12,
+  "reported": 13,
   "official": 3
  },
  "feeds": [
@@ -43,6 +43,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "6648487b43",
+   "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-27T15:27:25Z",
+   "lastUpdate": "2026-12-27T15:27:25Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVG1takZqcHViMmNuVUVHdDRtTGpGQUx4Um8xZlJYdVZudzh5TlFfeHMwMVNMM2ZEdkkzSXYtbFFGajRzTERLaHFEME9kYlgyOGc?oc=5",
+     "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
+     "time": "2026-12-27T15:27:25Z"
+    }
+   ]
+  },
   {
    "id": "4869b45439",
    "title": "IPL 2026 Videos | Cricbuzz Live | Press Conferences | Cricket Videos | Player Interviews",
