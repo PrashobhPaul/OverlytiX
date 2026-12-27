@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T14:15:54Z",
+ "generatedAt": "2026-12-27T14:46:49Z",
  "windowDays": 5,
  "counts": {
-  "reported": 12,
+  "reported": 11,
   "official": 3
  },
  "feeds": [
@@ -330,27 +330,6 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUxqWFYwSmM1ODNqX1ZTa1NGYk90Y01YSmwyYzdrWFQ3cTUwczZSVWxON3A3cGp0bmpfMUQ4SHBEQ0JpM2FXX1Z3blNwZlZuZFB2ZWM4RDVGS1U0c0VzSjhqZXpxMHFoOGk2Um1lQnVDX2p4M2FWbUhHQW1FT3RUc2w2OUdYMEExc0c1S0VHU0lhQjRha2xJMkFnUlFCSDhqcS1kbTJQTHA3MlJZRDJJ?oc=5",
      "title": "'I'll give my 100 percent': LSG's Uday Saharan ready for his IPL break",
      "time": "2026-12-22T18:57:18Z"
-    }
-   ]
-  },
-  {
-   "id": "4d9f88322f",
-   "title": "Nicholas Pooran named LSG captain for IPL 2027",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "LSG"
-   ],
-   "firstSeen": "2026-12-22T14:30:11Z",
-   "lastUpdate": "2026-12-22T14:30:11Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
-     "title": "Nicholas Pooran named LSG captain for IPL 2027",
-     "time": "2026-12-22T14:30:11Z"
     }
    ]
   }
