@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T03:35:04Z",
+ "generatedAt": "2026-12-27T05:39:11Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -15,7 +15,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": false
+   "short": true
   },
   {
    "id": "sP-G3jYrAsI",
@@ -28,6 +28,45 @@
    ],
    "players": [],
    "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "46LgH2Ejc4U",
+   "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-19T08:17:29+00:00",
+   "url": "https://www.youtube.com/watch?v=46LgH2Ejc4U",
+   "teams": [
+    "SRH"
+   ],
+   "players": [],
+   "kind": "fan",
+   "short": false
+  },
+  {
+   "id": "hfxDzdwe_rs",
+   "title": "JAMES COLES OR DASUN SHANAKA – WHO GETS THE SPOT? #ipl #iplauction #rashwin",
+   "channel": "R Ashwin",
+   "published": "2026-12-19T07:59:27+00:00",
+   "url": "https://www.youtube.com/watch?v=hfxDzdwe_rs",
+   "teams": [],
+   "players": [
+    "James Coles"
+   ],
+   "kind": "expert",
+   "short": true
+  },
+  {
+   "id": "2aqjhBVSqIc",
+   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
+   "channel": "Ashwath Bobo",
+   "published": "2026-12-17T15:31:04+00:00",
+   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
+   "teams": [],
+   "players": [
+    "Siddharth Joon"
+   ],
+   "kind": "fan",
    "short": false
   },
   {
@@ -41,7 +80,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": false
+   "short": true
   },
   {
    "id": "c8xOY6tXIgc",
@@ -54,7 +93,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": false
+   "short": true
   },
   {
    "id": "AN5-FwnxW7Y",
@@ -67,7 +106,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": false
+   "short": true
   },
   {
    "id": "47-72vrMoR4",
@@ -94,7 +133,7 @@
    ],
    "players": [],
    "kind": "expert",
-   "short": false
+   "short": true
   },
   {
    "id": "LlU-FyMVrXM",
@@ -353,17 +392,17 @@
   {
    "channel": "R Ashwin",
    "ok": true,
-   "uploads": 15
+   "uploads": 18
   },
   {
    "channel": "Harsha Bhogle",
    "ok": true,
-   "uploads": 15
+   "uploads": 21
   },
   {
    "channel": "Ashwath Bobo",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "uploads": 15
   }
  ]
 }
