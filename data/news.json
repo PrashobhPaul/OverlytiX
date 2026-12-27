@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T14:46:49Z",
+ "generatedAt": "2026-12-27T16:20:01Z",
  "windowDays": 5,
  "counts": {
-  "reported": 11,
+  "reported": 12,
   "official": 3
  },
  "feeds": [
@@ -44,20 +44,41 @@
  ],
  "stories": [
   {
-   "id": "b0826b9cba",
-   "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
+   "id": "4869b45439",
+   "title": "IPL 2026 Videos | Cricbuzz Live | Press Conferences | Cricket Videos | Player Interviews",
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
+   "firstSeen": "2026-12-27T14:09:11Z",
+   "lastUpdate": "2026-12-27T14:09:11Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RVUROOFJXV3VuUl9aNGxURUJmSjNOb2xGV0pMX1o0WTVwYnJjZ1l3VU1yRi1SRmctWUFFUnFfeXFSZk1va2xNVzhsSjgtTUVuOGVvRC1udw?oc=5",
+     "title": "IPL 2026 Videos | Cricbuzz Live | Press Conferences | Cricket Videos | Player Interviews",
+     "time": "2026-12-27T14:09:11Z"
+    }
+   ]
+  },
+  {
+   "id": "b0826b9cba",
+   "title": "People come to watch Indian superstars: Delhi Capitals co-owner Parth Jindal on IPL vs PSL debate",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [
+    "DC"
+   ],
    "firstSeen": "2026-12-27T14:04:21Z",
    "lastUpdate": "2026-12-27T14:04:21Z",
    "publishers": 1,
    "sources": [
     {
      "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVExXa0Jkc19neXhFRXItaVhYVVJtU0NIbXNaZFRodkJkWVpMeWdweUlOWnlwelBVVlh6cUtWWDJvdnp0bmo1WElsM2M0ZnRYTUJfNF9kMG1VbHVMMDI1TF92SUY0VlpRaEc5M2FaSDlUdl9FZUIydmc0Z0FzQ2ZMRi1YYmpYT0Vpb3FXY0swVUE0RloxMWdTaVZaeGJlQ0JvOGpSMlkwVkJWYkcwcGhfcA?oc=5",
-     "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUlLRzlLb3JaSERlYjdoTW5wMG9qdVJZVmpxSzh4ZVNYTldhbHN4Zm9waTloNnIxNGdoQ3E5WjRFaDV4bWUxTm1IbDZNUUo3MmpsU09xS3hPY0ZBYVhHa2lIX1JOQk9vLVVfQmJfMmN0NDh2dDBzektyU2I1NFB1T3RQZXdROEllWk5KTGxhc2t2cFpTOGhIZmFrQ1liRGk5Zzd2a09fbTAyOV8tc0E?oc=5",
+     "title": "People come to watch Indian superstars: Delhi Capitals co-owner Parth Jindal on IPL vs PSL debate",
      "time": "2026-12-27T14:04:21Z"
     }
    ]
