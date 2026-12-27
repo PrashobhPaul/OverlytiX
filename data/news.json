@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T07:32:36Z",
+ "generatedAt": "2026-12-27T10:04:16Z",
  "windowDays": 5,
  "counts": {
   "reported": 11,
@@ -13,8 +13,8 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
