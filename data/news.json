@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T02:40:50Z",
+ "generatedAt": "2026-12-28T03:11:57Z",
  "windowDays": 5,
  "counts": {
-  "reported": 11,
+  "reported": 10,
   "official": 3
  },
  "feeds": [
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 91
+   "items": 93
   },
   {
    "feed": "cricinfo",
@@ -309,25 +309,6 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0RnTkQ5ZHNYRHVNWDR5cEE3MklGeXhmVnE1YzZyM2did2FVc1BFYzBSbDdhdzBBZVhMcUphZWxuNlhSM0t4blk1OGlFWWVhR1RiaXFGeFhCMDJTdjl3cVQzZ0ZnbEkybzhUaW92UWpUc3EtR3g5TDBKRGtzTFJjdFJ4a0NkMUR2MkNNTFp4M01TdkVJcFpOV1BZdEo2eHA0MTVSZFE0RFVwdThUS0NiQzQ4U3hYMmRj?oc=5",
      "title": "Rajasthan Royals acquisition complete; Aditya Mittal to serve as lead owner",
      "time": "2026-12-23T04:46:52Z"
-    }
-   ]
-  },
-  {
-   "id": "235c1bb4b8",
-   "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-23T03:08:25Z",
-   "lastUpdate": "2026-12-23T03:08:25Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFdRWTBhZGFndWdjVkpyRF84WE5iaUVIREYxQV9CakowRDNOUTJyb3BUeXhkVGE4NW5uRkI4LUY0aGlrWmNSSmJxOGhRU3BlTlBLa1IzMGQzT2lpWlBTaUdBeUNLYlFERXNpRko3NmNuUGIwX25DbmhJZFpPbDZWWUtJQnV4OFozc1NNRE96RGJMN0lHb0k2OTZoQjZGeDFyZlBqbE43MUxIdzZrVXJrUkdWWmI5Z2hPRGF0VWw0b3A4dw?oc=5",
-     "title": "Lalit Modi - 'I want IPL players to be in India. It is an Indian sporting league",
-     "time": "2026-12-23T03:08:25Z"
     }
    ]
   }
