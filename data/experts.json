@@ -1,70 +1,15 @@
 {
- "generatedAt": "2026-12-28T04:34:35Z",
+ "generatedAt": "2026-12-28T05:36:54Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
-  {
-   "id": "G9s6B6WQGT4",
-   "title": "Pathirana at ₹28 Cr ➡️ B-tier? @bhogleharsha rates the IPL auction buys! 🔨#IPLAuction2027 #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T14:30:16+00:00",
-   "url": "https://www.youtube.com/watch?v=G9s6B6WQGT4",
-   "teams": [],
-   "players": [
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "NCfj1BV3BiY",
-   "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-   "channel": "Cricbuzz",
-   "published": "2026-12-23T13:34:43+00:00",
-   "url": "https://www.youtube.com/watch?v=NCfj1BV3BiY",
-   "teams": [
-    "KKR"
-   ],
-   "players": [
-    "Ben Stokes",
-    "Matheesha Pathirana"
-   ],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "_dJKu-htvBM",
-   "title": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!",
-   "channel": "Cricbuzz",
-   "published": "2026-12-22T10:22:15+00:00",
-   "url": "https://www.youtube.com/watch?v=_dJKu-htvBM",
-   "teams": [
-    "RCB"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
   {
    "id": "GWWsDI0Is2U",
    "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
    "channel": "R Ashwin",
    "published": "2026-12-21T11:03:49+00:00",
    "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "sP-G3jYrAsI",
-   "title": "SRH GOT A BLESSING IN DISGUISE WITH THAT TRADE!",
-   "channel": "R Ashwin",
-   "published": "2026-12-19T15:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=sP-G3jYrAsI",
    "teams": [
     "SRH"
    ],
@@ -83,59 +28,7 @@
    ],
    "players": [],
    "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "2aqjhBVSqIc",
-   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-17T15:31:04+00:00",
-   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "rteKDXFNtlk",
-   "title": "GT Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T15:30:12+00:00",
-   "url": "https://www.youtube.com/watch?v=rteKDXFNtlk",
-   "teams": [
-    "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "9tQibTMXDiA",
-   "title": "LSG Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:30:35+00:00",
-   "url": "https://www.youtube.com/watch?v=9tQibTMXDiA",
-   "teams": [
-    "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
-  },
-  {
-   "id": "qccWzqXbpiw",
-   "title": "DC Auction Review #IPL2027",
-   "channel": "Cricbuzz",
-   "published": "2026-12-17T14:00:14+00:00",
-   "url": "https://www.youtube.com/watch?v=qccWzqXbpiw",
-   "teams": [
-    "DC"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": true
+   "short": false
   },
   {
    "id": "n_2suAipEJg",
@@ -189,21 +82,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "t1rM0DkfypA",
-   "title": "Avesh Khan, Deepak Chahar, Tushar Deshpande - Indian Capped players to watch out for in the Auction",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-14T13:23:58+00:00",
-   "url": "https://www.youtube.com/watch?v=t1rM0DkfypA",
-   "teams": [],
-   "players": [
-    "Avesh Khan",
-    "Deepak Chahar",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": true
   },
   {
    "id": "SyZyNzs1jac",
@@ -325,34 +203,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   }
-  ],
-  "KKR": [
-   {
-    "player": "Ben Stokes",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
-     }
-    ]
-   },
-   {
-    "player": "Matheesha Pathirana",
-    "by": [
-     {
-      "channel": "Cricbuzz",
-      "kind": "expert",
-      "id": "NCfj1BV3BiY",
-      "title": "Rating IPL’s Biggest Buys: Pathirana at ₹28 Cr, Stokes to KKR & more!",
-      "published": "2026-12-23T13:34:43+00:00",
-      "short": false
      }
     ]
    }
@@ -498,7 +348,7 @@
   {
    "channel": "Cricbuzz",
    "ok": true,
-   "uploads": 35
+   "uploads": 15
   },
   {
    "channel": "R Ashwin",
@@ -508,12 +358,12 @@
   {
    "channel": "Harsha Bhogle",
    "ok": true,
-   "uploads": 24
+   "uploads": 15
   },
   {
    "channel": "Ashwath Bobo",
    "ok": true,
-   "uploads": 22
+   "uploads": 15
   }
  ]
 }
