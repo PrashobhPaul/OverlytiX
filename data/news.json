@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:21:50Z",
+ "generatedAt": "2026-12-28T00:26:09Z",
  "windowDays": 5,
  "counts": {
   "reported": 12,
@@ -13,13 +13,13 @@
   },
   {
    "feed": "google-auction",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 96
+   "items": 91
   },
   {
    "feed": "cricinfo",
@@ -83,7 +83,7 @@
   },
   {
    "id": "b0826b9cba",
-   "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
+   "title": "People come to watch Indian superstars: Delhi Capitals co-owner Parth Jindal on IPL vs PSL debate",
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [
@@ -95,9 +95,9 @@
    "sources": [
     {
      "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMUNnWFBSUnRrU1k4c0drVlU1bDQ2YXY4aDl5MWZ1S21yREhqaFFPYS1BRWZvZ0tySzhWdVNxd2pEc1paMTdrZGdLLW54V1c3TmZRdU5RUWRpYVpTX1pldG9qTWhOaHZXZTltQzMtUi1JYmF3YVE1clE0Slh4WXNRQ0ZwUzgwRlRKc2toUVJLUUR5VzNmd3RPQy1kdnlrM1I0REItM0Y5d2RfdTU1d1lURnk4NzJGSVA1eTdUZ09yY3NveUFER3FIRm5LaC1YcHFJREdpUl9lSFI?oc=5",
-     "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
+     "site": "m.cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUlLRzlLb3JaSERlYjdoTW5wMG9qdVJZVmpxSzh4ZVNYTldhbHN4Zm9waTloNnIxNGdoQ3E5WjRFaDV4bWUxTm1IbDZNUUo3MmpsU09xS3hPY0ZBYVhHa2lIX1JOQk9vLVVfQmJfMmN0NDh2dDBzektyU2I1NFB1T3RQZXdROEllWk5KTGxhc2t2cFpTOGhIZmFrQ1liRGk5Zzd2a09fbTAyOV8tc0E?oc=5",
+     "title": "People come to watch Indian superstars: Delhi Capitals co-owner Parth Jindal on IPL vs PSL debate",
      "time": "2026-12-27T14:04:21Z"
     }
    ]
