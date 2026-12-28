@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T05:15:55Z",
+ "generatedAt": "2026-12-28T05:46:50Z",
  "windowDays": 5,
  "counts": {
-  "reported": 9,
+  "reported": 8,
   "official": 3
  },
  "feeds": [
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 88
+   "items": 87
   },
   {
    "feed": "cricinfo",
@@ -267,27 +267,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ER2JCU0ZuM1ZTUXFKY0ZPNVZJbVNhSjAxXzYxaW5YUkE1ZW4zQm1TcXNNOGRkVFctVVhfa0RZWWJWOXVHSUpqV3FXck42c19jNllrTmhBcXA4cTVkS1F3ZEhZZnhfN2dR?oc=5",
      "title": "Lalit Modi - 'Make the IPl year-round. Put 15, 20 teams in'",
      "time": "2026-12-23T07:01:37Z"
-    }
-   ]
-  },
-  {
-   "id": "b457aeb45b",
-   "title": "IPL ratifies new RCB and Royals ownership structure",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [
-    "RCB"
-   ],
-   "firstSeen": "2026-12-23T05:36:16Z",
-   "lastUpdate": "2026-12-23T05:36:16Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "espncricinfo.com",
-     "url": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
-     "title": "IPL ratifies new RCB and Royals ownership structure",
-     "time": "2026-12-23T05:36:16Z"
     }
    ]
   }
