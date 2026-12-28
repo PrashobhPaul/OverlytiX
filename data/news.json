@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T05:46:50Z",
+ "generatedAt": "2026-12-28T07:20:33Z",
  "windowDays": 5,
  "counts": {
-  "reported": 8,
+  "reported": 6,
   "official": 3
  },
  "feeds": [
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 87
+   "items": 89
   },
   {
    "feed": "cricinfo",
@@ -229,44 +229,6 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkVkMjlidlFwRFJfRnd3STFvUlpFY1pybUtnVno2STQ2SnlYRDJUeVRsaHlKQllhRjVGbXZNTTdBN2xqT21fWVhYbkNvNDhqcUEzMFNvVEtLWmJycWw0Qkl1Wk5lQ2poSlVLcjNqOUZZREk5cnhTWDNXbGc5aWJIcUNmUFZVZTdMREtJOFB4QzIzQnJmVGlYLVRHSnMtWktxakdyVi03RFJSSzl0YjNTMzhWVklxRUczc1BmTE1GYTNrTmo5?oc=5",
      "title": "A surreal feeling – RCB chairman Aryaman Vikram Birla on being at the IPL auction table for the first time",
      "time": "2026-12-23T09:00:07Z"
-    }
-   ]
-  },
-  {
-   "id": "670f25cc32",
-   "title": "Jake Fraser-McGurk pulls out of IPL Auction",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-23T07:03:16Z",
-   "lastUpdate": "2026-12-23T07:03:16Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmVqQmtTejlQMVFuU0Fic2JabFNXNzZvQkpfT2Y0dE5fZUxQbnpYVE1GU3VPQXlxU0lGaHl2WXc3cVc4Q3VVUF8wNkdjZS1ycGFLMVlobG1OTURtREd4dTBQN0xpMVg2RG9Sb2xqX3hnRTBleFVHWkFoNzFNZTBvUEZBdXcxa3FKU094d1hBaHAzdw?oc=5",
-     "title": "Jake Fraser-McGurk pulls out of IPL Auction",
-     "time": "2026-12-23T07:03:16Z"
-    }
-   ]
-  },
-  {
-   "id": "e48a8d3d28",
-   "title": "Lalit Modi - 'Make the IPl year-round. Put 15, 20 teams in'",
-   "by": "ESPNcricinfo",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-23T07:01:37Z",
-   "lastUpdate": "2026-12-23T07:01:37Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "m.cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ER2JCU0ZuM1ZTUXFKY0ZPNVZJbVNhSjAxXzYxaW5YUkE1ZW4zQm1TcXNNOGRkVFctVVhfa0RZWWJWOXVHSUpqV3FXck42c19jNllrTmhBcXA4cTVkS1F3ZEhZZnhfN2dR?oc=5",
-     "title": "Lalit Modi - 'Make the IPl year-round. Put 15, 20 teams in'",
-     "time": "2026-12-23T07:01:37Z"
     }
    ]
   }
