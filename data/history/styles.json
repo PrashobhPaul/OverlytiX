@@ -1,6 +1,6 @@
 {
  "source": "English Wikipedia infoboxes (CC BY-SA), found through Cricsheet's people register and Wikidata (ESPNcricinfo id, P2697); bowlers on the official IPL 2027 auction list take pace or spin from its set code",
- "generatedAt": "2026-12-21T07:41:58Z",
+ "generatedAt": "2026-12-28T01:39:44Z",
  "counts": {
   "players": 496,
   "withHand": 266,
@@ -41,19 +41,19 @@
   "Abhishek Porel": {
    "bat": "L",
    "wiki": "Abishek Porel",
-   "revid": 1392222016
+   "revid": 1393334756
   },
   "Abhishek Sharma": {
    "bat": "L",
    "bowlRaw": "Slow left-arm orthodox spin",
    "bowl": "spin",
    "wiki": "Abhishek Sharma",
-   "revid": 1391681499
+   "revid": 1393609858
   },
   "Abishek Porel": {
    "bat": "L",
    "wiki": "Abishek Porel",
-   "revid": 1392222016
+   "revid": 1393334756
   },
   "Adam Milne": {
    "bat": "R",
@@ -68,7 +68,7 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Aiden Markram",
-   "revid": 1389648157
+   "revid": 1393372422
   },
   "Ajay Yadav": {
    "bowl": "pace",
@@ -141,7 +141,7 @@
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Angkrish Raghuvanshi",
-   "revid": 1391860736
+   "revid": 1392719636
   },
   "Aniket Rahal": {
    "bowl": "spin",
@@ -165,7 +165,7 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA1",
    "wiki": "Anrich Nortje",
-   "revid": 1392502738
+   "revid": 1393356176
   },
   "Anshul Kamboj": {
    "bat": "R",
@@ -230,10 +230,10 @@
   },
   "Ashwani Kumar": {
    "bat": "L",
-   "bowlRaw": "Left arm medium-fast",
+   "bowlRaw": "Left arm medium",
    "bowl": "pace",
    "wiki": "Ashwani Kumar (cricketer)",
-   "revid": 1390936010
+   "revid": 1392668714
   },
   "Atharva Taide": {
    "bat": "L",
@@ -266,7 +266,7 @@
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Axar Patel",
-   "revid": 1390051319
+   "revid": 1392862737
   },
   "Ayush Badoni": {
    "bat": "R",
@@ -309,7 +309,7 @@
    "bowlRaw": "Right-arm fast-medium",
    "bowl": "pace",
    "wiki": "Ben Stokes",
-   "revid": 1392291282
+   "revid": 1392691917
   },
   "Bhuvneshwar Kumar": {
    "bat": "R",
@@ -358,14 +358,14 @@
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Cooper Connolly",
-   "revid": 1389823782
+   "revid": 1392682748
   },
   "Corbin Bosch": {
    "bat": "R",
    "bowlRaw": "Right-arm fast medium",
    "bowl": "pace",
    "wiki": "Corbin Bosch",
-   "revid": 1389808561
+   "revid": 1392907321
   },
   "Daniel Sams": {
    "bat": "R",
@@ -379,14 +379,14 @@
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Daryl Mitchell (New Zealand cricketer)",
-   "revid": 1391455691
+   "revid": 1392662740
   },
   "Dasun Shanaka": {
    "bat": "R",
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Dasun Shanaka",
-   "revid": 1391845587
+   "revid": 1393554869
   },
   "David Miller": {
    "bat": "L",
@@ -436,7 +436,7 @@
    "bowlRaw": "Right-arm leg-break",
    "bowl": "spin",
    "wiki": "Dewald Brevis",
-   "revid": 1390785492
+   "revid": 1392712113
   },
   "Dhruv Jurel": {
    "bat": "R",
@@ -449,7 +449,7 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA3",
    "wiki": "Dilshan Madushanka",
-   "revid": 1389315110
+   "revid": 1393319374
   },
   "Divansh Rawat": {
    "bowl": "pace",
@@ -460,14 +460,14 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Donovan Ferreira",
-   "revid": 1391234007
+   "revid": 1392908170
   },
   "Duan Jansen": {
    "bat": "R",
    "bowlRaw": "Left-arm Fast",
    "bowl": "pace",
    "wiki": "Duan Jansen",
-   "revid": 1390264795
+   "revid": 1393018341
   },
   "Dushmantha Chameera": {
    "bat": "R",
@@ -490,14 +490,14 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA3",
    "wiki": "Fazalhaq Farooqi",
-   "revid": 1388537203
+   "revid": 1393161127
   },
   "Finn Allen": {
    "bat": "R",
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Finn Allen",
-   "revid": 1391106871
+   "revid": 1393406011
   },
   "Ganesh Suthar": {
    "bowl": "pace",
@@ -527,7 +527,7 @@
    "bowlRaw": "Right arm off-break",
    "bowl": "spin",
    "wiki": "Glenn Phillips (cricketer)",
-   "revid": 1392159219
+   "revid": 1392662995
   },
   "Gurdeep Singh Sodhi": {
    "bowl": "spin",
@@ -545,7 +545,7 @@
    "bowlRaw": "Right-Arm fast",
    "bowl": "pace",
    "wiki": "Gurnoor Brar",
-   "revid": 1392215924
+   "revid": 1393532972
   },
   "Hardik Pandya": {
    "bat": "R",
@@ -620,7 +620,7 @@
    "bowlRaw": "Leg break, Off-break",
    "bowl": "spin",
    "wiki": "Ishan Kishan",
-   "revid": 1391865829
+   "revid": 1393235000
   },
   "Ishant Bhardwaj": {
    "bowl": "pace",
@@ -650,14 +650,14 @@
    "bowlRaw": "Right-arm fast-medium",
    "bowl": "pace",
    "wiki": "Jacob Duffy",
-   "revid": 1389005898
+   "revid": 1392662203
   },
   "Jake Fraser-McGurk": {
    "bat": "R",
    "bowlRaw": "Right-arm leg break",
    "bowl": "spin",
    "wiki": "Jake Fraser-McGurk",
-   "revid": 1390307587
+   "revid": 1393548646
   },
   "Jakeem Pollard": {
    "bowl": "pace",
@@ -668,7 +668,7 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Jamie Overton",
-   "revid": 1392218743
+   "revid": 1393386404
   },
   "Jason Holder": {
    "bat": "R",
@@ -682,7 +682,7 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Jasprit Bumrah",
-   "revid": 1392501437
+   "revid": 1392840101
   },
   "Jassinder Singh": {
    "bowl": "spin",
@@ -733,21 +733,21 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Jofra Archer",
-   "revid": 1390308136
+   "revid": 1392693348
   },
   "Jordan Cox": {
    "bat": "R",
    "bowlRaw": "Right-arm off-break",
    "bowl": "spin",
    "wiki": "Jordan Cox (cricketer)",
-   "revid": 1390308504
+   "revid": 1392692253
   },
   "Jos Buttler": {
    "bat": "R",
    "bowlRaw": "none}}",
    "bowl": null,
    "wiki": "Jos Buttler",
-   "revid": 1388538263
+   "revid": 1393168340
   },
   "Josh Hazlewood": {
    "bat": "L",
@@ -766,7 +766,7 @@
   "KL Rahul": {
    "bat": "R",
    "wiki": "KL Rahul",
-   "revid": 1392053453
+   "revid": 1393593220
   },
   "KM Asif": {
    "bat": "R",
@@ -781,7 +781,7 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Kagiso Rabada",
-   "revid": 1392584797
+   "revid": 1393373905
   },
   "Kamindu Mendis": {
    "bat": "L",
@@ -962,7 +962,7 @@
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "MS Dhoni",
-   "revid": 1390060328
+   "revid": 1392964772
   },
   "Maheesh Theekshana": {
    "bat": "R",
@@ -970,7 +970,7 @@
    "bowl": "spin",
    "bowlFrom": "official auction list, set SP1",
    "wiki": "Maheesh Theekshana",
-   "revid": 1388959348
+   "revid": 1393475379
   },
   "Mahipal Lamror": {
    "bat": "L",
@@ -1016,7 +1016,7 @@
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Manish Pandey",
-   "revid": 1392031658
+   "revid": 1392719639
   },
   "Manit Jasrotia": {
    "bowl": "pace",
@@ -1049,7 +1049,7 @@
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Matthew Breetzke",
-   "revid": 1392293754
+   "revid": 1392711914
   },
   "Matthew Fisher": {
    "bowl": "pace",
@@ -1090,7 +1090,7 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Michael Bracewell (cricketer)",
-   "revid": 1391120592
+   "revid": 1392985547
   },
   "Mitch Owen": {
    "bat": "R",
@@ -1125,7 +1125,7 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Mohammed Siraj",
-   "revid": 1392246843
+   "revid": 1392705072
   },
   "Mohammed Izhar": {
    "bowl": "pace",
@@ -1136,7 +1136,7 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Mohammed Shami",
-   "revid": 1390706557
+   "revid": 1393545872
   },
   "Mohd. Arshad Khan": {
    "bat": "L",
@@ -1194,7 +1194,7 @@
    "bowlRaw": "Left-arm fast-medium",
    "bowl": "pace",
    "wiki": "Mustafizur Rahman",
-   "revid": 1391120762
+   "revid": 1393512387
   },
   "Naman Dhir": {
    "bat": "R",
@@ -1248,7 +1248,7 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Nicholas Pooran",
-   "revid": 1388961219
+   "revid": 1392720463
   },
   "Nishant Sindhu": {
    "bat": "L",
@@ -1283,7 +1283,7 @@
    "bowlRaw": "Right arm medium-fast",
    "bowl": "pace",
    "wiki": "Nuwan Thushara",
-   "revid": 1390934865
+   "revid": 1393319854
   },
   "Onkar Tarmale": {
    "bowl": "pace",
@@ -1302,14 +1302,14 @@
    "bowlRaw": "Right-arm fast",
    "bowl": "pace",
    "wiki": "Pat Cummins",
-   "revid": 1392429592
+   "revid": 1392683323
   },
   "Pathum Nissanka": {
    "bat": "R",
    "bowlRaw": "|role = Top-order batter",
    "bowl": null,
    "wiki": "Pathum Nissanka",
-   "revid": 1390934923
+   "revid": 1393319459
   },
   "Phil Salt": {
    "bat": "R",
@@ -1392,7 +1392,7 @@
    "bowlRaw": "| role = Wicket-keeper",
    "bowl": null,
    "wiki": "Quinton de Kock",
-   "revid": 1392294219
+   "revid": 1392907761
   },
   "R. Sai Kishore": {
    "bat": "L",
@@ -1406,7 +1406,7 @@
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Rachin Ravindra",
-   "revid": 1392378040
+   "revid": 1393474348
   },
   "Raghu Sharma": {
    "bat": "R",
@@ -1452,7 +1452,7 @@
    "bowlRaw": "Right-arm medium-fast",
    "bowl": "pace",
    "wiki": "Raj Angad Bawa",
-   "revid": 1389984484
+   "revid": 1393475034
   },
   "Raj Limbani": {
    "bowl": "pace",
@@ -1530,7 +1530,7 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA2",
    "wiki": "Riley Meredith",
-   "revid": 1389664366
+   "revid": 1393496497
   },
   "Rinku Singh": {
    "bat": "L",
@@ -1544,7 +1544,7 @@
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Rishabh Pant",
-   "revid": 1392171075
+   "revid": 1392719637
   },
   "Rishabh Rajput": {
    "bowl": "pace",
@@ -1608,14 +1608,14 @@
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Ryan Rickelton",
-   "revid": 1392513516
+   "revid": 1393373971
   },
   "Sachin Yadav": {
    "bat": "R",
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Suryakumar Yadav",
-   "revid": 1389330235
+   "revid": 1393497145
   },
   "Safvan Patel": {
    "bowl": "pace",
@@ -1660,10 +1660,10 @@
   },
   "Sandeep Sharma": {
    "bat": "R",
-   "bowlRaw": "Right-arm fast medium",
+   "bowlRaw": "Right-arm  medium-fast",
    "bowl": "pace",
    "wiki": "Sandeep Sharma",
-   "revid": 1390315548
+   "revid": 1392689145
   },
   "Sanju Samson": {
    "bat": "R",
@@ -1779,7 +1779,7 @@
    "bowl": "pace",
    "bowlFrom": "official auction list, set FA2",
    "wiki": "Shivam Mavi",
-   "revid": 1389053072
+   "revid": 1393160939
   },
   "Shivam Shukla": {
    "bowl": "spin",
@@ -1797,7 +1797,7 @@
    "bowlRaw": "Right-arm leg break",
    "bowl": "spin",
    "wiki": "Shreyas Iyer",
-   "revid": 1391139170
+   "revid": 1393609533
   },
   "Shubham Dubey": {
    "bat": "L",
@@ -1849,7 +1849,7 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Suryakumar Yadav",
-   "revid": 1389330235
+   "revid": 1393497145
   },
   "Suryansh Shedge": {
    "bat": "R",
@@ -1870,7 +1870,7 @@
    "bowlRaw": "Right-arm leg-break",
    "bowl": "spin",
    "wiki": "Suyash Sharma",
-   "revid": 1392204921
+   "revid": 1392719630
   },
   "Swapnil Singh": {
    "bat": "R",
@@ -1902,7 +1902,7 @@
    "bowlRaw": "Right-arm off-break",
    "bowl": "spin",
    "wiki": "Tilak Varma",
-   "revid": 1391502231
+   "revid": 1393497548
   },
   "Tim David": {
    "bat": "R",
@@ -1941,7 +1941,7 @@
    "bowlRaw": "Right-arm off break",
    "bowl": "spin",
    "wiki": "Travis Head",
-   "revid": 1392338185
+   "revid": 1393352505
   },
   "Trent Boult": {
    "bat": "R",
@@ -1991,17 +1991,17 @@
   },
   "Vaibhav Arora": {
    "bat": "R",
-   "bowlRaw": "Right arm medium-fast",
+   "bowlRaw": "Right arm fast-medium",
    "bowl": "pace",
    "wiki": "Vaibhav Arora",
-   "revid": 1389988416
+   "revid": 1392705678
   },
   "Vaibhav Sooryavanshi": {
    "bat": "L",
    "bowlRaw": "Slow left-arm orthodox",
    "bowl": "spin",
    "wiki": "Vaibhav Sooryavanshi",
-   "revid": 1391602600
+   "revid": 1393584630
   },
   "Vanshaj Sharma": {
    "bat": null,
@@ -2015,14 +2015,14 @@
    "bowlRaw": "Right-arm leg break googly",
    "bowl": "spin",
    "wiki": "Varun Chakravarthy",
-   "revid": 1392514196
+   "revid": 1393159807
   },
   "Venkatesh Iyer": {
    "bat": "L",
    "bowlRaw": "Right-arm medium",
    "bowl": "pace",
    "wiki": "Venkatesh Iyer",
-   "revid": 1392214822
+   "revid": 1392719629
   },
   "Vidwath Kaverappa": {
    "bat": "R",
