@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T10:31:46Z",
+ "generatedAt": "2026-12-29T11:02:52Z",
  "windowDays": 5,
  "counts": {
   "reported": 7
@@ -7,8 +7,8 @@
  "feeds": [
   {
    "feed": "google-ipl",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "google-auction",
