@@ -1,22 +1,9 @@
 {
- "generatedAt": "2026-12-29T05:26:17Z",
+ "generatedAt": "2026-12-29T05:57:10Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
-  {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
-   "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
-   "teams": [
-    "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
   {
    "id": "46LgH2Ejc4U",
    "title": "Who is Bailapudi Yeshwanth? 15.25 Crores to SRH | From Garividi Viziangaram to Crorepati!!",
@@ -28,35 +15,7 @@
    ],
    "players": [],
    "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "2aqjhBVSqIc",
-   "title": "The story of Siddharth Joon - The costliest ever Uncapped buy at the IPL AUCTION ✅💰🥳",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-17T15:31:04+00:00",
-   "url": "https://www.youtube.com/watch?v=2aqjhBVSqIc",
-   "teams": [],
-   "players": [
-    "Siddharth Joon"
-   ],
-   "kind": "fan",
-   "short": true
-  },
-  {
-   "id": "t1rM0DkfypA",
-   "title": "Avesh Khan, Deepak Chahar, Tushar Deshpande - Indian Capped players to watch out for in the Auction",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-14T13:23:58+00:00",
-   "url": "https://www.youtube.com/watch?v=t1rM0DkfypA",
-   "teams": [],
-   "players": [
-    "Avesh Khan",
-    "Deepak Chahar",
-    "Tushar Deshpande"
-   ],
-   "kind": "fan",
-   "short": true
+   "short": false
   }
  ],
  "teams": {
@@ -254,13 +213,13 @@
  "channels": [
   {
    "channel": "Cricbuzz",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "uploads": 15
   },
   {
    "channel": "R Ashwin",
-   "ok": true,
-   "uploads": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "channel": "Harsha Bhogle",
@@ -270,7 +229,7 @@
   {
    "channel": "Ashwath Bobo",
    "ok": true,
-   "uploads": 22
+   "uploads": 15
   }
  ]
 }
