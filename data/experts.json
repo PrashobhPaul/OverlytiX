@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:25:05Z",
+ "generatedAt": "2026-12-30T08:56:00Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -277,21 +277,6 @@
    "players": [],
    "kind": "expert",
    "short": false
-  },
-  {
-   "id": "6P7_oO-jG6g",
-   "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-   "channel": "Ashwath Bobo",
-   "published": "2026-12-09T08:33:29+00:00",
-   "url": "https://www.youtube.com/watch?v=6P7_oO-jG6g",
-   "teams": [
-    "CSK"
-   ],
-   "players": [
-    "Trent Boult"
-   ],
-   "kind": "fan",
-   "short": false
   }
  ],
  "teams": {
@@ -358,19 +343,6 @@
       "title": "Who should #CSK target at the 2027 #IPLAuction❓",
       "published": "2026-12-06T00:00:00+00:00",
       "curated": true
-     }
-    ]
-   },
-   {
-    "player": "Trent Boult",
-    "by": [
-     {
-      "channel": "Ashwath Bobo",
-      "kind": "fan",
-      "id": "6P7_oO-jG6g",
-      "title": "CSK's Auction Strategy? 6 Slots with 2 Overseas, ₹28.05 Crores Purse | Will They Go For Trent Boult?",
-      "published": "2026-12-09T08:33:29+00:00",
-      "short": false
      }
     ]
    },
