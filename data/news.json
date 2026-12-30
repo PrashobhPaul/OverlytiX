@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T07:02:34Z",
+ "generatedAt": "2026-12-30T07:33:39Z",
  "windowDays": 5,
  "counts": {
-  "reported": 6
+  "reported": 5
  },
  "feeds": [
   {
@@ -17,8 +17,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -141,28 +141,6 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUlLRzlLb3JaSERlYjdoTW5wMG9qdVJZVmpxSzh4ZVNYTldhbHN4Zm9waTloNnIxNGdoQ3E5WjRFaDV4bWUxTm1IbDZNUUo3MmpsU09xS3hPY0ZBYVhHa2lIX1JOQk9vLVVfQmJfMmN0NDh2dDBzektyU2I1NFB1T3RQZXdROEllWk5KTGxhc2t2cFpTOGhIZmFrQ1liRGk5Zzd2a09fbTAyOV8tc0E?oc=5",
      "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
      "time": "2026-12-27T14:04:21Z"
-    }
-   ]
-  },
-  {
-   "id": "02d3f4ed81",
-   "title": "Highlights: Kolkata Knight Riders vs Lucknow Super Giants | TATA IPL 2026",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [
-    "KKR",
-    "LSG"
-   ],
-   "firstSeen": "2026-12-25T07:16:48Z",
-   "lastUpdate": "2026-12-25T07:16:48Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGhlWjF5eHpaWWp4NDFVM1lzSGh5Q1dJTS1jXzRvb0lUU0lSS24wbFdYbTFIMEo3TUtlRXYyU3hjMjZUaHM1S1RwWU02ZXlzMXpJazhLYThQTFo1Z2x1SUJRZUQ5QnVXNGVhSXVXcUZHLVltcGFrdEVkVGFEWV9HQmZlaWV3aEc0WmQwdjJ0S1BtYkNtOEhzUGp6VkdrbDJvY1E?oc=5",
-     "title": "Highlights: Kolkata Knight Riders vs Lucknow Super Giants | TATA IPL 2026",
-     "time": "2026-12-25T07:16:48Z"
     }
    ]
   }
