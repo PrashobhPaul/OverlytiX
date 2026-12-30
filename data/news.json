@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T20:52:43Z",
+ "generatedAt": "2026-12-30T02:54:15Z",
  "windowDays": 5,
  "counts": {
-  "reported": 7
+  "reported": 6
  },
  "feeds": [
   {
@@ -163,25 +163,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
      "title": "See what fans think in the IPL 2027 auction fan polls",
      "time": "2026-12-25T03:32:06Z"
-    }
-   ]
-  },
-  {
-   "id": "b3633ad418",
-   "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-25T02:50:51Z",
-   "lastUpdate": "2026-12-25T02:50:51Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmlscGMxOFo0ZzUxUGh2RWc4S0Q4TnMwMjFJY3ZEeWI5MHlmNGFVZElZSy1RWTJObUFheDdCYTNMZnhXUWx1VU9pYlVQUGhwLW5qRWxSQUFkTURVWUZSZFRxZUtKcm80SWxFVVNMdndqdDhPcDB2cGxpUExwOUVPOWlHTXR4SUZpT1lXU0g5Q3dLZnhNTlRORENncUhma3dMWkRIag?oc=5",
-     "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
-     "time": "2026-12-25T02:50:51Z"
     }
    ]
   }
