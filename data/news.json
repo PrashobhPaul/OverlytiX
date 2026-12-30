@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T02:54:15Z",
+ "generatedAt": "2026-12-30T03:56:23Z",
  "windowDays": 5,
  "counts": {
   "reported": 6
@@ -42,6 +42,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "da76d50f1d",
+   "title": "See what fans think in the IPL 2027 auction fan polls",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-29T18:01:55Z",
+   "lastUpdate": "2026-12-29T18:01:55Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
+     "title": "See what fans think in the IPL 2027 auction fan polls",
+     "time": "2026-12-29T18:01:55Z"
+    }
+   ]
+  },
   {
    "id": "b97e383565",
    "title": "IPL owners in the frame as Melbourne Renegades sale narrows to six bidders",
@@ -144,25 +163,6 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGhlWjF5eHpaWWp4NDFVM1lzSGh5Q1dJTS1jXzRvb0lUU0lSS24wbFdYbTFIMEo3TUtlRXYyU3hjMjZUaHM1S1RwWU02ZXlzMXpJazhLYThQTFo1Z2x1SUJRZUQ5QnVXNGVhSXVXcUZHLVltcGFrdEVkVGFEWV9HQmZlaWV3aEc0WmQwdjJ0S1BtYkNtOEhzUGp6VkdrbDJvY1E?oc=5",
      "title": "Highlights: Kolkata Knight Riders vs Lucknow Super Giants | TATA IPL 2026",
      "time": "2026-12-25T07:16:48Z"
-    }
-   ]
-  },
-  {
-   "id": "da76d50f1d",
-   "title": "See what fans think in the IPL 2027 auction fan polls",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-25T03:32:06Z",
-   "lastUpdate": "2026-12-25T03:32:06Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
-     "title": "See what fans think in the IPL 2027 auction fan polls",
-     "time": "2026-12-25T03:32:06Z"
     }
    ]
   }
