@@ -1,8 +1,9 @@
 {
- "generatedAt": "2026-12-31T08:12:14Z",
+ "generatedAt": "2026-12-31T09:45:56Z",
  "windowDays": 5,
  "counts": {
-  "reported": 6
+  "unconfirmed": 1,
+  "reported": 5
  },
  "feeds": [
   {
@@ -33,7 +34,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "feed": "google-official",
@@ -42,6 +43,32 @@
   }
  ],
  "stories": [
+  {
+   "id": "b97e383565",
+   "title": "IPL owners in the frame as Melbourne Renegades sale narrows to six bidders",
+   "by": "Cricbuzz",
+   "status": "unconfirmed",
+   "teams": [],
+   "firstSeen": "2026-12-28T09:00:51Z",
+   "lastUpdate": "2026-12-31T09:14:49Z",
+   "publishers": 2,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "cricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDFIcFRKRFhMTTlINHZwLUFKbTFnbWVub3VhY1lxV1d4QlRXVS1lU1RvMTBQbUg4UGlxM0p1QTlLX0xxVGc1RjJjeHJHbzJpZGtHR2RpNks3ei1ueGhzQkM1eUZEU0pCd1R6WGU5NG1JXy03aXplRnYzckRkWnFTMy1QNl9zTVZVbl9jV0FjQXFsNzdPTEFmb0d6V1pBUUJHUzU4TWI4emxqdDBUcm9RSkRxQTVGYTFrSDN3S25KVk5MVG1X0gHWAUFVX3lxTE5DN1hvcHFRRVA4eWJ4dmZkcXI1cmhBb09pcFhoV2pvNWJvczloZU1DZVhUZ3dXcXJ0Q1dYNVZoQVhOaTZSQWxSOVhhSVlQSFpUenFmY2c0UzMta3BYZDU0WUJBMmE3Tll5bTlHQ0U4cG5rOXpNd3JTeTQ4RE9UYmxadHJ1eEd5M2c3aTJTZ2ZtSWM4RjJzQ2lneWxOZzNJU3hWek9RWUVlRUMwaEFTRXJjcW9wQVJIdllaVzUwdE1yM1dtWEJVN1JJTzBBMzZWalZFS1h1cHc?oc=5",
+     "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
+     "time": "2026-12-28T09:00:51Z"
+    },
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbC1QNXVHclIwMWp4UXVta1dpZlJaNDZpX1psU2kzNk1VbWw4ZFk3X3YwaFlVT1FKVFZkSklhbU91aGZSSXBzTGgyU2swd19YS2ozeFZzUlBxd2JaWkU0dy1aenNLenRrc24wTTVNcUpLTkRUWmQyREJiTHVYX09KTkJLVWtudFRrNXVqZldadUJ0anR4Vkg4eUJuenpCQVhkSnR6cVJmZHBnOE0?oc=5",
+     "title": "Melbourne Renegades sale could come down to two IPL franchises",
+     "time": "2026-12-31T09:14:49Z"
+    }
+   ]
+  },
   {
    "id": "1aa69ff392",
    "title": "Starting line-up of each IPL team",
@@ -77,32 +104,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
      "title": "See what fans think in the IPL 2027 auction fan polls",
      "time": "2026-12-29T18:01:55Z"
-    }
-   ]
-  },
-  {
-   "id": "b97e383565",
-   "title": "IPL owners in the frame as Melbourne Renegades sale narrows to six bidders",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-28T09:00:51Z",
-   "lastUpdate": "2026-12-28T09:39:55Z",
-   "publishers": 2,
-   "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDFIcFRKRFhMTTlINHZwLUFKbTFnbWVub3VhY1lxV1d4QlRXVS1lU1RvMTBQbUg4UGlxM0p1QTlLX0xxVGc1RjJjeHJHbzJpZGtHR2RpNks3ei1ueGhzQkM1eUZEU0pCd1R6WGU5NG1JXy03aXplRnYzckRkWnFTMy1QNl9zTVZVbl9jV0FjQXFsNzdPTEFmb0d6V1pBUUJHUzU4TWI4emxqdDBUcm9RSkRxQTVGYTFrSDN3S25KVk5MVG1X0gHWAUFVX3lxTE5DN1hvcHFRRVA4eWJ4dmZkcXI1cmhBb09pcFhoV2pvNWJvczloZU1DZVhUZ3dXcXJ0Q1dYNVZoQVhOaTZSQWxSOVhhSVlQSFpUenFmY2c0UzMta3BYZDU0WUJBMmE3Tll5bTlHQ0U4cG5rOXpNd3JTeTQ4RE9UYmxadHJ1eEd5M2c3aTJTZ2ZtSWM4RjJzQ2lneWxOZzNJU3hWek9RWUVlRUMwaEFTRXJjcW9wQVJIdllaVzUwdE1yM1dtWEJVN1JJTzBBMzZWalZFS1h1cHc?oc=5",
-     "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
-     "time": "2026-12-28T09:00:51Z"
-    },
-    {
-     "name": "Cricbuzz",
-     "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3pWV1c2S0V3S1dUbDN1Ymo0VzBBb3hCbkkxYVJHaWlTZkFDSmMyTzc3el9JTXFrSkgxYXNhcnppUlRSN3NTTExkV2s5cndjaXQxT29uNnZEMWVPeXphNjRpMGJBYm5YMmJxSlRkVFo3VHZxRlhNUjh4NElDTU5NUURLOTRheUFGeUM5U1RPSFFhWFBLOG43RURiMTByTTY4THZ0bWFjNkVtYVhnXzRUdlpmbm1QclF3OEpv?oc=5",
-     "title": "IPL owners in the frame as Melbourne Renegades sale narrows to six bidders",
-     "time": "2026-12-28T09:39:55Z"
     }
    ]
   },
