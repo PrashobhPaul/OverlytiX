@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:45:56Z",
+ "generatedAt": "2026-12-31T10:16:41Z",
  "windowDays": 5,
  "counts": {
   "unconfirmed": 1,
@@ -38,15 +38,15 @@
   },
   {
    "feed": "google-official",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "stories": [
   {
    "id": "b97e383565",
-   "title": "IPL owners in the frame as Melbourne Renegades sale narrows to six bidders",
-   "by": "Cricbuzz",
+   "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
+   "by": "ESPNcricinfo",
    "status": "unconfirmed",
    "teams": [],
    "firstSeen": "2026-12-28T09:00:51Z",
