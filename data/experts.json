@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:01:47Z",
+ "generatedAt": "2026-12-31T14:03:57Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -273,19 +273,6 @@
    "teams": [
     "MI",
     "SRH"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "3iqIoznTUUc",
-   "title": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-10T13:40:34+00:00",
-   "url": "https://www.youtube.com/watch?v=3iqIoznTUUc",
-   "teams": [
-    "RCB"
    ],
    "players": [],
    "kind": "expert",
