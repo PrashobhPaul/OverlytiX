@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T11:41:48Z",
+ "generatedAt": "2026-12-31T01:28:45Z",
  "windowDays": 5,
  "counts": {
-  "reported": 5
+  "reported": 6
  },
  "feeds": [
   {
@@ -33,7 +33,7 @@
   {
    "feed": "google-cricinfo",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "feed": "google-official",
@@ -42,6 +42,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "1aa69ff392",
+   "title": "Starting line-up of each IPL team",
+   "by": "ESPNcricinfo",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2026-12-31T00:24:16Z",
+   "lastUpdate": "2026-12-31T00:24:16Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "site": "espncricinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGdqNm9LbURra0hYamRKOEtzUG8tdXJCR25oM3hoWllLZXdGUDc4aFZKdEc0ZkpXWm1IWUsxUmFMQU1wMDVpYTFuaGNneXJOM0lGUlBPS1BMQ3hvTEpWcXFfcVA3a3EtQmRXQ0xDSkNpbnladVBzMlFvRFVkcmNFV1FLcUtOZnltc2M1X1JXRjlZb3ZV0gGUAUFVX3lxTFBIZ2o2b0ttRGtrSFhqZEo4S3NQby11ckJHbmgzeGhaWUtld0ZQNzhoVkp0RzRmSldabUhZSzFSYUxBTXAwNWlhMW5oY2d5ck4zSUZSUE9LUExDeG9MSlZxcV9xUDdrcS1CZFdDTENKQ2lueVp1UHMyUW9EVWRyY0VXUUtxS05meW1zYzVfUldGOVlvdlU?oc=5",
+     "title": "Starting line-up of each IPL team",
+     "time": "2026-12-31T00:24:16Z"
+    }
+   ]
+  },
   {
    "id": "da76d50f1d",
    "title": "See what fans think in the IPL 2027 auction fan polls",
