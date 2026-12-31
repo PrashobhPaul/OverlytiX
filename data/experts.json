@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-31T02:41:07Z",
+ "generatedAt": "2026-12-31T05:15:52Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
  "items": [
   {
-   "id": "GWWsDI0Is2U",
-   "title": "SRH'S AUCTION STRATEGY IS PURE ARAACHAKAM!",
+   "id": "exZwDTfi_mQ",
+   "title": "CHASING 204 IN THE FINAL… RCB MADE IT LOOK EASY!",
    "channel": "R Ashwin",
-   "published": "2026-12-21T11:03:49+00:00",
-   "url": "https://www.youtube.com/watch?v=GWWsDI0Is2U",
+   "published": "2026-12-31T04:30:18+00:00",
+   "url": "https://www.youtube.com/watch?v=exZwDTfi_mQ",
    "teams": [
-    "SRH"
+    "RCB"
    ],
    "players": [],
    "kind": "expert",
@@ -232,7 +232,7 @@
   {
    "channel": "R Ashwin",
    "ok": true,
-   "uploads": 27
+   "uploads": 28
   },
   {
    "channel": "Harsha Bhogle",
