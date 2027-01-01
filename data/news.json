@@ -1,15 +1,15 @@
 {
- "generatedAt": "2027-01-01T14:22:54Z",
+ "generatedAt": "2027-01-01T15:55:15Z",
  "windowDays": 5,
  "counts": {
-  "reported": 4,
+  "reported": 3,
   "unconfirmed": 1
  },
  "feeds": [
   {
    "feed": "google-ipl",
    "ok": true,
-   "items": 100
+   "items": 0
   },
   {
    "feed": "google-auction",
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 90
+   "items": 100
   },
   {
    "feed": "cricinfo",
@@ -49,7 +49,7 @@
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
-   "firstSeen": "2027-01-01T11:42:03Z",
+   "firstSeen": "2027-01-01T11:42:15Z",
    "lastUpdate": "2027-01-01T12:15:27Z",
    "publishers": 1,
    "sources": [
@@ -123,25 +123,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkb0F2M1c5cjlmeHR0Nm1hZXBhYmN5dV95VDRPVXR6VUtYWnVSdHhRc3ZxcVlGdGV6ZVY3MnVOR2xSd0luU0NtZUZMbkI0dDA5WVBqcVI1a1lHSUlQUm5BS1VqSHExbDVBYUN4NmxDNA?oc=5",
      "title": "See what fans think in the IPL 2027 auction fan polls",
      "time": "2026-12-29T18:01:55Z"
-    }
-   ]
-  },
-  {
-   "id": "6648487b43",
-   "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-27T15:27:25Z",
-   "lastUpdate": "2026-12-27T15:27:25Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVG1takZqcHViMmNuVUVHdDRtTGpGQUx4Um8xZlJYdVZudzh5TlFfeHMwMVNMM2ZEdkkzSXYtbFFGajRzTERLaHFEME9kYlgyOGc?oc=5",
-     "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
-     "time": "2026-12-27T15:27:25Z"
     }
    ]
   }
