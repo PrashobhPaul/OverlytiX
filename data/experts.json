@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:23:38Z",
+ "generatedAt": "2027-01-01T12:19:21Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -259,20 +259,6 @@
    "teams": [
     "CSK",
     "LSG"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "oc3Y0umlSUU",
-   "title": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-11T11:52:18+00:00",
-   "url": "https://www.youtube.com/watch?v=oc3Y0umlSUU",
-   "teams": [
-    "MI",
-    "SRH"
    ],
    "players": [],
    "kind": "expert",
