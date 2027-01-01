@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T11:48:30Z",
+ "generatedAt": "2027-01-01T13:20:53Z",
  "windowDays": 5,
  "counts": {
   "reported": 6,
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 69
+   "items": 73
   },
   {
    "feed": "cricinfo",
@@ -28,8 +28,8 @@
   },
   {
    "feed": "google-cricbuzz",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "google-cricinfo",
@@ -45,20 +45,20 @@
  "stories": [
   {
    "id": "93865e2b41",
-   "title": "Sports Ministry calls IPL franchises for January 13 meeting in Delhi",
+   "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
    "by": "Cricbuzz",
    "status": "reported",
    "teams": [],
    "firstSeen": "2027-01-01T11:42:03Z",
-   "lastUpdate": "2027-01-01T11:42:03Z",
+   "lastUpdate": "2027-01-01T12:15:27Z",
    "publishers": 1,
    "sources": [
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2V4dHE0YUt4MzM3VXZrbmNVdUpLSGFHUTUxQUk3TlE5QWNvWlpQQkVBNWxpejZ1eU5qOGh1bWdDVlJLb0hHZ3hobm1wMjN5eHlpODY4TWpNejFCczhaLWhYa1kxUUdIMVhIS2ZsYjYtSlAzeEN2TW5DLUV3Y2NXTm5IMDRvN2tHcGN5X01xSTJNUS1MMnJyNlFNaXc4aUNINzA2bjllVDZDaHJGZjdpR1FxVQ?oc=5",
-     "title": "Sports Ministry calls IPL franchises for January 13 meeting in Delhi",
-     "time": "2027-01-01T11:42:03Z"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHk5OVFTMXpHc0RkcHpDNXJmV2NDOVk2QWlVZ1pTeGVJNFhMQndFdThMYjhUbzk5WDB2b0k1SmtnNTlpUjhRYjBHZGJGemZQN1NnZW5zYXJvcmRPTTc5b2ZFNEJrTVlDc2pEZnpGRVF4eENwZDVVZm1MZWtqMklSb2I5dVFQUFhyNkUzbGlZd0RDc0VqaTRvaVlNQlpmVWpCX1hwWDVadU5UM0RpNFlJMk5oWGVqQ3dJN2Z4QQ?oc=5",
+     "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
+     "time": "2027-01-01T12:15:27Z"
     }
    ]
   },
