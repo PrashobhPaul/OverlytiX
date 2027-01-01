@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T10:47:10Z",
+ "generatedAt": "2027-01-01T11:48:30Z",
  "windowDays": 5,
  "counts": {
-  "unconfirmed": 1,
-  "reported": 5
+  "reported": 6,
+  "unconfirmed": 1
  },
  "feeds": [
   {
@@ -19,7 +19,7 @@
   {
    "feed": "google-moves",
    "ok": true,
-   "items": 81
+   "items": 69
   },
   {
    "feed": "cricinfo",
@@ -43,6 +43,25 @@
   }
  ],
  "stories": [
+  {
+   "id": "93865e2b41",
+   "title": "Sports Ministry calls IPL franchises for January 13 meeting in Delhi",
+   "by": "Cricbuzz",
+   "status": "reported",
+   "teams": [],
+   "firstSeen": "2027-01-01T11:42:03Z",
+   "lastUpdate": "2027-01-01T11:42:03Z",
+   "publishers": 1,
+   "sources": [
+    {
+     "name": "Cricbuzz",
+     "site": "cricbuzz.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2V4dHE0YUt4MzM3VXZrbmNVdUpLSGFHUTUxQUk3TlE5QWNvWlpQQkVBNWxpejZ1eU5qOGh1bWdDVlJLb0hHZ3hobm1wMjN5eHlpODY4TWpNejFCczhaLWhYa1kxUUdIMVhIS2ZsYjYtSlAzeEN2TW5DLUV3Y2NXTm5IMDRvN2tHcGN5X01xSTJNUS1MMnJyNlFNaXc4aUNINzA2bjllVDZDaHJGZjdpR1FxVQ?oc=5",
+     "title": "Sports Ministry calls IPL franchises for January 13 meeting in Delhi",
+     "time": "2027-01-01T11:42:03Z"
+    }
+   ]
+  },
   {
    "id": "b97e383565",
    "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
