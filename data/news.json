@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T13:51:56Z",
+ "generatedAt": "2027-01-01T14:22:54Z",
  "windowDays": 5,
  "counts": {
-  "reported": 6,
+  "reported": 4,
   "unconfirmed": 1
  },
  "feeds": [
@@ -18,8 +18,8 @@
   },
   {
    "feed": "google-moves",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 90
   },
   {
    "feed": "cricinfo",
@@ -142,44 +142,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVG1takZqcHViMmNuVUVHdDRtTGpGQUx4Um8xZlJYdVZudzh5TlFfeHMwMVNMM2ZEdkkzSXYtbFFGajRzTERLaHFEME9kYlgyOGc?oc=5",
      "title": "IPL 2026 News – Latest Cricket Updates, Match Reports & Breaking Stories",
      "time": "2026-12-27T15:27:25Z"
-    }
-   ]
-  },
-  {
-   "id": "4869b45439",
-   "title": "IPL 2026 Videos | Cricbuzz Live | Press Conferences | Cricket Videos | Player Interviews",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-27T14:09:11Z",
-   "lastUpdate": "2026-12-27T14:09:11Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RVUROOFJXV3VuUl9aNGxURUJmSjNOb2xGV0pMX1o0WTVwYnJjZ1l3VU1yRi1SRmctWUFFUnFfeXFSZk1va2xNVzhsSjgtTUVuOGVvRC1udw?oc=5",
-     "title": "IPL 2026 Videos | Cricbuzz Live | Press Conferences | Cricket Videos | Player Interviews",
-     "time": "2026-12-27T14:09:11Z"
-    }
-   ]
-  },
-  {
-   "id": "b0826b9cba",
-   "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
-   "by": "Cricbuzz",
-   "status": "reported",
-   "teams": [],
-   "firstSeen": "2026-12-27T14:04:21Z",
-   "lastUpdate": "2026-12-27T14:04:21Z",
-   "publishers": 1,
-   "sources": [
-    {
-     "name": "Cricbuzz",
-     "site": "m.cricbuzz.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUlLRzlLb3JaSERlYjdoTW5wMG9qdVJZVmpxSzh4ZVNYTldhbHN4Zm9waTloNnIxNGdoQ3E5WjRFaDV4bWUxTm1IbDZNUUo3MmpsU09xS3hPY0ZBYVhHa2lIX1JOQk9vLVVfQmJfMmN0NDh2dDBzektyU2I1NFB1T3RQZXdROEllWk5KTGxhc2t2cFpTOGhIZmFrQ1liRGk5Zzd2a09fbTAyOV8tc0E?oc=5",
-     "title": "People come to watch Indian superstars: Jindal on IPL vs PSL debate",
-     "time": "2026-12-27T14:04:21Z"
     }
    ]
   }
