@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T04:15:14Z",
+ "generatedAt": "2027-01-02T14:41:12Z",
  "season": "2027",
  "windowDays": 21,
  "note": "Players named in the titles of expert channels' videos, and the owner's notes. Discussed, not recommended.",
@@ -245,20 +245,6 @@
    "teams": [
     "KKR",
     "GT"
-   ],
-   "players": [],
-   "kind": "expert",
-   "short": false
-  },
-  {
-   "id": "TsCRcwa8NLs",
-   "title": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans",
-   "channel": "Harsha Bhogle",
-   "published": "2026-12-12T14:20:54+00:00",
-   "url": "https://www.youtube.com/watch?v=TsCRcwa8NLs",
-   "teams": [
-    "CSK",
-    "LSG"
    ],
    "players": [],
    "kind": "expert",
