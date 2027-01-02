@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T08:21:26Z",
+ "generatedAt": "2027-01-02T09:20:45Z",
  "windowDays": 5,
  "counts": {
   "reported": 3,
@@ -64,21 +64,14 @@
   },
   {
    "id": "b97e383565",
-   "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
-   "by": "ESPNcricinfo",
+   "title": "Melbourne Renegades sale could come down to two IPL franchises",
+   "by": "Cricbuzz",
    "status": "unconfirmed",
    "teams": [],
-   "firstSeen": "2026-12-28T09:00:51Z",
+   "firstSeen": "2026-12-31T09:14:49Z",
    "lastUpdate": "2026-12-31T09:14:49Z",
-   "publishers": 2,
+   "publishers": 1,
    "sources": [
-    {
-     "name": "ESPNcricinfo",
-     "site": "cricinfo.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDFIcFRKRFhMTTlINHZwLUFKbTFnbWVub3VhY1lxV1d4QlRXVS1lU1RvMTBQbUg4UGlxM0p1QTlLX0xxVGc1RjJjeHJHbzJpZGtHR2RpNks3ei1ueGhzQkM1eUZEU0pCd1R6WGU5NG1JXy03aXplRnYzckRkWnFTMy1QNl9zTVZVbl9jV0FjQXFsNzdPTEFmb0d6V1pBUUJHUzU4TWI4emxqdDBUcm9RSkRxQTVGYTFrSDN3S25KVk5MVG1X0gHWAUFVX3lxTE5DN1hvcHFRRVA4eWJ4dmZkcXI1cmhBb09pcFhoV2pvNWJvczloZU1DZVhUZ3dXcXJ0Q1dYNVZoQVhOaTZSQWxSOVhhSVlQSFpUenFmY2c0UzMta3BYZDU0WUJBMmE3Tll5bTlHQ0U4cG5rOXpNd3JTeTQ4RE9UYmxadHJ1eEd5M2c3aTJTZ2ZtSWM4RjJzQ2lneWxOZzNJU3hWek9RWUVlRUMwaEFTRXJjcW9wQVJIdllaVzUwdE1yM1dtWEJVN1JJTzBBMzZWalZFS1h1cHc?oc=5",
-     "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
-     "time": "2026-12-28T09:00:51Z"
-    },
     {
      "name": "Cricbuzz",
      "site": "cricbuzz.com",
